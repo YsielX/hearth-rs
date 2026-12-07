@@ -26,6 +26,12 @@ from .model import HearthQNetwork
 from .policies import HeuristicPolicy, ModelPolicy
 from .rollout import ParallelCollector, RolloutJob, play_episode
 from .tensorize import Tensorizer, collate, move_batch, tensor_schema_version
+from .transition import (
+    SKIPPED_KINDS,
+    collate_targets,
+    transition_loss,
+    transition_targets,
+)
 from .trajectory import (
     write_episodes,
     contains_excluded_cards,
@@ -49,6 +55,10 @@ class PPOExperience:
     encoding: tuple[Tensorizer, dict[str, torch.Tensor]] | None = field(
         default=None, repr=False, compare=False
     )
+    # What the action changed, when the next decision is this player's own.
+    transition: dict[str, torch.Tensor] | None = field(
+        default=None, repr=False, compare=False
+    )
 
 
 @dataclass
@@ -63,6 +73,8 @@ class PPOMetrics:
     updates: int
     auxiliary_bc_loss: float = 0.0
     auxiliary_bc_samples: int = 0
+    transition_loss: float = 0.0
+    transition_samples: int = 0
     collected_experiences: int = 0
     update_experiences: int = 0
     optimizer_samples: int = 0
@@ -143,6 +155,9 @@ def build_ppo_experiences(
 
     flat: list[tuple[dict[str, Any], list[str], int]] = []
     excluded = frozenset(config.excluded_cards)
+    predict = config.transition_coefficient > 0
+    if predict and not model.config.transition_head:
+        raise ValueError("transition_coefficient needs a model with a transition head")
     keys: list[tuple[int, int]] = []
     for episode_index, (episode, controlled_seats) in enumerate(episodes):
         if (
@@ -237,8 +252,22 @@ def build_ppo_experiences(
                 returns[position] = advantage + value
                 next_advantage = advantage
                 next_value = value
+            steps = episode["steps"]
             for position, (step_index, step) in enumerate(sequence):
                 old_log_probability, old_value = by_step[(episode_index, step_index)]
+                transition = None
+                if (
+                    predict
+                    and step_index + 1 < len(steps)
+                    and int(steps[step_index + 1]["decision"]["actor_seat"]) == seat
+                    and step["decision"]["actions"][int(step["action_index"])]["kind"]
+                    not in SKIPPED_KINDS
+                ):
+                    transition = transition_targets(
+                        tensorizer.config.max_entities,
+                        step["decision"],
+                        steps[step_index + 1]["decision"],
+                    )
                 experiences.append(
                     PPOExperience(
                         decision=step["decision"],
@@ -252,6 +281,7 @@ def build_ppo_experiences(
                             tensorizer,
                             encoded_by_step[(episode_index, step_index)],
                         ),
+                        transition=transition,
                     )
                 )
     return experiences
@@ -301,7 +331,10 @@ def train_ppo_epochs(
         "clip": 0.0,
         "reference_kl": 0.0,
         "auxiliary_bc": 0.0,
+        "transition": 0.0,
     }
+    predict = config.transition_coefficient > 0
+    transition_count = 0
     updates = 0
     auxiliary_count = 0
     optimizer_samples = 0
@@ -351,7 +384,9 @@ def train_ppo_epochs(
                 [normalized[index] for index in selected_indices], device=device
             )
 
-            logits, values = model.policy_value(batch)
+            logits, values, prediction = model.evaluate(
+                batch, actions if predict else None
+            )
             logits = policy_logits(logits, batch, temperature=config.ppo_temperature)
             log_all = torch.log_softmax(logits, dim=1)
             log_probability = log_all.gather(1, actions[:, None]).squeeze(1)
@@ -397,6 +432,28 @@ def train_ppo_epochs(
                 - config.entropy_coefficient * entropy
                 + config.reference_kl_coefficient * reference_kl
             )
+            predicted = torch.zeros((), device=device)
+            rows = [i for i, item in enumerate(selected) if item.transition is not None]
+            if predict and rows:
+                # The same forward pass that scored the actions; only in-turn
+                # actions have a next state of the same player.
+                chosen = torch.tensor(rows, device=device)
+                targets = move_batch(
+                    collate_targets(
+                        [selected[i].transition for i in rows],
+                        batch["entity_mask"].shape[1],
+                    ),
+                    device,
+                )
+                predicted, _ = transition_loss(
+                    {key: value[chosen] for key, value in prediction.items()},
+                    targets,
+                    batch["entity_mask"][chosen],
+                )
+                transition_count += len(rows)
+                loss = loss + config.transition_coefficient * predicted * (
+                    len(rows) / len(selected)
+                )
             auxiliary_bc = torch.zeros((), device=device)
             supervised = []
             if config.ppo_bc_coefficient > 0:
@@ -435,6 +492,7 @@ def train_ppo_epochs(
             totals["clip"] += float(clip_fraction.item())
             totals["reference_kl"] += float(reference_kl.item())
             totals["auxiliary_bc"] += float(auxiliary_bc.item())
+            totals["transition"] += float(predicted.item())
             updates += 1
             if kl_check == "minibatch" and float(approximate_kl.item()) > target_kl:
                 stop = True
@@ -470,6 +528,8 @@ def train_ppo_epochs(
         updates=updates,
         auxiliary_bc_loss=totals["auxiliary_bc"] / denominator,
         auxiliary_bc_samples=auxiliary_count,
+        transition_loss=totals["transition"] / denominator,
+        transition_samples=transition_count,
         collected_experiences=collected_count,
         update_experiences=len(experiences),
         optimizer_samples=optimizer_samples,

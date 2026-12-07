@@ -164,7 +164,7 @@ def _policy(spec: dict[str, Any], seed: int) -> Policy:
     seed = int(spec.get("policy_seed", seed))
     kind = spec.get("kind", "heuristic")
     if kind == "heuristic":
-        return HeuristicPolicy()
+        return HeuristicPolicy(float(spec.get("epsilon", 0.0)), seed)
     if kind == "random":
         return RandomPolicy(seed)
     if kind != "model":

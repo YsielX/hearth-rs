@@ -196,6 +196,32 @@ class SemanticEncoder:
             self.card_effects = EffectTextEncoder(
                 len(effect_indices), config.text_dim, hidden
             )
+            if config.effect_word_dim:
+                self.register_buffer(
+                    "effect_word_vectors",
+                    torch.zeros(len(effect_indices), config.effect_word_dim),
+                )
+                self.effect_word_projection = nn.Sequential(
+                    nn.Linear(config.effect_word_dim, hidden),
+                    nn.GELU(),
+                    nn.Linear(hidden, config.text_dim),
+                )
+                # The learned part is a correction to the pretrained vector.
+                # A word that training never shows keeps a correction of zero
+                # instead of an untrained random embedding.
+                nn.init.zeros_(self.card_effects.words.weight)
+                if not config.effect_word_learned:
+                    self.card_effects.words.weight.requires_grad_(False)
+            if config.card_vector_dim:
+                self.register_buffer(
+                    "card_vectors",
+                    torch.zeros(len(catalog.card_ids), config.card_vector_dim),
+                )
+                self.card_vector_projection = nn.Sequential(
+                    nn.Linear(config.card_vector_dim, hidden),
+                    nn.GELU(),
+                    nn.LayerNorm(hidden),
+                )
             self.entity_slot = nn.Embedding(SLOT_COUNT, hidden, padding_idx=0)
             self.action_neighbor = nn.Sequential(
                 nn.Linear(hidden * 2, hidden), nn.GELU()
@@ -280,6 +306,15 @@ class SemanticEncoder:
         )
         nn.init.zeros_(self.value_head[-1].weight)
         nn.init.zeros_(self.value_head[-1].bias)
+        if config.transition_head:
+            from .transition import TransitionHead
+
+            self.transition_head = TransitionHead(
+                hidden,
+                hidden * (8 if config.structured_semantics else 7),
+                config.attention_heads,
+                config.dropout,
+            )
 
     def _card_values(
         self, indices: torch.Tensor | None, keyword_values: torch.Tensor | None
@@ -292,8 +327,14 @@ class SemanticEncoder:
                 select(self.card_token_table), select(self.card_number_table)
             )
         # v5 reads what the card does from its module and its keywords'
-        # modules. Printed card text is not an input.
+        # modules. Printed card text is an input only with ``printed_text``.
         values = values + select(self.card_keyword_table) @ keyword_values
+        if self.config.printed_text:
+            values = values + self.card_text(
+                select(self.card_token_table), select(self.card_number_table)
+            )
+        if self.config.card_vector_dim:
+            values = values + self.card_vector_projection(select(self.card_vectors))
         tokens = select(self.card_effect_token_table)
         numbers = select(self.card_effect_number_table)
         references = select(self.card_effect_reference_table)
@@ -305,6 +346,18 @@ class SemanticEncoder:
         base = (
             self.card_semantic(self.card_feature_table[referenced])
             + self.card_keyword_table[referenced] @ keyword_values
+            + (
+                self.card_vector_projection(self.card_vectors[referenced])
+                if self.config.card_vector_dim
+                else 0
+            )
+            + (
+                self.card_text(
+                    self.card_token_table[referenced], self.card_number_table[referenced]
+                )
+                if self.config.printed_text
+                else 0
+            )
             + self._effect_values(
                 self.card_effect_token_table[referenced],
                 self.card_effect_number_table[referenced],
@@ -343,6 +396,9 @@ class SemanticEncoder:
     def _effect_parameters(self) -> list[torch.Tensor]:
         """Everything a program's encoding depends on; keys the caches."""
         parameters = list(self.card_effects.parameters())
+        if self.config.effect_word_dim:
+            parameters.extend(self.effect_word_projection.parameters())
+            parameters.append(self.effect_word_vectors)
         return parameters
 
     def _effect_values(
@@ -361,6 +417,11 @@ class SemanticEncoder:
         lengths = tokens.ne(0).sum(1)
         order = lengths.argsort()
         output = None
+        pretrained = (
+            self.effect_word_projection(self.effect_word_vectors)
+            if self.config.effect_word_dim
+            else None
+        )
         for chunk in order.split(64):
             length = max(int(lengths[chunk].max()), 1)
             extra = None
@@ -368,6 +429,9 @@ class SemanticEncoder:
                 named = references[chunk, :length]
                 if named.any():
                     extra = self.card_reference(lookup[named]) * named.gt(0).unsqueeze(-1)
+            if pretrained is not None:
+                words = pretrained[tokens[chunk, :length]]
+                extra = words if extra is None else extra + words
             encoded = self.card_effects(
                 tokens[chunk, :length], numbers[chunk, :length], extra
             )
@@ -394,6 +458,9 @@ class SemanticEncoder:
         if self.config.structured_semantics:
             parameters.extend(self._effect_parameters())
             parameters.extend(self.card_reference.parameters())
+            if self.config.card_vector_dim:
+                parameters.extend(self.card_vector_projection.parameters())
+                parameters.append(self.card_vectors)
         device_type = self.card_feature_table.device.type
         autocast = torch.is_autocast_enabled(device_type)
         signature = (

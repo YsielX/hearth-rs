@@ -25,14 +25,27 @@ class RandomPolicy:
 
 
 class HeuristicPolicy:
-    """Transport adapter for the Rust bot, bound by the rollout environment."""
+    """Transport adapter for the Rust bot, bound by the rollout environment.
 
-    def __init__(self):
+    With ``epsilon`` the bot sometimes takes a uniformly random legal action
+    other than conceding. Data that should cover what every card does, rather
+    than what a good player would do with it, is generated this way.
+    """
+
+    def __init__(self, epsilon: float = 0.0, seed: int = 0):
+        if not 0.0 <= epsilon <= 1.0:
+            raise ValueError("epsilon must be between 0 and 1")
         self.env = None
+        self.epsilon = epsilon
+        self.rng = random.Random(seed)
 
     def choose(self, decision, self_deck):
         if self.env is None:
             raise RuntimeError("Rust bot must be bound to its rollout environment")
+        if self.epsilon and self.rng.random() < self.epsilon:
+            return self.rng.choice(
+                [a["index"] for a in decision["actions"] if a["kind"] != "concede"]
+            )
         return self.env.heuristic_action(decision["id"])
 
 

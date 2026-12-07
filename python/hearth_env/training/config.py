@@ -18,6 +18,20 @@ class ModelConfig:
     effect_vocabulary: tuple[str, ...] = ()
     keyword_effects: tuple[tuple[str, tuple[tuple[str, float, float], ...]], ...] = ()
     max_effect_tokens: int = 256
+    # Auxiliary head that predicts the state after the chosen action
+    # (see transition.py). It shares the state encoder and is never used to act.
+    transition_head: bool = False
+    # Frozen vectors from a pretrained language model (pretrained_vectors.py),
+    # stored in the checkpoint. Zero disables an input. With
+    # ``effect_word_learned=False`` an effect word is represented by its
+    # pretrained vector alone, so no parameter belongs to a single word.
+    effect_word_dim: int = 0
+    effect_word_learned: bool = True
+    card_vector_dim: int = 0
+    # Structured semantics reads cards from their scripts alone. With this
+    # option the printed text is encoded as well and added to the card, as in
+    # v4, to measure what the text still adds on top of the scripts.
+    printed_text: bool = False
     max_choice_tokens: int = 256
     max_known_choices: int = 256
     text_vocabulary: tuple[str, ...] = ()
@@ -49,6 +63,10 @@ class ModelConfig:
             raise ValueError(
                 "structured semantics extends the v4 extended semantic architecture"
             )
+        if (self.effect_word_dim or self.card_vector_dim) and not self.structured_semantics:
+            raise ValueError("pretrained vectors are inputs of structured semantics")
+        if self.printed_text and not self.structured_semantics:
+            raise ValueError("printed_text is an option of structured semantics; v4 always reads text")
 
     def to_dict(self) -> dict[str, Any]:
         result = asdict(self)
@@ -106,6 +124,9 @@ class TrainConfig:
     gae_lambda: float = 0.98
     reference_kl_coefficient: float = 0.0
     ppo_bc_coefficient: float = 0.0
+    # Weight of the next-state prediction loss on PPO's own decisions
+    # (transition.py). Needs a model with a transition head.
+    transition_coefficient: float = 0.0
 
     def __post_init__(self) -> None:
         if not math.isfinite(self.ppo_temperature) or self.ppo_temperature <= 0:

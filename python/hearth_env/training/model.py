@@ -247,7 +247,31 @@ class HearthQNetwork(SemanticEncoder, nn.Module):
         self, batch: dict[str, torch.Tensor]
     ) -> tuple[torch.Tensor, torch.Tensor]:
         """Return masked policy logits and the actor-relative state value."""
+        logits, value, _ = self.evaluate(batch)
+        return logits, value
+
+    def evaluate(
+        self, batch: dict[str, torch.Tensor], actions: torch.Tensor | None = None
+    ) -> tuple[torch.Tensor, torch.Tensor, dict[str, torch.Tensor] | None]:
+        """Policy logits, state value and, for ``actions``, the predicted next state.
+
+        One pass through the state encoder serves all three, so the next-state
+        prediction can be trained alongside the policy at little extra cost.
+        """
         action, context, entity = self._action_features(batch)
+        prediction = None
+        if actions is not None:
+            if not self.config.transition_head:
+                raise ValueError("this model has no transition head")
+            rows = torch.arange(action.shape[0], device=action.device)
+            prediction = self.transition_head(
+                entity,
+                batch["entity_mask"],
+                context,
+                action[rows, actions],
+                batch["action_sources"][rows, actions],
+                batch["action_targets"][rows, actions],
+            )
         logits = self.action_scorer(action).squeeze(-1)
         if self.config.structured_semantics:
             logits = self._mulligan_logits(batch, entity, context, logits)
@@ -255,7 +279,7 @@ class HearthQNetwork(SemanticEncoder, nn.Module):
             ~batch["action_mask"], torch.finfo(logits.dtype).min
         )
         value = torch.tanh(self.value_head(context).squeeze(-1))
-        return logits, value
+        return logits, value, prediction
 
     def forward(self, batch: dict[str, torch.Tensor]) -> torch.Tensor:
         logits, _ = self.policy_value(batch)

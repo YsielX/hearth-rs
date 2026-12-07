@@ -435,7 +435,15 @@ def collate(samples: Sequence[dict[str, torch.Tensor]]) -> dict[str, torch.Tenso
             length = max(int(output[key].ne(0).sum(-1).max()), 1)
             output[key] = output[key][:, :, :length]
             output[f"{prefix}_text_numbers"] = output[f"{prefix}_text_numbers"][:, :, :length]
-    return output
+    # The slices above are views of the full padded stacks. Copy them, so that
+    # a batch that is kept or sent to another process does not carry padding
+    # several times its own size.
+    return {
+        key: value.clone()
+        if value.untyped_storage().nbytes() > value.numel() * value.element_size()
+        else value
+        for key, value in output.items()
+    }
 
 
 def move_batch(batch: dict[str, torch.Tensor], device: str) -> dict[str, torch.Tensor]:
