@@ -194,20 +194,102 @@ impl HearthEnv {
         self.current.as_ref().map(|decision| &decision.public)
     }
 
+    /// Uses the same normalized viewer observation consumed by the student.
+    /// `known_choices` is the caller's record of this player's earlier inputs.
+    pub fn teacher_request(
+        &self,
+        decision_id: u64,
+        known_choices: serde_json::Value,
+        allow_concede: bool,
+    ) -> Result<hearth_llm::DecisionRequest, EnvError> {
+        use serde_json::json;
+        let cached = self.current.as_ref().ok_or(EnvError::EpisodeEnded)?;
+        if cached.public.id != decision_id {
+            return Err(EnvError::StaleDecision {
+                expected: cached.public.id,
+                received: decision_id,
+            });
+        }
+        let game = self.game.as_ref().ok_or(EnvError::MissingGame)?;
+        let mut observation = serde_json::to_value(&cached.public.observation)
+            .map_err(|e| EnvError::Bot(e.to_string()))?;
+        observation["known_choices"] = known_choices;
+        let deck = &self.match_config.decks[cached.public.actor_seat as usize];
+        let mut counts = std::collections::BTreeMap::new();
+        for id in deck {
+            *counts.entry(id).or_insert(0usize) += 1;
+        }
+        let disabled: Vec<usize> = cached
+            .public
+            .actions
+            .iter()
+            .enumerate()
+            .filter(|(_, a)| !allow_concede && a.kind == ActionKind::Concede)
+            .map(|(i, _)| i)
+            .collect();
+        let mut position = json!({
+            "prompt_version": hearth_llm::PROMPT_VERSION,
+            "adapter_version": 1, "card_pack_hash": game.runtime().pack_hash(),
+            "viewer": cached.public.actor_seat, "observation": observation,
+            "own_starting_deck": counts, "legal_actions": cached.public.actions,
+            "disabled_actions": disabled,
+            "protocol": "Only observation is player knowledge. Entity references are local to this viewer. Do not choose disabled_actions; concession is disabled for training.",
+        });
+        fn strings(v: &serde_json::Value, out: &mut std::collections::BTreeSet<String>) {
+            match v {
+                serde_json::Value::String(s) => {
+                    out.insert(s.clone());
+                }
+                serde_json::Value::Array(a) => {
+                    for x in a {
+                        strings(x, out);
+                    }
+                }
+                serde_json::Value::Object(m) => {
+                    for (k, x) in m {
+                        out.insert(k.clone());
+                        strings(x, out);
+                    }
+                }
+                _ => {}
+            }
+        }
+        let mut ids = std::collections::BTreeSet::new();
+        strings(&position, &mut ids);
+        let definitions: std::collections::BTreeMap<_, _> = ids
+            .iter()
+            .filter_map(|id| game.runtime().definition(id).map(|d| (id, d)))
+            .collect();
+        position["card_definitions"] = json!(definitions);
+        hearth_llm::DecisionRequest::from_position(position, cached.commands.clone())
+            .map_err(|e| EnvError::Bot(e.to_string()))
+    }
+
     pub fn heuristic_action(&self, decision_id: u64) -> Result<usize, EnvError> {
         let cached = self.current.as_ref().ok_or(EnvError::EpisodeEnded)?;
         if cached.public.id != decision_id {
-            return Err(EnvError::StaleDecision { expected: cached.public.id, received: decision_id });
+            return Err(EnvError::StaleDecision {
+                expected: cached.public.id,
+                received: decision_id,
+            });
         }
         let game = self.game.as_ref().ok_or(EnvError::MissingGame)?;
         let view = game.state().player_view(game.state().input_player());
         let legal = game.legal_action_options()?;
         let command = hearth_bot::choose_action_with_cards(
-            hearth_bot::BotDifficulty::Normal, &view, &legal,
+            hearth_bot::BotDifficulty::Normal,
+            &view,
+            &legal,
             |id| game.runtime().definition(id),
-        ).map_err(EnvError::Bot)?;
-        cached.commands.iter().position(|candidate| candidate == &command)
-            .ok_or_else(|| EnvError::Bot("selected command is absent from the current decision".into()))
+        )
+        .map_err(EnvError::Bot)?;
+        cached
+            .commands
+            .iter()
+            .position(|candidate| candidate == &command)
+            .ok_or_else(|| {
+                EnvError::Bot("selected command is absent from the current decision".into())
+            })
     }
 
     pub fn step(&mut self, decision_id: u64, action_index: usize) -> Result<Transition, EnvError> {

@@ -51,7 +51,24 @@ impl PyHearthEnv {
     }
 
     fn heuristic_action(&self, decision_id: u64) -> PyResult<usize> {
-        self.inner.heuristic_action(decision_id).map_err(runtime_error)
+        self.inner
+            .heuristic_action(decision_id)
+            .map_err(runtime_error)
+    }
+
+    fn teacher_request_json(
+        &self,
+        decision_id: u64,
+        known_choices_json: &str,
+        allow_concede: bool,
+    ) -> PyResult<String> {
+        let memory = serde_json::from_str(known_choices_json).map_err(runtime_error)?;
+        to_json(
+            &self
+                .inner
+                .teacher_request(decision_id, memory, allow_concede)
+                .map_err(runtime_error)?,
+        )
     }
 
     fn reset_json(&mut self, seed: u64) -> PyResult<String> {
@@ -110,5 +127,21 @@ impl PyHearthEnv {
 #[pymodule]
 fn _native(module: &Bound<'_, PyModule>) -> PyResult<()> {
     module.add_class::<PyHearthEnv>()?;
+    module.add_function(wrap_pyfunction!(validate_expert_label_json, module)?)?;
+    module.add_function(wrap_pyfunction!(teacher_system_prompt, module)?)?;
     Ok(())
+}
+
+#[pyfunction]
+fn validate_expert_label_json(request_json: &str, answer_json: &str) -> PyResult<String> {
+    let request = serde_json::from_str(request_json).map_err(runtime_error)?;
+    to_json(
+        &hearth_llm::DecisionRequest::validate_answer(&request, answer_json)
+            .map_err(runtime_error)?,
+    )
+}
+
+#[pyfunction]
+fn teacher_system_prompt() -> &'static str {
+    hearth_llm::DecisionRequest::system_prompt()
 }

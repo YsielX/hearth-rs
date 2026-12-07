@@ -46,8 +46,15 @@ class HearthEnv:
             history_limit,
         )
         self._match_config = deepcopy(dict(match_config))
+        self._known_choices: list[list[dict[str, Any]]] = [[], []]
         raw = self._native.decision_json()
         self._decision: dict[str, Any] | None = json.loads(raw) if raw else None
+        self._attach_knowledge()
+
+    def _attach_knowledge(self) -> None:
+        if self._decision is not None:
+            seat = int(self._decision["actor_seat"])
+            self._decision["observation"]["known_choices"] = deepcopy(self._known_choices[seat])
 
     @property
     def decision(self) -> dict[str, Any] | None:
@@ -94,16 +101,42 @@ class HearthEnv:
             )
             self._match_config = next_config
         self._decision = json.loads(raw)
+        self._known_choices = [[], []]
+        self._attach_knowledge()
         return self._decision
 
     def step(self, action_index: int) -> dict[str, Any]:
         if self._decision is None:
             raise RuntimeError("the episode has ended; call reset()")
+        decision = self._decision
+        choice = None
+        if 0 <= action_index < len(decision["actions"]):
+            action = decision["actions"][action_index]
+            pending = decision["observation"].get("pending_choice")
+            if action["kind"] == "choose" and pending:
+                source = None
+                for record in reversed(decision["observation"].get("history", {}).get("events", [])):
+                    if record["event"]["kind"] == "choice_requested":
+                        source = next((e for e in record["event"].get("entities", []) if e.get("role") == "source"), None)
+                        break
+                choice = {"turn": decision["observation"]["turn"], "source": source,
+                          "prompt": pending["prompt"],
+                          "option": deepcopy(pending["options"][action["choice_index"]])}
         transition = json.loads(
             self._native.step_json(self._decision["id"], action_index)
         )
+        if choice is not None:
+            self._known_choices[int(decision["actor_seat"])].append(choice)
         self._decision = transition["next"]
+        self._attach_knowledge()
         return transition
+
+    def teacher_request(self, *, allow_concede: bool = False) -> dict[str, Any]:
+        if self._decision is None:
+            raise RuntimeError("the episode has ended")
+        return json.loads(self._native.teacher_request_json(
+            self._decision["id"], json.dumps(self._known_choices[self._decision["actor_seat"]]), allow_concede
+        ))
 
     def heuristic_action(self, decision_id: int) -> int:
         return self._native.heuristic_action(decision_id)

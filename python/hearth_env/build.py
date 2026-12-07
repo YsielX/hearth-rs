@@ -14,7 +14,7 @@ def source_fingerprint() -> str | None:
         root / "Cargo.toml",
         root / "crates/hearth-env-py/build.rs",
     ]
-    for name in ("hearth-core", "hearth-bot", "hearth-script", "hearth-env", "hearth-env-py"):
+    for name in ("hearth-core", "hearth-bot", "hearth-llm", "hearth-script", "hearth-env", "hearth-env-py"):
         directory = root / "crates" / name
         files.append(directory / "Cargo.toml")
         files.extend((directory / "src").rglob("*.rs"))

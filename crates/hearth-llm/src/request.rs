@@ -40,6 +40,59 @@ pub struct ExpertLabel {
 }
 
 impl DecisionRequest {
+    /// Adapter entry point. The supplied position must be viewer-safe and its
+    /// indexed actions must correspond exactly to `commands`.
+    pub fn from_position(position: Value, commands: Vec<PlayerCommand>) -> Result<Self, LlmError> {
+        if commands.is_empty() {
+            return Err(LlmError::Input("empty action mapping"));
+        }
+        let bytes =
+            serde_json::to_vec(&position).map_err(|_| LlmError::Input("cannot encode position"))?;
+        Ok(Self {
+            request_id: blake3::hash(&bytes).to_hex().to_string(),
+            position,
+            commands,
+        })
+    }
+
+    /// Validate a detached answer without needing a live game or Lua runtime.
+    pub fn validate_answer(request: &Value, answer: &str) -> Result<ExpertLabel, LlmError> {
+        let position = request
+            .get("position")
+            .ok_or(LlmError::Input("missing position"))?;
+        let fingerprint = blake3::hash(
+            &serde_json::to_vec(position).map_err(|_| LlmError::Input("cannot encode position"))?,
+        )
+        .to_hex()
+        .to_string();
+        if request.get("request_id").and_then(Value::as_str) != Some(fingerprint.as_str()) {
+            return Err(LlmError::StaleDecision);
+        }
+        let mut label: ExpertLabel = serde_json::from_str(answer)
+            .map_err(|_| LlmError::Response("invalid expert label JSON"))?;
+        if label.request_id != fingerprint {
+            return Err(LlmError::StaleDecision);
+        }
+        let actions = position
+            .get("legal_actions")
+            .and_then(Value::as_array)
+            .ok_or(LlmError::Input("missing actions"))?;
+        let disabled = position.get("disabled_actions").and_then(Value::as_array);
+        label.acceptable_actions.push(label.action_index);
+        for index in &label.acceptable_actions {
+            if *index >= actions.len() || disabled.is_some_and(|xs| xs.contains(&json!(index))) {
+                return Err(LlmError::Response("unsupported expert action"));
+            }
+        }
+        label.acceptable_actions.sort_unstable();
+        label.acceptable_actions.dedup();
+        Ok(label)
+    }
+
+    pub fn system_prompt() -> &'static str {
+        SYSTEM_PROMPT
+    }
+
     /// `own_starting_deck` must belong to `view.viewer`; no opponent deck is accepted.
     pub fn prepare<'a>(
         view: &PlayerView,

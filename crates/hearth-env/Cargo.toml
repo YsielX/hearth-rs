@@ -8,8 +8,10 @@ publish = false
 [dependencies]
 hearth-core = { path = "../hearth-core" }
 hearth-bot = { path = "../hearth-bot" }
+hearth-llm = { path = "../hearth-llm" }
 hearth-script = { path = "../hearth-script" }
 serde.workspace = true
+serde_json.workspace = true
 thiserror.workspace = true
 
 [dev-dependencies]

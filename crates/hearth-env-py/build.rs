@@ -29,6 +29,7 @@ fn main() {
     for name in [
         "hearth-core",
         "hearth-bot",
+        "hearth-llm",
         "hearth-script",
         "hearth-env",
         "hearth-env-py",
