@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import random
+import math
 from collections.abc import Sequence
 from typing import Any, Protocol
 
@@ -55,6 +56,7 @@ class ModelPolicy:
         self.sample = sample
         self.temperature = temperature
         self.last_behavior: dict[str, float] | None = None
+        self.last_diagnostics: dict[str, float] = {}
 
     @torch.no_grad()
     def choose(self, decision: dict[str, Any], self_deck: Sequence[str]) -> int:
@@ -73,6 +75,14 @@ class ModelPolicy:
             batch,
             temperature=self.temperature if self.sample else 1.0,
         )[0]
+        probabilities = torch.softmax(values, dim=0)
+        count = int(batch["action_policy_mask"][0].sum())
+        top = probabilities.topk(min(2, len(probabilities))).values
+        self.last_diagnostics = {
+            "entropy": float(-(probabilities * probabilities.clamp_min(1e-30).log()).sum()) / max(math.log(max(count, 2)), 1e-8),
+            "margin": float(top[0] - top[1]) if len(top) > 1 else 1.0,
+            "supported_actions": count,
+        }
         if self.sample:
             if self.temperature <= 0:
                 raise ValueError("sampling temperature must be positive")

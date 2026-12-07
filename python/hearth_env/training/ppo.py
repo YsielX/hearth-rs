@@ -62,8 +62,15 @@ class PPOMetrics:
     reference_kl: float
     updates: int
     auxiliary_bc_loss: float = 0.0
+    auxiliary_bc_samples: int = 0
     collected_experiences: int = 0
     update_experiences: int = 0
+    optimizer_samples: int = 0
+    unique_optimizer_samples: int = 0
+    early_stopped: bool = False
+    mean_gradient_norm: float = 0.0
+    behavior_value_explained_variance: float | None = None
+    epoch_end_approximate_kl: float | None = None
 
 
 def load_auxiliary_samples(shards, *, limit=20000, **stream_options):
@@ -262,9 +269,13 @@ def train_ppo_epochs(
     target_kl: float = 0.03,
     reference_model: HearthQNetwork | None = None,
     auxiliary_samples: list[TrainingSample] | None = None,
+    auxiliary_sampler=None,
+    kl_check: str = "minibatch",
 ) -> PPOMetrics:
     if not experiences:
         raise ValueError("PPO update needs at least one experience")
+    if kl_check not in {"minibatch", "epoch"}:
+        raise ValueError("KL check must be minibatch or epoch")
     collected_count = len(experiences)
     encoded = [
         item.encoding[1]
@@ -292,8 +303,20 @@ def train_ppo_epochs(
         "auxiliary_bc": 0.0,
     }
     updates = 0
+    auxiliary_count = 0
+    optimizer_samples = 0
+    optimized_indices = set()
+    gradient_norm_sum = 0.0
+    targets = torch.tensor([item.return_value for item in experiences])
+    behavior_values = torch.tensor([item.old_value for item in experiences])
+    target_variance = float(targets.var(unbiased=False))
+    explained_variance = (
+        1.0 - float((targets - behavior_values).var(unbiased=False)) / target_variance
+        if target_variance > 1e-12 else None
+    )
     indices = list(range(len(experiences)))
     stop = False
+    epoch_end_kl = None
     # Dropout changes likelihood ratios even without a parameter update. Eval
     # mode keeps the PPO behavior/current policy comparison well-defined.
     model.eval()
@@ -375,17 +398,28 @@ def train_ppo_epochs(
                 + config.reference_kl_coefficient * reference_kl
             )
             auxiliary_bc = torch.zeros((), device=device)
-            if auxiliary_samples and config.ppo_bc_coefficient > 0:
-                supervised = rng.choices(auxiliary_samples, k=len(selected))
+            supervised = []
+            if config.ppo_bc_coefficient > 0:
+                if auxiliary_sampler is not None:
+                    supervised = auxiliary_sampler(len(selected))
+                elif auxiliary_samples:
+                    supervised = rng.choices(auxiliary_samples, k=len(selected))
+            if supervised:
+                auxiliary_count += len(supervised)
                 aux_batch, _, _, weights = _sample_batch(supervised, tensorizer, device)
                 aux_logits = policy_logits(model(aux_batch), aux_batch)
                 losses, _ = imitation_loss(aux_logits, supervised)
                 auxiliary_bc = (losses * weights).sum() / weights.sum().clamp_min(1)
-                loss = loss + config.ppo_bc_coefficient * auxiliary_bc
+                # A depleted replay may provide fewer labels than PPO states.
+                # Do not amplify one remaining label to a full BC minibatch.
+                loss = loss + config.ppo_bc_coefficient * auxiliary_bc * (len(supervised) / len(selected))
             optimizer.zero_grad(set_to_none=True)
             loss.backward()
-            torch.nn.utils.clip_grad_norm_(model.parameters(), config.grad_clip)
+            gradient_norm = torch.nn.utils.clip_grad_norm_(model.parameters(), config.grad_clip)
             optimizer.step()
+            gradient_norm_sum += float(gradient_norm)
+            optimizer_samples += len(selected_indices)
+            optimized_indices.update(selected_indices)
 
             with torch.no_grad():
                 log_ratio = log_probability - old_log
@@ -402,9 +436,26 @@ def train_ppo_epochs(
             totals["reference_kl"] += float(reference_kl.item())
             totals["auxiliary_bc"] += float(auxiliary_bc.item())
             updates += 1
-            if float(approximate_kl.item()) > target_kl:
+            if kl_check == "minibatch" and float(approximate_kl.item()) > target_kl:
                 stop = True
                 break
+        if kl_check == "epoch":
+            # Evaluate the *same current policy* on the complete rollout batch.
+            # A single small minibatch can give a noisy stopping estimate. This
+            # alternative intentionally allows a full epoch before checking.
+            kl_sum = 0.0
+            with torch.no_grad():
+                for start in range(0, len(experiences), config.batch_size):
+                    chunk = experiences[start : start + config.batch_size]
+                    batch = move_batch(collate(encoded[start : start + config.batch_size]), device)
+                    logits = policy_logits(model(batch), batch, temperature=config.ppo_temperature)
+                    actions = torch.tensor([x.action_index for x in chunk], device=device)
+                    current = logits.log_softmax(1).gather(1, actions[:, None]).squeeze(1)
+                    old = torch.tensor([x.old_log_probability for x in chunk], device=device)
+                    delta = current - old
+                    kl_sum += float((delta.exp() - 1.0 - delta).sum())
+            epoch_end_kl = kl_sum / len(experiences)
+            stop = epoch_end_kl > target_kl
         if stop:
             break
     denominator = max(updates, 1)
@@ -418,8 +469,15 @@ def train_ppo_epochs(
         reference_kl=totals["reference_kl"] / denominator,
         updates=updates,
         auxiliary_bc_loss=totals["auxiliary_bc"] / denominator,
+        auxiliary_bc_samples=auxiliary_count,
         collected_experiences=collected_count,
         update_experiences=len(experiences),
+        optimizer_samples=optimizer_samples,
+        unique_optimizer_samples=len(optimized_indices),
+        early_stopped=stop,
+        epoch_end_approximate_kl=epoch_end_kl,
+        mean_gradient_norm=gradient_norm_sum / denominator,
+        behavior_value_explained_variance=explained_variance,
     )
 
 

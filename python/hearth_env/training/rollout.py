@@ -3,6 +3,7 @@ from __future__ import annotations
 import multiprocessing as mp
 import os
 import json
+import random
 import traceback
 from collections.abc import Iterator, Sequence
 from concurrent.futures import FIRST_COMPLETED, ProcessPoolExecutor, wait
@@ -26,6 +27,8 @@ class RolloutJob:
     seed: int
     policies: tuple[dict[str, Any], dict[str, Any]]
     capture_replay: bool = False
+    teacher_candidates: int = 0
+    uniform_queries: bool = False
 
 
 def play_episode(
@@ -35,6 +38,8 @@ def play_episode(
     seed: int,
     *,
     capture_replay: bool = False,
+    teacher_candidates: int = 0,
+    uniform_queries: bool = False,
 ) -> dict[str, Any]:
     for policy in policies:
         if isinstance(policy, HeuristicPolicy):
@@ -42,6 +47,9 @@ def play_episode(
     steps: list[dict[str, Any]] = []
     decision: dict[str, Any] | None = None
     action_index: int | None = None
+    query_rng = random.Random(seed ^ 0x71EA)
+    queried = 0
+    query_slots = []
     try:
         decision = env.reset(seed=seed, match_config=match_config)
         while decision is not None:
@@ -51,6 +59,25 @@ def play_episode(
             behavior = getattr(policies[seat], "last_behavior", None)
             if behavior is not None:
                 step["behavior"] = dict(behavior)
+            diagnostics = getattr(policies[seat], "last_diagnostics", {})
+            if teacher_candidates and diagnostics.get("supported_actions", 0) > 1:
+                # A separate RNG leaves behavior-policy sampling unchanged.
+                probability = 1.0 if uniform_queries else min(0.85, 0.03 + 0.47 * diagnostics["entropy"]
+                                  + 0.2 * (1 - diagnostics["margin"]))
+                if query_rng.random() < probability:
+                    queried += 1
+                    slot = len(query_slots) if len(query_slots) < teacher_candidates else query_rng.randrange(queried)
+                    if slot < teacher_candidates:
+                        if slot < len(query_slots):
+                            old = query_slots[slot]
+                            old.pop("teacher_request")
+                            old.pop("query")
+                            query_slots[slot] = step
+                        else:
+                            query_slots.append(step)
+                        step["teacher_request"] = env.teacher_request(allow_concede=False)
+                        step["query"] = {**diagnostics, "probability": probability,
+                                         "reason": "uniform_audit" if uniform_queries else "entropy_margin_with_random_floor"}
             steps.append(step)
             transition = env.step(action_index)
             decision = transition["next"]
@@ -80,6 +107,8 @@ def play_episode(
                 "replay": replay,
             },
         }
+    for step in query_slots:
+        step["query"]["reservoir_fraction"] = min(1, teacher_candidates / max(queried, 1))
     episode = {
         "format_version": 1,
         "observation_schema_version": env.observation_schema_version,
@@ -177,6 +206,8 @@ def _worker_play(job: RolloutJob) -> dict[str, Any]:
         job.match_config,
         job.seed,
         capture_replay=job.capture_replay,
+        teacher_candidates=job.teacher_candidates,
+        uniform_queries=job.uniform_queries,
     )
     if episode.get("error"):
         episode["error"]["policies"] = job.policies

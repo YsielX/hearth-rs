@@ -90,6 +90,13 @@ def episode_samples(
     decks = episode["match_config"]["decks"]
     rewards = episode.get("rewards", [0.0, 0.0])
     for step in episode.get("steps", []):
+        if behavior_clone and episode.get("source") == "adaptive_training":
+            teacher = step.get("teacher")
+            if not teacher or teacher.get("status") != "validated":
+                continue
+            label = teacher["label"]
+            step = {**step, "action_index": label["action_index"],
+                    "acceptable_actions": label["acceptable_actions"]}
         seat = int(step["decision"]["actor_seat"])
         yield TrainingSample(
             decision=step["decision"],
@@ -140,8 +147,7 @@ def stream_samples(
         if contains_excluded_cards(episode, frozenset(excluded_cards)):
             raise ValueError("supervised training data contains held-out cards")
         if (
-            (expected_pack_hash is not None or expected_engine_build is not None)
-            and episode.get("held_out_evaluation")
+            (episode.get("held_out_evaluation") or episode.get("split") in {"validation", "test"})
             and not for_evaluation
         ):
             raise ValueError("evaluation-only examples cannot be used for training")

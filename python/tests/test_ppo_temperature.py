@@ -1,14 +1,14 @@
 """Tempered actors must remain exactly on-policy at update and resume."""
 
-from copy import deepcopy
-from dataclasses import replace
-from pathlib import Path
+import math
 import random
 import tempfile
 import unittest
+from copy import deepcopy
+from dataclasses import replace
+from pathlib import Path
 
 import torch
-
 from hearth_env import HearthEnv
 from hearth_env.training.catalog import CardCatalog
 from hearth_env.training.config import ModelConfig, TrainConfig
@@ -16,15 +16,84 @@ from hearth_env.training.decks import Deck, DeckPool, match_config
 from hearth_env.training.distribution import policy_logits
 from hearth_env.training.model import HearthQNetwork
 from hearth_env.training.policies import ModelPolicy
-from hearth_env.training.ppo import build_ppo_experiences, train_ppo, train_ppo_epochs
+from hearth_env.training.ppo import (
+    PPOExperience,
+    build_ppo_experiences,
+    train_ppo,
+    train_ppo_epochs,
+)
 from hearth_env.training.rollout import play_episode
 from hearth_env.training.tensorize import Tensorizer, collate
-from hearth_env.training.trajectory import read_episodes
+from hearth_env.training.trajectory import TrainingSample, read_episodes
 
 ROOT = Path(__file__).parents[2]
 
 
 class PPOTemperatureTest(unittest.TestCase):
+    def test_multiepoch_accounting_counts_reuse_and_actual_early_stop(self):
+        model = HearthQNetwork(self.catalog, self.model_config).eval()
+        tensorizer = Tensorizer(self.catalog, model.config)
+        decision = self.env.reset(seed=1)
+        deck = list(self.deck.cards)
+        batch = collate([tensorizer.encode(decision, deck)])
+        with torch.no_grad():
+            logits, values = model.policy_value(batch)
+            old_log = float(policy_logits(logits, batch).log_softmax(1)[0, 0])
+        experiences = [PPOExperience(decision, deck, 0, old_log, float(values[0]), float(i), float(i)) for i in range(5)]
+        config = TrainConfig(batch_size=2, ppo_epochs=3)
+        def run(threshold, kl_check="minibatch"):
+            return train_ppo_epochs(model, torch.optim.SGD(model.parameters(), lr=0), tensorizer,
+                                    experiences, config, device="cpu", rng=random.Random(1), target_kl=threshold,
+                                    kl_check=kl_check)
+        full = run(0.03)
+        self.assertEqual((full.updates, full.optimizer_samples, full.unique_optimizer_samples), (9, 15, 5))
+        self.assertFalse(full.early_stopped)
+        epoch_full = run(0.03, "epoch")
+        self.assertEqual(epoch_full.optimizer_samples, 15)
+        self.assertAlmostEqual(epoch_full.epoch_end_approximate_kl, 0., places=6)
+        for item in experiences:
+            item.old_log_probability += 2.0
+        stopped = run(0.03)
+        self.assertTrue(stopped.early_stopped)
+        self.assertEqual((stopped.updates, stopped.optimizer_samples, stopped.unique_optimizer_samples), (1, 2, 2))
+        self.assertEqual(stopped.update_experiences, 5)
+        epoch_stopped = run(0.03, "epoch")
+        self.assertTrue(epoch_stopped.early_stopped)
+        self.assertEqual((epoch_stopped.updates, epoch_stopped.optimizer_samples,
+                          epoch_stopped.unique_optimizer_samples), (3, 5, 5))
+        self.assertAlmostEqual(epoch_stopped.epoch_end_approximate_kl, math.exp(-2) + 1, places=5)
+
+    def test_sparse_auxiliary_replay_does_not_amplify_a_single_label(self):
+        model = HearthQNetwork(self.catalog, self.model_config).eval()
+        tensorizer = Tensorizer(self.catalog, model.config)
+        decision = self.env.reset(seed=1)
+        deck = list(self.deck.cards)
+        with torch.no_grad():
+            batch = collate([tensorizer.encode(decision, deck)])
+            logits, values = model.policy_value(batch)
+            old_log = float(policy_logits(logits, batch).log_softmax(1)[0, 0])
+            old_value = float(values[0])
+        experience = PPOExperience(decision, deck, 0, old_log, old_value, 1.0, 1.0)
+        sample = TrainingSample(decision, deck, 1, 0.0)
+        losses = []
+        for count in (0, 1, 4):
+            metrics = train_ppo_epochs(
+                model,
+                torch.optim.SGD(model.parameters(), lr=0),
+                tensorizer,
+                [experience] * 4,
+                TrainConfig(batch_size=4, ppo_epochs=1, ppo_bc_coefficient=0.5),
+                device="cpu",
+                rng=random.Random(1),
+                auxiliary_sampler=lambda n, count=count: [sample] * count,
+            )
+            self.assertEqual(metrics.auxiliary_bc_samples, count)
+            losses.append(metrics.loss)
+        self.assertGreater(losses[2] - losses[0], 0)
+        self.assertAlmostEqual(
+            losses[1] - losses[0], (losses[2] - losses[0]) / 4, places=6
+        )
+
     @classmethod
     def setUpClass(cls):
         cls.threads = torch.get_num_threads()
