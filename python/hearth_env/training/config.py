@@ -10,6 +10,14 @@ class ModelConfig:
     architecture_version: int = 3
     allow_concede: bool = True
     extended_semantics: bool = False
+    # Tensor v5: Lua effect programs replace card text; one-hot areas, slot
+    # embeddings, derived actionability, placement neighbours and a per-card
+    # mulligan policy. ``keyword_effects`` holds the keyword modules' programs
+    # (see lua_effects.keyword_effects) so a checkpoint is self-contained.
+    structured_semantics: bool = False
+    effect_vocabulary: tuple[str, ...] = ()
+    keyword_effects: tuple[tuple[str, tuple[tuple[str, float, float], ...]], ...] = ()
+    max_effect_tokens: int = 256
     max_choice_tokens: int = 256
     max_known_choices: int = 256
     text_vocabulary: tuple[str, ...] = ()
@@ -34,6 +42,14 @@ class ModelConfig:
     attention_heads: int = 4
     dropout: float = 0.1
 
+    def __post_init__(self) -> None:
+        if self.structured_semantics and not (
+            self.extended_semantics and self.architecture_version == 3
+        ):
+            raise ValueError(
+                "structured semantics extends the v4 extended semantic architecture"
+            )
+
     def to_dict(self) -> dict[str, Any]:
         result = asdict(self)
         return result
@@ -43,6 +59,11 @@ class ModelConfig:
         value = dict(value)
         value.setdefault("architecture_version", 2)
         value["text_vocabulary"] = tuple(value.get("text_vocabulary", ()))
+        value["effect_vocabulary"] = tuple(value.get("effect_vocabulary", ()))
+        value["keyword_effects"] = tuple(
+            (keyword, tuple(tuple(token) for token in program))
+            for keyword, program in value.get("keyword_effects", ())
+        )
         return cls(**value)
 
 

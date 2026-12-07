@@ -151,6 +151,12 @@ class HearthQNetwork(SemanticEncoder, nn.Module):
     ) -> tuple[torch.Tensor, torch.Tensor]:
         """Return differentiable public action features and state context."""
 
+        action, context, _ = self._action_features(batch)
+        return action, context
+
+    def _action_features(
+        self, batch: dict[str, torch.Tensor]
+    ) -> tuple[torch.Tensor, torch.Tensor, torch.Tensor]:
         entity, context = self._encode_state(batch)
 
         _, action_count, _ = batch["action_sources"].shape
@@ -188,27 +194,63 @@ class HearthQNetwork(SemanticEncoder, nn.Module):
             action_card_context = action_card_context + self._choice_text(
                 batch["action_text_tokens"], batch["action_text_numbers"])
 
-        action = torch.cat(
-            [
-                context.unsqueeze(1).expand(-1, action_count, -1),
-                self.action_kind(batch["action_kinds"]),
-                self.action_numeric(batch["action_numeric"]),
-                source_context,
-                target_context,
-                action_card_context,
-            ],
-            dim=-1,
-        )
+        parts = [
+            context.unsqueeze(1).expand(-1, action_count, -1),
+            self.action_kind(batch["action_kinds"]),
+            self.action_numeric(batch["action_numeric"]),
+            source_context,
+            target_context,
+            action_card_context,
+        ]
+        if self.config.structured_semantics:
+            # Entities left and right of the slot a minion would be played into.
+            neighbors = self._references(entity, batch["action_neighbors"])
+            parts.append(self.action_neighbor(neighbors.flatten(2)))
+        action = torch.cat(parts, dim=-1)
         if self.config.architecture_version >= 3:
             self._forward_card_table = None
-        return action, context
+        return action, context, entity
+
+    def _mulligan_logits(
+        self,
+        batch: dict[str, torch.Tensor],
+        entity: torch.Tensor,
+        context: torch.Tensor,
+        logits: torch.Tensor,
+    ) -> torch.Tensor:
+        """Score an opening-hand subset as the sum of its cards' replace scores.
+
+        The environment lists every subset of the hand as one action. With
+        additive logits, the softmax over all subsets equals an independent
+        keep/replace decision per card: P(S) = prod sigmoid(+-s_card). The
+        action list, PPO log-probabilities and expert labels are unchanged.
+        """
+        mulligan = batch["action_kinds"].eq(ACTION_KINDS["mulligan"]) & batch[
+            "action_mask"
+        ]
+        rows = mulligan.any(1)
+        if not rows.any():
+            return logits
+        cards = entity[rows]
+        scores = self.mulligan_scorer(
+            torch.cat(
+                (context[rows].unsqueeze(1).expand(-1, cards.shape[1], -1), cards), -1
+            )
+        )
+        subset = self._references(scores, batch["action_sources"][rows]).squeeze(-1)
+        totals = subset.sum(-1).to(logits.dtype)
+        logits = logits.clone()
+        logits[rows] = torch.where(mulligan[rows], totals, logits[rows])
+        return logits
 
     def policy_value(
         self, batch: dict[str, torch.Tensor]
     ) -> tuple[torch.Tensor, torch.Tensor]:
         """Return masked policy logits and the actor-relative state value."""
-        action, context = self.action_features(batch)
+        action, context, entity = self._action_features(batch)
         logits = self.action_scorer(action).squeeze(-1)
+        if self.config.structured_semantics:
+            logits = self._mulligan_logits(batch, entity, context, logits)
         logits = logits.masked_fill(
             ~batch["action_mask"], torch.finfo(logits.dtype).min
         )

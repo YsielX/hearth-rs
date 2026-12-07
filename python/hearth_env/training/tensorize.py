@@ -33,10 +33,12 @@ AREAS = {
         ["hero", "hero_power", "weapon", "board", "hand", "secret", "public_objective"]
     )
 }
-TENSOR_SCHEMA_VERSION = 4
+TENSOR_SCHEMA_VERSION = 5
 
 
 def tensor_schema_version(config: ModelConfig) -> int:
+    if config.structured_semantics:
+        return 5
     if config.extended_semantics:
         return 4
     return 3 if config.architecture_version == 3 else 2
@@ -326,6 +328,9 @@ class Tensorizer:
         if self.config.extended_semantics:
             from .knowledge import augment as augment_knowledge
             augment_knowledge(self, decision, output)
+        if self.config.structured_semantics:
+            from .structured_tensorize import augment as augment_structure
+            augment_structure(self, decision, output)
         return output
 
 
@@ -349,6 +354,7 @@ def collate(samples: Sequence[dict[str, torch.Tensor]]) -> dict[str, torch.Tenso
         "action_semantic_cards",
         "action_semantic_card_mask",
         "action_numeric",
+        "action_neighbors",
     }
     for key in samples[0]:
         if key not in action_keys:
@@ -356,7 +362,7 @@ def collate(samples: Sequence[dict[str, torch.Tensor]]) -> dict[str, torch.Tenso
             continue
         first = samples[0][key]
         shape = (len(samples), max_actions, *first.shape[1:])
-        fill = -1 if key in {"action_sources", "action_targets"} else 0
+        fill = -1 if key in {"action_sources", "action_targets", "action_neighbors"} else 0
         padded = torch.full(shape, fill, dtype=first.dtype)
         for i, sample in enumerate(samples):
             length = sample[key].shape[0]
@@ -376,6 +382,9 @@ def collate(samples: Sequence[dict[str, torch.Tensor]]) -> dict[str, torch.Tenso
             "entity_mask",
             "entity_keywords",
             "entity_kinds",
+            "entity_areas",
+            "entity_derived",
+            "entity_slots",
         ),
         "history": tuple(key for key in output if key.startswith("history_")),
         "deck": ("deck_cards", "deck_mask"),
