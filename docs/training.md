@@ -2,11 +2,15 @@
 
 目标：理解现有卡牌的基础效果，能够使用未训练过的简单新卡，并熟练操作常规训练套牌。首轮不要求复杂 OTK。
 
-教师调用基础模块已实现为 [`hearth-llm`](../crates/hearth-llm/README.md)，可独立构造可见局面请求、调用接口并返回带局面指纹的专家标签。客户端已支持 LLM 陪玩；本文的查询门控、并行对局调度和学生训练闭环仍需在训练层实现。
+针对数据利用率与专家决策覆盖的后续调参见 [`training-tuning.md`](training-tuning.md)，包含参数对照、实际样本重用计数和共享专家候选池。
+
+扩大训练使用 [`study.py`](../python/hearth_env/training/study.py)。它增加了逐标签重放上限、独立随机查询预算、九职业与简单卡牌留出，以及大规模配对评测。两组各 32,000 局训练及 2,880 局冻结测试已完成：简单留出卡牌组合条件观察到局部教师收益，未见牌组主要指标尚未确认优势。完整结果、限制和运行配置见 [`training-study.md`](training-study.md)。本文后面的 `adaptive.py` 命令用于复现首轮实验。
+
+教师调用基础模块为 [`hearth-llm`](../crates/hearth-llm/README.md)。训练闭环入口为 [`adaptive.py`](../python/hearth_env/training/adaptive.py)，复用 Rust 的局面请求和标签校验，通过 Codex CLI 使用已登录账号调用 `gpt-5.6-terra`。以下先描述总体设计，末尾明确当前实现范围及运行方式。
 
 ## 训练闭环
 
-学生持续自博弈，根据当前能力按需请教 LLM：
+学生持续与启发式 bot、历史学生或其他学生对弈，根据当前能力按需请教 LLM。早期以 Rust 启发式 bot 为主要对手，提供稳定、低成本且能完成基本战术的对局：
 
 ```text
 玩家可见局面 → 学生策略与价值估计 → 是否请教
@@ -51,7 +55,9 @@
 
 ## 学习数据与更新
 
-教师标签用于带权行为克隆，接受多个合理动作。规则校验用于排除无效答案；教学效果由独立对局验证。
+教师标签视为可信专家标签，用于行为克隆，接受多个合理动作。校验重点是局面绑定、动作索引和数据归属，不设置额外的教师优劣投票或基于启发式评分否决专家。教学效果由独立对局验证。
+
+启发式 bot 首先承担对手和基线角色。其换牌、选择题等分支并非都达到专家水平，因此不把整份 bot 轨迹自动当成专家演示。若以后加入弱监督，必须单独标明来源、限制适用动作并赋较低权重。学生与 bot 对弈的 PPO 数据只包含学生一侧；不使用 bot 一侧的动作概率或回报冒充学生数据。
 
 PPO 使用终局胜负回报：胜 `+1`、负 `-1`、平局 `0`。每批采样固定学生版本，记录真实动作概率和价值。教师监督损失可以与 PPO 联合更新。
 
@@ -77,4 +83,275 @@ PPO 使用终局胜负回报：胜 `+1`、负 `-1`、平局 `0`。每批采样�
 3. 同初始化、同数据划分进行有教师与无教师的受控对照，比较能力和成本。
 4. 根据学习曲线扩展卡牌、套牌覆盖及训练规模。
 
-目前 Rust bot、环境、通用 BC/PPO、并行采样和评测可用；按需 LLM 教师闭环待实现。
+## 已实现的首版闭环
+
+`adaptive.py` 从随机权重开始，在整个运行期间同时进行两项工作：
+
+1. 多进程采集学生对 Rust Normal bot 的完整对局，每批冻结学生参数，保存实际 log-probability、价值和学生席位。学习前重新验证行为概率，再进行学生一侧的 PPO 更新。
+2. 教师线程异步标注这些对局中学生实际遇到的局面。学生不等待标签，不修改已经执行的动作；返回的专家答案进入独立 BC 回放，与 PPO 联合训练，并在新标签抵达后进行额外监督更新。
+
+这是延迟标注路径。暂停指定环境、让教师实际接管动作的路径暂未接入；当前所有 PPO 对局都由学生与 bot 完整执行，因而无需混合轨迹的离策略修正。启发式 bot 在等待教师期间始终可用，没有单独的“等待阶段”。
+
+首版门控使用归一化策略熵、前两动作概率差和 3% 随机查询下限。每局使用 reservoir sampling 保留有限候选，避免额度全用在开局。日志分别记录门控概率、候选保留比例和队列接收状态：3% 是候选查询下限，不保证预算拥塞时仍有 3% 的实际教师调用。快照分歧、新颖度覆盖和经过校准的价值不确定性尚未实现，也不把单个价值预测当作不确定性。
+
+教师队列使用 SQLite WAL 持久化局面、父对局、学生版本、标签、调用次数、用量和失败类别。请求以模型、提示词和完整局面去重，最多重试 3 次；重试计入总调用上限。额度限制触发时停止教师请求，学生仍可对弈。运行目录使用文件锁，防止两个进程重复消费同一队列。线程运行于进程内；每条 CLI 请求独立，没有两位玩家共享的聊天上下文。
+
+训练默认不允许学生投降，并在采样、BC、PPO、评测中使用同一个动作支持掩码。环境本身仍支持投降。首轮模型使用 tensor schema v4（后续的 v5 见文末）：选择项的文字及数值参与编码，己方已作出的选择单独记忆到本局结束，双方记忆隔离。旧检查点保留原始配置及 schema，不静默改变行为。
+
+牌组先按职业及近重复来源聚类，划分 train / validation / test，按职业均衡采样。新实验默认 `--deck-scope regular`，排除元数据中 `strategy=combo` 的套牌，当前涵盖原始九职业的 315 套牌。不能用 `bc_eligible` 限制可信专家的训练范围：该标记描述启发式演示的适用性，会把当前牌库中的牧师、盗贼全部排除。`--deck-scope heuristic` 保留该筛选以复现首轮实验；首轮实际训练 93 套、7 个职业，开发集 5 套、5 个职业。恢复时保持原范围，扩展范围需新建实验目录。
+
+开发集使用不同牌组和独立父对局种子，既不进入 PPO，也不进入训练 BC。无教师评测固定局面种子，并交换牌组和学生席位，每个组 4 局；输出配对得分、置信区间及异常率。保留测试集不参与选模。某些职业缺少足够独立来源簇，不能宣称开发集覆盖全部职业。尚未实施简单新卡留出及全职业逐项验收，因此首轮结果不能证明新卡泛化。
+
+## 运行与恢复
+
+先完成本项目原有 Python 环境安装和 native 构建，并确认 `codex login status` 显示已使用 ChatGPT 登录。
+
+```bash
+OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 .venv/bin/python -m hearth_env.training.adaptive \
+  --run-dir runs/terra-adaptive-20260907 \
+  --deck-scope heuristic \
+  --teacher-budget 64 --teacher-workers 2 \
+  --workers 4 --episodes 8 --iterations 100 --max-minutes 15 \
+  --eval-groups 8 --eval-every 10 --stop-after-budget
+```
+
+这是有限预算的首轮验证，不是训练完成的能力标准。`--teacher-budget` 是该目录累计调用次数，包含失败重试和开发集标注。初始检查点、每次更新后的模型和优化器、随机数状态、轨迹、教师队列、评测清单及结果均保存在运行目录；`latest.pt` 使用原子替换。正式扩大到 1,000 次调用可运行：
+
+```bash
+OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 .venv/bin/python -m hearth_env.training.adaptive \
+  --run-dir runs/terra-adaptive-20260907 --resume \
+  --teacher-budget 1000 --teacher-workers 2 \
+  --workers 4 --episodes 8 --iterations 1000 --max-minutes 480 \
+  --eval-groups 8 --eval-every 10 --stop-after-budget
+```
+
+恢复以最近完成的模型更新为边界，重新采集未完成的采样批；已完成的教师标签仍可复用。评测清单复用原文件，不因新的运行预算重新抽取。正常停止时等待正在执行的教师调用结束，未启动请求留在队列供恢复。`metrics.jsonl` 查看学习进度，`result.json` 查看本轮结果；标签的权威记录位于 `teacher/requests.sqlite3`，轨迹中的查询状态是采集时状态，不是后续标签完成状态。
+
+首版始终使用 Rust bot 作为训练对手，尚未启用自适应对手配比和历史学生联赛。下一步应依据无教师开发集表现逐渐加入历史学生和自博弈，同时保留固定比例 bot 对局以检查基本能力是否退化。
+
+## 无教师训练对照
+
+[`compare.py`](../python/hearth_env/training/compare.py) 读取教师实验的初始权重和前 N 批对弈安排，以相同套牌、学生席位、游戏及策略随机种子重新训练一个只使用 PPO 的学生，不调用教师。策略改变后，实际游戏状态和轨迹自然会不同。比较固定 N 批后的两个模型，不能拿对照的第 N 批与教师模型的最佳历史检查点比较。两个训练臂的 minibatch 抽样不要求完全相同；若需统计结论，还需要增加评测对局和重复训练种子。
+
+```bash
+OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 .venv/bin/python -m hearth_env.training.compare \
+  --source-run runs/terra-adaptive-20260907 \
+  --run-dir runs/terra-adaptive-control-20260907 \
+  --iterations 30 --workers 4
+```
+
+教师实验需已经保存 `actors/actor-000030.pt`，即完成 30 次更新后的模型。对照结果保存于独立目录的 `result.json`。
+
+首轮实测与发现见 [`training-first-run.md`](training-first-run.md)。当前最需要调整的是少量标签下的监督重放强度和查询校准，而不是否定专家标签。新的覆盖实验应单独记录监督系数、每条标签的累计使用量，并比较较小 `--bc-updates` / `--bc-coefficient` 的配置；不能因为训练准确率高或策略熵下降就认为学生已经掌握。
+
+## Tensor schema v5 与批量设置
+
+v4 的 32,000 局对照在约 6,400 局后停在对 Normal bot 50% 左右，价值损失不再下降（见 [`training-study.md`](training-study.md)）。v5 针对输入表达和每次更新的信号量做了调整。v5 需从新初始化权重开始；v1–v4 检查点仍按各自 schema 加载，行为不变。`ModelConfig.structured_semantics=True` 启用，要求同时启用 `extended_semantics`。
+
+### 输入
+
+- **Lua 效果程序取代卡牌文本。** 每张可打出的卡都有脚本，脚本就是效果本身。[`lua_effects.py`](../python/hearth_env/training/lua_effects.py) 把脚本按词法提取为短序列：钩子（`hook:on_battlecry`）、引擎原语（`lib:effects.damage`、`ctx:summon`）、选择器、比较运算符和数值。卡牌向量为两路相加：静态数值特征 + 效果程序（含关键词模块，见下）。v5 不再把印刷的卡牌文本作为卡牌输入；文本编码器仍用于没有脚本的运行时字符串，即选择题的提示和选项标签。
+  - 卡牌名称、ID、系列等展示信息不产生 token。卡牌自身表里的印刷数值（费用、攻击等）已是静态特征，不重复提取；嵌套表里的同名字段是效果（如光环的 `attack = 1`），予以保留。
+  - **被引用的卡牌。** 脚本按 ID 引用其他卡牌，引擎再按 ID 查定义；模型做同样的查找。卡牌分两遍编码：第一遍得到被引用卡牌各自的向量，第二遍在引用位置（`<card>` token）加入被引用卡牌的向量。传入的是语义向量而不是 ID，新卡同样适用。同时在序列里展开被引用卡牌的印刷事实：类型、费用、攻击/生命、关键词，“召唤两个 1/1”因此直接可见。引用只展开一层：被引用卡牌自己引用的卡牌不再向下查。当前 343 张卡共有 1,080 处引用。
+  - **局部变量。** 只赋值一次、且由只读表达式（选择器、查询、算术）得到的变量，在每个使用处替换为它的定义，例如 `local weapon = <对手的武器>; destroy(ctx, weapon)` 提取为 `lib:effects.destroy ctx:player ctx:opponent ctx:controller self field:weapon`。`for _, x in ipairs(集合)` 的循环变量替换为 `each <集合>`。其余变量（计数器、逐步填充的表、效果的返回值、函数参数）变成编号槽位 `def:v1` / `v1`：名字去掉，同一性保留；超过 8 个的槽位共用 `v9`。只读方法取自 Card API 的 Read-only context 一节。扫描按出现顺序进行，不追踪块作用域。
+  - 衍生卡与母卡共用文件：衍生卡只取自己的表，母卡排除衍生卡的表。由局部构造函数生成的卡（如法术石的 `stone("LOOT_051", …, 2, …)`）取函数体并代入各自的实参。
+  - 词表规则：`ctx:` 与 `lib:`（`cardlib`、`math`、`table`、`string`）是固定的引擎接口，全部保留，即使只有一张卡使用。其余是脚本作者起的名字（数据键、回调名、字段名），只在一个模块出现时映射为 `<unk>`，不充当该卡的私有标识。通过其他局部表发起的调用不产生 token。
+  - 当前 2,052 张卡中 501 张没有脚本行为（白板、多数衍生物），程序长度中位数 20、99 分位 167；超过 `max_effect_tokens=256` 的 4 张保留前 256 个 token，数量记录在 `model.truncated_effect_programs`。加入变量替换之前，程序相同而文本不同的非空分组有 26 个，逐组核对均为效果相同，仅关键词或措辞不同。
+  - 提取是词法层面的，不执行脚本。变量替换和槽位是按出现顺序做的近似；调用模块内部的局部辅助函数（工厂函数除外）不展开。
+- **关键词模块。** `data/keywords/` 下 104 个关键词模块以同样方式提取，经同一编码器得到每个关键词一个向量。卡牌按印刷关键词、场上实体按当前关键词（含后来获得的）取这些向量相加，关键词因此带着它的规则，而不只是一个开关。原有的关键词开关特征保留。卡牌目录只导出卡牌模块，关键词程序在首次创建模型时从数据目录读取并存入 `ModelConfig.keyword_effects`，检查点自包含。
+- **区域 one-hot。** 取代原来的序数标量（`区域序号/6`）。
+- **由合法动作推导的实体状态。** 当前生命值、本次决策可否攻击、可否打出/使用、可否被攻击。全部来自行动玩家已有的观察和合法动作，不增加信息。
+- **槽位 embedding。** 按“区域 × 位置”查表后加到实体向量上，使相邻关系可学。
+- **落点邻居。** `play_card_at` 额外接入落点左、右两侧随从的实体向量。空场面上打出随从是普通的 `play_card`，没有邻居。
+
+### 换牌策略
+
+环境仍把起手牌的每个子集列为一个动作。v5 中子集的 logit 是其中各牌“替换分数”之和，“全部保留”为 0。对全部子集做 softmax 等价于每张牌独立的保留/替换决策，因此动作列表、PPO 概率和已有教师标签都不需要改动。
+
+### 批量与学习端设备
+
+`study.py` 新增 `--tensor-schema`（新实验默认 5）、`--ppo-epochs`、`--learning-rate` 和 `--device`。原有运行未记录这三个训练参数，恢复时按当时的固定值 1 轮、`3e-5` 校验。
+
+此前每批 32 局、minibatch 32，每次更新只有 32 个终局结果。建议的起点是每批 256 局以上、minibatch 256，学习率随之提高，再按验证牌组成绩调整：
+
+```bash
+OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 .venv/bin/python -u -m hearth_env.training.study \
+  --run-dir runs/study-v5-<日期> --teacher-budget 0 \
+  --iterations 400 --episodes 256 --workers 32 --batch-size 256 \
+  --ppo-epochs 2 --learning-rate 1e-4 --device auto \
+  --eval-groups 72 --eval-every 25 --max-minutes 1440
+```
+
+这组数值尚未经过对照验证，是待检验的起点，不是已确认的最优配置。对局采集始终在 CPU 进程中进行，训练时间主要取决于 `--workers` 可用的核数；`--device` 只影响学习端。学习端使用 GPU 时，行为概率的一致性校验仍在 CPU 副本上进行，与采集进程的算术一致；GPU 上 dropout 的随机状态不随检查点保存，BC 更新的恢复不保证逐位一致。GPU 路径尚未在带 CUDA 的机器上运行过。
+
+### 离线价值诊断
+
+PPO 的优势估计依赖价值头。[`value_fit.py`](../python/hearth_env/training/value_fit.py) 用已有对局的学生决策和终局结果，从新初始化的网络拟合价值，并在未见对局上与采集时在线价值头的预测比较，不产生新对局：
+
+```bash
+.venv/bin/python -u -m hearth_env.training.value_fit \
+  --runs runs/study-control-20260908 runs/study-terra-20260908 \
+  --min-iteration 300 --tensor-schema 5 --output runs/value-fit-v5-<日期>
+```
+
+按整局划分留出集，每局随机取若干决策。输出常数基线、在线价值头和离线网络的均方误差、解释方差，以及按阶段的分组。离线误差明显低于在线价值头，说明在线 critic 是瓶颈；两者接近，说明剩余方差主要来自隐藏信息与后续对局。同一数据分别用 `--tensor-schema 4` 和 `5` 运行，可以在稠密监督目标上比较两种编码。目标是历史策略下的对局结果，不是当前策略的价值。
+
+## 状态转移预测与新卡泛化
+
+终局胜负对卡牌编码器是很稀的信号：一局只有一个结果，由这一局打出的所有牌共享。引擎却能逐个决策给出一个动作实际改变了什么。这一节的工具用这个信号训练状态编码器，并用留出卡度量泛化。它们不改变环境，也不改变策略的输入。
+
+### 数据：全卡池随机卡组
+
+精选卡组只用到卡池的约四分之一（`decks/frozen_throne` 的 354 套共 498 张不同的卡，卡池可入卡组的有 1,544 张）。[`transition_data.py`](../python/hearth_env/training/transition_data.py) 从全部可入卡组的卡里按职业和费用曲线随机组牌，双方都是 Rust bot，并以 `--epsilon`（默认 0.25）的比例改走随机合法动作，目的是覆盖每张牌的效果，而不是打得好：
+
+```bash
+OMP_NUM_THREADS=1 .venv/bin/python -u -m hearth_env.training.transition_data \
+  --output runs/transition-data-<日期> --train-games 20000 --held-out-games 3000 --workers 40
+```
+
+- 按卡牌 ID 的哈希留出 `--held-out-fraction`（默认 10%）的卡，写入 `split.json`。`train/` 的卡组不含留出卡；`held_out/` 每套卡组先放 `--featured-cards`（默认 10）张留出卡。
+- 随机生成类效果会在不含留出卡的卡组里造出留出卡（训练对局中约 12%）。训练时这些对局整局丢弃，留出卡不会经由事件历史进入训练。
+- 2 万 + 3,000 局在 40 个进程上约 20 分钟，790 MB，无失败对局。
+
+### 预测目标
+
+同一玩家相邻的两个决策就是一个动作前后的状态（结束回合、换牌和认输之后轮到对手，不取）。[`transition.py`](../python/hearth_env/training/transition.py) 的预测头从动作前的状态和所选动作预测：
+
+- 每个实体：之后所在的区域（或离场），攻击、生命上限、伤害、护甲、费用和控制者的变化，之后带有的关键词与冻结、沉默状态；
+- 每个玩家：牌库、手牌、法力、过载、奥秘和场上随从数量的变化；
+- 新出现的实体：每方每个区域的个数，以及每方入场的攻击与生命总和。
+
+全部来自行动玩家自己的观察。输出从“什么都不变”起步（最后一层置零，区域和关键词的 logit 以当前值为偏置），损失因此集中在发生变化的部分。随机效果学到的是期望。预测头只在已执行的动作上训练，不参与选择动作。`ModelConfig.transition_head=True` 启用，共用状态编码器，对策略输出没有影响。
+
+### 训练与评分
+
+[`transition_fit.py`](../python/hearth_env/training/transition_fit.py) 在 `train/` 上训练，并在三类没训练过的转移上评分：
+
+```bash
+.venv/bin/python -u -m hearth_env.training.transition_fit \
+  --dataset runs/transition-data-<日期> --output runs/transition-fit/<名称> \
+  --tensor-schema 5 --device auto
+```
+
+| 分组 | 含义 |
+|---|---|
+| `seen/seen_play` | 训练过的卡，没见过的对局 |
+| `held_out/seen_play` | 训练过的卡，对局里同时有留出卡 |
+| `held_out/held_play` | 打出留出卡 |
+
+误差以游戏单位计：区域错一个、关键词错一位各算 1，其余是攻击、生命、牌数、法力等的绝对误差，预测先四舍五入到整数。`change` 是“预测什么都不变”的误差，即这个动作实际改变了多少。出一张牌平均改变约 8 个单位，其中约 7 个是记账（付费、牌离开手牌、随从入场），与卡牌效果无关。`effect` 列只统计动作来源以外的实体和新出现的实体，是比较卡牌编码时应看的数。
+
+可比较的输入：`--tensor-schema 4`（卡牌文本）、`5`（脚本）、`--effects none`（只留印刷数值，作为下限），以及下面的预训练向量。`--tensor-schema 5 --printed-text` 在脚本之外同时编码卡牌文本（`ModelConfig.printed_text`，存入检查点），用来衡量文本在脚本之上还提供多少信息；再加 `--effects none` 则是“v5 的局面编码 + 文本、不读脚本”，把“文本还是脚本”与 v4、v5 之间的其他差别（区域 one-hot、槽位、落点邻居等）分开。`--evaluate-checkpoint` 只对已有检查点评分；`--effects none` 不存入检查点，评分时需重复给出。保存的 `model.pt` 是普通检查点。
+
+### 预训练向量
+
+从零训练的效果编码器不认识训练中没出现过的词。[`pretrained_vectors.py`](../python/hearth_env/training/pretrained_vectors.py) 用一个预训练语言模型（默认 `Qwen/Qwen3-Embedding-0.6B`，1024 维）离线算两张表，之后不再需要该模型：
+
+- 每个效果词一个向量（`ctx:summon`、`hook:on_battlecry` 等，`ctx:` 方法附上 `docs/CARD_API.md` 里的说明）；
+- 每张卡一个向量：实现它的 Lua 代码，去掉名称、卡牌文本和注释，后面附上它引用的卡的代码。
+
+```bash
+pip install transformers   # 只有这一步需要，训练本身不依赖
+.venv/bin/python -u -m hearth_env.training.pretrained_vectors --output runs/vectors/qwen3-embedding-0.6b.pt
+```
+
+`transition_fit --vectors <文件>` 配合 `--word-vectors add|only` 和 `--card-vectors` 使用。词向量经一个共享的投影加到效果词上；`add` 另有一个从零开始的可学修正，`only` 没有任何属于单个词的参数。向量存入检查点（`effect_word_vectors`、`card_vectors`）。卡牌向量按卡牌目录的顺序存放，卡池变化后检查点里的这张表需要重新填充，目前没有自动迁移。
+
+### 接入 PPO
+
+`study.py` 的三个选项：
+
+- `--initial-checkpoint runs/transition-fit/<名称>/model.pt`：从预训练的编码器开始。策略头和价值头是新初始化的。
+- `--transition-coefficient <权重>`：PPO 更新时对学生自己的回合内动作加上预测损失，与策略共用一次前向。新学生会带预测头；`--initial-checkpoint` 必须已有预测头。
+- `--card-split runs/transition-data-<日期>/split.json`：把其中的留出卡从所有训练卡组里替换掉（同职业、同类型、费用相近，按卡组名可复现），并增加两组成对评估：`heldout_cards` 是原本含 3 张以上留出卡的卡组，`heldout_replaced` 是同一批卡组替换后的版本，对局配对相同，二者的差只来自留出卡。预训练和 PPO 必须使用同一个 `split.json`，否则留出卡已在预训练里见过。
+
+原有的 `HOLDOUT`（三张白板随从）保留，它只检验数值泛化，不涉及效果。使用 `--card-split` 时，含随机生成留出卡的对局同样不进入 PPO；在精选卡组上实测约 29% 的对局因此被丢弃，这是严格留出的代价。
+
+### 首次对比（2026-12-06）
+
+数据：`runs/transition-data-20261206`（2 万局训练，149 张留出卡，3,000 局留出卡对局）。每种输入训练 30 万个转移（batch 128，2,344 步），单次运行、单个随机种子。表中是出牌动作的 `effect` 误差被解释的比例，即 `1 − 误差 / 变化量`：
+
+| 输入 | 训练过的卡 | 留出卡 |
+|---|---|---|
+| 无卡牌效果（下限） | 0.4% | −10.8% |
+| v4：卡牌文本 | 16.7% | 10.3% |
+| v5：脚本，从零训练 | 7.9% | 2.4% |
+| v5 + 预训练词向量（`add`） | 6.5% | 1.4% |
+| v5 + 预训练词向量（`only`） | 6.0% | 0.3% |
+| v5 + 预训练整卡向量 | 13.5% | 7.1% |
+| v5 + 词向量（`add`）+ 整卡向量 | 10.7% | 3.7% |
+
+- 这是训练早期的比较。最好的一组也只解释了约六分之一的效果变化，学到的几乎全是“新出现的实体”（抽牌、召唤）；伤害和增益的具体数值各组都还没有学到，对指向性战吼的预测仍是所有牌的平均值。它衡量的是哪种输入学得快，不是最终能学到多好。
+- 在这个阶段，卡牌文本领先于从零训练的脚本；用预训练模型读脚本得到的整卡向量补回了大部分差距；预训练词向量没有帮助。
+- 同样的卡牌文本输入，改用 batch 32 并把攻击样本的保留比例从 0.5 降到 0.2（`--batch-size 32 --attack-keep 0.2`），在约 10 万转移处就达到上表 30 万转移的水平。后续运行应使用小批量和更多步数。
+- 结论需要在多十倍以上的训练步数下重新确认，CPU 上不现实，应在 GPU 上进行。
+
+同一数据、同样 30 万转移，改用 `--batch-size 32 --attack-keep 0.2`（9,375 步）后的三组，仍是单次运行：
+
+| 输入 | 训练过的卡 | 留出卡 | 留出卡在最后四次评估中的范围 |
+|---|---|---|---|
+| v4：卡牌文本 | 28.1% | 12.3% | 9.2% – 14.1% |
+| v5：脚本，从零训练 | 24.2% | 5.8% | 0.9% – 7.6% |
+| v5 + 预训练整卡向量 | 24.9% | −0.6% | −0.6% – 2.0% |
+
+- 步数变为 4 倍后，脚本在训练过的卡上接近文本（差 4 个百分点，此前差 9 个）。
+- 留出卡上的差距没有缩小：文本约 12%，脚本约 5%，整卡向量为零。整卡向量在前一张表里的优势是早期现象；它是每张卡独有的一个高维向量，训练久了起的是卡牌标识的作用，对没见过的卡没有帮助。
+- 留出卡的曲线在相邻评估之间波动约 5 个百分点，上表的排序可信，具体数值不可信。
+- 伤害与增益的数值三组都仍未学到。
+
+### 在租用的 GPU 机器上做对比
+
+2026-12-07 在一台 12700K + RTX 4070 Ti（WSL2，PyTorch 2.15 / CUDA 13.2）上跑通：单元测试通过，`v5-scripts` 2,000 步无错误。其余硬件上的速度仍需开始后先核对。
+
+
+**需要的资源。** 模型约 220 万参数，显存占用很小，任何一张 12 GB 以上的卡都够，卡的型号对速度影响不大。限制速度的是 CPU：每个训练进程需要若干数据进程把对局编码成张量，本机实测每个数据进程每秒约 82 个转移（batch 32 时约 2.6 步）。一次运行占 `LOADERS + 1` 个核，内存实测约 7 GB（主进程约 4 GB，主要是常驻内存的评估样本；每个数据进程约 0.5 GB），另加 CUDA 运行时自身的占用。同时跑 2 个需要 32 GB 内存，16 GB 的机器用 `PARALLEL=1`。磁盘 30 GB 足够。
+
+| | 每步（batch 32） | 一次运行 300 万转移 |
+|---|---|---|
+| EPYC 7B13，CPU 8 线程 | 约 390 ms | 约 10 小时 |
+| 12700K + RTX 4070 Ti | 约 155 ms（每秒 6.5 步） | 约 4 小时 |
+
+GPU 只快了约 2.5 倍：一次前向有约 9,400 个很小的运算，GPU 上真正的计算只有约 4 ms，其余是主进程逐个发起运算的开销（纯训练步约 100 ms，另有取数据的开销）。因此每步耗时几乎与 batch 大小无关，GPU 利用率约 37%，几个运行可以共用一张卡；按这个速度每个运行只需要约 3 个数据进程（12700K 上 6 个数据进程每秒供 14.5 个 batch）。
+
+默认的 5 种输入 × 2 个种子共 10 次运行。在上面这台 20 线程的机器上，`PARALLEL=4 LOADERS=3` 估计约 12 小时；4 个运行并行时各自的速度尚未实测。
+
+**要带过去的东西。** 代码目录（不含 `target/`、`runs/`、`.venv/`，约 26 MB，其中 `data/` 必须一致，否则卡包哈希不匹配）、数据集目录，以及只在比较整卡向量时需要的 `runs/vectors/*.pt`。数据集可以在本机生成后上传，也可以在租用的机器上生成（只用 CPU，40 个进程每 2 万局约 21 分钟）。留出卡由 `--seed` 和 `--held-out-fraction` 决定，相同参数得到相同的划分。
+
+**环境。** 需要 Rust 工具链编译环境扩展；Python 3.10 以上（只在 3.14 上运行过），可直接用镜像自带的 PyTorch。数据进程之间用文件描述符传递张量，`ulimit -n` 为 1024 时训练本身够用，但自己写脚本大量保留 batch 会耗尽描述符。
+
+```bash
+export RUSTUP_DIST_SERVER=https://rsproxy.cn RUSTUP_UPDATE_ROOT=https://rsproxy.cn/rustup
+curl --proto '=https' --tlsv1.2 -sSf https://rsproxy.cn/rustup-init.sh | sh -s -- -y && . ~/.cargo/env
+python -m venv --system-site-packages .venv && . .venv/bin/activate
+pip install maturin "numpy>=2.1" && maturin develop --release
+OMP_NUM_THREADS=1 python -m unittest python.tests.test_transition   # 应全部通过
+```
+
+crates.io 下载慢时，在 `~/.cargo/config.toml` 里把 `crates-io` 换成国内镜像。
+
+**运行。** [`scripts/run_transition_compare.sh`](../scripts/run_transition_compare.sh) 依次启动各组，已完成的会跳过，中断后可以直接重新执行：
+
+```bash
+PARALLEL=2 LOADERS=6 nohup scripts/run_transition_compare.sh \
+  runs/transition-data-<日期> runs/transition-compare > compare.log 2>&1 &
+python -m hearth_env.training.transition_report runs/transition-compare   # 随时查看
+```
+
+| 名称 | 输入 |
+|---|---|
+| `v4-text` | v4：卡牌文本 |
+| `v5-scripts` | v5：脚本 |
+| `v5-scripts-text` | v5：脚本 + 卡牌文本 |
+| `v5-text` | v5 的局面编码，卡牌文本，不读脚本 |
+| `v5-none` | v5，不读卡牌效果（下限） |
+| `card-vector` | v5 + 预训练整卡向量；不在默认列表里，用 `VARIANTS` 和 `VECTORS` 加入 |
+
+`TRANSITIONS`（默认 300 万）、`SEEDS`（默认 `0 1`）、`VARIANTS` 用环境变量调整。每次运行开始时要先编码约 2 万个评估样本，需几分钟，之后每 4,000 步评估一次。`transition_report` 的第一列评估出现后，用“步数 ÷ 分钟”核对实际速度：若 GPU 利用率低而 CPU 已占满，瓶颈在数据进程，应减少 `PARALLEL` 或换核数更多的机器。
+
+### 教师模型与 2026-12-07 的运行
+
+`study.py` 新增 `--teacher-model`（默认仍是 `gpt-5.6-terra`，旧运行恢复时按它校验）和 `--teacher-effort`（默认 `medium`）。两者在恢复时不可更改；`--teacher-budget` 是累计上限，恢复时可以调高。
+
+`runs/study-v5-terra61-20261207`：v5（脚本）、从 `runs/transition-fit/v5-scripts-b32/model.pt` 初始化、预测损失权重 0.05、`--card-split` 使用 `runs/transition-data-20261206/split.json`、教师 `gpt-6.1-terra` 预算 1,000 次；400 批 × 256 局，batch 256，2 轮 PPO，学习率 `1e-4`，每 25 批评估一次。本机每批约 108 秒。这是单独一组，没有不带教师或不带预测损失的对照，结果不能归因到其中某一项。
+
+`runs/transition-compare-20261207`：五种输入 × 2 个种子的状态转移对比，每组 150 万转移，在同一台机器上以低优先级并行。
