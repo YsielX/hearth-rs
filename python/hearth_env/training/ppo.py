@@ -178,7 +178,7 @@ def build_ppo_experiences(
             )
         if (
             behavior.get("temperature", 1.0) != config.ppo_temperature
-            or behavior.get("action_support") != "all_legal"
+            or behavior.get("action_support") != ("all_legal" if model.config.allow_concede else "no_concede")
         ):
             raise ValueError("PPO behavior support/temperature differs from learner")
         expected_log, expected_value = by_step[key]

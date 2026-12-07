@@ -33,10 +33,12 @@ AREAS = {
         ["hero", "hero_power", "weapon", "board", "hand", "secret", "public_objective"]
     )
 }
-TENSOR_SCHEMA_VERSION = 3
+TENSOR_SCHEMA_VERSION = 4
 
 
 def tensor_schema_version(config: ModelConfig) -> int:
+    if config.extended_semantics:
+        return 4
     return 3 if config.architecture_version == 3 else 2
 
 
@@ -166,19 +168,23 @@ class Tensorizer:
             self.config.max_history, self.config.history_numeric_dim
         )
         history_mask = torch.zeros(self.config.max_history, dtype=torch.bool)
+        history_values = []
         for i, record in enumerate(history):
             event = record.get("event", {})
-            event_entities = event.get("entities", [])
-            history_kinds[i] = _stable_bucket(event.get("kind"), 256)
-            card_ids = [entity.get("card_id") for entity in event_entities]
-            card_ids.extend([event.get("from_card_id"), event.get("to_card_id")])
-            for j, card_id in enumerate(
-                [card_id for card_id in card_ids if card_id][
-                    : self.config.max_history_entities
-                ]
-            ):
-                history_cards[i, j] = self.catalog.index(card_id)
-                history_card_mask[i, j] = True
+            # Semantic models populate these fields from role-bound participants
+            # below. Avoid constructing the legacy values that they overwrite.
+            if self.config.architecture_version < 3:
+                event_entities = event.get("entities", [])
+                history_kinds[i] = _stable_bucket(event.get("kind"), 256)
+                card_ids = [entity.get("card_id") for entity in event_entities]
+                card_ids.extend([event.get("from_card_id"), event.get("to_card_id")])
+                for j, card_id in enumerate(
+                    [card_id for card_id in card_ids if card_id][
+                        : self.config.max_history_entities
+                    ]
+                ):
+                    history_cards[i, j] = self.catalog.index(card_id)
+                    history_card_mask[i, j] = True
             values = [
                 min(float(record.get("turn", 0)), 60) / 60,
                 min(float(record.get("cursor", 0)), 512) / 512,
@@ -196,9 +202,11 @@ class Tensorizer:
                 float(event.get("choice_index", 0) or 0) / 10,
             ]
             limit = min(len(values), self.config.history_numeric_dim)
-            history_numeric[i, :limit] = torch.tensor(values[:limit])
-            history_mask[i] = True
-        if not history:
+            history_values.append(values[:limit])
+        if history:
+            history_numeric[: len(history), :limit] = torch.tensor(history_values)
+            history_mask[: len(history)] = True
+        else:
             # TransformerEncoder cannot consume a row that is entirely padding.
             history_mask[0] = True
 
@@ -285,6 +293,10 @@ class Tensorizer:
             action_numeric[i, :limit] = torch.tensor(values[:limit])
 
         output = {
+            "action_policy_mask": torch.tensor([
+                self.config.allow_concede or action.get("kind") != "concede"
+                for action in actions
+            ], dtype=torch.bool),
             "global_state": global_state,
             "entity_cards": entity_cards,
             "entity_state": entity_state,
@@ -311,15 +323,24 @@ class Tensorizer:
             from .semantic_tensorize import augment
 
             augment(self, decision, self_deck, output)
+        if self.config.extended_semantics:
+            from .knowledge import augment as augment_knowledge
+            augment_knowledge(self, decision, output)
         return output
 
 
 def collate(samples: Sequence[dict[str, torch.Tensor]]) -> dict[str, torch.Tensor]:
     if not samples:
         raise ValueError("cannot collate an empty batch")
+    if "known_mask" in samples[0]:
+        from .knowledge import pad_memories
+        samples = pad_memories(samples)
     max_actions = max(sample["action_kinds"].shape[0] for sample in samples)
     output: dict[str, torch.Tensor] = {}
     action_keys = {
+        "action_policy_mask",
+        "action_text_tokens",
+        "action_text_numbers",
         "action_kinds",
         "action_sources",
         "action_source_mask",
@@ -360,6 +381,7 @@ def collate(samples: Sequence[dict[str, torch.Tensor]]) -> dict[str, torch.Tenso
         "deck": ("deck_cards", "deck_mask"),
         "memory": tuple(key for key in output if key.startswith("memory_")),
         "fact": tuple(key for key in output if key.startswith("fact_")),
+        "known": tuple(key for key in output if key.startswith("known_")),
     }
     for prefix, keys in groups.items():
         mask = output.get(f"{prefix}_mask")
@@ -398,6 +420,12 @@ def collate(samples: Sequence[dict[str, torch.Tensor]]) -> dict[str, torch.Tenso
     if "fact_bytes" in output:
         length = max(int(output["fact_bytes"].ne(0).sum(-1).max().item()), 1)
         output["fact_bytes"] = output["fact_bytes"][:, :, :length]
+    for prefix in ("action", "known"):
+        key = f"{prefix}_text_tokens"
+        if key in output:
+            length = max(int(output[key].ne(0).sum(-1).max()), 1)
+            output[key] = output[key][:, :, :length]
+            output[f"{prefix}_text_numbers"] = output[f"{prefix}_text_numbers"][:, :, :length]
     return output
 
 

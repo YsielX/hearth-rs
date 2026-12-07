@@ -60,7 +60,8 @@ class ModelPolicy:
     def choose(self, decision: dict[str, Any], self_deck: Sequence[str]) -> int:
         self.last_behavior = None
         if self.rng.random() < self.epsilon:
-            return RandomPolicy(self.rng.randrange(2**63)).choose(decision, self_deck)
+            return self.rng.choice([a["index"] for a in decision["actions"]
+                if self.model.config.allow_concede or a["kind"] != "concede"])
         was_training = self.model.training
         self.model.eval()
         batch = move_batch(
@@ -91,7 +92,7 @@ class ModelPolicy:
                 "log_probability": float(values.log_softmax(0)[action].item()),
                 "value": float(state_value[0].item()),
                 "temperature": self.temperature,
-                "action_support": "all_legal",
+                "action_support": "all_legal" if self.model.config.allow_concede else "no_concede",
             }
         else:
             action = int(values.argmax().item())

@@ -65,7 +65,7 @@ def load_checkpoint(
     if payload.get("checkpoint_version") != CHECKPOINT_VERSION:
         raise ValueError("unsupported checkpoint version")
     checkpoint_tensor_schema = payload.get("tensor_schema_version")
-    if checkpoint_tensor_schema not in {1, 2, TENSOR_SCHEMA_VERSION}:
+    if checkpoint_tensor_schema not in range(1, TENSOR_SCHEMA_VERSION + 1):
         raise ValueError("tensor schema differs from checkpoint")
     old_manifest = payload["catalog"]
     if old_manifest.get("feature_schema_version") != CARD_FEATURE_SCHEMA_VERSION:

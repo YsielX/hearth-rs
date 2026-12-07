@@ -8,6 +8,10 @@ from typing import Any
 @dataclass(frozen=True)
 class ModelConfig:
     architecture_version: int = 3
+    allow_concede: bool = True
+    extended_semantics: bool = False
+    max_choice_tokens: int = 256
+    max_known_choices: int = 256
     text_vocabulary: tuple[str, ...] = ()
     text_dim: int = 48
     max_card_tokens: int = 256

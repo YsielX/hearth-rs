@@ -184,6 +184,9 @@ class HearthQNetwork(SemanticEncoder, nn.Module):
         action_card_context = (action_card_values * action_card_weights).sum(
             2
         ) / action_card_weights.sum(2).clamp_min(1)
+        if self.config.extended_semantics:
+            action_card_context = action_card_context + self._choice_text(
+                batch["action_text_tokens"], batch["action_text_numbers"])
 
         action = torch.cat(
             [

@@ -140,6 +140,8 @@ class SemanticEncoder:
         self.memory_item = nn.Sequential(nn.Linear(hidden * 2 + 2, hidden), nn.GELU())
         self.fact_text = EffectTextEncoder(257, 16, hidden)
         self.fact_item = nn.Sequential(nn.Linear(hidden * 2 + 3, hidden), nn.GELU())
+        if config.extended_semantics:
+            self.known_item = nn.Sequential(nn.Linear(hidden * 4 + 2, hidden), nn.GELU())
         self.context = nn.Sequential(
             nn.Linear(hidden * 5, hidden * 2), nn.GELU(), nn.LayerNorm(hidden * 2)
         )
@@ -206,6 +208,15 @@ class SemanticEncoder:
         )
         return entity[batch, refs.clamp_min(0)] * refs.ge(0).unsqueeze(-1)
 
+    def _choice_text(self, tokens: torch.Tensor, numbers: torch.Tensor) -> torch.Tensor:
+        shape = tokens.shape[:2]
+        flat = tokens.flatten(0, 1)
+        active = flat.ne(0).any(-1)
+        result = self.card_feature_table.new_zeros(flat.shape[0], self.config.hidden_dim)
+        if active.any():
+            result[active] = self.card_text(flat[active], numbers.flatten(0, 1)[active]).to(result.dtype)
+        return result.reshape(*shape, -1)
+
     def _encode_semantic_state(
         self, batch: dict[str, torch.Tensor]
     ) -> tuple[torch.Tensor, torch.Tensor]:
@@ -227,6 +238,8 @@ class SemanticEncoder:
                     )
                 ]
             )
+            if self.config.extended_semantics:
+                used_cards = torch.cat([used_cards, batch["known_cards"].flatten(), batch["known_source_cards"].flatten()])
         table = self._semantic_card_table(used_cards)
         card = lambda key: table[batch[key]]
         public = (
@@ -328,6 +341,13 @@ class SemanticEncoder:
         memory_context = (
             memory_context + (facts * batch["fact_mask"].unsqueeze(-1)).sum(1) / 10
         )
+        if self.config.extended_semantics:
+            selected = (card("known_cards") * batch["known_card_mask"].unsqueeze(-1)).sum(2)
+            known = self.known_item(torch.cat((selected, card("known_source_cards"),
+                self._references(entity, batch["known_refs"]),
+                self._choice_text(batch["known_text_tokens"], batch["known_text_numbers"]),
+                batch["known_numeric"]), -1))
+            memory_context = memory_context + (known * batch["known_mask"].unsqueeze(-1)).sum(1) / 10
 
         # A discovered option set is part of the state, including for the critic.
         options = card("action_semantic_cards")
@@ -337,6 +357,10 @@ class SemanticEncoder:
         options = (options * option_mask.unsqueeze(-1)).sum((1, 2)) / option_mask.sum(
             (1, 2)
         ).clamp_min(1).unsqueeze(-1)
+        if self.config.extended_semantics:
+            texts = self._choice_text(batch["action_text_tokens"], batch["action_text_numbers"])
+            text_mask = batch["action_text_tokens"].ne(0).any(-1) & batch["action_mask"]
+            options = options + (texts * text_mask.unsqueeze(-1)).sum(1) / text_mask.sum(1).clamp_min(1).unsqueeze(-1)
         context = self.context(
             torch.cat(
                 (

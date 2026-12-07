@@ -2,8 +2,8 @@
 
 from __future__ import annotations
 
-from collections import Counter
 import math
+from collections import Counter
 from typing import Any
 
 import torch
@@ -83,11 +83,13 @@ def augment(
     out["memory_groups"] = torch.zeros(cfg.max_memory, dtype=torch.long)
     out["memory_counts"] = torch.zeros(cfg.max_memory)
     out["memory_mask"] = torch.zeros(cfg.max_memory, dtype=torch.bool)
-    for i, (card, group, count) in enumerate(memory):
-        out["memory_cards"][i] = card
-        out["memory_groups"][i] = group
-        out["memory_counts"][i] = count
-        out["memory_mask"][i] = True
+    if memory:
+        cards, groups, counts = zip(*memory, strict=True)
+        n = len(memory)
+        out["memory_cards"][:n] = torch.tensor(cards, dtype=torch.long)
+        out["memory_groups"][:n] = torch.tensor(groups, dtype=torch.long)
+        out["memory_counts"][:n] = out["memory_counts"].new_tensor(counts)
+        out["memory_mask"][:n] = True
     out["fact_bytes"] = torch.zeros(cfg.max_facts, 96, dtype=torch.long)
     out["fact_values"] = torch.zeros(cfg.max_facts, 3)
     out["fact_entities"] = torch.full((cfg.max_facts,), -1, dtype=torch.long)
@@ -118,14 +120,24 @@ def augment(
     out["history_zones"] = torch.zeros(cfg.max_history, 2, dtype=torch.long)
     out["history_cards"].zero_()
     out["history_card_mask"].zero_()
-    for i, record in enumerate(
-        obs.get("history", {}).get("events", [])[-cfg.max_history :]
-    ):
+    history = obs.get("history", {}).get("events", [])[-cfg.max_history :]
+    n = len(history)
+    # Build ordinary rows first, then copy each field in one tensor operation.
+    # Repeated scalar tensor writes dominate encoding for long public histories.
+    kinds = []
+    cards = [[0] * cfg.max_history_entities for _ in history]
+    masks = [[False] * cfg.max_history_entities for _ in history]
+    roles = [[0] * cfg.max_history_entities for _ in history]
+    refs = [[-1] * cfg.max_history_entities for _ in history]
+    values = [[[0.0] for _ in range(cfg.max_history_entities)] for _ in history]
+    keywords = [[0.0] * len(KEYWORDS) for _ in history]
+    zones = [[0, 0] for _ in history]
+    for i, record in enumerate(history):
         event = record.get("event", {})
         kind = event.get("kind")
         if kind not in EVENT_INDEX:
             raise ValueError(f"unknown public event kind: {kind}")
-        out["history_kinds"][i] = EVENT_INDEX[kind]
+        kinds.append(EVENT_INDEX[kind])
         participants = list(event.get("entities", []))
         for key, role in (("from_card_id", "old"), ("to_card_id", "new")):
             card = event.get(key)
@@ -138,20 +150,24 @@ def augment(
                 "event participant capacity exceeded; increase max_history_entities"
             )
         for j, participant in enumerate(participants):
-            out["history_cards"][i, j] = catalog.index(participant.get("card_id"))
-            out["history_card_mask"][i, j] = True
-            out["history_roles"][i, j] = ROLE_INDEX.get(participant.get("role"), 0)
-            out["history_refs"][i, j] = positions.get(participant.get("entity"), -1)
-            out["history_entity_values"][i, j, 0] = (
-                float(participant.get("value") or 0) / 20
-            )
+            cards[i][j] = catalog.index(participant.get("card_id"))
+            masks[i][j] = True
+            roles[i][j] = ROLE_INDEX.get(participant.get("role"), 0)
+            refs[i][j] = positions.get(participant.get("entity"), -1)
+            values[i][j][0] = float(participant.get("value") or 0) / 20
         if event.get("keyword"):
-            out["history_keywords"][i] = torch.tensor(
-                keyword_features([event["keyword"]])
-            )
+            keywords[i] = keyword_features([event["keyword"]])
         for j, name in enumerate(("from_zone", "to_zone")):
             if event.get(name) in ZONES:
-                out["history_zones"][i, j] = ZONES.index(event[name]) + 1
+                zones[i][j] = ZONES.index(event[name]) + 1
+    if history:
+        for name, rows in (
+            ("history_kinds", kinds), ("history_cards", cards),
+            ("history_card_mask", masks), ("history_roles", roles),
+            ("history_refs", refs), ("history_entity_values", values),
+            ("history_keywords", keywords), ("history_zones", zones),
+        ):
+            out[name][:n] = out[name].new_tensor(rows)
     # Array index / localized labels must not teach option-position shortcuts.
     out["action_numeric"][:, 2] = 0
     out["action_numeric"][:, 6:] = 0

@@ -15,7 +15,7 @@ def policy_logits(
 ) -> torch.Tensor:
     if not math.isfinite(temperature) or temperature <= 0:
         raise ValueError("temperature must be positive and finite")
-    support = batch["action_mask"]
+    support = batch["action_mask"] & batch.get("action_policy_mask", batch["action_mask"])
     if not support.any(dim=-1).all():
         raise ValueError("policy needs at least one supported action per state")
     return (logits / temperature).masked_fill(~support, torch.finfo(logits.dtype).min)
