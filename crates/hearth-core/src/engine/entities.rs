@@ -367,7 +367,11 @@ impl<R: CardRuntime> Game<R> {
     }
 
     pub(super) fn move_to_graveyard(&mut self, entity: EntityId, player: PlayerId) {
-        self.state.entities.get_mut(&entity).unwrap().zone = Zone::Graveyard;
+        let card = self.state.entities.get_mut(&entity).unwrap();
+        card.zone = Zone::Graveyard;
+        // A controlled card can be sent to another player's graveyard, e.g.
+        // when returning it to its owner's already-full hand.
+        card.controller = player;
         self.state.player_mut(player).graveyard.push(entity);
     }
 

@@ -1,0 +1,453 @@
+{
+  "format_version": 4,
+  "card_pack_hash": "fnv1a64:bed762be1e46d77f",
+  "seed": 20271307,
+  "starting_player": 0,
+  "decks": [
+    [
+      "EX1_332",
+      "CFM_661",
+      "CFM_661",
+      "CFM_603",
+      "CFM_603",
+      "UNG_029",
+      "UNG_029",
+      "EX1_622",
+      "EX1_622",
+      "CS2_234",
+      "CS2_234",
+      "EX1_339",
+      "EX1_339",
+      "ICC_213",
+      "ICC_213",
+      "CFM_604",
+      "CFM_604",
+      "OG_100",
+      "OG_100",
+      "CFM_662",
+      "CFM_662",
+      "ICC_235",
+      "ICC_235",
+      "ICC_830",
+      "ICC_214",
+      "ICC_214",
+      "KAR_114",
+      "ICC_314",
+      "EX1_572",
+      "OG_042"
+    ],
+    [
+      "EX1_332",
+      "CS1_130",
+      "CFM_661",
+      "CFM_661",
+      "CFM_603",
+      "CFM_603",
+      "UNG_029",
+      "UNG_029",
+      "EX1_622",
+      "EX1_622",
+      "CS2_234",
+      "CS2_234",
+      "EX1_339",
+      "ICC_213",
+      "ICC_213",
+      "CFM_604",
+      "OG_100",
+      "OG_100",
+      "CFM_662",
+      "CFM_662",
+      "UNG_854",
+      "ICC_235",
+      "ICC_235",
+      "ICC_830",
+      "ICC_214",
+      "ICC_214",
+      "KAR_114",
+      "ICC_314",
+      "EX1_572",
+      "OG_042"
+    ]
+  ],
+  "sideboards": [
+    {},
+    {}
+  ],
+  "hero_powers": [
+    "HERO_09bp",
+    "HERO_09bp"
+  ],
+  "classes": [
+    "priest",
+    "priest"
+  ],
+  "enforce_deck_classes": [
+    true,
+    true
+  ],
+  "commands": [
+    {
+      "Mulligan": {
+        "replace": []
+      }
+    },
+    {
+      "Mulligan": {
+        "replace": [
+          57,
+          55,
+          54
+        ]
+      }
+    },
+    "EndTurn",
+    {
+      "PlayCard": {
+        "card": 65,
+        "target": null
+      }
+    },
+    {
+      "PlayCard": {
+        "card": 41,
+        "target": null
+      }
+    },
+    {
+      "Choose": {
+        "index": 0
+      }
+    },
+    "EndTurn",
+    {
+      "UseHeroPower": {
+        "target": 2
+      }
+    },
+    "EndTurn",
+    {
+      "UseHeroPower": {
+        "target": 2
+      }
+    },
+    "EndTurn",
+    {
+      "UseHeroPower": {
+        "target": 2
+      }
+    },
+    "EndTurn",
+    "EndTurn",
+    {
+      "PlayCard": {
+        "card": 20,
+        "target": 1
+      }
+    },
+    "EndTurn",
+    {
+      "PlayCard": {
+        "card": 51,
+        "target": null
+      }
+    },
+    "EndTurn",
+    {
+      "PlayCard": {
+        "card": 24,
+        "target": null
+      }
+    },
+    "EndTurn",
+    {
+      "PlayCard": {
+        "card": 66,
+        "target": null
+      }
+    },
+    "EndTurn",
+    {
+      "PlayCard": {
+        "card": 21,
+        "target": 1
+      }
+    },
+    {
+      "UseHeroPower": {
+        "target": 2
+      }
+    },
+    "EndTurn",
+    {
+      "PlayCard": {
+        "card": 53,
+        "target": null
+      }
+    },
+    "EndTurn",
+    {
+      "PlayCard": {
+        "card": 25,
+        "target": null
+      }
+    },
+    {
+      "UseHeroPower": {
+        "target": 2
+      }
+    },
+    "EndTurn",
+    {
+      "PlayCard": {
+        "card": 56,
+        "target": null
+      }
+    },
+    {
+      "PlayCard": {
+        "card": 35,
+        "target": 67
+      }
+    },
+    "EndTurn",
+    {
+      "PlayCard": {
+        "card": 23,
+        "target": null
+      }
+    },
+    {
+      "PlayCard": {
+        "card": 12,
+        "target": 67
+      }
+    },
+    {
+      "UseHeroPower": {
+        "target": 2
+      }
+    },
+    "EndTurn",
+    {
+      "PlayCard": {
+        "card": 52,
+        "target": null
+      }
+    },
+    {
+      "PlayCard": {
+        "card": 49,
+        "target": null
+      }
+    },
+    {
+      "Choose": {
+        "index": 0
+      }
+    },
+    "EndTurn",
+    {
+      "PlayCard": {
+        "card": 33,
+        "target": null
+      }
+    },
+    "EndTurn",
+    {
+      "PlayCard": {
+        "card": 63,
+        "target": null
+      }
+    },
+    {
+      "Attack": {
+        "attacker": 68,
+        "defender": 1
+      }
+    },
+    "EndTurn",
+    {
+      "PlayCardAt": {
+        "card": 30,
+        "target": null,
+        "position": 0
+      }
+    },
+    {
+      "PlayCard": {
+        "card": 6,
+        "target": null
+      }
+    },
+    "EndTurn",
+    {
+      "PlayCard": {
+        "card": 64,
+        "target": null
+      }
+    },
+    {
+      "Attack": {
+        "attacker": 68,
+        "defender": 30
+      }
+    },
+    {
+      "Attack": {
+        "attacker": 63,
+        "defender": 1
+      }
+    },
+    {
+      "PlayCard": {
+        "card": 73,
+        "target": 63
+      }
+    },
+    "EndTurn",
+    {
+      "PlayCardAt": {
+        "card": 76,
+        "target": null,
+        "position": 0
+      }
+    },
+    {
+      "PlayCard": {
+        "card": 70,
+        "target": null
+      }
+    },
+    {
+      "Attack": {
+        "attacker": 33,
+        "defender": 59
+      }
+    },
+    {
+      "PlayCard": {
+        "card": 13,
+        "target": 64
+      }
+    },
+    {
+      "UseHeroPower": {
+        "target": 2
+      }
+    },
+    {
+      "PlayCard": {
+        "card": 75,
+        "target": 33
+      }
+    },
+    "EndTurn",
+    {
+      "PlayCard": {
+        "card": 63,
+        "target": null
+      }
+    },
+    {
+      "PlayCard": {
+        "card": 36,
+        "target": 63
+      }
+    },
+    "EndTurn",
+    {
+      "PlayCard": {
+        "card": 33,
+        "target": null
+      }
+    },
+    {
+      "PlayCard": {
+        "card": 7,
+        "target": null
+      }
+    },
+    "EndTurn",
+    {
+      "PlayCard": {
+        "card": 77,
+        "target": null
+      }
+    },
+    {
+      "PlayCard": {
+        "card": 74,
+        "target": null
+      }
+    },
+    {
+      "PlayCard": {
+        "card": 72,
+        "target": null
+      }
+    },
+    {
+      "Attack": {
+        "attacker": 63,
+        "defender": 1
+      }
+    },
+    "EndTurn",
+    {
+      "PlayCardAt": {
+        "card": 29,
+        "target": null,
+        "position": 0
+      }
+    },
+    {
+      "Attack": {
+        "attacker": 33,
+        "defender": 2
+      }
+    },
+    "EndTurn",
+    {
+      "PlayCard": {
+        "card": 58,
+        "target": null
+      }
+    },
+    {
+      "PlayCard": {
+        "card": 37,
+        "target": null
+      }
+    },
+    {
+      "Attack": {
+        "attacker": 74,
+        "defender": 29
+      }
+    },
+    {
+      "Attack": {
+        "attacker": 63,
+        "defender": 29
+      }
+    },
+    {
+      "PlayCard": {
+        "card": 40,
+        "target": 29
+      }
+    },
+    {
+      "Attack": {
+        "attacker": 29,
+        "defender": 1
+      }
+    },
+    {
+      "PlayCard": {
+        "card": 82,
+        "target": 29
+      }
+    }
+  ]
+}
