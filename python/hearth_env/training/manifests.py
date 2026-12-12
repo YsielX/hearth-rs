@@ -57,8 +57,9 @@ def _replacement_distance(one: Counter[str], two: Counter[str]) -> int:
     return max(sum(one.values()), sum(two.values())) - common
 
 
-def _clusters(paths: list[Path]) -> list[list[Path]]:
-    parents = list(range(len(paths)))
+def _components(cards: list[Counter[str]]) -> list[int]:
+    """For each list, the first list it is joined to by steps of <=4 replacements."""
+    parents = list(range(len(cards)))
 
     def find(index: int) -> int:
         while parents[index] != index:
@@ -71,15 +72,36 @@ def _clusters(paths: list[Path]) -> list[list[Path]]:
         if left_root != right_root:
             parents[right_root] = left_root
 
-    cards = [_source_cards(path) for path in paths]
-    for left in range(len(paths)):
-        for right in range(left + 1, len(paths)):
+    for left in range(len(cards)):
+        for right in range(left + 1, len(cards)):
             if _replacement_distance(cards[left], cards[right]) <= 4:
                 union(left, right)
+    return [find(index) for index in range(len(cards))]
+
+
+def _clusters(paths: list[Path]) -> list[list[Path]]:
+    roots = _components([_source_cards(path) for path in paths])
     grouped: dict[int, list[Path]] = defaultdict(list)
-    for index, path in enumerate(paths):
-        grouped[find(index)].append(path)
+    for root, path in zip(roots, paths, strict=True):
+        grouped[root].append(path)
     return [sorted(group) for group in grouped.values()]
+
+
+def archetype_labels(decks: list[Deck]) -> list[str]:
+    """One label per deck; decks of a class share it when they are near-duplicates.
+
+    The rule is the deck split's: lists joined by steps of at most four
+    replaced cards are one archetype.
+    """
+    labels = [""] * len(decks)
+    by_class: dict[str, list[int]] = defaultdict(list)
+    for index, deck in enumerate(decks):
+        by_class[deck.card_class].append(index)
+    for card_class, members in by_class.items():
+        roots = _components([Counter(decks[index].cards) for index in members])
+        for index, root in zip(members, roots, strict=True):
+            labels[index] = f"{card_class}-{root}"
+    return labels
 
 
 def _deck_record(deck: Deck, path: Path | None = None) -> dict[str, Any]:

@@ -4,11 +4,13 @@ import sqlite3
 import tempfile
 import unittest
 from collections import Counter
+from dataclasses import replace
 from pathlib import Path
 
 from hearth_env.training.adaptive import deck_paths
 from hearth_env.training.decks import Deck
 from hearth_env.training.expert_replay import ExpertReplay
+from hearth_env.training.manifests import archetype_labels
 from hearth_env.training.study import (
     HOLDOUT,
     prune_validation_coverage,
@@ -219,6 +221,37 @@ class TrainingStudyTest(unittest.TestCase):
                 tuple(m["classes"]) for m in scheduled_matches(decks, 32, seed)
             )
         self.assertEqual(len(pairs), 81)
+
+    def test_a_class_can_draw_its_archetype_before_its_deck(self):
+        def deck(card_class, name, cards):
+            return Deck(name=name, card_class=card_class, cards=tuple(cards), hero_power="")
+
+        jade = [f"jade{i}" for i in range(30)]
+        token = [f"token{i}" for i in range(30)]
+        # Twenty players brought nearly the same list; one brought another deck.
+        copies = [deck("druid", f"jade {i}", [*jade[:28], f"a{i}", f"b{i}"]) for i in range(20)]
+        decks = [*copies, deck("druid", "token", token), deck("mage", "mage", jade)]
+        labels = archetype_labels(decks)
+        self.assertEqual(len(set(labels[:20])), 1)
+        self.assertEqual(len(set(labels)), 3)
+
+        def token_share(matches):
+            druids = [m["decks"][0] for m in matches if m["classes"][0] == "druid"]
+            return sum(cards == token for cards in druids) / len(druids)
+
+        self.assertLess(token_share(scheduled_matches(decks, 2000, 7)), 0.1)
+        share = token_share(scheduled_matches(decks, 2000, 7, labels))
+        self.assertTrue(0.45 < share < 0.55, share)
+        # Two lists of decks that share labels are paired alike, deck for deck.
+        changed = [replace(d, cards=(*d.cards[:29], "other")) for d in decks]
+        one = scheduled_matches(decks, 200, 3, labels)
+        two = scheduled_matches(changed, 200, 3, labels)
+        index = {d.cards: i for i, d in enumerate(decks)}
+        again = {d.cards: i for i, d in enumerate(changed)}
+        self.assertEqual(
+            [[index[tuple(c)] for c in m["decks"]] for m in one],
+            [[again[tuple(c)] for c in m["decks"]] for m in two],
+        )
 
 
 if __name__ == "__main__":

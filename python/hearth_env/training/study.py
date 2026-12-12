@@ -29,7 +29,7 @@ from .decks import Deck, DeckPool, match_config
 from .expert_replay import ExpertReplay
 from .learn import train_batch
 from .lua_effects import keyword_effects
-from .manifests import load_split_paths, write_deck_split
+from .manifests import archetype_labels, load_split_paths, write_deck_split
 from .model import HearthQNetwork
 from .hidden import with_hidden_cards
 from .lookahead import lookahead_label
@@ -87,22 +87,32 @@ def initial_model(
     }
 
 
-def scheduled_matches(decks, count, seed):
-    """Class-stratified and independent of all learner/teacher random state."""
-    grouped = defaultdict(list)
-    for deck in decks:
-        grouped[deck.card_class].append(deck)
+def scheduled_matches(decks, count, seed, archetypes=None):
+    """Class-stratified and independent of all learner/teacher random state.
+
+    A class draws one of its decks. With ``archetypes``, a label per deck
+    (``manifests.archetype_labels``), it draws one of its archetypes first and
+    a deck of that archetype second, so a list that dozens of players brought
+    to a tournament counts once and not dozens of times.
+    """
+    grouped = defaultdict(lambda: defaultdict(list))
+    for index, deck in enumerate(decks):
+        label = archetypes[index] if archetypes is not None else None
+        grouped[deck.card_class][label].append(deck)
     classes = sorted(grouped)
     rng = random.Random(seed)
     offset, opponent_offset = rng.randrange(len(classes)), rng.randrange(len(classes))
+
+    def pick(card_class):
+        groups = list(grouped[card_class].values())
+        # Without labels a class is one group: one draw, as it always was.
+        members = rng.choice(groups) if archetypes is not None else groups[0]
+        return rng.choice(members)
+
     return [
         match_config(
-            rng.choice(grouped[classes[(i + offset) % len(classes)]]),
-            rng.choice(
-                grouped[
-                    classes[(i // len(classes) + i + opponent_offset) % len(classes)]
-                ]
-            ),
+            pick(classes[(i + offset) % len(classes)]),
+            pick(classes[(i // len(classes) + i + opponent_offset) % len(classes)]),
         )
         for i in range(count)
     ]
@@ -362,6 +372,14 @@ def main():
     parser.add_argument("--run-dir", required=True)
     parser.add_argument("--data", default="data")
     parser.add_argument("--decks", default="decks/frozen_throne")
+    parser.add_argument(
+        "--deck-sampling",
+        choices=("deck", "archetype"),
+        help="How a class draws its deck for a training or evaluation game: "
+             "any of its decks alike, or one of its archetypes (near-duplicate "
+             "lists) first and a deck of it second. New runs default to "
+             "archetype; a resumed run keeps what it was started with",
+    )
     parser.add_argument("--seed", type=int, default=20260908)
     parser.add_argument("--resume", action="store_true")
     parser.add_argument("--initial-checkpoint", help="Initialize a new study from frozen model weights; optimizer and PPO counters start fresh")
@@ -591,6 +609,11 @@ def run(args, directory):
     payload = {}
     if args.resume:
         old = json.loads((directory / "manifest.json").read_text())
+        # Runs created before this option existed drew any deck of the class.
+        saved_sampling = old["arguments"].get("deck_sampling") or "deck"
+        if args.deck_sampling not in (None, saved_sampling):
+            raise ValueError("resume changes frozen configuration: deck_sampling")
+        args.deck_sampling = saved_sampling
         for key in (
             "seed",
             "data",
@@ -627,6 +650,7 @@ def run(args, directory):
                 raise ValueError("resume changes initialization provenance")
         model, payload = load_checkpoint(latest, catalog, strict_pack=True)
     else:
+        args.deck_sampling = args.deck_sampling or "archetype"
         model, initialization = initial_model(
             catalog,
             args.initial_checkpoint,
@@ -664,6 +688,11 @@ def run(args, directory):
             "--transition-coefficient needs a model with a transition head; "
             "initialise from a transition_fit checkpoint or start a new student"
         )
+    by_archetype = args.deck_sampling == "archetype"
+    train_archetypes = archetype_labels(decks["train"]) if by_archetype else None
+    held_out_archetypes = (
+        archetype_labels(held_out_decks[0]) if by_archetype and held_out_decks else None
+    )
     tensorizer = Tensorizer(catalog, model.config)
     # Actors always run on CPU. The learner may use an accelerator; behaviour
     # probabilities are then re-verified on a CPU copy, the arithmetic the
@@ -698,20 +727,32 @@ def run(args, directory):
             json.dumps(
                 {
                     "seen": scheduled_matches(
-                        decks["train"], args.eval_groups, args.seed + 1
+                        decks["train"], args.eval_groups, args.seed + 1, train_archetypes
                     ),
                     "unseen": scheduled_matches(
-                        decks["validation"], args.eval_groups, args.seed + 2
+                        decks["validation"],
+                        args.eval_groups,
+                        args.seed + 2,
+                        archetype_labels(decks["validation"]) if by_archetype else None,
                     ),
                     **(
                         {
                             # Same decks and pairings; only the held-out
                             # cards differ between the two panels.
+                            # One set of labels for both, or the pairings
+                            # would differ where the replaced cards change
+                            # which lists count as near-duplicates.
                             "heldout_cards": scheduled_matches(
-                                held_out_decks[0], args.eval_groups, args.seed + 3
+                                held_out_decks[0],
+                                args.eval_groups,
+                                args.seed + 3,
+                                held_out_archetypes,
                             ),
                             "heldout_replaced": scheduled_matches(
-                                held_out_decks[1], args.eval_groups, args.seed + 3
+                                held_out_decks[1],
+                                args.eval_groups,
+                                args.seed + 3,
+                                held_out_archetypes,
                             ),
                         }
                         if held_out_decks
@@ -866,7 +907,10 @@ def run(args, directory):
             actor = directory / "actor.pt"
             save_checkpoint(actor, model, catalog, step=steps, phase="actor")
             configs = scheduled_matches(
-                decks["train"], args.episodes, args.seed + iteration * 15485863
+                decks["train"],
+                args.episodes,
+                args.seed + iteration * 15485863,
+                train_archetypes,
             )
             job_rng = random.Random(args.seed + iteration * 32452843)
             jobs = []
