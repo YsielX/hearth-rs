@@ -20,7 +20,7 @@ CLI / future protocol
 Authoritative Rust Game state machine
   ├─ entities, zones, mana, turns, combat, damage, death checkpoints
   ├─ PendingEvent / ResolutionItem queue
-  ├─ deterministic RNG, rollback, replay, snapshot
+  ├─ deterministic RNG, rollback, replay, snapshot, fork (a copy for one player's lookahead; every card that player cannot read is dealt again, entity IDs stay in place)
   └─ generic named rule queries and atomic EffectSpec execution
         │ read-only GameState + hook arguments
         ▼

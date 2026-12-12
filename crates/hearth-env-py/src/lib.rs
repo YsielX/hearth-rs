@@ -123,6 +123,19 @@ impl PyHearthEnv {
         to_json(&self.inner.replay().map_err(runtime_error)?)
     }
 
+    /// `guesses` pairs an entity reference from the observation's `hidden`
+    /// list with the card to suppose there.
+    #[pyo3(signature = (seed, guesses = Vec::new()))]
+    fn fork(&self, seed: u64, guesses: Vec<(u16, String)>) -> PyResult<Self> {
+        let guesses: Vec<_> = guesses
+            .into_iter()
+            .map(|(entity, card)| (hearth_env::EntityRef(entity), card))
+            .collect();
+        Ok(Self {
+            inner: self.inner.fork(seed, &guesses).map_err(runtime_error)?,
+        })
+    }
+
     /// Training only: the true card behind each entry of the current
     /// observation's `hidden` list.
     fn hidden_faces(&self) -> PyResult<Vec<String>> {

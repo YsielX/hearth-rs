@@ -1,4 +1,5 @@
 use super::*;
+use crate::CardId;
 
 const GAME_FORMAT_VERSION: u32 = 4;
 
@@ -500,5 +501,194 @@ impl<R: CardRuntime> Game<R> {
             return Err(GameError::SnapshotStateMismatch);
         }
         Ok(game)
+    }
+}
+
+impl<R: CardRuntime + Clone> Game<R> {
+    /// An independent copy of this game for `viewer` to think ahead in.
+    ///
+    /// The copy continues from the same position, but every card `viewer`
+    /// cannot read is dealt again from `seed`:
+    ///
+    /// * the random stream is reseeded;
+    /// * the faces of the opponent's hand and deck are dealt again among
+    ///   those places, and so are the faces of the viewer's own deck;
+    /// * each of the opponent's Secrets becomes a random Secret of the same
+    ///   class and cost, which is what a hidden Secret shows.
+    ///
+    /// Only faces move. Every place keeps its entity ID, so whatever `viewer`
+    /// has followed about a place, such as the turn its card was drawn, still
+    /// describes that place in the copy.
+    ///
+    /// `known` names the face `viewer` knows or supposes to lie behind an ID.
+    /// Where the card really is that one it stays put. Where it is not, the
+    /// face is taken from that player's other dealt cards, or made new when
+    /// none of them has it. The caller decides what is knowledge and what is
+    /// a guess; an ID that is not face down for `viewer` is ignored.
+    ///
+    /// A line played in a fork is therefore one possible game, not this one.
+    /// Without `known` the copy forgets everything `viewer` had worked out,
+    /// and it deals the opponent's cards from their real remaining cards.
+    ///
+    /// A fork is not a recording. Its `replay` and `snapshot` still describe
+    /// the game it was copied from and do not reproduce the fork.
+    pub fn fork(
+        &self,
+        seed: u64,
+        viewer: PlayerId,
+        known: &BTreeMap<EntityId, CardId>,
+    ) -> Result<Self, GameError> {
+        let mut fork = Self {
+            runtime: self.runtime.clone(),
+            state: self.state.clone(),
+            rng: ChaCha8Rng::seed_from_u64(seed),
+            initial_decks: self.initial_decks.clone(),
+            initial_sideboards: self.initial_sideboards.clone(),
+            initial_hero_powers: self.initial_hero_powers.clone(),
+            initial_classes: self.initial_classes.clone(),
+            enforce_deck_classes: self.enforce_deck_classes,
+            command_history: self.command_history.clone(),
+        };
+        // A card that an open choice shows or acts on stays as it is.
+        let mut shown = Vec::new();
+        if let Some(pending) = &fork.state.pending_input {
+            shown.push(pending.source);
+            for option in &pending.options {
+                option.value.entities(&mut shown);
+            }
+        }
+        let opponent = viewer.opponent();
+        let own_deck = fork.state.player(viewer).deck.iter().copied().collect();
+        fork.deal_faces(viewer, own_deck, known, &shown)?;
+        let theirs = fork.state.player(opponent);
+        let their_cards = theirs.hand.iter().chain(&theirs.deck).copied().collect();
+        fork.deal_faces(opponent, their_cards, known, &shown)?;
+        fork.deal_secrets(opponent, known, &shown)?;
+        fork.refresh_auras()?;
+        Ok(fork)
+    }
+
+    /// Puts `face` where `place` is. The place keeps what a viewer can follow
+    /// without reading the card: its ID, its zone and how long it has been
+    /// there.
+    fn set_face(&mut self, place: EntityId, face: Entity) {
+        let entity = self.state.entities.get_mut(&place).unwrap();
+        *entity = Entity {
+            id: entity.id,
+            zone: entity.zone,
+            timestamp: entity.timestamp,
+            entered_hand_turn: entity.entered_hand_turn,
+            ..face
+        };
+    }
+
+    /// A face that is in no zone, for `set_face` to put somewhere.
+    fn new_face(&mut self, card: &str, player: PlayerId) -> Result<Entity, GameError> {
+        let made = self.instantiate(card, player, Zone::Removed)?;
+        Ok(self.state.entities[&made].clone())
+    }
+
+    fn deal_faces(
+        &mut self,
+        player: PlayerId,
+        places: Vec<EntityId>,
+        known: &BTreeMap<EntityId, CardId>,
+        shown: &[EntityId],
+    ) -> Result<(), GameError> {
+        let open: Vec<EntityId> = places
+            .into_iter()
+            .filter(|place| {
+                !shown.contains(place)
+                    && known.get(place) != Some(&self.state.entities[place].card_id)
+            })
+            .collect();
+        let mut faces: Vec<Entity> = open
+            .iter()
+            .map(|place| self.state.entities[place].clone())
+            .collect();
+        faces.shuffle(&mut self.rng);
+        // Supposed faces first, so that each finds its card before the rest
+        // are dealt out.
+        let mut dealt = Vec::with_capacity(open.len());
+        for place in open.iter().filter(|place| known.contains_key(place)) {
+            let card = &known[place];
+            let face = match faces.iter().position(|face| &face.card_id == card) {
+                Some(index) => faces.swap_remove(index),
+                None => self.new_face(card, player)?,
+            };
+            dealt.push((*place, face));
+        }
+        // A face made new leaves one of the old ones undealt.
+        for place in open.iter().filter(|place| !known.contains_key(place)) {
+            dealt.push((*place, faces.pop().unwrap()));
+        }
+        for (place, face) in dealt {
+            self.set_face(place, face);
+        }
+        Ok(())
+    }
+
+    fn deal_secrets(
+        &mut self,
+        player: PlayerId,
+        known: &BTreeMap<EntityId, CardId>,
+        shown: &[EntityId],
+    ) -> Result<(), GameError> {
+        let is_secret = |definition: &CardDefinition| {
+            definition.secret
+                || definition
+                    .keywords
+                    .iter()
+                    .any(|keyword| keyword == "secret")
+        };
+        for place in self.state.player(player).secrets.clone() {
+            let entity = &self.state.entities[&place];
+            let definition = self.runtime.definition(&entity.card_id);
+            let Some(definition) = definition.filter(|definition| is_secret(definition)) else {
+                continue;
+            };
+            // Quests and the like lie face up.
+            if entity.is_public_objective() || shown.contains(&place) {
+                continue;
+            }
+            let card = match known.get(&place) {
+                Some(card) => card.clone(),
+                None => {
+                    // Two copies of one Secret cannot be in play together.
+                    let others: Vec<&String> = self
+                        .state
+                        .player(player)
+                        .secrets
+                        .iter()
+                        .filter(|&&other| other != place)
+                        .map(|other| &self.state.entities[other].card_id)
+                        .collect();
+                    let mut candidates: Vec<String> = self
+                        .runtime
+                        .card_ids()
+                        .into_iter()
+                        .filter(|card| !others.contains(&card))
+                        .filter(|card| {
+                            self.runtime.definition(card).is_some_and(|other| {
+                                is_secret(other)
+                                    && other.collectible
+                                    && other.class == definition.class
+                                    && other.cost == definition.cost
+                            })
+                        })
+                        .collect();
+                    candidates.sort_unstable();
+                    if candidates.is_empty() {
+                        continue;
+                    }
+                    candidates.swap_remove(self.rng.random_range(0..candidates.len()))
+                }
+            };
+            if card != self.state.entities[&place].card_id {
+                let face = self.new_face(&card, player)?;
+                self.set_face(place, face);
+            }
+        }
+        Ok(())
     }
 }

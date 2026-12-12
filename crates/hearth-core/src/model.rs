@@ -1034,6 +1034,16 @@ pub const MAX_CHOICE_VALUE_NODES: usize = 512;
 pub const MAX_CHOICE_VALUE_STRING_BYTES: usize = 16 * 1024;
 
 impl ChoiceValue {
+    /// Appends every entity this value names, at any depth.
+    pub fn entities(&self, found: &mut Vec<EntityId>) {
+        match self {
+            Self::Entity(entity) => found.push(*entity),
+            Self::List(values) => values.iter().for_each(|value| value.entities(found)),
+            Self::Object(fields) => fields.values().for_each(|value| value.entities(found)),
+            _ => {}
+        }
+    }
+
     pub fn validate(&self) -> Result<(), String> {
         let mut nodes = 0;
         let mut string_bytes = 0;

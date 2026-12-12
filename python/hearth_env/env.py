@@ -7,7 +7,7 @@ algorithm. Adapters for those frameworks can consume the returned dictionaries.
 from __future__ import annotations
 
 import json
-from collections.abc import Mapping
+from collections.abc import Mapping, Sequence
 from copy import deepcopy
 from pathlib import Path
 from typing import Any
@@ -116,6 +116,33 @@ class HearthEnv:
         self._known_choices = [[], []]
         self._attach_knowledge()
         return self._decision
+
+    def fork(self, seed: int, guesses: Sequence[tuple[int, str]] = ()) -> HearthEnv:
+        """An independent copy at the same decision, for the player to act.
+
+        Every card that player cannot read is dealt again from ``seed``: the
+        opponent's hand and deck among themselves, the player's own deck, and
+        which Secrets the opponent has in play; the random stream is new too.
+        A card the player has seen and followed since keeps its face.
+        ``guesses`` pairs entity references from ``observation["hidden"]``
+        with the card to suppose there; a guessed card is taken from the
+        opponent's remaining cards when they have it and made otherwise.
+        The copy is one game the player could be in, not the one it is in.
+        Stepping the fork leaves this environment untouched.
+        """
+
+        fork = object.__new__(HearthEnv)
+        fork._native = self._native.fork(seed, list(guesses))
+        fork._match_config = self._match_config
+        raw = fork._native.decision_json()
+        fork._decision = json.loads(raw) if raw else None
+        # The opponent of the copy holds other cards: what the real one chose
+        # earlier is not this one's memory.
+        fork._known_choices = deepcopy(self._known_choices)
+        if fork._decision is not None:
+            fork._known_choices[1 - int(fork._decision["actor_seat"])] = []
+        fork._attach_knowledge()
+        return fork
 
     def step(self, action_index: int) -> dict[str, Any]:
         if self._decision is None:

@@ -4,7 +4,9 @@
 //! layouts, rewards, episode truncation, or action indices. This crate owns
 //! those concerns and never exposes authoritative entity IDs to a policy.
 
+use std::collections::BTreeMap;
 use std::path::Path;
+use std::rc::Rc;
 
 use hearth_core::{
     CardDefinition, CardRuntime, EntityId, Game, GameError, GameOutcome, PlayerCommand, PlayerId,
@@ -92,6 +94,7 @@ pub enum EnvError {
     Bot(String),
 }
 
+#[derive(Clone)]
 struct CachedDecision {
     public: Decision,
     commands: Vec<PlayerCommand>,
@@ -100,7 +103,8 @@ struct CachedDecision {
 }
 
 pub struct HearthEnv {
-    game: Option<Game<LuaCardRuntime>>,
+    // The runtime is shared with forks of this environment.
+    game: Option<Game<Rc<LuaCardRuntime>>>,
     match_config: MatchConfig,
     env_config: EnvConfig,
     viewers: [ViewerMemory; 2],
@@ -155,7 +159,7 @@ impl HearthEnv {
         seed: u64,
         env_config: EnvConfig,
     ) -> Result<Self, EnvError> {
-        let game = build_game(runtime, &match_config, seed)?;
+        let game = build_game(Rc::new(runtime), &match_config, seed)?;
         let mut environment = Self {
             game: Some(game),
             match_config,
@@ -195,6 +199,45 @@ impl HearthEnv {
 
     pub fn decision(&self) -> Option<&Decision> {
         self.current.as_ref().map(|decision| &decision.public)
+    }
+
+    /// An independent environment at the same decision, for the player to act
+    /// to try lines of play in without touching this one. Every card that
+    /// player cannot read is dealt again from `seed`; see `Game::fork`. The
+    /// fork starts with the same decision id and actions, and each viewer
+    /// keeps the entity references and history it had.
+    ///
+    /// A face the player has seen and followed stays where it is. `guesses`
+    /// adds supposed faces for entries of the observation's `hidden` list,
+    /// named by their references; a guess never replaces a face the player
+    /// knows, and one for any other reference is ignored.
+    pub fn fork(&self, seed: u64, guesses: &[(EntityRef, String)]) -> Result<Self, EnvError> {
+        let game = self.game.as_ref().ok_or(EnvError::MissingGame)?;
+        let actor = game.state().input_player();
+        let mut known: BTreeMap<EntityId, String> = self.viewers[actor.index()]
+            .cards
+            .iter()
+            .filter_map(|(id, memory)| Some((*id, memory.card_id.clone()?)))
+            .collect();
+        if let Some(cached) = &self.current {
+            let listed = cached.public.observation.hidden.iter().zip(&cached.hidden);
+            for (entry, id) in listed {
+                let guess = guesses.iter().find(|(entity, _)| *entity == entry.entity);
+                if let Some((_, card)) = guess {
+                    known.entry(*id).or_insert_with(|| card.clone());
+                }
+            }
+        }
+        Ok(Self {
+            game: Some(game.fork(seed, actor, &known)?),
+            match_config: self.match_config.clone(),
+            env_config: self.env_config.clone(),
+            viewers: self.viewers.clone(),
+            steps: self.steps,
+            next_decision_id: self.next_decision_id,
+            current: self.current.clone(),
+            truncated: self.truncated,
+        })
     }
 
     /// Uses the same normalized viewer observation consumed by the student.
@@ -455,10 +498,10 @@ impl HearthEnv {
 }
 
 fn build_game(
-    runtime: LuaCardRuntime,
+    runtime: Rc<LuaCardRuntime>,
     config: &MatchConfig,
     seed: u64,
-) -> Result<Game<LuaCardRuntime>, GameError> {
+) -> Result<Game<Rc<LuaCardRuntime>>, GameError> {
     let decks = config.decks.clone();
     if config.unrestricted {
         Game::new_unrestricted_with_hero_powers_and_classes(
@@ -493,7 +536,7 @@ fn rewards(outcome: Option<GameOutcome>) -> [f32; 2] {
 mod tests {
     use std::path::PathBuf;
 
-    use hearth_core::PublicEvent;
+    use hearth_core::{PublicEvent, Zone};
 
     use super::*;
     use crate::config::{default_classes, default_hero_powers};
@@ -647,6 +690,195 @@ mod tests {
         let decision = environment.decision().unwrap().clone();
         let index = action_index(&decision, ActionKind::EndTurn);
         environment.step(decision.id, index).unwrap().next.unwrap()
+    }
+
+    #[test]
+    fn a_fork_plays_on_without_touching_the_original() {
+        let deck: Vec<String> = ["CS2_120", "CS2_182"]
+            .iter()
+            .cycle()
+            .take(20)
+            .map(|card| (*card).to_owned())
+            .collect();
+        let match_config = MatchConfig {
+            decks: [deck.clone(), deck],
+            hero_powers: default_hero_powers(),
+            classes: default_classes(),
+            unrestricted: true,
+        };
+        let mut environment = HearthEnv::load(data_path(), match_config, 3, 100).unwrap();
+        let before = pass_turns(&mut environment, 0);
+
+        // Two turns each: both players draw twice from their reshuffled decks.
+        let mut futures = Vec::new();
+        for seed in 0..8 {
+            let mut fork = environment.fork(seed, &[]).unwrap();
+            let mut twin = environment.fork(seed, &[]).unwrap();
+            assert_eq!(fork.decision(), Some(&before));
+            let mut last = before.clone();
+            for _ in 0..4 {
+                last = end_turn(&mut fork);
+                assert_eq!(
+                    last,
+                    end_turn(&mut twin),
+                    "a fork is determined by its seed"
+                );
+            }
+            futures.push(serde_json::to_string(&last.observation).unwrap());
+        }
+        assert!(
+            futures.iter().any(|future| future != &futures[0]),
+            "forks with different seeds draw in different orders"
+        );
+
+        // The original is where it was and continues on its own stream.
+        assert_eq!(environment.decision(), Some(&before));
+        assert_eq!(environment.steps(), 2);
+        end_turn(&mut environment);
+    }
+
+    fn card_ids(
+        game: &Game<Rc<LuaCardRuntime>>,
+        cards: impl IntoIterator<Item = EntityId>,
+    ) -> Vec<String> {
+        let mut ids: Vec<String> = cards
+            .into_iter()
+            .map(|card| game.state().entities[&card].card_id.clone())
+            .collect();
+        ids.sort();
+        ids
+    }
+
+    #[test]
+    fn a_fork_deals_the_opponents_hand_again() {
+        let deck: Vec<String> = [
+            "CS2_120", "CS2_182", "CS2_124", "CS2_119", "CS2_125", "CS2_168", "CS2_172", "CS2_200",
+            "CS2_127", "CS2_121",
+        ]
+        .iter()
+        .cycle()
+        .take(20)
+        .map(|card| (*card).to_owned())
+        .collect();
+        let match_config = MatchConfig {
+            decks: [deck.clone(), deck],
+            hero_powers: default_hero_powers(),
+            classes: default_classes(),
+            unrestricted: true,
+        };
+        let mut environment = HearthEnv::load(data_path(), match_config, 3, 100).unwrap();
+        let before = pass_turns(&mut environment, 2);
+        let game = environment.game.as_ref().unwrap();
+        let me = game.state().input_player();
+        let (mine, theirs) = (game.state().player(me), game.state().player(me.opponent()));
+        let hidden = |game: &Game<Rc<LuaCardRuntime>>| {
+            let player = game.state().player(me.opponent());
+            card_ids(game, player.hand.iter().chain(&player.deck).copied())
+        };
+
+        let mut hands = Vec::new();
+        for seed in 0..8 {
+            let mut fork = environment.fork(seed, &[]).unwrap();
+            assert_eq!(fork.decision(), Some(&before), "what I see is unchanged");
+            let copy = fork.game.as_ref().unwrap();
+            let (my_copy, their_copy) =
+                (copy.state().player(me), copy.state().player(me.opponent()));
+            assert_eq!(my_copy.hand, mine.hand);
+            assert_eq!(their_copy.hand.len(), theirs.hand.len());
+            assert_eq!(hidden(copy), hidden(game), "the same cards, dealt again");
+            for (cards, zone) in [
+                (&their_copy.hand, Zone::Hand),
+                (&Vec::from(their_copy.deck.clone()), Zone::Deck),
+            ] {
+                assert!(
+                    cards
+                        .iter()
+                        .all(|card| copy.state().entities[card].zone == zone)
+                );
+            }
+            hands.push(card_ids(copy, their_copy.hand.iter().copied()));
+            // The opponent can play the hand it was dealt.
+            for _ in 0..6 {
+                let decision = fork.decision().unwrap().clone();
+                let index = decision
+                    .actions
+                    .iter()
+                    .position(|action| {
+                        matches!(action.kind, ActionKind::PlayCard | ActionKind::PlayCardAt)
+                    })
+                    .unwrap_or_else(|| action_index(&decision, ActionKind::EndTurn));
+                fork.step(decision.id, index).unwrap();
+            }
+        }
+        assert!(
+            hands
+                .iter()
+                .any(|hand| hand != &card_ids(game, theirs.hand.iter().copied()))
+        );
+    }
+
+    #[test]
+    fn a_fork_hides_which_secret_the_opponent_played() {
+        let match_config = MatchConfig {
+            decks: [repeated("EX1_287"), repeated("CS2_120")],
+            hero_powers: default_hero_powers(),
+            classes: default_classes(),
+            unrestricted: true,
+        };
+        let mut environment = HearthEnv::load(data_path(), match_config, 3, 100).unwrap();
+        // Counterspell costs three: pass until someone holding it can play it.
+        let mut decision = pass_turns(&mut environment, 0);
+        let play = loop {
+            match decision
+                .actions
+                .iter()
+                .position(|action| action.kind == ActionKind::PlayCard)
+            {
+                Some(play)
+                    if environment.match_config.decks[decision.actor_seat as usize][0]
+                        == "EX1_287" =>
+                {
+                    break play;
+                }
+                _ => decision = end_turn(&mut environment),
+            }
+        };
+        let owner = environment.game.as_ref().unwrap().state().input_player();
+        environment.step(decision.id, play).unwrap();
+        let secrets = |environment: &HearthEnv| {
+            let game = environment.game.as_ref().unwrap();
+            card_ids(game, game.state().player(owner).secrets.iter().copied())
+        };
+        assert_eq!(secrets(&environment), ["EX1_287"]);
+
+        // Its owner knows it.
+        for seed in 0..4 {
+            assert_eq!(secrets(&environment.fork(seed, &[]).unwrap()), ["EX1_287"]);
+        }
+        // The other player sees one Mage Secret of that cost and no more.
+        end_turn(&mut environment);
+        let mut seen = std::collections::BTreeSet::new();
+        for seed in 0..32 {
+            let mut fork = environment.fork(seed, &[]).unwrap();
+            let guess = secrets(&fork);
+            assert_eq!(guess.len(), 1);
+            let game = fork.game.as_ref().unwrap();
+            let definition = game.runtime().definition(&guess[0]).unwrap();
+            assert!(
+                definition
+                    .keywords
+                    .iter()
+                    .any(|keyword| keyword == "secret")
+            );
+            assert!(definition.collectible);
+            assert_eq!((definition.class.as_str(), definition.cost), ("mage", 3));
+            seen.extend(guess);
+            for _ in 0..3 {
+                end_turn(&mut fork);
+            }
+        }
+        assert!(seen.len() > 2, "{seen:?}");
+        assert_eq!(secrets(&environment), ["EX1_287"]);
     }
 
     fn cycle_deck() -> Vec<String> {
@@ -807,6 +1039,109 @@ mod tests {
             let hand = &decision.observation.self_player.hand;
             assert!(hand.iter().all(|card| !sent_back.contains(card)));
             decision = end_turn(&mut environment);
+        }
+    }
+
+    #[test]
+    fn a_fork_keeps_a_face_the_player_followed_and_deals_the_rest() {
+        // Sap returns an enemy minion to its owner's hand.
+        let match_config = MatchConfig {
+            decks: [repeated("EX1_581"), cycle_deck()],
+            hero_powers: default_hero_powers(),
+            classes: default_classes(),
+            unrestricted: true,
+        };
+        let mut environment = HearthEnv::load(data_path(), match_config, 3, 100).unwrap();
+        let mut decision = pass_turns(&mut environment, 0);
+        let me = PlayerId::ONE;
+        let sapped = loop {
+            let sap = decision.actions.iter().position(|action| {
+                decision.actor_seat == me.0
+                    && action.kind == ActionKind::PlayCard
+                    && action.target.is_some()
+            });
+            match sap {
+                Some(sap) => {
+                    let target = decision.actions[sap].target.unwrap();
+                    decision = environment.step(decision.id, sap).unwrap().next.unwrap();
+                    break target;
+                }
+                None if decision.actor_seat == me.0 => decision = end_turn(&mut environment),
+                None => decision = play_or_end_turn(&mut environment),
+            }
+        };
+        assert_eq!(decision.actor_seat, me.0);
+
+        // The minion is face down again, in the place it went to, and I
+        // still know what it is.
+        let hand = hidden_in(&decision, HiddenArea::Hand);
+        let returned = hand.iter().find(|card| card.entity == sapped).unwrap();
+        let face = returned.card_id.clone().unwrap();
+        assert_eq!(returned.since_turn, Some(decision.observation.turn));
+        assert_eq!(usize::from(returned.position), hand.len() - 1);
+        assert_eq!(hand.iter().filter(|card| card.card_id.is_some()).count(), 1);
+
+        let game = environment.game.as_ref().unwrap();
+        let theirs = game.state().player(me.opponent());
+        let place = theirs.hand[usize::from(returned.position)];
+        assert_eq!(game.state().entities[&place].card_id, face);
+        let faces = |game: &Game<Rc<LuaCardRuntime>>| -> Vec<String> {
+            let hand = game.state().player(me.opponent()).hand.iter();
+            hand.map(|card| game.state().entities[card].card_id.clone())
+                .collect()
+        };
+        let mut hands = std::collections::BTreeSet::new();
+        for seed in 0..16 {
+            let fork = environment.fork(seed, &[]).unwrap();
+            let copy = fork.game.as_ref().unwrap();
+            assert_eq!(copy.state().player(me.opponent()).hand, theirs.hand);
+            assert_eq!(copy.state().entities[&place].card_id, face);
+            hands.insert(faces(copy));
+        }
+        assert!(hands.len() > 1, "the cards I never saw are dealt again");
+    }
+
+    #[test]
+    fn a_fork_puts_a_guessed_card_in_the_place_it_was_guessed_for() {
+        let match_config = MatchConfig {
+            decks: [cycle_deck(), cycle_deck()],
+            hero_powers: default_hero_powers(),
+            classes: default_classes(),
+            unrestricted: true,
+        };
+        let mut environment = HearthEnv::load(data_path(), match_config, 3, 100).unwrap();
+        let decision = pass_turns(&mut environment, 2);
+        let game = environment.game.as_ref().unwrap();
+        let me = game.state().input_player();
+        let theirs = game.state().player(me.opponent());
+        let pool = |game: &Game<Rc<LuaCardRuntime>>| {
+            let player = game.state().player(me.opponent());
+            card_ids(game, player.hand.iter().chain(&player.deck).copied())
+        };
+        let hand = hidden_in(&decision, HiddenArea::Hand);
+        let stranger = EntityRef(u16::MAX);
+
+        // A card that is among the opponent's remaining cards is moved, not
+        // added; one that is not among them is made.
+        for (guess, from_their_cards) in [("CS2_182", true), ("EX1_287", false)] {
+            assert_eq!(pool(game).contains(&guess.to_owned()), from_their_cards);
+            for seed in 0..8 {
+                let guesses = [
+                    (hand[1].entity, guess.to_owned()),
+                    (stranger, "CS2_120".to_owned()),
+                ];
+                let fork = environment.fork(seed, &guesses).unwrap();
+                let copy = fork.game.as_ref().unwrap();
+                let their_copy = copy.state().player(me.opponent());
+                assert_eq!(their_copy.hand, theirs.hand);
+                assert_eq!(their_copy.deck, theirs.deck);
+                assert_eq!(copy.state().entities[&theirs.hand[1]].card_id, guess);
+                assert_eq!(pool(copy) == pool(game), from_their_cards);
+                let mut fork = fork;
+                for _ in 0..6 {
+                    play_or_end_turn(&mut fork);
+                }
+            }
         }
     }
 
