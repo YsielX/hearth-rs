@@ -8,6 +8,7 @@ import fcntl
 import hashlib
 import json
 import random
+import shutil
 import signal
 import sqlite3
 import threading
@@ -32,6 +33,7 @@ from .manifests import load_split_paths, write_deck_split
 from .model import HearthQNetwork
 from .hidden import with_hidden_cards
 from .lookahead import lookahead_label
+from .league import CheckpointLeague
 from .pooled import TrainingPool
 from .ppo import build_ppo_experiences, train_ppo_epochs
 from .rollout import ParallelCollector, RolloutJob
@@ -104,6 +106,31 @@ def scheduled_matches(decks, count, seed):
         )
         for i in range(count)
     ]
+
+
+def opponent_spec(rng, mine, *, self_play, league, past):
+    """The other seat of a training game, given the trained seat's spec.
+
+    With probability ``self_play`` the same model as it is now, trained on as
+    well; with probability ``league`` one of the earlier versions in ``past``;
+    otherwise, and while there is no earlier version, the heuristic bot.
+    """
+    if self_play + league <= 0:
+        return {"kind": "heuristic"}
+    draw = rng.random()
+    if draw < self_play:
+        return dict(mine)
+    if draw < self_play + league and past:
+        return {"kind": "model", "checkpoint": str(rng.choice(past)), "sample": True}
+    return {"kind": "heuristic"}
+
+
+def opponent_kind(policies):
+    """Whom the trained seat of a game met: itself, the league or the bot."""
+    if all(spec.get("train") for spec in policies):
+        return "self"
+    other = next(spec for spec in policies if not spec.get("train"))
+    return "league" if other.get("kind") == "model" else other.get("kind", "heuristic")
 
 
 def prepare_splits(args, directory, catalog):
@@ -444,6 +471,43 @@ def main():
              "without a teacher and without lookahead labels, on the CPU",
     )
     parser.add_argument(
+        "--self-play",
+        type=float,
+        default=0.0,
+        help="Share of training games the model plays against itself as it is "
+             "now; both seats are then learnt from",
+    )
+    parser.add_argument(
+        "--league",
+        type=float,
+        default=0.0,
+        help="Share of training games against an earlier version of the model "
+             "from the run's league directory; the rest are against the bot",
+    )
+    parser.add_argument(
+        "--league-every",
+        type=int,
+        default=25,
+        help="Iterations between adding the current model to the league",
+    )
+    parser.add_argument(
+        "--league-seed",
+        nargs="*",
+        default=[],
+        help="Checkpoints a new run's league starts with, oldest first",
+    )
+    parser.add_argument(
+        "--league-opponents",
+        type=int,
+        default=3,
+        help="Earlier versions drawn for one iteration's league games",
+    )
+    parser.add_argument(
+        "--reference-checkpoint",
+        help="A fixed model the evaluation also plays against, on the seen and "
+             "unseen panels",
+    )
+    parser.add_argument(
         "--keep-rollouts",
         type=int,
         help="Games per iteration whose record is written; all of them by default",
@@ -573,6 +637,11 @@ def run(args, directory):
             accept_pack_change=args.accept_pack_change,
         )
         save_checkpoint(directory / "initial.pt", model, catalog, phase="initial")
+        if args.league_seed:
+            (directory / "league").mkdir(exist_ok=True)
+        for number, path in enumerate(args.league_seed):
+            # Named to sort, oldest first, before the versions this run adds.
+            shutil.copyfile(path, directory / "league" / f"snapshot-000000-{number}.pt")
         manifest = {
             "version": 2,
             "initialization": initialization,
@@ -730,6 +799,21 @@ def run(args, directory):
                 for n, (name, ms) in enumerate(matches.items())
             },
         }
+        if args.reference_checkpoint:
+            # Winning more against the bot is not the only way to get better.
+            for n, name in enumerate(("seen", "unseen")):
+                result["evaluations"][f"reference_{name}"] = evaluate(
+                    collector,
+                    env,
+                    latest,
+                    matches[name],
+                    args.seed + 10**12 + (20 + n) * 10**6,
+                    opponent={
+                        "kind": "model",
+                        "checkpoint": args.reference_checkpoint,
+                        "sample": False,
+                    },
+                )
         if "validation" in queues:
             samples = [s for _, s in queues["validation"].samples("validation")]
             result["validation_labels"] = label_metrics(model, tensorizer, samples)
@@ -786,6 +870,19 @@ def run(args, directory):
             )
             job_rng = random.Random(args.seed + iteration * 32452843)
             jobs = []
+            # A few earlier versions per iteration, the recent ones more often:
+            # every process then holds only these besides the current model.
+            past = []
+            if args.league > 0:
+                league = CheckpointLeague(
+                    directory / "league",
+                    seed=args.seed + iteration * 49979687,
+                    current_probability=0.0,
+                )
+                if league.snapshots():
+                    past = sorted(
+                        {league.sample(actor) for _ in range(args.league_opponents)}
+                    )
             query_enabled = {
                 name: not q.stop.is_set() and q.summary()["calls"] < q.budget
                 for name, q in queues.items()
@@ -812,6 +909,13 @@ def run(args, directory):
                         "reply_from_hand": args.lookahead_reply_from_hand,
                         "guess": args.lookahead_guess,
                     }
+                specs[1 - seat] = opponent_spec(
+                    job_rng,
+                    specs[seat],
+                    self_play=args.self_play,
+                    league=args.league,
+                    past=past,
+                )
                 kind = (
                     "audit" if (iteration * args.episodes + i) % 5 == 0 else "adaptive"
                 )
@@ -1007,6 +1111,14 @@ def run(args, directory):
             iteration += 1
             writer.wait()
             checkpoint()
+            if args.league > 0 and iteration % args.league_every == 0:
+                save_checkpoint(
+                    directory / "league" / f"snapshot-{iteration:06d}.pt",
+                    model,
+                    catalog,
+                    step=steps,
+                    phase="league",
+                )
             emit(
                 metrics_path,
                 {
@@ -1019,6 +1131,9 @@ def run(args, directory):
                     "expert_replay": replay.summary(),
                     "heldout_episodes_excluded": excluded_count,
                     "failed_episodes": failed,
+                    "opponents": dict(
+                        Counter(opponent_kind(job.policies) for job in jobs)
+                    ),
                     **({"outcomes": outcomes} if outcomes else {}),
                     **({"seconds": seconds} if seconds else {}),
                     "ppo": asdict(metrics),
