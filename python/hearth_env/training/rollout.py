@@ -17,6 +17,7 @@ from hearth_env import HearthEnv
 
 from .catalog import CardCatalog
 from .checkpoint import load_checkpoint
+from .llm_player import LlmPolicy
 from .lookahead import LookaheadPolicy
 from .policies import HeuristicPolicy, ModelPolicy, Policy, RandomPolicy
 from .tensorize import Tensorizer
@@ -174,6 +175,18 @@ def _policy(spec: dict[str, Any], seed: int) -> Policy:
         return HeuristicPolicy(float(spec.get("epsilon", 0.0)), seed)
     if kind == "random":
         return RandomPolicy(seed)
+    if kind == "llm":
+        policy = LlmPolicy(
+            spec["directory"],
+            model=spec["model"],
+            effort=spec.get("effort", "medium"),
+            timeout=int(spec.get("timeout", 180)),
+            executable=spec.get("executable", "codex"),
+            game=seed,
+            tag=str(spec.get("tag", "")),
+        )
+        policy.env = _WORKER_ENV
+        return policy
     if kind != "model":
         raise ValueError(f"unknown policy kind {kind}")
     if _WORKER_CATALOG is None:

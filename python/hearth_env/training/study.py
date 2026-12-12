@@ -226,7 +226,7 @@ def queues_for(args, directory):
             budget=budget,
             workers=max(1, args.teacher_workers - 2) if name == "adaptive" else 1,
             timeout=180,
-            max_pending=64,
+            max_pending=args.teacher_pending,
         )
         for name, budget in budgets.items()
         if budget
@@ -380,6 +380,9 @@ def main():
     )
     parser.add_argument("--teacher-budget", type=int, default=1000)
     parser.add_argument("--teacher-workers", type=int, default=4)
+    parser.add_argument("--teacher-pending", type=int, default=64,
+                        help="Requests one teacher queue may hold unanswered; with the "
+                             "workers it bounds the teacher calls per iteration")
     parser.add_argument("--teacher-model", default="gpt-5.6-terra",
                         help="Codex model that labels expert decisions")
     parser.add_argument("--teacher-effort", default="medium",
@@ -430,6 +433,7 @@ def main():
         "batch_size",
         "ppo_epochs",
         "teacher_workers",
+        "teacher_pending",
         "max_label_uses",
         "eval_groups",
         "eval_every",

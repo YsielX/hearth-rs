@@ -21,6 +21,144 @@ def canonical(value):
     return json.dumps(value, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
 
 
+def codex_label(
+    request_text,
+    attempt,
+    workspace,
+    *,
+    model,
+    effort,
+    timeout,
+    executable="codex",
+):
+    """One answer to an expert request from ``codex exec``, checked against it.
+
+    ``attempt`` receives the request, the schema, the events and the answer.
+    Raises ``RuntimeError`` naming what went wrong: ``teacher_timeout``,
+    ``teacher_used_tools``, ``teacher_rate_limited`` or
+    ``teacher_process_failed_<code>``; an answer that does not fit the request
+    raises from ``validate_expert_label_json``.
+    """
+    request = json.loads(request_text)
+    attempt = Path(attempt)
+    attempt.mkdir(parents=True, exist_ok=True)
+    answer_path = attempt / "answer.json"
+    # The schema is rendered at the very start of the prompt. It must be
+    # identical for every request: a schema naming this request's id or
+    # legal indices gives each call a unique prefix, and the provider's
+    # prompt cache then never hits (0 of 273M input tokens were cached in
+    # the 2026-12-07 run). The answer is checked against the request by
+    # validate_expert_label_json below instead.
+    schema = {
+        "type": "object",
+        "additionalProperties": False,
+        "properties": {
+            "request_id": {"type": "string"},
+            "action_index": {"type": "integer"},
+            "acceptable_actions": {"type": "array", "items": {"type": "integer"}},
+            "reason": {"type": "string"},
+        },
+        "required": ["request_id", "action_index", "acceptable_actions", "reason"],
+    }
+    (attempt / "schema.json").write_text(canonical(schema))
+    (attempt / "request.json").write_text(request_text)
+    work = Path(workspace)
+    work.mkdir(parents=True, exist_ok=True)
+    instruction = (
+        teacher_system_prompt()
+        + "\nDo not use tools, inspect files, or search. Decide only from supplied game data. Never choose disabled_actions."
+    )
+    command = [
+        executable,
+        "exec",
+        "--ephemeral",
+        "--ignore-user-config",
+        "--skip-git-repo-check",
+        "--sandbox",
+        "read-only",
+        "--cd",
+        str(work),
+        "--model",
+        model,
+        "--color",
+        "never",
+        "--json",
+        "--output-schema",
+        str(attempt / "schema.json"),
+        "--output-last-message",
+        str(answer_path),
+        "-c",
+        f'model_reasoning_effort="{effort}"',
+        "-c",
+        "developer_instructions=" + json.dumps(instruction),
+        "-",
+    ]
+    process_env = dict(os.environ)
+    process_env["RUST_LOG"] = "error"
+    # Use the user's saved ChatGPT login; do not switch to API billing.
+    process_env.pop("CODEX_API_KEY", None)
+    process_env.pop("OPENAI_API_KEY", None)
+    with subprocess.Popen(
+        command,
+        stdin=subprocess.PIPE,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE,
+        text=True,
+        env=process_env,
+        start_new_session=True,
+    ) as process:
+        try:
+            stdout, stderr = process.communicate(request_text, timeout=timeout)
+        except subprocess.TimeoutExpired:
+            os.killpg(process.pid, signal.SIGTERM)
+            try:
+                process.communicate(timeout=3)
+            except subprocess.TimeoutExpired:
+                os.killpg(process.pid, signal.SIGKILL)
+                process.communicate()
+            raise RuntimeError("teacher_timeout")
+    (attempt / "events.jsonl").write_text(stdout)
+    usage, response_id, complete = {}, None, False
+    for line in stdout.splitlines():
+        try:
+            event = json.loads(line)
+        except ValueError:
+            continue
+        if event.get("type") == "thread.started":
+            response_id = event.get("thread_id")
+        if event.get("type") == "turn.completed":
+            usage = event.get("usage", {})
+            complete = True
+        if event.get("type") == "item.completed" and event.get("item", {}).get(
+            "type"
+        ) in {"command_execution", "mcp_tool_call", "web_search"}:
+            raise RuntimeError("teacher_used_tools")
+    if process.returncode or not complete or not answer_path.exists():
+        lowered = (stdout + stderr).lower()
+        if any(
+            s in lowered
+            for s in (
+                "usage limit",
+                "rate limit",
+                "quota",
+                "too many requests",
+                "429",
+            )
+        ):
+            raise RuntimeError("teacher_rate_limited")
+        raise RuntimeError(f"teacher_process_failed_{process.returncode}")
+    label = json.loads(
+        validate_expert_label_json(request_text, answer_path.read_text())
+    )
+    return {
+        "label": label,
+        "requested_model": model,
+        "response_id": response_id,
+        "prompt_version": request["position"]["prompt_version"],
+        "usage": usage,
+    }
+
+
 class TeacherQueue:
     def __init__(
         self,
@@ -165,128 +303,16 @@ class TeacherQueue:
         return None
 
     def _call(self, row):
-        request = json.loads(row["request"])
         attempt = self.directory / row["key"] / f"attempt-{row['attempts'] + 1}"
-        attempt.mkdir(parents=True, exist_ok=True)
-        answer_path = attempt / "answer.json"
-        allowed = [
-            a["index"]
-            for a in request["position"]["legal_actions"]
-            if a["index"] not in request["position"].get("disabled_actions", [])
-        ]
-        schema = {
-            "type": "object",
-            "additionalProperties": False,
-            "properties": {
-                "request_id": {"type": "string", "enum": [request["request_id"]]},
-                "action_index": {"type": "integer", "enum": allowed},
-                "acceptable_actions": {
-                    "type": "array",
-                    "items": {"type": "integer", "enum": allowed},
-                },
-                "reason": {"type": "string"},
-            },
-            "required": ["request_id", "action_index", "acceptable_actions", "reason"],
-        }
-        (attempt / "schema.json").write_text(canonical(schema))
-        (attempt / "request.json").write_text(row["request"])
-        work = self.directory / "empty-workspace"
-        work.mkdir(exist_ok=True)
-        instruction = (
-            teacher_system_prompt()
-            + "\nDo not use tools, inspect files, or search. Decide only from supplied game data. Never choose disabled_actions."
+        return codex_label(
+            row["request"],
+            attempt,
+            self.directory / "empty-workspace",
+            model=self.model,
+            effort=self.effort,
+            timeout=self.timeout,
+            executable=self.executable,
         )
-        command = [
-            self.executable,
-            "exec",
-            "--ephemeral",
-            "--ignore-user-config",
-            "--skip-git-repo-check",
-            "--sandbox",
-            "read-only",
-            "--cd",
-            str(work),
-            "--model",
-            self.model,
-            "--color",
-            "never",
-            "--json",
-            "--output-schema",
-            str(attempt / "schema.json"),
-            "--output-last-message",
-            str(answer_path),
-            "-c",
-            f'model_reasoning_effort="{self.effort}"',
-            "-c",
-            "developer_instructions=" + json.dumps(instruction),
-            "-",
-        ]
-        process_env = dict(os.environ)
-        process_env["RUST_LOG"] = "error"
-        # Use the user's saved ChatGPT login; do not switch to API billing.
-        process_env.pop("CODEX_API_KEY", None)
-        process_env.pop("OPENAI_API_KEY", None)
-        with subprocess.Popen(
-            command,
-            stdin=subprocess.PIPE,
-            stdout=subprocess.PIPE,
-            stderr=subprocess.PIPE,
-            text=True,
-            env=process_env,
-            start_new_session=True,
-        ) as process:
-            try:
-                stdout, stderr = process.communicate(
-                    row["request"], timeout=self.timeout
-                )
-            except subprocess.TimeoutExpired:
-                os.killpg(process.pid, signal.SIGTERM)
-                try:
-                    process.communicate(timeout=3)
-                except subprocess.TimeoutExpired:
-                    os.killpg(process.pid, signal.SIGKILL)
-                    process.communicate()
-                raise RuntimeError("teacher_timeout")
-        (attempt / "events.jsonl").write_text(stdout)
-        usage, response_id, complete = {}, None, False
-        for line in stdout.splitlines():
-            try:
-                event = json.loads(line)
-            except ValueError:
-                continue
-            if event.get("type") == "thread.started":
-                response_id = event.get("thread_id")
-            if event.get("type") == "turn.completed":
-                usage = event.get("usage", {})
-                complete = True
-            if event.get("type") == "item.completed" and event.get("item", {}).get(
-                "type"
-            ) in {"command_execution", "mcp_tool_call", "web_search"}:
-                raise RuntimeError("teacher_used_tools")
-        if process.returncode or not complete or not answer_path.exists():
-            lowered = (stdout + stderr).lower()
-            if any(
-                s in lowered
-                for s in (
-                    "usage limit",
-                    "rate limit",
-                    "quota",
-                    "too many requests",
-                    "429",
-                )
-            ):
-                raise RuntimeError("teacher_rate_limited")
-            raise RuntimeError(f"teacher_process_failed_{process.returncode}")
-        label = json.loads(
-            validate_expert_label_json(row["request"], answer_path.read_text())
-        )
-        return {
-            "label": label,
-            "requested_model": self.model,
-            "response_id": response_id,
-            "prompt_version": request["position"]["prompt_version"],
-            "usage": usage,
-        }
 
     def _worker(self):
         while not self.stop.is_set():
