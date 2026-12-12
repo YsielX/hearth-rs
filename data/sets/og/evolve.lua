@@ -28,15 +28,19 @@ function card.evolve_next(ctx, self)
     local board = ctx:board(ctx:controller(self))
     if index > #board then return end
     local target = board[index]
-    for _, keyword in ipairs(ctx:entity(target).keywords) do
-        if keyword == "dormant" then
-            ctx:set_data(self, "evolve_index", index + 1)
-            ctx:continue_with("evolve_next")
-            return
-        end
+    local view = ctx:entity(target)
+    -- A location shares the board but is not a minion.
+    local skipped = view.type ~= "minion"
+    for _, keyword in ipairs(view.keywords) do
+        if keyword == "dormant" then skipped = true end
+    end
+    if skipped then
+        ctx:set_data(self, "evolve_index", index + 1)
+        ctx:continue_with("evolve_next")
+        return
     end
     ctx:set_data(self, "evolve_target", target)
-    local pool = minion_pool(ctx, evolved_cost(ctx:entity(target).cost))
+    local pool = minion_pool(ctx, evolved_cost(view.cost))
     if #pool > 0 then ctx:random_value(pool, "finish_evolve")
     else
         ctx:set_data(self, "evolve_index", index + 1)

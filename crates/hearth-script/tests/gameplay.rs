@@ -4047,6 +4047,25 @@ fn rimescale_siren_counts_player_cast_spells_while_held_and_freezes_three_distin
 }
 
 #[test]
+fn evolve_leaves_a_location_on_the_board_alone() {
+    let mut game = game_with_decks(
+        mixed(&["CS2_120", "NX2_036", "OG_027"]),
+        repeated("CS2_120"),
+    );
+    advance_to_mana(&mut game, PlayerId::ONE, 6);
+    let minion = play(&mut game, PlayerId::ONE, "CS2_120", None);
+    let location = play(&mut game, PlayerId::ONE, "NX2_036", None);
+    play(&mut game, PlayerId::ONE, "OG_027", None);
+
+    let location = game.state().entity(location).unwrap();
+    assert_eq!(location.card_id, "NX2_036");
+    assert_eq!(location.kind, CardKind::Location);
+    let minion = game.state().entity(minion).unwrap();
+    assert_ne!(minion.card_id, "CS2_120");
+    assert_eq!((minion.kind, minion.base_cost), (CardKind::Minion, 3));
+}
+
+#[test]
 fn construct_quarter_uses_location_targeting_and_summons_the_current_four_five_horror() {
     let mut game = game_with_classes(
         mixed(&["RLK_503", "NX2_036"]),
