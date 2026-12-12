@@ -34,6 +34,8 @@ macro_rules! lf {
     };
 }
 
+mod replay;
+
 #[derive(Debug)]
 struct CliOptions {
     data: PathBuf,
@@ -112,6 +114,7 @@ impl Controller {
 enum CliInvocation {
     Play(CliOptions),
     Fuzz { data: PathBuf, options: FuzzOptions },
+    Replay(replay::ReplayOptions),
 }
 
 fn main() -> Result<(), Box<dyn Error>> {
@@ -135,6 +138,7 @@ fn main() -> Result<(), Box<dyn Error>> {
             );
             return Ok(());
         }
+        CliInvocation::Replay(options) => return replay::run(&options),
     };
     let locale = options.locale;
     let llm = options
@@ -614,6 +618,7 @@ fn parse_options() -> Result<Option<CliInvocation>, Box<dyn Error>> {
     match command.as_str() {
         "play" => parse_play_options(&root, args),
         "fuzz" => parse_fuzz_options(&root, args),
+        "replay" => Ok(replay::parse(&root, args)?.map(CliInvocation::Replay)),
         "--help" | "-h" => {
             print_usage();
             Ok(None)
@@ -1240,6 +1245,7 @@ fn print_usage() {
          Commands:\n\
            play  run an interactive, bot, llm, or fuzzer-controlled game\n\
            fuzz  run deterministic state-machine fuzzing\n\
+           replay  print a saved replay as a turn-by-turn transcript\n\
          \n\
          Run `hearth-cli <COMMAND> --help` for command-specific options."
     );

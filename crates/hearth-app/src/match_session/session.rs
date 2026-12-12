@@ -99,6 +99,33 @@ impl MatchSession {
         })
     }
 
+    /// Re-executes a replay recorded under another display language of the
+    /// same card pack, including the unlocalized runtime the training
+    /// environment uses, and shows it in `locale`.
+    ///
+    /// A runtime's pack hash ends in the language whose names it carries, so
+    /// [`Self::from_replay`] refuses such a replay. The part before that suffix
+    /// already covers every card script and every language file; here only it
+    /// has to match. Nothing in a replay is compared with stored state, so the
+    /// language it was recorded in does not matter to re-execution.
+    pub fn from_replay_in_locale(
+        data_dir: impl AsRef<Path>,
+        locale: Locale,
+        replay: &Replay,
+    ) -> Result<Self, AppError> {
+        let runtime = LuaCardRuntime::load_dir_with_locale(data_dir, locale)?;
+        let mut replay = replay.clone();
+        if pack_identity(&replay.card_pack_hash) == pack_identity(runtime.pack_hash()) {
+            replay.card_pack_hash = runtime.pack_hash().to_owned();
+        }
+        let game = Game::from_replay(runtime, &replay)?;
+        Ok(Self {
+            game,
+            deck_names: ["Player 1".to_owned(), "Player 2".to_owned()],
+            locale,
+        })
+    }
+
     pub fn state(&self) -> &GameState {
         self.game.state()
     }
@@ -229,4 +256,18 @@ fn deck_sideboards(deck: &DeckList) -> BTreeMap<String, Vec<String>> {
         .iter()
         .map(|sideboard| (sideboard.owner.clone(), sideboard.cards.clone()))
         .collect()
+}
+
+/// A pack hash without the display-language suffix of a localized runtime.
+fn pack_identity(hash: &str) -> &str {
+    match hash.rsplit_once(':') {
+        Some((identity, suffix))
+            if [Locale::EnUs, Locale::ZhCn, Locale::ZhTw]
+                .iter()
+                .any(|locale| locale.code() == suffix) =>
+        {
+            identity
+        }
+        _ => hash,
+    }
 }

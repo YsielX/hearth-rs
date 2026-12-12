@@ -270,6 +270,14 @@ save <檔案>                 儲存 replay
 snapshot <檔案>             儲存狀態快照
 ```
 
+儲存的 replay 可以列印成逐回合的文字重播：每個回合開始時的場面、每條命令，以及行動方看到的事件。雙方的隱藏資訊都會顯示，所以這是除錯和覆盤用的工具。
+
+```bash
+cargo run -p hearth-cli -- replay game.replay.json --locale zhTW [--notes game.notes.json]
+```
+
+`--notes` 接受一個 JSON 檔案 `{"header": [...], "commands": [...]}`：header 的各行先列印，`commands[i]`（字串或 `null`）列印在第 `i` 條命令下面。訓練程式用它在模型的每一步旁邊顯示機率。同一卡牌包在另一種顯示語言下錄製的 replay（包括訓練環境使用的未本地化執行時）在這裡可以直接重播。
+
 ## 玩家控制器與隱藏資訊
 
 兩個玩家位置都可以獨立選擇 `interactive`、`bot` 或 `fuzzer`：

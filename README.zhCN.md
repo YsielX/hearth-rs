@@ -306,6 +306,14 @@ save <文件>                 保存 replay
 snapshot <文件>             保存状态快照
 ```
 
+保存的 replay 可以打印成逐回合的文字回放：每个回合开始时的场面、每条命令，以及行动方看到的事件。双方的隐藏信息都会显示，所以这是调试和复盘用的工具。
+
+```bash
+cargo run -p hearth-cli -- replay game.replay.json --locale zhCN [--notes game.notes.json]
+```
+
+`--notes` 接受一个 JSON 文件 `{"header": [...], "commands": [...]}`：header 的各行先打印，`commands[i]`（字符串或 `null`）打印在第 `i` 条命令下面。训练代码用它在模型的每一步旁边显示概率。同一卡牌包在另一种显示语言下录制的 replay（包括训练环境使用的未本地化运行时）在这里可以直接回放。
+
 ## 玩家控制器与隐藏信息
 
 两个玩家位置都可以独立选择 `interactive`、`bot` 或 `fuzzer`：

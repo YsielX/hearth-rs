@@ -307,6 +307,14 @@ save <file>                   save a replay
 snapshot <file>               save a state snapshot
 ```
 
+A saved replay can be printed as a turn-by-turn transcript: the board at the start of each turn, every command, and the events it caused as the acting player saw them. Hidden information of both players is shown, so this is a debugging and review tool.
+
+```bash
+cargo run -p hearth-cli -- replay game.replay.json --locale zhCN [--notes game.notes.json]
+```
+
+`--notes` takes a JSON file `{"header": [...], "commands": [...]}`: header lines are printed first, and `commands[i]` (a string or `null`) is printed under command `i`. The training code uses it to show a model's probabilities beside its moves. A replay recorded under another display language of the same card pack, including the unlocalized runtime of the training environment, is accepted here.
+
 Normal deck files enforce class/Neutral legality. Tourist cards declare generic `deck_allowances` in Lua. `demo.json` explicitly sets `unrestricted: true` because it intentionally mixes classes to showcase mechanics.
 
 ## Player controllers and hidden information

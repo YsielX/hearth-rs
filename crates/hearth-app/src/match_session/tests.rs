@@ -357,3 +357,33 @@ fn session_snapshot_round_trips_and_rejects_unknown_versions() {
         Err(AppError::UnsupportedSessionSnapshot(_))
     ));
 }
+
+#[test]
+fn a_replay_can_be_shown_in_another_display_language_of_the_same_pack() {
+    let root = Path::new(env!("CARGO_MANIFEST_DIR")).join("../..");
+    let data = root.join("data");
+    // Recorded as the training environment does: on the unlocalized runtime.
+    let mut game = Game::new_unrestricted(
+        LuaCardRuntime::load_dir(&data).unwrap(),
+        std::iter::repeat_n("CS2_120".to_owned(), 20).collect(),
+        std::iter::repeat_n("CS2_120".to_owned(), 20).collect(),
+        7,
+    )
+    .unwrap();
+    for _ in 0..2 {
+        game.dispatch(PlayerCommand::Mulligan { replace: vec![] })
+            .unwrap();
+    }
+    game.dispatch(PlayerCommand::EndTurn).unwrap();
+    let replay = game.replay();
+
+    assert!(MatchSession::from_replay(&data, Locale::ZhCn, &replay).is_err());
+    let shown = MatchSession::from_replay_in_locale(&data, Locale::ZhCn, &replay).unwrap();
+    assert_eq!(shown.state().turn, game.state().turn);
+    assert_eq!(shown.state().active_player, game.state().active_player);
+    assert_eq!(shown.replay().commands, replay.commands);
+
+    let mut other_pack = replay.clone();
+    other_pack.card_pack_hash = "fnv1a64:0000000000000000".to_owned();
+    assert!(MatchSession::from_replay_in_locale(&data, Locale::ZhCn, &other_pack).is_err());
+}
