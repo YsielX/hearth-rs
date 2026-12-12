@@ -205,11 +205,7 @@ impl<R: CardRuntime> Game<R> {
                     .ok_or(GameError::UnknownEntity(target))?;
                 let card = self.instantiate(&template.card_id, player, Zone::Deck)?;
                 self.copy_card_state(&template, card);
-                let position = self
-                    .rng
-                    .random_range(0..=self.state.player(player).deck.len());
-                self.state.random_counter = self.state.random_counter.saturating_add(1);
-                self.state.player_mut(player).deck.insert(position, card);
+                self.insert_into_deck_at_random(player, card);
                 Ok(vec![GameEvent::CardCreated {
                     source,
                     player,

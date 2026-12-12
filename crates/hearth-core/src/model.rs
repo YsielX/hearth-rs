@@ -2136,6 +2136,12 @@ pub enum GameEvent {
         entities: Vec<EntityId>,
         population: usize,
     },
+    /// Nobody can follow the order of this deck any longer: it was shuffled,
+    /// or a card went into it at a random place. Recorded for the players'
+    /// histories only; no script hears it.
+    DeckShuffled {
+        player: PlayerId,
+    },
 }
 
 impl GameEvent {
@@ -2199,6 +2205,7 @@ impl GameEvent {
             Self::RandomChoiceMade { .. } => "random_choice_made",
             Self::RandomCardsSampled { .. } => "random_cards_sampled",
             Self::RandomEntitiesSampled { .. } => "random_entities_sampled",
+            Self::DeckShuffled { .. } => "deck_shuffled",
         }
     }
 }

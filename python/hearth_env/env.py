@@ -55,6 +55,18 @@ class HearthEnv:
         if self._decision is not None:
             seat = int(self._decision["actor_seat"])
             self._decision["observation"]["known_choices"] = deepcopy(self._known_choices[seat])
+            # Not something the table shows, so not part of the observation:
+            # the list a guess about the opponent's face-down cards is made
+            # from. A fork deals from the same list.
+            self._decision["opponent_deck"] = list(self._match_config["decks"][1 - seat])
+
+    def hidden_faces(self) -> list[str]:
+        """Training only: the true card behind each entry of ``observation["hidden"]``.
+
+        A policy must not be given this. It is the target a model is taught to
+        guess from what the observation does show.
+        """
+        return self._native.hidden_faces()
 
     @property
     def decision(self) -> dict[str, Any] | None:

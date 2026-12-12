@@ -713,6 +713,9 @@ pub(super) fn event_to_table(lua: &Lua, script_event: &ScriptEvent) -> mlua::Res
             }
             table.set("entities", sampled)?;
         }
+        GameEvent::DeckShuffled { player } => {
+            table.set("player", player.0)?;
+        }
     }
     Ok(table)
 }

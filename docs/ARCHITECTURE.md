@@ -155,6 +155,8 @@ Per-player counters use `PlayerState.script_data`; card instance counters use `E
 
 History arrays store card definition IDs at the authoritative event time. Transforming an entity later does not rewrite history.
 
+A player's public history names a face-down card by its entity ID without its card ID (`TrackedCard`), so the player can follow one card from the draw to the play. `PublicEvent::LostTrack` lists the IDs a player can no longer tell apart: a deck was shuffled, a card went into a deck at a random place, or a card changed out of sight. Entity IDs are allocated in deck-list order, so anything that hands these events to an agent must rename the IDs first; `hearth-env` gives out episode-local references and forgets one when `LostTrack` names it.
+
 Returning an entity to a hidden zone clears board damage, Silence, enchantments, frozen state, attachments, and instance script data according to the generic zone-reset policy.
 
 ## Localization

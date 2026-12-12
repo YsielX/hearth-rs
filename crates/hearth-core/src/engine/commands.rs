@@ -880,6 +880,7 @@ impl<R: CardRuntime> Game<R> {
             deck.shuffle(&mut self.rng);
             self.state.random_counter = self.state.random_counter.saturating_add(1);
             self.state.player_mut(player).deck = deck.into();
+            self.state.record_event(GameEvent::DeckShuffled { player });
         }
         self.refresh_auras()?;
 

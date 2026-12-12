@@ -13,6 +13,21 @@ pub struct PublicEntity {
     pub card_id: CardId,
 }
 
+/// A card one player can follow from place to place whether or not they can
+/// read it. `card_id` is `None` while its face is hidden from the viewer.
+///
+/// `id` is what lets a viewer say "the card drawn on turn three is the one
+/// just played". It stays the same until [`PublicEvent::LostTrack`] names it.
+/// It is the engine's own entity ID, and those are handed out in deck-list
+/// order, so anything that passes these events to a player who must not learn
+/// more than the table shows has to rename the IDs first, as `hearth-env`
+/// does.
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+pub struct TrackedCard {
+    pub id: EntityId,
+    pub card_id: Option<CardId>,
+}
+
 /// A whitelist of game facts visible to one player. Internal script state,
 /// hidden random samples, deck order, and unknown card identities have no
 /// representation here, so consumers cannot accidentally serialize them.
@@ -25,7 +40,7 @@ pub enum PublicEvent {
     },
     CardDrawn {
         player: PlayerId,
-        card: Option<PublicEntity>,
+        card: TrackedCard,
         source: Option<PublicEntity>,
     },
     CardBurned {
@@ -35,7 +50,7 @@ pub enum PublicEvent {
     },
     CardCreated {
         player: PlayerId,
-        card: Option<PublicEntity>,
+        card: TrackedCard,
         source: Option<PublicEntity>,
     },
     Fatigue {
@@ -83,7 +98,7 @@ pub enum PublicEvent {
     },
     CardTraded {
         player: PlayerId,
-        card: Option<PublicEntity>,
+        card: TrackedCard,
     },
     TradeDraw {
         player: PlayerId,
@@ -132,7 +147,7 @@ pub enum PublicEvent {
     },
     SecretPlayed {
         player: PlayerId,
-        secret: Option<PublicEntity>,
+        secret: TrackedCard,
     },
     SecretRevealed {
         player: PlayerId,
@@ -274,6 +289,13 @@ pub enum PublicEvent {
         /// Only the choosing player receives the private option index.
         index: Option<usize>,
     },
+    /// The viewer can no longer tell these face-down cards apart: a deck was
+    /// shuffled, a card went into a deck at a random place, or a card changed
+    /// where the viewer could not see it. Whatever the viewer knew about each
+    /// ID, its face or how it got there, stops applying to that ID.
+    LostTrack {
+        cards: Vec<EntityId>,
+    },
 }
 
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
@@ -314,6 +336,10 @@ impl GameState {
     fn project_public_event(&self, viewer: PlayerId, event: &GameEvent) -> Option<PublicEvent> {
         let entity = |id| self.entity_snapshot(id);
         let visible = |id| self.visible_entity_snapshot(viewer, id);
+        let tracked = |id, face: Option<PublicEntity>| TrackedCard {
+            id,
+            card_id: face.map(|face| face.card_id),
+        };
         Some(match event {
             GameEvent::GameStarted => PublicEvent::GameStarted,
             GameEvent::TurnStarted { player, turn } => PublicEvent::TurnStarted {
@@ -326,7 +352,7 @@ impl GameState {
                 source,
             } => PublicEvent::CardDrawn {
                 player: *player,
-                card: (*player == viewer).then(|| entity(*card)).flatten(),
+                card: tracked(*card, (*player == viewer).then(|| entity(*card)).flatten()),
                 source: source.and_then(visible),
             },
             GameEvent::CardBurned {
@@ -344,7 +370,7 @@ impl GameState {
                 card,
             } => PublicEvent::CardCreated {
                 player: *player,
-                card: (*player == viewer).then(|| entity(*card)).flatten(),
+                card: tracked(*card, (*player == viewer).then(|| entity(*card)).flatten()),
                 source: visible(*source),
             },
             GameEvent::Fatigue { player, amount } => PublicEvent::Fatigue {
@@ -408,7 +434,7 @@ impl GameState {
             },
             GameEvent::CardTraded { player, card } => PublicEvent::CardTraded {
                 player: *player,
-                card: (*player == viewer).then(|| entity(*card)).flatten(),
+                card: tracked(*card, (*player == viewer).then(|| entity(*card)).flatten()),
             },
             GameEvent::TradeDraw { player, .. } => PublicEvent::TradeDraw { player: *player },
             GameEvent::MinionSummoned { player, entity: id } => PublicEvent::MinionSummoned {
@@ -472,7 +498,7 @@ impl GameState {
             },
             GameEvent::SecretPlayed { player, secret } => PublicEvent::SecretPlayed {
                 player: *player,
-                secret: visible(*secret),
+                secret: tracked(*secret, visible(*secret)),
             },
             GameEvent::SecretRevealed { player, secret } => PublicEvent::SecretRevealed {
                 player: *player,
@@ -511,11 +537,14 @@ impl GameState {
                 entity: id,
                 from_card,
                 to_card,
-            } => PublicEvent::Transformed {
-                source: visible(*source),
-                entity: visible(*id)?,
-                from_card: from_card.clone(),
-                to_card: to_card.clone(),
+            } => match visible(*id) {
+                Some(entity) => PublicEvent::Transformed {
+                    source: visible(*source),
+                    entity,
+                    from_card: from_card.clone(),
+                    to_card: to_card.clone(),
+                },
+                None => PublicEvent::LostTrack { cards: vec![*id] },
             },
             GameEvent::Attack {
                 attacker,
@@ -715,6 +744,13 @@ impl GameState {
                 source: visible(*source),
                 index: (*player == viewer).then_some(*index),
             },
+            GameEvent::DeckShuffled { player } => {
+                let cards: Vec<EntityId> = self.player(*player).deck.iter().copied().collect();
+                if cards.is_empty() {
+                    return None;
+                }
+                PublicEvent::LostTrack { cards }
+            }
             GameEvent::PlayerScriptDataChanged { .. }
             | GameEvent::RandomChoiceMade { .. }
             | GameEvent::RandomCardsSampled { .. }

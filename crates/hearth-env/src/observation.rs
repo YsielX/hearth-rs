@@ -1,7 +1,7 @@
 use std::collections::{BTreeMap, BTreeSet};
 
 use hearth_core::{
-    CardKind, ChoiceOptionValueView, EntityId, PendingInputView, PlayerId, PlayerView,
+    CardKind, ChoiceOptionValueView, EntityId, GameState, PendingInputView, PlayerId, PlayerView,
 };
 use serde::{Deserialize, Serialize};
 
@@ -74,6 +74,92 @@ pub struct EntityObservation {
     pub public_counters: BTreeMap<String, i64>,
 }
 
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum HiddenArea {
+    Hand,
+    Secret,
+    Deck,
+}
+
+/// A card the player can point at but cannot read: one place in the
+/// opponent's hand, one of their Secrets, or a card in either deck that the
+/// player happens to know. Everything here is what the player has seen
+/// happen to that card; nothing is read from the card itself.
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+pub struct HiddenCardObservation {
+    /// The same reference the card had, or will have, face up.
+    pub entity: EntityRef,
+    pub controller: RelativePlayer,
+    pub area: HiddenArea,
+    /// Left to right in a hand, oldest first among Secrets, top first in a
+    /// deck.
+    pub position: u8,
+    /// The face, when the player has seen it and followed the card since.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub card_id: Option<String>,
+    /// The turn the player last saw it arrive face down. Absent for a card
+    /// that has been there since the opening deal.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub since_turn: Option<u32>,
+    /// It was made during the game instead of drawn from the deck.
+    pub created: bool,
+    /// The card that drew or made it, when the player saw one.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub source_card_id: Option<String>,
+}
+
+/// Where a face-down card lies. This names an authoritative entity, so it
+/// stays inside the adapter.
+#[derive(Clone, Copy)]
+pub(crate) struct HiddenPlace {
+    pub(crate) id: EntityId,
+    pub(crate) controller: PlayerId,
+    pub(crate) area: HiddenArea,
+    pub(crate) position: usize,
+}
+
+/// Every card `viewer` cannot read, in the order of `HiddenCardObservation`.
+pub(crate) fn hidden_places(state: &GameState, viewer: PlayerId) -> Vec<HiddenPlace> {
+    let opponent = state.player(viewer.opponent());
+    let place = |controller: PlayerId, area| {
+        move |(position, id): (usize, &EntityId)| HiddenPlace {
+            id: *id,
+            controller,
+            area,
+            position,
+        }
+    };
+    let secrets = opponent.secrets.iter().filter(|id| {
+        state
+            .entity(**id)
+            .is_some_and(|entity| !entity.is_public_objective())
+    });
+    let mut places: Vec<HiddenPlace> = Vec::new();
+    places.extend(
+        opponent
+            .hand
+            .iter()
+            .enumerate()
+            .map(place(opponent.id, HiddenArea::Hand)),
+    );
+    places.extend(
+        secrets
+            .enumerate()
+            .map(place(opponent.id, HiddenArea::Secret)),
+    );
+    for player in [opponent, state.player(viewer)] {
+        places.extend(
+            player
+                .deck
+                .iter()
+                .enumerate()
+                .map(place(player.id, HiddenArea::Deck)),
+        );
+    }
+    places
+}
+
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
 pub struct PlayerObservation {
     pub class: String,
@@ -137,6 +223,9 @@ pub struct Observation {
     pub self_player: PlayerObservation,
     pub opponent: PlayerObservation,
     pub entities: Vec<EntityObservation>,
+    /// The opponent's hand and Secrets place by place, then any card in a
+    /// deck whose face this player knows.
+    pub hidden: Vec<HiddenCardObservation>,
     pub history: EventWindow,
     pub mulligan_eligible: Vec<EntityRef>,
     pub pending_choice: Option<ChoiceObservation>,
@@ -173,11 +262,14 @@ fn encode_choice(
     })
 }
 
+/// Builds the observation, and with it the entity behind each entry of
+/// `Observation::hidden`, which the caller keeps to itself.
 pub(crate) fn build_observation(
     view: &PlayerView,
+    places: &[HiddenPlace],
     memory: &mut ViewerMemory,
     history_limit: Option<usize>,
-) -> Result<Observation, EnvError> {
+) -> Result<(Observation, Vec<EntityId>), EnvError> {
     let self_id = view.viewer;
     let opponent_id = self_id.opponent();
     let histories = memory.histories().clone();
@@ -240,6 +332,28 @@ pub(crate) fn build_observation(
         add(entity, EntityArea::Secret, position)?;
     }
     drop(add);
+
+    let mut hidden = Vec::new();
+    let mut hidden_ids = Vec::new();
+    for place in places {
+        let known = memory.cards.get(&place.id);
+        let face = known.and_then(|known| known.card_id.clone());
+        // An unread card in a deck is one of many alike; it is not listed.
+        if place.area == HiddenArea::Deck && face.is_none() {
+            continue;
+        }
+        hidden.push(HiddenCardObservation {
+            entity: refs.observe(place.id)?,
+            controller: RelativePlayer::from_player(place.controller, self_id),
+            area: place.area,
+            position: place.position.min(usize::from(u8::MAX)) as u8,
+            card_id: face,
+            since_turn: known.and_then(|known| known.since_turn),
+            created: known.is_some_and(|known| known.created),
+            source_card_id: known.and_then(|known| known.source_card_id.clone()),
+        });
+        hidden_ids.push(place.id);
+    }
 
     let pending_choice = view
         .pending_input
@@ -321,11 +435,12 @@ pub(crate) fn build_observation(
         self_player: player_observation(self_id)?,
         opponent: player_observation(opponent_id)?,
         entities,
+        hidden,
         history,
         mulligan_eligible,
         pending_choice,
     };
-    Ok(observation)
+    Ok((observation, hidden_ids))
 }
 
 #[cfg(test)]

@@ -344,20 +344,12 @@ impl<R: CardRuntime> Game<R> {
                     self.reset_after_hidden_zone_change(entity, destination_player);
                 }
                 self.state.entities.get_mut(&entity).unwrap().zone = Zone::Deck;
-                let deck_len = self.state.player(destination_player).deck.len();
-                let position = match destination {
-                    ZonePlacement::DeckTop => 0,
-                    ZonePlacement::DeckBottom => deck_len,
-                    ZonePlacement::DeckRandom => {
-                        self.state.random_counter += 1;
-                        self.rng.random_range(0..=deck_len)
-                    }
-                    _ => unreachable!(),
-                };
-                self.state
-                    .player_mut(destination_player)
-                    .deck
-                    .insert(position, entity);
+                let deck = &mut self.state.player_mut(destination_player).deck;
+                match destination {
+                    ZonePlacement::DeckTop => deck.push_front(entity),
+                    ZonePlacement::DeckBottom => deck.push_back(entity),
+                    _ => self.insert_into_deck_at_random(destination_player, entity),
+                }
                 Zone::Deck
             }
             ZonePlacement::Graveyard => {

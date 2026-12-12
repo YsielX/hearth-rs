@@ -109,12 +109,7 @@ impl<R: CardRuntime> Game<R> {
             }
             ZonePlacement::DeckTop => self.state.player_mut(player).deck.push_front(card),
             ZonePlacement::DeckBottom => self.state.player_mut(player).deck.push_back(card),
-            ZonePlacement::DeckRandom => {
-                let len = self.state.player(player).deck.len();
-                let position = self.rng.random_range(0..=len);
-                self.state.random_counter = self.state.random_counter.saturating_add(1);
-                self.state.player_mut(player).deck.insert(position, card);
-            }
+            ZonePlacement::DeckRandom => self.insert_into_deck_at_random(player, card),
             ZonePlacement::Graveyard => self.state.player_mut(player).graveyard.push(card),
             ZonePlacement::Removed => {}
             ZonePlacement::Board | ZonePlacement::Secret => unreachable!(),

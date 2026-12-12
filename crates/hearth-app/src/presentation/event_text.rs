@@ -1,4 +1,4 @@
-use hearth_core::{Locale, PlayerId, PlayerView, PublicEntity, PublicEvent};
+use hearth_core::{Locale, PlayerId, PlayerView, PublicEntity, PublicEvent, TrackedCard};
 
 use super::{outcome_label, pick, player_label};
 use crate::{GameSession, MatchSession};
@@ -101,11 +101,12 @@ pub fn event_summary_with_options(
             EntityTextStyle::NameAndId => format!("{name}[{}]", entity.id),
         }
     };
-    let hidden_card = |entity: &Option<PublicEntity>| {
-        entity
-            .as_ref()
-            .map(&card)
-            .unwrap_or_else(|| pick(locale, "a card", "一张卡牌", "一張卡牌").to_owned())
+    let hidden_card = |tracked: &TrackedCard| match &tracked.card_id {
+        Some(card_id) => card(&PublicEntity {
+            id: tracked.id,
+            card_id: card_id.clone(),
+        }),
+        None => pick(locale, "a card", "一张卡牌", "一張卡牌").to_owned(),
     };
     match event {
         PublicEvent::GameStarted => {
@@ -592,6 +593,8 @@ pub fn event_summary_with_options(
                 )
             })
         }
+        // Bookkeeping for whoever follows face-down cards; nothing to read.
+        PublicEvent::LostTrack { .. } => None,
     }
 }
 
@@ -698,7 +701,10 @@ mod tests {
             PlayerId::ONE,
             &PublicEvent::CardDrawn {
                 player: PlayerId::TWO,
-                card: None,
+                card: TrackedCard {
+                    id: hearth_core::EntityId(16),
+                    card_id: None,
+                },
                 source: None,
             },
         )

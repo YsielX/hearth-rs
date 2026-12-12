@@ -122,6 +122,12 @@ impl PyHearthEnv {
     fn replay_json(&self) -> PyResult<String> {
         to_json(&self.inner.replay().map_err(runtime_error)?)
     }
+
+    /// Training only: the true card behind each entry of the current
+    /// observation's `hidden` list.
+    fn hidden_faces(&self) -> PyResult<Vec<String>> {
+        self.inner.hidden_faces().map_err(runtime_error)
+    }
 }
 
 #[pymodule]

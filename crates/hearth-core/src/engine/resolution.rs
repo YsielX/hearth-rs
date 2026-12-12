@@ -321,12 +321,8 @@ impl<R: CardRuntime> Game<R> {
                         .entity(card)
                         .is_some_and(|entity| entity.zone == Zone::SetAside) =>
                 {
-                    let position = self
-                        .rng
-                        .random_range(0..=self.state.player(player).deck.len());
-                    self.state.random_counter = self.state.random_counter.saturating_add(1);
                     self.state.entities.get_mut(&card).unwrap().zone = Zone::Deck;
-                    self.state.player_mut(player).deck.insert(position, card);
+                    self.insert_into_deck_at_random(player, card);
                 }
                 ResolutionItem::CommitWeaponDestruction(event) => {
                     if let GameEvent::WeaponDestroyed { player, weapon } = event.event

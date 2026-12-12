@@ -32,6 +32,17 @@ impl<R: CardRuntime> Game<R> {
         Ok(())
     }
 
+    /// Puts `card` at a place in `player`'s deck that neither player sees, so
+    /// neither can follow the deck's order any longer.
+    pub(super) fn insert_into_deck_at_random(&mut self, player: PlayerId, card: EntityId) {
+        let position = self
+            .rng
+            .random_range(0..=self.state.player(player).deck.len());
+        self.state.random_counter = self.state.random_counter.saturating_add(1);
+        self.state.player_mut(player).deck.insert(position, card);
+        self.state.record_event(GameEvent::DeckShuffled { player });
+    }
+
     pub(super) fn install_sideboards(
         &mut self,
         player: PlayerId,

@@ -138,8 +138,8 @@ fn player_view_hides_opponent_hand_deck_order_and_secret_identity() {
         &record.event,
         PublicEvent::SecretPlayed {
             player: PlayerId::TWO,
-            secret: None,
-        }
+            secret,
+        } if secret.card_id.is_none()
     )));
     assert!(
         !serde_json::to_string(player_one.history.as_slice())
@@ -170,8 +170,8 @@ fn player_view_hides_opponent_hand_deck_order_and_secret_identity() {
         &record.event,
         PublicEvent::SecretPlayed {
             player: PlayerId::TWO,
-            secret: Some(secret),
-        } if secret.card_id == "CFM_800"
+            secret,
+        } if secret.card_id.as_deref() == Some("CFM_800")
     )));
     assert!(
         game.state()
@@ -1991,11 +1991,17 @@ fn titan_action_indices_are_stable_across_runtime_reloads() {
     let replay = game.replay();
     let expected = game.legal_action_options().unwrap();
     for _ in 0..8 {
-        let restored = Game::from_replay(LuaCardRuntime::load_dir(data_path()).unwrap(), &replay)
+        let restored =
+            Game::from_replay(LuaCardRuntime::load_dir(data_path()).unwrap(), &replay).unwrap();
+        let specifications = restored
+            .runtime()
+            .card_actions(restored.state(), primus)
             .unwrap();
-        let specifications = restored.runtime().card_actions(restored.state(), primus).unwrap();
         assert_eq!(
-            specifications.iter().map(|spec| spec.id.as_str()).collect::<Vec<_>>(),
+            specifications
+                .iter()
+                .map(|spec| spec.id.as_str())
+                .collect::<Vec<_>>(),
             vec!["titan_1", "titan_2", "titan_3"],
         );
         // Indexed clients and seeded policy sampling require the entire legal

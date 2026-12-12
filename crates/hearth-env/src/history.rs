@@ -1,5 +1,8 @@
+use std::collections::BTreeMap;
+
 use hearth_core::{
-    GameOutcome, PlayerId, PlayerView, PublicEntity, PublicEvent, PublicEventRecord, Zone,
+    EntityId, GameOutcome, PlayerId, PlayerView, PublicEntity, PublicEvent, PublicEventRecord,
+    TrackedCard, Zone,
 };
 use serde::{Deserialize, Serialize};
 
@@ -215,9 +218,24 @@ pub struct EventWindow {
     pub events: Vec<EventRecordObservation>,
 }
 
-#[derive(Default)]
+/// What one player has worked out about a card from the events it saw. It is
+/// kept for face-up cards too, so that it is there when one turns face down.
+#[derive(Clone, Default)]
+pub(crate) struct CardMemory {
+    /// The face the player last saw on it.
+    pub(crate) card_id: Option<String>,
+    /// The turn it was last seen arriving somewhere face down.
+    pub(crate) since_turn: Option<u32>,
+    /// It was made during the game instead of drawn.
+    pub(crate) created: bool,
+    /// The card that drew or made it, when the player saw one.
+    pub(crate) source_card_id: Option<String>,
+}
+
+#[derive(Clone, Default)]
 pub(crate) struct ViewerMemory {
     pub(crate) refs: EpisodeRefs,
+    pub(crate) cards: BTreeMap<EntityId, CardMemory>,
     histories: [PublicHistory; 2],
     events: Vec<EventRecordObservation>,
     processed_events: usize,
@@ -235,8 +253,13 @@ impl ViewerMemory {
             apply_aggregate(&mut self.histories, &record.event);
             let cursor =
                 u64::try_from(self.events.len()).map_err(|_| EnvError::PublicEventValueTooLarge)?;
+            let mut seen = Seen {
+                refs: &mut self.refs,
+                cards: &mut self.cards,
+            };
             self.events
-                .push(encode_record(record, cursor, view.viewer, &mut self.refs)?);
+                .extend(encode_record(record, cursor, view.viewer, &mut seen)?);
+            remember_arrival(&mut self.cards, record);
         }
         self.processed_events = view.history.len();
         Ok(())
@@ -291,16 +314,24 @@ fn relative(player: PlayerId, viewer: PlayerId) -> RelativePlayer {
     RelativePlayer::from_player(player, viewer)
 }
 
+/// The two things an event can add to: the names the player has for cards,
+/// and what the player remembers about each.
+struct Seen<'a> {
+    refs: &'a mut EpisodeRefs,
+    cards: &'a mut BTreeMap<EntityId, CardMemory>,
+}
+
 fn push_entity(
     output: &mut EventObservation,
-    refs: &mut EpisodeRefs,
+    seen: &mut Seen,
     role: EventEntityRole,
     entity: &PublicEntity,
     value: Option<i64>,
 ) -> Result<(), EnvError> {
+    seen.cards.entry(entity.id).or_default().card_id = Some(entity.card_id.clone());
     output.entities.push(EventEntityObservation {
         role,
-        entity: refs.observe_public(entity)?,
+        entity: seen.refs.observe_public(entity)?,
         card_id: entity.card_id.clone(),
         value,
     });
@@ -309,22 +340,69 @@ fn push_entity(
 
 fn push_optional(
     output: &mut EventObservation,
-    refs: &mut EpisodeRefs,
+    seen: &mut Seen,
     role: EventEntityRole,
     entity: Option<&PublicEntity>,
 ) -> Result<(), EnvError> {
     if let Some(entity) = entity {
-        push_entity(output, refs, role, entity, None)?;
+        push_entity(output, seen, role, entity, None)?;
     }
     Ok(())
+}
+
+/// A card the player can follow takes part in the event under its reference.
+/// It is listed with a face only when the player knows one, from the event
+/// itself or from having followed the card here.
+fn push_tracked(
+    output: &mut EventObservation,
+    seen: &mut Seen,
+    role: EventEntityRole,
+    card: &TrackedCard,
+) -> Result<(), EnvError> {
+    let entity = seen.refs.observe(card.id)?;
+    let memory = seen.cards.entry(card.id).or_default();
+    if card.card_id.is_some() {
+        memory.card_id = card.card_id.clone();
+    }
+    if let Some(card_id) = memory.card_id.clone() {
+        output.entities.push(EventEntityObservation {
+            role,
+            entity,
+            card_id,
+            value: None,
+        });
+    }
+    Ok(())
+}
+
+/// Notes when and how a card came to lie where the player may lose sight of
+/// its face.
+fn remember_arrival(cards: &mut BTreeMap<EntityId, CardMemory>, record: &PublicEventRecord) {
+    let (card, created, source) = match &record.event {
+        PublicEvent::CardDrawn { card, source, .. } => (card.id, Some(false), source.as_ref()),
+        PublicEvent::CardCreated { card, source, .. } => (card.id, Some(true), source.as_ref()),
+        PublicEvent::SecretPlayed { secret, .. } => (secret.id, None, None),
+        PublicEvent::ZoneChanged {
+            entity,
+            to: Zone::Hand | Zone::Deck,
+            ..
+        } => (entity.id, None, None),
+        _ => return,
+    };
+    let memory = cards.entry(card).or_default();
+    memory.since_turn = Some(record.turn);
+    if let Some(created) = created {
+        memory.created = created;
+        memory.source_card_id = source.map(|source| source.card_id.clone());
+    }
 }
 
 fn encode_record(
     record: &PublicEventRecord,
     cursor: u64,
     viewer: PlayerId,
-    refs: &mut EpisodeRefs,
-) -> Result<EventRecordObservation, EnvError> {
+    refs: &mut Seen,
+) -> Result<Option<EventRecordObservation>, EnvError> {
     let event = match &record.event {
         PublicEvent::GameStarted => EventObservation::new(EventKind::GameStarted),
         PublicEvent::TurnStarted { player, turn } => {
@@ -340,7 +418,7 @@ fn encode_record(
         } => {
             let mut output = EventObservation::new(EventKind::CardDrawn);
             output.player = Some(relative(*player, viewer));
-            push_optional(&mut output, refs, EventEntityRole::Card, card.as_ref())?;
+            push_tracked(&mut output, refs, EventEntityRole::Card, card)?;
             push_optional(&mut output, refs, EventEntityRole::Source, source.as_ref())?;
             output
         }
@@ -362,7 +440,7 @@ fn encode_record(
         } => {
             let mut output = EventObservation::new(EventKind::CardCreated);
             output.player = Some(relative(*player, viewer));
-            push_optional(&mut output, refs, EventEntityRole::Card, card.as_ref())?;
+            push_tracked(&mut output, refs, EventEntityRole::Card, card)?;
             push_optional(&mut output, refs, EventEntityRole::Source, source.as_ref())?;
             output
         }
@@ -455,7 +533,7 @@ fn encode_record(
         PublicEvent::CardTraded { player, card } => {
             let mut output = EventObservation::new(EventKind::CardTraded);
             output.player = Some(relative(*player, viewer));
-            push_optional(&mut output, refs, EventEntityRole::Card, card.as_ref())?;
+            push_tracked(&mut output, refs, EventEntityRole::Card, card)?;
             output
         }
         PublicEvent::TradeDraw { player } => {
@@ -555,7 +633,7 @@ fn encode_record(
         PublicEvent::SecretPlayed { player, secret } => {
             let mut output = EventObservation::new(EventKind::SecretPlayed);
             output.player = Some(relative(*player, viewer));
-            push_optional(&mut output, refs, EventEntityRole::Secret, secret.as_ref())?;
+            push_tracked(&mut output, refs, EventEntityRole::Secret, secret)?;
             output
         }
         PublicEvent::SecretRevealed { player, secret } => {
@@ -595,6 +673,7 @@ fn encode_record(
             output.to_card_id = Some(to_card.clone());
             push_optional(&mut output, refs, EventEntityRole::Source, source.as_ref())?;
             push_entity(&mut output, refs, EventEntityRole::Entity, entity, None)?;
+            refs.cards.entry(entity.id).or_default().card_id = Some(to_card.clone());
             output
         }
         PublicEvent::Attack {
@@ -858,11 +937,21 @@ fn encode_record(
             push_optional(&mut output, refs, EventEntityRole::Source, source.as_ref())?;
             output
         }
+        PublicEvent::LostTrack { cards } => {
+            // Nothing the player knew about these cards holds any more. The
+            // player reads no event for it: the shuffle or the change that
+            // caused it is told, or kept quiet, by the events around it.
+            for card in cards {
+                refs.refs.forget(*card);
+                refs.cards.remove(card);
+            }
+            return Ok(None);
+        }
     };
 
-    Ok(EventRecordObservation {
+    Ok(Some(EventRecordObservation {
         cursor,
         turn: record.turn,
         event,
-    })
+    }))
 }

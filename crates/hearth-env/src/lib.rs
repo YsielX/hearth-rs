@@ -28,14 +28,15 @@ pub use history::{
 };
 pub use observation::{
     ChoiceObservation, ChoiceOptionObservation, ChoiceOptionValueObservation, DecisionPhase,
-    EntityArea, EntityObservation, EntityRef, Observation, PlayerObservation, RelativePlayer,
+    EntityArea, EntityObservation, EntityRef, HiddenArea, HiddenCardObservation, Observation,
+    PlayerObservation, RelativePlayer,
 };
 
 use action::encode_action;
 use history::ViewerMemory;
-use observation::build_observation;
+use observation::{build_observation, hidden_places};
 
-pub const OBSERVATION_SCHEMA_VERSION: u32 = 8;
+pub const OBSERVATION_SCHEMA_VERSION: u32 = 9;
 
 /// Operator/training metadata. This is deliberately not part of `Decision`,
 /// so a policy cannot mistake implementation source for in-game information.
@@ -94,6 +95,8 @@ pub enum EnvError {
 struct CachedDecision {
     public: Decision,
     commands: Vec<PlayerCommand>,
+    /// The entity behind each entry of `public.observation.hidden`.
+    hidden: Vec<EntityId>,
 }
 
 pub struct HearthEnv {
@@ -349,6 +352,23 @@ impl HearthEnv {
         })
     }
 
+    /// Operator-only: the true face of each entry of the current
+    /// observation's `hidden` list, in order. A policy must never be given
+    /// this as input; it exists so that training can teach a model to guess
+    /// these cards from what it does see.
+    pub fn hidden_faces(&self) -> Result<Vec<String>, EnvError> {
+        let cached = self.current.as_ref().ok_or(EnvError::EpisodeEnded)?;
+        let state = self.game.as_ref().ok_or(EnvError::MissingGame)?.state();
+        cached
+            .hidden
+            .iter()
+            .map(|id| {
+                let entity = state.entity(*id).ok_or(EnvError::HiddenActionEntity(*id))?;
+                Ok(entity.card_id.clone())
+            })
+            .collect()
+    }
+
     pub fn steps(&self) -> usize {
         self.steps
     }
@@ -394,7 +414,7 @@ impl HearthEnv {
     }
 
     fn refresh_decision(&mut self) -> Result<(), EnvError> {
-        let (actor, view, legal) = {
+        let (actor, view, places, legal) = {
             let game = self.game.as_ref().ok_or(EnvError::MissingGame)?;
             if game.state().outcome.is_some() || self.truncated {
                 self.current = None;
@@ -404,12 +424,14 @@ impl HearthEnv {
             (
                 actor,
                 game.state().player_view(actor),
+                hidden_places(game.state(), actor),
                 game.legal_action_options()?,
             )
         };
         let memory = &mut self.viewers[actor.index()];
         memory.sync(&view)?;
-        let observation = build_observation(&view, memory, self.env_config.history_limit)?;
+        let (observation, hidden) =
+            build_observation(&view, &places, memory, self.env_config.history_limit)?;
         let actions = legal
             .iter()
             .enumerate()
@@ -426,6 +448,7 @@ impl HearthEnv {
                 actions,
             },
             commands,
+            hidden,
         });
         Ok(())
     }
@@ -606,6 +629,185 @@ mod tests {
         let first = HearthEnv::load(data_path(), mixed_config(hidden_a), 17, 100).unwrap();
         let second = HearthEnv::load(data_path(), mixed_config(hidden_b), 17, 100).unwrap();
         assert_eq!(first.decision(), second.decision());
+    }
+
+    /// Keeps both opening hands, then ends `turns` turns.
+    fn pass_turns(environment: &mut HearthEnv, turns: usize) -> Decision {
+        for kind in std::iter::repeat_n(ActionKind::Mulligan, 2)
+            .chain(std::iter::repeat_n(ActionKind::EndTurn, turns))
+        {
+            let decision = environment.decision().unwrap().clone();
+            let index = action_index(&decision, kind);
+            environment.step(decision.id, index).unwrap();
+        }
+        environment.decision().unwrap().clone()
+    }
+
+    fn end_turn(environment: &mut HearthEnv) -> Decision {
+        let decision = environment.decision().unwrap().clone();
+        let index = action_index(&decision, ActionKind::EndTurn);
+        environment.step(decision.id, index).unwrap().next.unwrap()
+    }
+
+    fn cycle_deck() -> Vec<String> {
+        [
+            "CS2_120", "CS2_182", "CS2_124", "CS2_119", "CS2_125", "CS2_168", "CS2_172", "CS2_200",
+            "CS2_127", "CS2_121",
+        ]
+        .iter()
+        .cycle()
+        .take(20)
+        .map(|card| (*card).to_owned())
+        .collect()
+    }
+
+    fn hidden_in(decision: &Decision, area: HiddenArea) -> Vec<&HiddenCardObservation> {
+        let hidden = decision.observation.hidden.iter();
+        hidden.filter(|card| card.area == area).collect()
+    }
+
+    fn play_or_end_turn(environment: &mut HearthEnv) -> Decision {
+        let decision = environment.decision().unwrap().clone();
+        let index = decision
+            .actions
+            .iter()
+            .position(|action| matches!(action.kind, ActionKind::PlayCard | ActionKind::PlayCardAt))
+            .unwrap_or_else(|| action_index(&decision, ActionKind::EndTurn));
+        environment.step(decision.id, index).unwrap().next.unwrap()
+    }
+
+    #[test]
+    fn the_opponents_hand_is_listed_place_by_place_and_followed_onto_the_board() {
+        let match_config = MatchConfig {
+            decks: [cycle_deck(), cycle_deck()],
+            hero_powers: default_hero_powers(),
+            classes: default_classes(),
+            unrestricted: true,
+        };
+        let mut environment = HearthEnv::load(data_path(), match_config, 3, 100).unwrap();
+        let decision = pass_turns(&mut environment, 2);
+        let game = environment.game.as_ref().unwrap();
+        let me = game.state().input_player();
+        let theirs = game.state().player(me.opponent());
+
+        let hand = hidden_in(&decision, HiddenArea::Hand);
+        assert_eq!(hand.len(), theirs.hand.len());
+        assert_eq!(decision.observation.hidden.len(), hand.len());
+        for (position, card) in hand.iter().enumerate() {
+            assert_eq!(usize::from(card.position), position);
+            assert_eq!(card.controller, RelativePlayer::Opponent);
+            assert_eq!(card.card_id, None, "nothing has shown its face");
+            assert!(card.since_turn.is_some(), "every card was seen arriving");
+            let face_up = decision.observation.entities.iter();
+            assert!(face_up.clone().all(|entity| entity.entity != card.entity));
+        }
+        // The card drawn for the opponent's turn came after the opening deal.
+        assert!(hand.iter().any(|card| card.since_turn > Some(0)));
+        // Only the player who went second was given the Coin.
+        let coins = hand.iter().filter(|card| card.created).count();
+        assert_eq!(coins, usize::from(game.state().starting_player == me));
+
+        // Training may read the faces; the observation does not carry them.
+        assert_eq!(
+            environment.hidden_faces().unwrap(),
+            theirs
+                .hand
+                .iter()
+                .map(|card| game.state().entities[card].card_id.clone())
+                .collect::<Vec<_>>()
+        );
+        let json = serde_json::to_string(&decision.observation.hidden).unwrap();
+        assert!(!json.contains("CS2_"), "{json}");
+
+        // The opponent plays from that hand. Each card that left it is now a
+        // card I can read under the reference it had face down.
+        let followed: Vec<EntityRef> = hand.iter().map(|card| card.entity).collect();
+        let mut decision = end_turn(&mut environment);
+        while decision.actor_seat != me.0 {
+            decision = play_or_end_turn(&mut environment);
+        }
+        let hand = hidden_in(&decision, HiddenArea::Hand);
+        let played: Vec<EntityRef> = followed
+            .into_iter()
+            .filter(|card| hand.iter().all(|held| held.entity != *card))
+            .collect();
+        assert!(!played.is_empty());
+        let events = &decision.observation.history.events;
+        let board = &decision.observation.opponent.board;
+        for card in &played {
+            let mut shown = events.iter().filter(|record| {
+                let entities = record.event.entities.iter();
+                entities.clone().any(|entity| entity.entity == *card)
+            });
+            assert!(shown.clone().next().is_some());
+            let minion = shown.any(|record| record.event.kind == EventKind::MinionPlayed);
+            assert_eq!(board.contains(card), minion);
+        }
+    }
+
+    #[test]
+    fn a_shuffle_ends_what_was_known_about_the_cards_in_a_deck() {
+        let match_config = MatchConfig {
+            decks: [cycle_deck(), cycle_deck()],
+            hero_powers: default_hero_powers(),
+            classes: default_classes(),
+            unrestricted: true,
+        };
+        let mut environment = HearthEnv::load(data_path(), match_config, 3, 100).unwrap();
+        let first = environment.decision().unwrap().clone();
+        let me = PlayerId(first.actor_seat);
+        let replace = first
+            .actions
+            .iter()
+            .position(|action| action.kind == ActionKind::Mulligan && !action.sources.is_empty())
+            .unwrap();
+        let sent_back = first.actions[replace].sources.clone();
+        let state = |environment: &HearthEnv| environment.game.as_ref().unwrap().state().clone();
+        let before = state(&environment).player(me).hand.clone();
+        environment.step(first.id, replace).unwrap();
+        let after = state(&environment);
+        let returned: Vec<EntityId> = before
+            .iter()
+            .copied()
+            .filter(|card| !after.player(me).hand.contains(card))
+            .collect();
+        assert_eq!(returned.len(), sent_back.len());
+
+        // Both players are told that the whole deck has been lost track of.
+        for viewer in [me, me.opponent()] {
+            let lost = after
+                .public_history(viewer)
+                .iter()
+                .rev()
+                .find_map(|record| match &record.event {
+                    PublicEvent::LostTrack { cards } => Some(cards.clone()),
+                    _ => None,
+                });
+            let mut lost = lost.unwrap();
+            lost.sort();
+            let mut deck: Vec<EntityId> = after.player(me).deck.iter().copied().collect();
+            deck.sort();
+            assert_eq!(lost, deck);
+        }
+
+        // I saw the faces of the cards I sent back, and no longer know where
+        // they are: when one is drawn again it is a new card to me.
+        let mut decision = environment.decision().unwrap().clone();
+        while decision.actor_seat != me.0 {
+            let keep = action_index(&decision, ActionKind::Mulligan);
+            decision = environment.step(decision.id, keep).unwrap().next.unwrap();
+        }
+        let memory = &environment.viewers[me.index()];
+        for card in &returned {
+            assert!(memory.refs.get(*card).is_err());
+            assert!(!memory.cards.contains_key(card));
+        }
+        for _ in 0..30 {
+            assert!(hidden_in(&decision, HiddenArea::Deck).is_empty());
+            let hand = &decision.observation.self_player.hand;
+            assert!(hand.iter().all(|card| !sent_back.contains(card)));
+            decision = end_turn(&mut environment);
+        }
     }
 
     #[test]
