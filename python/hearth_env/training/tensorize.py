@@ -1,6 +1,10 @@
 from __future__ import annotations
 
+import dataclasses
 import hashlib
+import json
+import pickle
+import zlib
 from collections.abc import Sequence
 from typing import Any
 
@@ -66,6 +70,41 @@ class Tensorizer:
     def __init__(self, catalog: CardCatalog, config: ModelConfig) -> None:
         self.catalog = catalog
         self.config = config
+        self._signature: str | None = None
+
+    @property
+    def signature(self) -> str:
+        """Two tensorizers with one signature turn a decision into the same tensors."""
+        if self._signature is None:
+            described = json.dumps(
+                [
+                    TENSOR_SCHEMA_VERSION,
+                    self.catalog.pack_hash,
+                    list(self.catalog.card_ids),
+                    dataclasses.asdict(self.config),
+                ],
+                sort_keys=True,
+                default=str,
+            )
+            self._signature = hashlib.sha256(described.encode()).hexdigest()
+        return self._signature
+
+    def pack(self, encoded: dict[str, torch.Tensor]) -> bytes:
+        """An encoded decision as bytes that another process can ``unpack``.
+
+        The tensors are mostly padding, so they are compressed: a rollout
+        worker that already encoded a decision to act on it can hand the
+        result to the learner for a few kilobytes.
+        """
+        arrays = {key: value.numpy() for key, value in encoded.items()}
+        return zlib.compress(pickle.dumps((self.signature, arrays), protocol=5), 1)
+
+    def unpack(self, packed: bytes) -> dict[str, torch.Tensor] | None:
+        """What ``pack`` was given, or ``None`` if another encoding made it."""
+        signature, arrays = pickle.loads(zlib.decompress(packed))
+        if signature != self.signature:
+            return None
+        return {key: torch.from_numpy(value) for key, value in arrays.items()}
 
     def encode(
         self,

@@ -37,7 +37,12 @@ from .rollout import ParallelCollector, RolloutJob
 from .semantics import KEYWORDS
 from .teacher import TeacherQueue
 from .tensorize import Tensorizer
-from .trajectory import TrainingSample, contains_excluded_cards, write_episodes
+from .trajectory import (
+    BackgroundWriter,
+    TrainingSample,
+    has_excluded_cards,
+    write_episodes,
+)
 
 HOLDOUT = ("CS2_172", "CS2_182", "CS2_200")
 
@@ -338,6 +343,13 @@ def main():
         help="Let --initial-checkpoint and --card-split come from a card pack whose "
              "scripts have changed since; the list of cards must still be the same",
     )
+    parser.add_argument(
+        "--max-failures",
+        type=int,
+        default=0,
+        help="Games that end in an engine error before the run stops. Each is "
+             "saved under failures/ and left out of training",
+    )
     parser.add_argument("--iterations", type=int, default=1000)
     parser.add_argument("--episodes", type=int, default=32)
     parser.add_argument("--workers", type=int, default=8)
@@ -423,6 +435,11 @@ def main():
     parser.add_argument("--bc-updates", type=int, default=2)
     parser.add_argument("--eval-groups", type=int, default=72)
     parser.add_argument("--eval-every", type=int, default=100)
+    parser.add_argument(
+        "--keep-rollouts",
+        type=int,
+        help="Games per iteration whose record is written; all of them by default",
+    )
     parser.add_argument("--max-minutes", type=float, default=480)
     args = parser.parse_args()
     for name in (
@@ -640,7 +657,9 @@ def run(args, directory):
         workers=args.workers,
         history_limit=96,
         failure_dir=directory / "failures",
+        max_failures=args.max_failures,
     )
+    writer = BackgroundWriter()
     started = time.monotonic()
     stopping = threading.Event()
     previous_handlers = {
@@ -775,9 +794,12 @@ def run(args, directory):
                         if query
                         else 0,
                         uniform_queries=kind == "audit",
+                        excluded_cards=excluded,
                     )
                 )
             episodes = collector.collect(jobs)
+            # A game the engine could not finish teaches nothing; it is on disk.
+            failed = sum(1 for episode in episodes if episode.get("error"))
             annotated = []
             submissions, excluded_count = 0, 0
             lookahead_labels = []
@@ -786,10 +808,12 @@ def run(args, directory):
             query_rng.shuffle(admission)
             for i in admission:
                 episode = episodes[i]
+                if episode.get("error"):
+                    continue
                 kind = (
                     "audit" if (iteration * args.episodes + i) % 5 == 0 else "adaptive"
                 )
-                if contains_excluded_cards(episode, excluded):
+                if has_excluded_cards(episode, excluded):
                     excluded_count += 1
                     for item in episode["steps"]:
                         item.pop("teacher_request", None)
@@ -829,9 +853,13 @@ def run(args, directory):
                     actor_iteration=iteration,
                 )
                 annotated.append((episode, seats))
-            write_episodes(
+            # Nothing below changes a step of these games, so the file can be
+            # written while the learner works; the checkpoint waits for it.
+            writer.write(
                 directory / "rollouts" / f"iteration-{iteration:06d}.jsonl.gz",
-                episodes,
+                episodes
+                if args.keep_rollouts is None
+                else episodes[: args.keep_rollouts],
                 append=False,
             )
             # A fixed initial-policy reference panel. Entire parent games and
@@ -852,9 +880,10 @@ def run(args, directory):
                     ),
                     teacher_candidates=4,
                     uniform_queries=True,
+                    excluded_cards=excluded,
                 )
                 episode = collector.collect([val_job])[0]
-                if not contains_excluded_cards(episode, excluded):
+                if not has_excluded_cards(episode, excluded):
                     submit_candidates(
                         episode,
                         val_queue,
@@ -914,6 +943,7 @@ def run(args, directory):
                 )
                 steps += 1
             iteration += 1
+            writer.wait()
             checkpoint()
             emit(
                 metrics_path,
@@ -926,6 +956,7 @@ def run(args, directory):
                     "teacher": teacher_summary(queues),
                     "expert_replay": replay.summary(),
                     "heldout_episodes_excluded": excluded_count,
+                    "failed_episodes": failed,
                     "ppo": asdict(metrics),
                 },
             )
@@ -946,6 +977,7 @@ def run(args, directory):
         for queue in queues.values():
             queue.close()
         collector.close()
+        writer.close()
         for sig, handler in previous_handlers.items():
             signal.signal(sig, handler)
 

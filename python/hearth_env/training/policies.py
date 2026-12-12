@@ -70,18 +70,24 @@ class ModelPolicy:
         self.temperature = temperature
         self.last_behavior: dict[str, float] | None = None
         self.last_diagnostics: dict[str, float] = {}
+        # With ``keep_encoding`` the tensors each decision was read from are
+        # kept, packed, for a learner to train on without rebuilding them.
+        self.keep_encoding = False
+        self.last_encoding: bytes | None = None
 
     @torch.no_grad()
     def choose(self, decision: dict[str, Any], self_deck: Sequence[str]) -> int:
         self.last_behavior = None
+        self.last_encoding = None
         if self.rng.random() < self.epsilon:
             return self.rng.choice([a["index"] for a in decision["actions"]
                 if self.model.config.allow_concede or a["kind"] != "concede"])
         was_training = self.model.training
         self.model.eval()
-        batch = move_batch(
-            collate([self.tensorizer.encode(decision, self_deck)]), self.device
-        )
+        encoded = self.tensorizer.encode(decision, self_deck)
+        if self.keep_encoding:
+            self.last_encoding = self.tensorizer.pack(encoded)
+        batch = move_batch(collate([encoded]), self.device)
         logits, state_value = self.model.policy_value(batch)
         values = policy_logits(
             logits,

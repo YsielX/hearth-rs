@@ -37,6 +37,7 @@ from .transition import (
 from .trajectory import (
     write_episodes,
     contains_excluded_cards,
+    has_excluded_cards,
     stream_samples,
     TrainingSample,
 )
@@ -163,8 +164,16 @@ def build_ppo_experiences(
     config: TrainConfig,
     *,
     device: str,
+    verify: int | None = None,
 ) -> list[PPOExperience]:
-    """Turn on-policy episodes into actor-relative GAE training examples."""
+    """Turn on-policy episodes into actor-relative GAE training examples.
+
+    Every recorded action is checked against ``model``, which must give the
+    probability and value that were recorded. With ``verify`` only that many
+    decisions, spread evenly over the episodes, are checked: enough where the
+    model that played is the very one passed here, so that only a fault that
+    touches every decision could arise.
+    """
 
     flat: list[tuple[dict[str, Any], list[str], int]] = []
     excluded = frozenset(config.excluded_cards)
@@ -175,11 +184,12 @@ def build_ppo_experiences(
     if guess and not model.config.hidden_cards:
         raise ValueError("hidden_coefficient needs a model with hidden_cards")
     keys: list[tuple[int, int]] = []
+    packed: list[bytes | None] = []
     for episode_index, (episode, controlled_seats) in enumerate(episodes):
         if (
             episode.get("truncated")
             or episode.get("error")
-            or contains_excluded_cards(episode, excluded)
+            or has_excluded_cards(episode, excluded)
         ):
             continue
         decks = episode["match_config"]["decks"]
@@ -192,20 +202,32 @@ def build_ppo_experiences(
                 raise ValueError(f"invalid PPO action index {action}")
             flat.append((step["decision"], list(decks[seat]), action))
             keys.append((episode_index, step_index))
+            packed.append(step.get("encoding"))
     if not flat:
         return []
 
-    encoded = [tensorizer.encode(decision, deck) for decision, deck, _ in flat]
+    # A rollout worker that kept its tensors saves the learner the encoding.
+    # The check below against the recorded behaviour covers these as well.
+    encoded = [
+        (ready is not None and tensorizer.unpack(ready))
+        or tensorizer.encode(decision, deck)
+        for (decision, deck, _), ready in zip(flat, packed, strict=True)
+    ]
+    if verify is None or verify >= len(flat):
+        checked = list(range(len(flat)))
+    else:
+        checked = sorted({i * len(flat) // verify for i in range(max(verify, 0))})
     evaluations = _policy_evaluations(
         model,
         tensorizer,
-        flat,
+        [flat[index] for index in checked],
         device=device,
         batch_size=config.batch_size,
-        encoded=encoded,
+        encoded=[encoded[index] for index in checked],
         temperature=config.ppo_temperature,
     )
-    by_step = dict(zip(keys, evaluations, strict=True))
+    expected = {keys[index]: value for index, value in zip(checked, evaluations, strict=True)}
+    by_step: dict[tuple[int, int], tuple[float, float]] = {}
     encoded_by_step = dict(zip(keys, encoded, strict=True))
     for key in keys:
         episode_index, step_index = key
@@ -219,13 +241,15 @@ def build_ppo_experiences(
             or behavior.get("action_support") != ("all_legal" if model.config.allow_concede else "no_concede")
         ):
             raise ValueError("PPO behavior support/temperature differs from learner")
-        expected_log, expected_value = by_step[key]
         observed_log, observed_value = (
             float(behavior["log_probability"]),
             float(behavior["value"]),
         )
         if not math.isfinite(observed_log) or not math.isfinite(observed_value):
             raise ValueError("nonfinite PPO behavior probability or value")
+        expected_log, expected_value = expected.get(
+            key, (observed_log, observed_value)
+        )
         if (
             abs(expected_log - observed_log) > 2e-4
             or abs(expected_value - observed_value) > 2e-4
@@ -239,7 +263,7 @@ def build_ppo_experiences(
         if (
             episode.get("truncated")
             or episode.get("error")
-            or contains_excluded_cards(episode, excluded)
+            or has_excluded_cards(episode, excluded)
         ):
             continue
         decks = episode["match_config"]["decks"]

@@ -1,11 +1,14 @@
 from __future__ import annotations
 
 import gzip
+import hashlib
 import json
 import random
 from collections import deque
+from concurrent.futures import Future, ThreadPoolExecutor
 from collections.abc import Iterable, Iterator, Sequence
 from dataclasses import dataclass
+from functools import lru_cache
 from pathlib import Path
 from typing import Any
 
@@ -22,6 +25,39 @@ def contains_excluded_cards(value: Any, excluded: frozenset[str]) -> bool:
     return False
 
 
+# Where a game carries the answer to "does it hold one of these cards".
+_EXCLUDED_MARK = "excluded_cards_check"
+
+
+@lru_cache(maxsize=8)
+def _excluded_digest(excluded: frozenset[str]) -> str:
+    return hashlib.sha256("\n".join(sorted(excluded)).encode()).hexdigest()
+
+
+def has_excluded_cards(episode: dict[str, Any], excluded: frozenset[str]) -> bool:
+    """`contains_excluded_cards` for a whole game, walked once and kept on it.
+
+    A game is hundreds of kilobytes of nested values, and several stages ask
+    the same question of it. The answer is for the game as it was played: what
+    is attached to it afterwards (a split, a teacher's label) names no cards.
+    An answer left for another set of cards is not used.
+    """
+
+    if not excluded:
+        return False
+    cards = _excluded_digest(excluded)
+    mark = episode.get(_EXCLUDED_MARK)
+    if mark is not None and mark["cards"] == cards:
+        return mark["found"]
+    found = any(
+        contains_excluded_cards(value, excluded)
+        for key, value in episode.items()
+        if key != _EXCLUDED_MARK
+    )
+    episode[_EXCLUDED_MARK] = {"cards": cards, "found": found}
+    return found
+
+
 @dataclass
 class TrainingSample:
     decision: dict[str, Any]
@@ -32,6 +68,23 @@ class TrainingSample:
     acceptable_actions: tuple[int, ...] = ()
     mechanism: str = "gameplay"
     action_support: tuple[int, ...] = ()
+
+
+def _for_disk(episode: dict[str, Any]) -> dict[str, Any]:
+    """The episode as a file keeps it, in a dictionary of its own.
+
+    The packed tensors a rollout worker attached belong to one encoder and one
+    run; a file keeps the decisions themselves, from which any encoder can
+    rebuild them. The answer about excluded cards belongs to one set of cards.
+    """
+    row = {key: value for key, value in episode.items() if key != _EXCLUDED_MARK}
+    steps = row.get("steps") or []
+    if any("encoding" in step for step in steps):
+        row["steps"] = [
+            {key: value for key, value in step.items() if key != "encoding"}
+            for step in steps
+        ]
+    return row
 
 
 def write_episodes(
@@ -56,7 +109,7 @@ def write_episodes(
             output_path, "at" if append else "wt", encoding="utf-8"
         ) as output:
             for episode in episodes:
-                output.write(json.dumps(episode, separators=(",", ":")))
+                output.write(json.dumps(_for_disk(episode), separators=(",", ":")))
                 output.write("\n")
                 count += 1
         if not append:
@@ -66,6 +119,43 @@ def write_episodes(
             output_path.unlink(missing_ok=True)
         raise
     return count
+
+
+class BackgroundWriter:
+    """Writes shards off the caller's thread, one at a time and in order.
+
+    Turning a batch of games into text and compressing it takes seconds in
+    which the caller could be training. What is written is the games as they
+    are when `write` is called: marking a game or replacing its steps later
+    does not reach the file, changing a step in place might.
+    """
+
+    def __init__(self) -> None:
+        self._pool = ThreadPoolExecutor(max_workers=1, thread_name_prefix="episodes")
+        self._pending: list[Future[int]] = []
+
+    def write(
+        self,
+        path: str | Path,
+        episodes: Iterable[dict[str, Any]],
+        *,
+        append: bool = True,
+    ) -> None:
+        rows = [_for_disk(episode) for episode in episodes]
+        self._pending.append(
+            self._pool.submit(write_episodes, path, rows, append=append)
+        )
+
+    def wait(self) -> int:
+        """Block until everything handed over is on disk; raise what failed."""
+        pending, self._pending = self._pending, []
+        return sum(future.result() for future in pending)
+
+    def close(self) -> None:
+        try:
+            self.wait()
+        finally:
+            self._pool.shutdown(wait=True)
 
 
 def read_episodes(paths: Sequence[str | Path]) -> Iterator[dict[str, Any]]:

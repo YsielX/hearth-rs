@@ -173,6 +173,7 @@ class LookaheadPolicy:
         self.last_behavior = None
         self.last_diagnostics: dict[str, float] = {}
         self.last_lookahead: dict[str, Any] | None = None
+        self.last_encoding: bytes | None = None
 
     @torch.no_grad()
     def _forward(
@@ -211,10 +212,12 @@ class LookaheadPolicy:
         if self.env is None:
             raise RuntimeError("lookahead must be bound to its rollout environment")
         self.last_lookahead = None
+        self.last_encoding = None
         if self.label_rate is None:
             return self._look(decision, self_deck)[0]
         action = self.base.choose(decision, self_deck)
         self.last_behavior = self.base.last_behavior
+        self.last_encoding = self.base.last_encoding
         self.last_diagnostics = self.base.last_diagnostics
         if self.rng.random() < self.label_rate:
             choice, logits = self._look(decision, self_deck)

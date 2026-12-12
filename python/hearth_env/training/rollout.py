@@ -21,6 +21,7 @@ from .llm_player import LlmPolicy
 from .lookahead import LookaheadPolicy
 from .policies import HeuristicPolicy, ModelPolicy, Policy, RandomPolicy
 from .tensorize import Tensorizer
+from .trajectory import has_excluded_cards
 
 
 @dataclass(frozen=True)
@@ -31,6 +32,8 @@ class RolloutJob:
     capture_replay: bool = False
     teacher_candidates: int = 0
     uniform_queries: bool = False
+    # Cards whose presence the caller will ask about; the worker answers once.
+    excluded_cards: frozenset[str] = frozenset()
 
 
 def play_episode(
@@ -64,6 +67,10 @@ def play_episode(
             behavior = getattr(policies[seat], "last_behavior", None)
             if behavior is not None:
                 step["behavior"] = dict(behavior)
+            encoding = getattr(policies[seat], "last_encoding", None)
+            if encoding is not None:
+                # In memory only: the learner reads it, files never hold it.
+                step["encoding"] = encoding
             lookahead = getattr(policies[seat], "last_lookahead", None)
             if lookahead is not None:
                 step["lookahead"] = lookahead
@@ -94,6 +101,8 @@ def play_episode(
             replay = env.replay()
         except Exception as replay_error:
             replay = {"capture_error": repr(replay_error)}
+        for step in steps:
+            step.pop("encoding", None)
         return {
             "format_version": 1,
             "observation_schema_version": env.observation_schema_version,
@@ -218,6 +227,8 @@ def model_policy(
         sample=bool(spec.get("sample", False)),
         temperature=float(spec.get("temperature", 1.0)),
     )
+    # A seat that is trained on hands the learner its tensors ready-made.
+    policy.keep_encoding = bool(spec.get("train"))
     if spec.get("lookahead") is not None:
         # The model then proposes and evaluates; the engine shows the outcomes.
         return LookaheadPolicy(policy, seed=seed, **spec["lookahead"])
@@ -241,6 +252,8 @@ def _worker_play(job: RolloutJob) -> dict[str, Any]:
     )
     if episode.get("error"):
         episode["error"]["policies"] = job.policies
+    else:
+        has_excluded_cards(episode, job.excluded_cards)
     return episode
 
 
