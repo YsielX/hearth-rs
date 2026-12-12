@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2016-04: Raptor Rouge  (Legend)",
+  "class": "rogue",
+  "hero_power": "HERO_03bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "midrange",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/raptor-rouge-legend/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Raptor Rouge  (Legend)",
+  "source_published": "2016-04-29",
+  "source_cards": [
+    {
+      "name": "Backstab",
+      "count": 2
+    },
+    {
+      "name": "Cold Blood",
+      "count": 2
+    },
+    {
+      "name": "Eviscerate",
+      "count": 2
+    },
+    {
+      "name": "Fan of Knives",
+      "count": 2
+    },
+    {
+      "name": "Sap",
+      "count": 2
+    },
+    {
+      "name": "Undercity Huckster",
+      "count": 2
+    },
+    {
+      "name": "Unearthed Raptor",
+      "count": 2
+    },
+    {
+      "name": "Abusive Sergeant",
+      "count": 2
+    },
+    {
+      "name": "Sir Finley Mrrgglton",
+      "count": 1
+    },
+    {
+      "name": "Haunted Creeper",
+      "count": 2
+    },
+    {
+      "name": "Nerubian Egg",
+      "count": 2
+    },
+    {
+      "name": "Defender of Argus",
+      "count": 2
+    },
+    {
+      "name": "Piloted Shredder",
+      "count": 2
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    },
+    {
+      "name": "Loatheb",
+      "count": 1
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "Dr. Boom",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_072",
+    "CS2_072",
+    "CS2_073",
+    "CS2_073",
+    "EX1_124",
+    "EX1_124",
+    "EX1_129",
+    "EX1_129",
+    "EX1_581",
+    "EX1_581",
+    "OG_330",
+    "OG_330",
+    "LOE_019",
+    "LOE_019",
+    "CS2_188",
+    "CS2_188",
+    "LOE_076",
+    "FP1_002",
+    "FP1_002",
+    "FP1_007",
+    "FP1_007",
+    "EX1_093",
+    "EX1_093",
+    "GVG_096",
+    "GVG_096",
+    "EX1_284",
+    "EX1_284",
+    "FP1_030",
+    "EX1_016",
+    "GVG_110"
+  ]
+}

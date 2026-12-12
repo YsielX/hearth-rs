@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2016-10: JAB's Dragon Priest - Top 100 Legend (October 2016, Season 31)",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/jabs-dragon-priest-top-100-legend-october-2016-season-31/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "JAB's Dragon Priest - Top 100 Legend (October 2016, Season 31)",
+  "source_published": "2016-10-24",
+  "source_cards": [
+    {
+      "name": "Circle of Healing",
+      "count": 1
+    },
+    {
+      "name": "Northshire Cleric",
+      "count": 2
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 2
+    },
+    {
+      "name": "Twilight Whelp",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 1
+    },
+    {
+      "name": "Wyrmrest Agent",
+      "count": 2
+    },
+    {
+      "name": "Holy Nova",
+      "count": 2
+    },
+    {
+      "name": "Auchenai Soulpriest",
+      "count": 1
+    },
+    {
+      "name": "Netherspite Historian",
+      "count": 2
+    },
+    {
+      "name": "Blackwing Technician",
+      "count": 2
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    },
+    {
+      "name": "Twilight Guardian",
+      "count": 2
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    },
+    {
+      "name": "Blackwing Corruptor",
+      "count": 2
+    },
+    {
+      "name": "Book Wyrm",
+      "count": 2
+    },
+    {
+      "name": "Chillmaw",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros the Firelord",
+      "count": 1
+    },
+    {
+      "name": "Ysera",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_621",
+    "CS2_235",
+    "CS2_235",
+    "CS2_004",
+    "CS2_004",
+    "BRM_004",
+    "BRM_004",
+    "EX1_622",
+    "CS2_234",
+    "AT_116",
+    "AT_116",
+    "CS1_112",
+    "CS1_112",
+    "EX1_591",
+    "KAR_062",
+    "KAR_062",
+    "BRM_033",
+    "BRM_033",
+    "LOE_077",
+    "AT_017",
+    "AT_017",
+    "EX1_284",
+    "EX1_284",
+    "BRM_034",
+    "BRM_034",
+    "KAR_033",
+    "KAR_033",
+    "AT_123",
+    "EX1_298",
+    "EX1_572"
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2016-12: StrifeCro's Hand Buff Midrange Paladin Ft. Grimestreet Enforcer & Protector",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "midrange",
+  "strategy": "midrange",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/strifecros-hand-buff-midrange-paladin-ft-grimestreet-enforcer-protector/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "StrifeCro's Hand Buff Midrange Paladin Ft. Grimestreet Enforcer & Protector",
+  "source_published": "2016-12-02",
+  "source_cards": [
+    {
+      "name": "Meanstreet Marshal",
+      "count": 2
+    },
+    {
+      "name": "Smuggler's Run",
+      "count": 2
+    },
+    {
+      "name": "Argent Protector",
+      "count": 1
+    },
+    {
+      "name": "Grimestreet Outfitter",
+      "count": 2
+    },
+    {
+      "name": "Keeper of Uldaman",
+      "count": 2
+    },
+    {
+      "name": "Small-Time Recruits",
+      "count": 2
+    },
+    {
+      "name": "Wickerflame Burnbristle",
+      "count": 1
+    },
+    {
+      "name": "Grimestreet Enforcer",
+      "count": 2
+    },
+    {
+      "name": "Don Han'Cho",
+      "count": 1
+    },
+    {
+      "name": "Grimestreet Protector",
+      "count": 2
+    },
+    {
+      "name": "Tirion Fordring",
+      "count": 1
+    },
+    {
+      "name": "Argent Squire",
+      "count": 2
+    },
+    {
+      "name": "Dragon Egg",
+      "count": 2
+    },
+    {
+      "name": "Mistress of Mixtures",
+      "count": 2
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 2
+    },
+    {
+      "name": "Argent Horserider",
+      "count": 2
+    },
+    {
+      "name": "Doppelgangster",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CFM_759",
+    "CFM_759",
+    "CFM_305",
+    "CFM_305",
+    "EX1_362",
+    "CFM_753",
+    "CFM_753",
+    "LOE_017",
+    "LOE_017",
+    "CFM_905",
+    "CFM_905",
+    "CFM_815",
+    "CFM_639",
+    "CFM_639",
+    "CFM_685",
+    "CFM_062",
+    "CFM_062",
+    "EX1_383",
+    "EX1_008",
+    "EX1_008",
+    "BRM_022",
+    "BRM_022",
+    "CFM_120",
+    "CFM_120",
+    "EX1_007",
+    "EX1_007",
+    "AT_087",
+    "AT_087",
+    "CFM_668",
+    "CFM_668"
+  ]
+}

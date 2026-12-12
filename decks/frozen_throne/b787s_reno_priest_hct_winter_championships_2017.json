@@ -1,0 +1,172 @@
+{
+  "name": "Ladder 2017-03: b787's Reno Priest - HCT Winter Championships 2017",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/b787s-reno-priest-hct-winter-championships-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "b787's Reno Priest - HCT Winter Championships 2017",
+  "source_published": "2017-03-16",
+  "source_cards": [
+    {
+      "name": "Circle of Healing",
+      "count": 1
+    },
+    {
+      "name": "Flash Heal",
+      "count": 1
+    },
+    {
+      "name": "Northshire Cleric",
+      "count": 1
+    },
+    {
+      "name": "Pint-Size Potion",
+      "count": 1
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 1
+    },
+    {
+      "name": "Embrace the Shadow",
+      "count": 1
+    },
+    {
+      "name": "Kabal Courier",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 1
+    },
+    {
+      "name": "Auchenai Soulpriest",
+      "count": 1
+    },
+    {
+      "name": "Kazakus",
+      "count": 1
+    },
+    {
+      "name": "Priest of the Feast",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Horror",
+      "count": 1
+    },
+    {
+      "name": "Darkshire Alchemist",
+      "count": 1
+    },
+    {
+      "name": "Dragonfire Potion",
+      "count": 1
+    },
+    {
+      "name": "Excavated Evil",
+      "count": 1
+    },
+    {
+      "name": "Raza the Chained",
+      "count": 1
+    },
+    {
+      "name": "Cabal Shadow Priest",
+      "count": 1
+    },
+    {
+      "name": "Entomb",
+      "count": 1
+    },
+    {
+      "name": "Acidic Swamp Ooze",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 1
+    },
+    {
+      "name": "Wild Pyromancer",
+      "count": 1
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 1
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    },
+    {
+      "name": "Twilight Drake",
+      "count": 1
+    },
+    {
+      "name": "Harrison Jones",
+      "count": 1
+    },
+    {
+      "name": "Justicar Trueheart",
+      "count": 1
+    },
+    {
+      "name": "Reno Jackson",
+      "count": 1
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "Ysera",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_621",
+    "AT_055",
+    "CS2_235",
+    "CFM_661",
+    "CS2_004",
+    "OG_104",
+    "CFM_649",
+    "EX1_622",
+    "CS2_234",
+    "EX1_591",
+    "CFM_621",
+    "KAR_035",
+    "OG_100",
+    "OG_234",
+    "CFM_662",
+    "LOE_111",
+    "CFM_020",
+    "EX1_091",
+    "LOE_104",
+    "EX1_066",
+    "NEW1_021",
+    "NEW1_020",
+    "EX1_007",
+    "LOE_077",
+    "EX1_043",
+    "EX1_558",
+    "AT_132",
+    "LOE_011",
+    "EX1_016",
+    "EX1_572"
+  ]
+}

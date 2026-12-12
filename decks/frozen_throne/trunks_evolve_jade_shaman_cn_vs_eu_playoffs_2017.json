@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2017-05: Trunks' Evolve Jade Shaman - CN vs. EU Playoffs 2017",
+  "class": "shaman",
+  "hero_power": "HERO_02bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "evolve",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/trunks-evolve-jade-shaman-cn-vs-eu-playoffs-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Trunks' Evolve Jade Shaman - CN vs. EU Playoffs 2017",
+  "source_published": "2017-05-11",
+  "source_cards": [
+    {
+      "name": "Evolve",
+      "count": 2
+    },
+    {
+      "name": "Devolve",
+      "count": 1
+    },
+    {
+      "name": "Flametongue Totem",
+      "count": 2
+    },
+    {
+      "name": "Jade Claws",
+      "count": 2
+    },
+    {
+      "name": "Maelstrom Portal",
+      "count": 2
+    },
+    {
+      "name": "Spirit Echo",
+      "count": 1
+    },
+    {
+      "name": "Hex",
+      "count": 2
+    },
+    {
+      "name": "Jade Lightning",
+      "count": 2
+    },
+    {
+      "name": "Lightning Storm",
+      "count": 1
+    },
+    {
+      "name": "Mana Tide Totem",
+      "count": 2
+    },
+    {
+      "name": "Master of Evolution",
+      "count": 2
+    },
+    {
+      "name": "Bloodlust",
+      "count": 1
+    },
+    {
+      "name": "Volcano",
+      "count": 1
+    },
+    {
+      "name": "Aya Blackpaw",
+      "count": 1
+    },
+    {
+      "name": "Thing from Below",
+      "count": 2
+    },
+    {
+      "name": "Fire Fly",
+      "count": 2
+    },
+    {
+      "name": "Stonehill Defender",
+      "count": 2
+    },
+    {
+      "name": "Doppelgangster",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_027",
+    "OG_027",
+    "CFM_696",
+    "EX1_565",
+    "EX1_565",
+    "CFM_717",
+    "CFM_717",
+    "KAR_073",
+    "KAR_073",
+    "UNG_956",
+    "EX1_246",
+    "EX1_246",
+    "CFM_707",
+    "CFM_707",
+    "EX1_259",
+    "EX1_575",
+    "EX1_575",
+    "OG_328",
+    "OG_328",
+    "CS2_046",
+    "UNG_025",
+    "CFM_902",
+    "OG_028",
+    "OG_028",
+    "UNG_809",
+    "UNG_809",
+    "UNG_072",
+    "UNG_072",
+    "CFM_668",
+    "CFM_668"
+  ]
+}

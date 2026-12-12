@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2016-04: StrifeCro's Whispers of the Old Gods C'Thun Mage",
+  "class": "mage",
+  "hero_power": "HERO_08bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/strifecros-whispers-of-the-old-gods-cthun-mage/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "StrifeCro's Whispers of the Old Gods C'Thun Mage",
+  "source_published": "2016-04-26",
+  "source_cards": [
+    {
+      "name": "Arcane Blast",
+      "count": 2
+    },
+    {
+      "name": "Mana Wyrm",
+      "count": 2
+    },
+    {
+      "name": "Cult Sorcerer",
+      "count": 2
+    },
+    {
+      "name": "Fallen Hero",
+      "count": 2
+    },
+    {
+      "name": "Frostbolt",
+      "count": 2
+    },
+    {
+      "name": "Arcane Intellect",
+      "count": 2
+    },
+    {
+      "name": "Fireball",
+      "count": 2
+    },
+    {
+      "name": "Water Elemental",
+      "count": 2
+    },
+    {
+      "name": "Ethereal Conjurer",
+      "count": 1
+    },
+    {
+      "name": "Faceless Summoner",
+      "count": 1
+    },
+    {
+      "name": "Beckoner of Evil",
+      "count": 2
+    },
+    {
+      "name": "Disciple of C'Thun",
+      "count": 2
+    },
+    {
+      "name": "Twilight Elder",
+      "count": 2
+    },
+    {
+      "name": "C'Thun's Chosen",
+      "count": 2
+    },
+    {
+      "name": "Crazed Worshipper",
+      "count": 1
+    },
+    {
+      "name": "Azure Drake",
+      "count": 1
+    },
+    {
+      "name": "Twin Emperor Vek'lor",
+      "count": 1
+    },
+    {
+      "name": "C'Thun",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "AT_004",
+    "AT_004",
+    "NEW1_012",
+    "NEW1_012",
+    "OG_303",
+    "OG_303",
+    "AT_003",
+    "AT_003",
+    "CS2_024",
+    "CS2_024",
+    "CS2_023",
+    "CS2_023",
+    "CS2_029",
+    "CS2_029",
+    "CS2_033",
+    "CS2_033",
+    "LOE_003",
+    "OG_207",
+    "OG_281",
+    "OG_281",
+    "OG_162",
+    "OG_162",
+    "OG_286",
+    "OG_286",
+    "OG_283",
+    "OG_283",
+    "OG_321",
+    "EX1_284",
+    "OG_131",
+    "OG_280"
+  ]
+}

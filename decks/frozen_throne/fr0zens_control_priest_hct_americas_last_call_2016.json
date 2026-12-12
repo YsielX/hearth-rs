@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2016-10: Fr0zen's Control Priest - HCT Americas Last Call 2016",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/fr0zens-control-priest-hct-americas-last-call-2016/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Fr0zen's Control Priest - HCT Americas Last Call 2016",
+  "source_published": "2016-10-12",
+  "source_cards": [
+    {
+      "name": "Circle of Healing",
+      "count": 2
+    },
+    {
+      "name": "Flash Heal",
+      "count": 2
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 2
+    },
+    {
+      "name": "Holy Nova",
+      "count": 1
+    },
+    {
+      "name": "Auchenai Soulpriest",
+      "count": 2
+    },
+    {
+      "name": "Onyx Bishop",
+      "count": 2
+    },
+    {
+      "name": "Priest of the Feast",
+      "count": 2
+    },
+    {
+      "name": "Excavated Evil",
+      "count": 2
+    },
+    {
+      "name": "Entomb",
+      "count": 2
+    },
+    {
+      "name": "Mind Control",
+      "count": 2
+    },
+    {
+      "name": "Wild Pyromancer",
+      "count": 1
+    },
+    {
+      "name": "Elise Starseeker",
+      "count": 1
+    },
+    {
+      "name": "Harrison Jones",
+      "count": 1
+    },
+    {
+      "name": "Justicar Trueheart",
+      "count": 1
+    },
+    {
+      "name": "Sideshow Spelleater",
+      "count": 1
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "Bog Creeper",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_621",
+    "EX1_621",
+    "AT_055",
+    "AT_055",
+    "CS2_004",
+    "CS2_004",
+    "EX1_622",
+    "EX1_622",
+    "CS2_234",
+    "CS2_234",
+    "CS1_112",
+    "EX1_591",
+    "EX1_591",
+    "KAR_204",
+    "KAR_204",
+    "KAR_035",
+    "KAR_035",
+    "LOE_111",
+    "LOE_111",
+    "LOE_104",
+    "LOE_104",
+    "CS1_113",
+    "CS1_113",
+    "NEW1_020",
+    "LOE_079",
+    "EX1_558",
+    "AT_132",
+    "AT_098",
+    "EX1_016",
+    "OG_153"
+  ]
+}

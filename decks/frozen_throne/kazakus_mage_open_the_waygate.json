@@ -1,0 +1,172 @@
+{
+  "name": "Ladder 2017-04: Kazakus mage open the waygate",
+  "class": "mage",
+  "hero_power": "HERO_08bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "highlander",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/kazakus-mage-open-the-waygate/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Kazakus mage open the waygate",
+  "source_published": "2017-04-03",
+  "source_cards": [
+    {
+      "name": "Babbling Book",
+      "count": 1
+    },
+    {
+      "name": "Open the Waygate",
+      "count": 1
+    },
+    {
+      "name": "Arcanologist",
+      "count": 1
+    },
+    {
+      "name": "Frostbolt",
+      "count": 1
+    },
+    {
+      "name": "Kabal Courier",
+      "count": 1
+    },
+    {
+      "name": "Primordial Glyph",
+      "count": 1
+    },
+    {
+      "name": "Shimmering Tempest",
+      "count": 1
+    },
+    {
+      "name": "Arcane Intellect",
+      "count": 1
+    },
+    {
+      "name": "Frost Nova",
+      "count": 1
+    },
+    {
+      "name": "Ice Block",
+      "count": 1
+    },
+    {
+      "name": "Mana Bind",
+      "count": 1
+    },
+    {
+      "name": "Volcanic Potion",
+      "count": 1
+    },
+    {
+      "name": "Cabalist's Tome",
+      "count": 1
+    },
+    {
+      "name": "Fireball",
+      "count": 1
+    },
+    {
+      "name": "Kazakus",
+      "count": 1
+    },
+    {
+      "name": "Polymorph",
+      "count": 1
+    },
+    {
+      "name": "Water Elemental",
+      "count": 1
+    },
+    {
+      "name": "Blizzard",
+      "count": 1
+    },
+    {
+      "name": "Archmage Antonidas",
+      "count": 1
+    },
+    {
+      "name": "Firelands Portal",
+      "count": 1
+    },
+    {
+      "name": "Flamestrike",
+      "count": 1
+    },
+    {
+      "name": "Inkmaster Solia",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 1
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 1
+    },
+    {
+      "name": "Earthen Ring Farseer",
+      "count": 1
+    },
+    {
+      "name": "Tar Creeper",
+      "count": 1
+    },
+    {
+      "name": "Burgly Bully",
+      "count": 1
+    },
+    {
+      "name": "Elise the Trailblazer",
+      "count": 1
+    },
+    {
+      "name": "Second-Rate Bruiser",
+      "count": 1
+    },
+    {
+      "name": "Alexstrasza",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "KAR_009",
+    "UNG_028",
+    "UNG_020",
+    "CS2_024",
+    "CFM_649",
+    "UNG_941",
+    "UNG_846",
+    "CS2_023",
+    "CS2_026",
+    "EX1_295",
+    "UNG_024",
+    "CFM_065",
+    "OG_090",
+    "CS2_029",
+    "CFM_621",
+    "CS2_022",
+    "CS2_033",
+    "CS2_028",
+    "EX1_559",
+    "KAR_076",
+    "CS2_032",
+    "CFM_687",
+    "NEW1_021",
+    "EX1_007",
+    "CS2_117",
+    "UNG_928",
+    "CFM_669",
+    "UNG_851",
+    "CFM_652",
+    "EX1_561"
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "name": "Ladder 2016-12: TwoBiers' Overload Shaman (December 2016, Season 33)",
+  "class": "shaman",
+  "hero_power": "HERO_02bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "midrange",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/twobiers-overload-shaman-december-2016-season-33/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "TwoBiers' Overload Shaman (December 2016, Season 33)",
+  "source_published": "2016-12-29",
+  "source_cards": [
+    {
+      "name": "Finders Keepers",
+      "count": 2
+    },
+    {
+      "name": "Lightning Bolt",
+      "count": 2
+    },
+    {
+      "name": "Spirit Claws",
+      "count": 2
+    },
+    {
+      "name": "Tunnel Trogg",
+      "count": 2
+    },
+    {
+      "name": "Ancestral Knowledge",
+      "count": 2
+    },
+    {
+      "name": "Lava Shock",
+      "count": 2
+    },
+    {
+      "name": "Stormcrack",
+      "count": 2
+    },
+    {
+      "name": "Totem Golem",
+      "count": 2
+    },
+    {
+      "name": "Elemental Destruction",
+      "count": 2
+    },
+    {
+      "name": "Hex",
+      "count": 2
+    },
+    {
+      "name": "Unbound Elemental",
+      "count": 2
+    },
+    {
+      "name": "Flamewreathed Faceless",
+      "count": 2
+    },
+    {
+      "name": "Jinyu Waterspeaker",
+      "count": 1
+    },
+    {
+      "name": "Earth Elemental",
+      "count": 2
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CFM_313",
+    "CFM_313",
+    "EX1_238",
+    "EX1_238",
+    "KAR_063",
+    "KAR_063",
+    "LOE_018",
+    "LOE_018",
+    "AT_053",
+    "AT_053",
+    "BRM_011",
+    "BRM_011",
+    "OG_206",
+    "OG_206",
+    "AT_052",
+    "AT_052",
+    "AT_051",
+    "AT_051",
+    "EX1_246",
+    "EX1_246",
+    "EX1_258",
+    "EX1_258",
+    "OG_024",
+    "OG_024",
+    "CFM_061",
+    "EX1_250",
+    "EX1_250",
+    "EX1_012",
+    "EX1_284",
+    "EX1_284"
+  ]
+}

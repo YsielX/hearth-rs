@@ -1,0 +1,112 @@
+{
+  "name": "Ladder 2016-04: TwoBiers' WotOG Standard Aggro Flood Murloc Paladin",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "murloc",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/twobiers-wotg-standard-aggro-flood-murloc-paladin/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "TwoBiers' WotOG Standard Aggro Flood Murloc Paladin",
+  "source_published": "2016-04-27",
+  "source_cards": [
+    {
+      "name": "Selfless Hero",
+      "count": 2
+    },
+    {
+      "name": "Vilefin Inquisitor",
+      "count": 2
+    },
+    {
+      "name": "Argent Protector",
+      "count": 2
+    },
+    {
+      "name": "Keeper of Uldaman",
+      "count": 2
+    },
+    {
+      "name": "Rallying Blade",
+      "count": 2
+    },
+    {
+      "name": "Steward of Darkshire",
+      "count": 2
+    },
+    {
+      "name": "Blessing of Kings",
+      "count": 2
+    },
+    {
+      "name": "Abusive Sergeant",
+      "count": 2
+    },
+    {
+      "name": "Argent Squire",
+      "count": 2
+    },
+    {
+      "name": "Bilefin Tidehunter",
+      "count": 2
+    },
+    {
+      "name": "Murloc Tidehunter",
+      "count": 2
+    },
+    {
+      "name": "Blood Knight",
+      "count": 2
+    },
+    {
+      "name": "Murloc Warleader",
+      "count": 2
+    },
+    {
+      "name": "Frostwolf Warlord",
+      "count": 2
+    },
+    {
+      "name": "Sea Giant",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_221",
+    "OG_221",
+    "OG_006",
+    "OG_006",
+    "EX1_362",
+    "EX1_362",
+    "LOE_017",
+    "LOE_017",
+    "OG_222",
+    "OG_222",
+    "OG_310",
+    "OG_310",
+    "CS2_092",
+    "CS2_092",
+    "CS2_188",
+    "CS2_188",
+    "EX1_008",
+    "EX1_008",
+    "OG_156",
+    "OG_156",
+    "EX1_506",
+    "EX1_506",
+    "EX1_590",
+    "EX1_590",
+    "EX1_507",
+    "EX1_507",
+    "CS2_226",
+    "CS2_226",
+    "EX1_586",
+    "EX1_586"
+  ]
+}

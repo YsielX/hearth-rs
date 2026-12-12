@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-09: masinc's #1 Legend Wild Aggro Shaman (September 2017)",
+  "class": "shaman",
+  "hero_power": "HERO_02bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "aggro",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/masincs-1-legend-wild-aggro-shaman-september-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "masinc's #1 Legend Wild Aggro Shaman (September 2017)",
+  "source_published": "2017-09-20",
+  "source_cards": [
+    {
+      "name": "Lightning Bolt",
+      "count": 2
+    },
+    {
+      "name": "Tunnel Trogg",
+      "count": 2
+    },
+    {
+      "name": "Crackle",
+      "count": 2
+    },
+    {
+      "name": "Flametongue Totem",
+      "count": 2
+    },
+    {
+      "name": "Jade Claws",
+      "count": 2
+    },
+    {
+      "name": "Maelstrom Portal",
+      "count": 1
+    },
+    {
+      "name": "Rockbiter Weapon",
+      "count": 2
+    },
+    {
+      "name": "Totem Golem",
+      "count": 2
+    },
+    {
+      "name": "Whirling Zap-o-matic",
+      "count": 2
+    },
+    {
+      "name": "Feral Spirit",
+      "count": 2
+    },
+    {
+      "name": "Jade Lightning",
+      "count": 2
+    },
+    {
+      "name": "Powermace",
+      "count": 2
+    },
+    {
+      "name": "Flamewreathed Faceless",
+      "count": 2
+    },
+    {
+      "name": "Doomhammer",
+      "count": 1
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Sir Finley Mrrgglton",
+      "count": 1
+    },
+    {
+      "name": "Southsea Deckhand",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_238",
+    "EX1_238",
+    "LOE_018",
+    "LOE_018",
+    "GVG_038",
+    "GVG_038",
+    "EX1_565",
+    "EX1_565",
+    "CFM_717",
+    "CFM_717",
+    "KAR_073",
+    "CS2_045",
+    "CS2_045",
+    "AT_052",
+    "AT_052",
+    "GVG_037",
+    "GVG_037",
+    "EX1_248",
+    "EX1_248",
+    "CFM_707",
+    "CFM_707",
+    "GVG_036",
+    "GVG_036",
+    "OG_024",
+    "OG_024",
+    "EX1_567",
+    "CFM_637",
+    "LOE_076",
+    "CS2_146",
+    "CS2_146"
+  ]
+}

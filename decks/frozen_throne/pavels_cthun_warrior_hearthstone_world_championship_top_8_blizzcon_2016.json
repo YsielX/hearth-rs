@@ -1,0 +1,132 @@
+{
+  "name": "Ladder 2016-11: Pavel's C'Thun Warrior - Hearthstone World Championship Top-8 (BlizzCon 2016)",
+  "class": "warrior",
+  "hero_power": "HERO_01bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/pavels-cthun-warrior-hearthstone-world-championship-top-8-blizzcon-2016/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Pavel's C'Thun Warrior - Hearthstone World Championship Top-8 (BlizzCon 2016)",
+  "source_published": "2016-11-02",
+  "source_cards": [
+    {
+      "name": "Execute",
+      "count": 2
+    },
+    {
+      "name": "Shield Slam",
+      "count": 2
+    },
+    {
+      "name": "Fiery War Axe",
+      "count": 2
+    },
+    {
+      "name": "Revenge",
+      "count": 1
+    },
+    {
+      "name": "Shield Block",
+      "count": 2
+    },
+    {
+      "name": "Ravaging Ghoul",
+      "count": 2
+    },
+    {
+      "name": "Brawl",
+      "count": 2
+    },
+    {
+      "name": "Ancient Shieldbearer",
+      "count": 2
+    },
+    {
+      "name": "Gorehowl",
+      "count": 1
+    },
+    {
+      "name": "Beckoner of Evil",
+      "count": 1
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 2
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    },
+    {
+      "name": "Disciple of C'Thun",
+      "count": 2
+    },
+    {
+      "name": "C'Thun's Chosen",
+      "count": 2
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Justicar Trueheart",
+      "count": 1
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "Twin Emperor Vek'lor",
+      "count": 1
+    },
+    {
+      "name": "C'Thun",
+      "count": 1
+    },
+    {
+      "name": "Doomcaller",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_108",
+    "CS2_108",
+    "EX1_410",
+    "EX1_410",
+    "CS2_106",
+    "CS2_106",
+    "BRM_015",
+    "EX1_606",
+    "EX1_606",
+    "OG_149",
+    "OG_149",
+    "EX1_407",
+    "EX1_407",
+    "OG_301",
+    "OG_301",
+    "EX1_411",
+    "OG_281",
+    "EX1_007",
+    "EX1_007",
+    "LOE_077",
+    "OG_162",
+    "OG_162",
+    "OG_283",
+    "OG_283",
+    "BRM_028",
+    "AT_132",
+    "EX1_016",
+    "OG_131",
+    "OG_280",
+    "OG_255"
+  ]
+}

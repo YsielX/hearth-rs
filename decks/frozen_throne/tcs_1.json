@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2016-12: tcs #1",
+  "class": "rogue",
+  "hero_power": "HERO_03bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/tcs-1/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "tcs #1",
+  "source_published": "2016-12-31",
+  "source_cards": [
+    {
+      "name": "Backstab",
+      "count": 2
+    },
+    {
+      "name": "Jade Swarmer",
+      "count": 2
+    },
+    {
+      "name": "Journey Below",
+      "count": 1
+    },
+    {
+      "name": "Swashburglar",
+      "count": 2
+    },
+    {
+      "name": "Eviscerate",
+      "count": 2
+    },
+    {
+      "name": "Fan of Knives",
+      "count": 2
+    },
+    {
+      "name": "Jade Shuriken",
+      "count": 2
+    },
+    {
+      "name": "Sap",
+      "count": 1
+    },
+    {
+      "name": "Undercity Huckster",
+      "count": 2
+    },
+    {
+      "name": "SI:7 Agent",
+      "count": 1
+    },
+    {
+      "name": "Unearthed Raptor",
+      "count": 2
+    },
+    {
+      "name": "Jade Spirit",
+      "count": 2
+    },
+    {
+      "name": "Aya Blackpaw",
+      "count": 1
+    },
+    {
+      "name": "Small-Time Buccaneer",
+      "count": 2
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_072",
+    "CS2_072",
+    "CFM_691",
+    "CFM_691",
+    "OG_072",
+    "KAR_069",
+    "KAR_069",
+    "EX1_124",
+    "EX1_124",
+    "EX1_129",
+    "EX1_129",
+    "CFM_690",
+    "CFM_690",
+    "EX1_581",
+    "OG_330",
+    "OG_330",
+    "EX1_134",
+    "LOE_019",
+    "LOE_019",
+    "CFM_715",
+    "CFM_715",
+    "CFM_902",
+    "CFM_325",
+    "CFM_325",
+    "EX1_012",
+    "LOE_077",
+    "EX1_284",
+    "EX1_284",
+    "EX1_016",
+    "OG_133"
+  ]
+}

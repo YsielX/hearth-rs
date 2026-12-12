@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-04: LegendSer's (s37 - UNGORO)",
+  "class": "hunter",
+  "hero_power": "HERO_05bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/legendsers-s37-ungoro/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "LegendSer's (s37 - UNGORO)",
+  "source_published": "2017-04-01",
+  "source_cards": [
+    {
+      "name": "Jeweled Macaw",
+      "count": 2
+    },
+    {
+      "name": "Raptor Hatchling",
+      "count": 2
+    },
+    {
+      "name": "The Marsh Queen",
+      "count": 1
+    },
+    {
+      "name": "Crackling Razormaw",
+      "count": 2
+    },
+    {
+      "name": "Dinomancy",
+      "count": 1
+    },
+    {
+      "name": "Grievous Bite",
+      "count": 2
+    },
+    {
+      "name": "Kindly Grandmother",
+      "count": 2
+    },
+    {
+      "name": "Starving Buzzard",
+      "count": 1
+    },
+    {
+      "name": "Animal Companion",
+      "count": 2
+    },
+    {
+      "name": "Eaglehorn Bow",
+      "count": 2
+    },
+    {
+      "name": "Unleash the Hounds",
+      "count": 1
+    },
+    {
+      "name": "Houndmaster",
+      "count": 2
+    },
+    {
+      "name": "Infested Wolf",
+      "count": 2
+    },
+    {
+      "name": "Tol'vir Warden",
+      "count": 2
+    },
+    {
+      "name": "Tundra Rhino",
+      "count": 2
+    },
+    {
+      "name": "Stampede",
+      "count": 2
+    },
+    {
+      "name": "Fire Fly",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "UNG_912",
+    "UNG_912",
+    "UNG_914",
+    "UNG_914",
+    "UNG_920",
+    "UNG_915",
+    "UNG_915",
+    "UNG_917",
+    "UNG_910",
+    "UNG_910",
+    "KAR_005",
+    "KAR_005",
+    "CS2_237",
+    "NEW1_031",
+    "NEW1_031",
+    "EX1_536",
+    "EX1_536",
+    "EX1_538",
+    "DS1_070",
+    "DS1_070",
+    "OG_216",
+    "OG_216",
+    "UNG_913",
+    "UNG_913",
+    "DS1_178",
+    "DS1_178",
+    "UNG_916",
+    "UNG_916",
+    "UNG_809",
+    "UNG_809"
+  ]
+}

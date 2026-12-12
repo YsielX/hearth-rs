@@ -1,0 +1,172 @@
+{
+  "name": "Ladder 2017-10: Sipiwi's Wild Highlander Demon Renolock - #4 Legend (October 2017)",
+  "class": "warlock",
+  "hero_power": "HERO_07bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "highlander",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/sipiwis-wild-highlander-demon-renolock-4-legend-october-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Sipiwi's Wild Highlander Demon Renolock - #4 Legend (October 2017)",
+  "source_published": "2017-10-19",
+  "source_cards": [
+    {
+      "name": "Mortal Coil",
+      "count": 1
+    },
+    {
+      "name": "Voidwalker",
+      "count": 1
+    },
+    {
+      "name": "Darkbomb",
+      "count": 1
+    },
+    {
+      "name": "Defile",
+      "count": 1
+    },
+    {
+      "name": "Demonwrath",
+      "count": 1
+    },
+    {
+      "name": "Hellfire",
+      "count": 1
+    },
+    {
+      "name": "Imp Gang Boss",
+      "count": 1
+    },
+    {
+      "name": "Kazakus",
+      "count": 1
+    },
+    {
+      "name": "Siphon Soul",
+      "count": 1
+    },
+    {
+      "name": "Voidcaller",
+      "count": 1
+    },
+    {
+      "name": "Despicable Dreadlord",
+      "count": 1
+    },
+    {
+      "name": "Doomguard",
+      "count": 1
+    },
+    {
+      "name": "Abyssal Enforcer",
+      "count": 1
+    },
+    {
+      "name": "Twisting Nether",
+      "count": 1
+    },
+    {
+      "name": "Krul the Unshackled",
+      "count": 1
+    },
+    {
+      "name": "Mal'Ganis",
+      "count": 1
+    },
+    {
+      "name": "Bloodreaver Gul'dan",
+      "count": 1
+    },
+    {
+      "name": "Mistress of Mixtures",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 1
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    },
+    {
+      "name": "Tar Creeper",
+      "count": 1
+    },
+    {
+      "name": "Piloted Shredder",
+      "count": 1
+    },
+    {
+      "name": "Twilight Drake",
+      "count": 1
+    },
+    {
+      "name": "Antique Healbot",
+      "count": 1
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Loatheb",
+      "count": 1
+    },
+    {
+      "name": "Sludge Belcher",
+      "count": 1
+    },
+    {
+      "name": "Reno Jackson",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros the Firelord",
+      "count": 1
+    },
+    {
+      "name": "Mountain Giant",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_302",
+    "CS2_065",
+    "GVG_015",
+    "ICC_041",
+    "BRM_005",
+    "CS2_062",
+    "BRM_006",
+    "CFM_621",
+    "EX1_309",
+    "FP1_022",
+    "ICC_075",
+    "EX1_310",
+    "CFM_751",
+    "EX1_312",
+    "CFM_750",
+    "GVG_021",
+    "ICC_831",
+    "CFM_120",
+    "NEW1_021",
+    "LOE_077",
+    "UNG_928",
+    "GVG_096",
+    "EX1_043",
+    "GVG_069",
+    "BRM_028",
+    "FP1_030",
+    "FP1_012",
+    "LOE_011",
+    "EX1_298",
+    "EX1_105"
+  ]
+}

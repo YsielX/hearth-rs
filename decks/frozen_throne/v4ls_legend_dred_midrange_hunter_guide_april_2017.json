@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2017-04: V4L's Legend Dred Midrange Hunter Guide (April 2017)",
+  "class": "hunter",
+  "hero_power": "HERO_05bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "midrange",
+  "strategy": "midrange",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/v4ls-legend-dred-midrange-hunter-guide-april-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "V4L's Legend Dred Midrange Hunter Guide (April 2017)",
+  "source_published": "2017-04-22",
+  "source_cards": [
+    {
+      "name": "Alleycat",
+      "count": 2
+    },
+    {
+      "name": "Fiery Bat",
+      "count": 1
+    },
+    {
+      "name": "Jeweled Macaw",
+      "count": 2
+    },
+    {
+      "name": "Timber Wolf",
+      "count": 1
+    },
+    {
+      "name": "Crackling Razormaw",
+      "count": 2
+    },
+    {
+      "name": "Kindly Grandmother",
+      "count": 2
+    },
+    {
+      "name": "Scavenging Hyena",
+      "count": 2
+    },
+    {
+      "name": "Animal Companion",
+      "count": 2
+    },
+    {
+      "name": "Deadly Shot",
+      "count": 1
+    },
+    {
+      "name": "Kill Command",
+      "count": 2
+    },
+    {
+      "name": "Rat Pack",
+      "count": 2
+    },
+    {
+      "name": "Unleash the Hounds",
+      "count": 1
+    },
+    {
+      "name": "Houndmaster",
+      "count": 2
+    },
+    {
+      "name": "Tol'vir Warden",
+      "count": 1
+    },
+    {
+      "name": "Tundra Rhino",
+      "count": 2
+    },
+    {
+      "name": "Savannah Highmane",
+      "count": 2
+    },
+    {
+      "name": "Swamp King Dred",
+      "count": 1
+    },
+    {
+      "name": "Golakka Crawler",
+      "count": 1
+    },
+    {
+      "name": "Cult Master",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CFM_315",
+    "CFM_315",
+    "OG_179",
+    "UNG_912",
+    "UNG_912",
+    "DS1_175",
+    "UNG_915",
+    "UNG_915",
+    "KAR_005",
+    "KAR_005",
+    "EX1_531",
+    "EX1_531",
+    "NEW1_031",
+    "NEW1_031",
+    "EX1_617",
+    "EX1_539",
+    "EX1_539",
+    "CFM_316",
+    "CFM_316",
+    "EX1_538",
+    "DS1_070",
+    "DS1_070",
+    "UNG_913",
+    "DS1_178",
+    "DS1_178",
+    "EX1_534",
+    "EX1_534",
+    "UNG_919",
+    "UNG_807",
+    "EX1_595"
+  ]
+}

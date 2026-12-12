@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2016-06: KillerHero's Midrange Hunter - HCT Asia-Pacific Spring Championship 2016",
+  "class": "hunter",
+  "hero_power": "HERO_05bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "midrange",
+  "strategy": "midrange",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/killerheros-midrange-hunter-hct-asia-pacific-spring-championship-2016/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "KillerHero's Midrange Hunter - HCT Asia-Pacific Spring Championship 2016",
+  "source_published": "2016-06-17",
+  "source_cards": [
+    {
+      "name": "On the Hunt",
+      "count": 2
+    },
+    {
+      "name": "King's Elekk",
+      "count": 2
+    },
+    {
+      "name": "Quick Shot",
+      "count": 2
+    },
+    {
+      "name": "Animal Companion",
+      "count": 2
+    },
+    {
+      "name": "Deadly Shot",
+      "count": 2
+    },
+    {
+      "name": "Eaglehorn Bow",
+      "count": 2
+    },
+    {
+      "name": "Kill Command",
+      "count": 2
+    },
+    {
+      "name": "Powershot",
+      "count": 2
+    },
+    {
+      "name": "Unleash the Hounds",
+      "count": 1
+    },
+    {
+      "name": "Houndmaster",
+      "count": 2
+    },
+    {
+      "name": "Princess Huhuran",
+      "count": 1
+    },
+    {
+      "name": "Savannah Highmane",
+      "count": 2
+    },
+    {
+      "name": "Call of the Wild",
+      "count": 2
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Flame Juggler",
+      "count": 2
+    },
+    {
+      "name": "Huge Toad",
+      "count": 2
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_061",
+    "OG_061",
+    "AT_058",
+    "AT_058",
+    "BRM_013",
+    "BRM_013",
+    "NEW1_031",
+    "NEW1_031",
+    "EX1_617",
+    "EX1_617",
+    "EX1_536",
+    "EX1_536",
+    "EX1_539",
+    "EX1_539",
+    "AT_056",
+    "AT_056",
+    "EX1_538",
+    "DS1_070",
+    "DS1_070",
+    "OG_309",
+    "EX1_534",
+    "EX1_534",
+    "OG_211",
+    "OG_211",
+    "EX1_012",
+    "AT_094",
+    "AT_094",
+    "LOE_046",
+    "LOE_046",
+    "EX1_016"
+  ]
+}

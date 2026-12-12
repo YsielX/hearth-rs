@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2017-02: LifeCoach's Jade Druid – HCT EU Winter Playoffs 2017",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "jade",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/lifecoachs-jade-druid-hct-eu-winter-playoffs-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "LifeCoach's Jade Druid – HCT EU Winter Playoffs 2017",
+  "source_published": "2017-02-10",
+  "source_cards": [
+    {
+      "name": "Innervate",
+      "count": 2
+    },
+    {
+      "name": "Jade Idol",
+      "count": 2
+    },
+    {
+      "name": "Wild Growth",
+      "count": 2
+    },
+    {
+      "name": "Wrath",
+      "count": 2
+    },
+    {
+      "name": "Feral Rage",
+      "count": 1
+    },
+    {
+      "name": "Jade Blossom",
+      "count": 2
+    },
+    {
+      "name": "Mulch",
+      "count": 2
+    },
+    {
+      "name": "Swipe",
+      "count": 2
+    },
+    {
+      "name": "Fandral Staghelm",
+      "count": 1
+    },
+    {
+      "name": "Jade Spirit",
+      "count": 2
+    },
+    {
+      "name": "Jade Behemoth",
+      "count": 2
+    },
+    {
+      "name": "Nourish",
+      "count": 2
+    },
+    {
+      "name": "Aya Blackpaw",
+      "count": 1
+    },
+    {
+      "name": "Ancient of War",
+      "count": 1
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Gadgetzan Auctioneer",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros the Firelord",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_169",
+    "EX1_169",
+    "CFM_602",
+    "CFM_602",
+    "CS2_013",
+    "CS2_013",
+    "EX1_154",
+    "EX1_154",
+    "OG_047",
+    "CFM_713",
+    "CFM_713",
+    "AT_044",
+    "AT_044",
+    "CS2_012",
+    "CS2_012",
+    "OG_044",
+    "CFM_715",
+    "CFM_715",
+    "CFM_343",
+    "CFM_343",
+    "EX1_164",
+    "EX1_164",
+    "CFM_902",
+    "EX1_178",
+    "EX1_012",
+    "EX1_284",
+    "EX1_284",
+    "BRM_028",
+    "EX1_095",
+    "EX1_298"
+  ]
+}

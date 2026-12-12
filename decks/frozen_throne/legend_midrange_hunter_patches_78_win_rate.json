@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-09: -Legend- Midrange Hunter (Patches) 78% win rate",
+  "class": "hunter",
+  "hero_power": "HERO_05bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "midrange",
+  "strategy": "midrange",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/legend-midrange-hunter-patches-78-win-rate/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "-Legend- Midrange Hunter (Patches) 78% win rate",
+  "source_published": "2017-09-19",
+  "source_cards": [
+    {
+      "name": "Alleycat",
+      "count": 2
+    },
+    {
+      "name": "Jeweled Macaw",
+      "count": 2
+    },
+    {
+      "name": "Crackling Razormaw",
+      "count": 2
+    },
+    {
+      "name": "Scavenging Hyena",
+      "count": 2
+    },
+    {
+      "name": "Animal Companion",
+      "count": 2
+    },
+    {
+      "name": "Eaglehorn Bow",
+      "count": 2
+    },
+    {
+      "name": "Kill Command",
+      "count": 2
+    },
+    {
+      "name": "Unleash the Hounds",
+      "count": 2
+    },
+    {
+      "name": "Houndmaster",
+      "count": 2
+    },
+    {
+      "name": "Tundra Rhino",
+      "count": 2
+    },
+    {
+      "name": "Savannah Highmane",
+      "count": 2
+    },
+    {
+      "name": "Bloodsail Corsair",
+      "count": 2
+    },
+    {
+      "name": "Hungry Crab",
+      "count": 1
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Crazed Alchemist",
+      "count": 1
+    },
+    {
+      "name": "Dire Wolf Alpha",
+      "count": 1
+    },
+    {
+      "name": "Golakka Crawler",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CFM_315",
+    "CFM_315",
+    "UNG_912",
+    "UNG_912",
+    "UNG_915",
+    "UNG_915",
+    "EX1_531",
+    "EX1_531",
+    "NEW1_031",
+    "NEW1_031",
+    "EX1_536",
+    "EX1_536",
+    "EX1_539",
+    "EX1_539",
+    "EX1_538",
+    "EX1_538",
+    "DS1_070",
+    "DS1_070",
+    "DS1_178",
+    "DS1_178",
+    "EX1_534",
+    "EX1_534",
+    "NEW1_025",
+    "NEW1_025",
+    "NEW1_017",
+    "CFM_637",
+    "EX1_059",
+    "EX1_162",
+    "UNG_807",
+    "UNG_807"
+  ]
+}

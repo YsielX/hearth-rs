@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2016-09: Orange's Control Mage Ft. Medivh's Valet & Medivh (September 2016, Season 30)",
+  "class": "mage",
+  "hero_power": "HERO_08bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/oranges-control-mage-ft-medivhs-valet-medivh-september-2016-season-30/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Orange's Control Mage Ft. Medivh's Valet & Medivh (September 2016, Season 30)",
+  "source_published": "2016-09-03",
+  "source_cards": [
+    {
+      "name": "Babbling Book",
+      "count": 2
+    },
+    {
+      "name": "Frostbolt",
+      "count": 2
+    },
+    {
+      "name": "Medivh's Valet",
+      "count": 2
+    },
+    {
+      "name": "Arcane Intellect",
+      "count": 2
+    },
+    {
+      "name": "Frost Nova",
+      "count": 2
+    },
+    {
+      "name": "Ice Barrier",
+      "count": 1
+    },
+    {
+      "name": "Ice Block",
+      "count": 2
+    },
+    {
+      "name": "Cabalist's Tome",
+      "count": 1
+    },
+    {
+      "name": "Flamestrike",
+      "count": 2
+    },
+    {
+      "name": "Doomsayer",
+      "count": 2
+    },
+    {
+      "name": "Jeweled Scarab",
+      "count": 2
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    },
+    {
+      "name": "Elise Starseeker",
+      "count": 1
+    },
+    {
+      "name": "Avian Watcher",
+      "count": 2
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    },
+    {
+      "name": "The Curator",
+      "count": 1
+    },
+    {
+      "name": "Corrupted Seer",
+      "count": 1
+    },
+    {
+      "name": "Medivh, the Guardian",
+      "count": 1
+    },
+    {
+      "name": "Alexstrasza",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "KAR_009",
+    "KAR_009",
+    "CS2_024",
+    "CS2_024",
+    "KAR_092",
+    "KAR_092",
+    "CS2_023",
+    "CS2_023",
+    "CS2_026",
+    "CS2_026",
+    "EX1_289",
+    "EX1_295",
+    "EX1_295",
+    "OG_090",
+    "CS2_032",
+    "CS2_032",
+    "NEW1_021",
+    "NEW1_021",
+    "LOE_029",
+    "LOE_029",
+    "LOE_077",
+    "LOE_079",
+    "KAR_037",
+    "KAR_037",
+    "EX1_284",
+    "EX1_284",
+    "KAR_061",
+    "OG_161",
+    "KAR_097",
+    "EX1_561"
+  ]
+}

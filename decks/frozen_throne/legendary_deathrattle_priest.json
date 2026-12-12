@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2017-11: Legendary-Deathrattle-Priest",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/legendary-deathrattle-priest/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Legendary-Deathrattle-Priest",
+  "source_published": "2017-11-02",
+  "source_cards": [
+    {
+      "name": "Awaken the Makers",
+      "count": 1
+    },
+    {
+      "name": "Crystalline Oracle",
+      "count": 2
+    },
+    {
+      "name": "Shadow Visions",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 2
+    },
+    {
+      "name": "Mirage Caller",
+      "count": 2
+    },
+    {
+      "name": "Tortollan Shellraiser",
+      "count": 2
+    },
+    {
+      "name": "Onyx Bishop",
+      "count": 2
+    },
+    {
+      "name": "Shifting Shade",
+      "count": 2
+    },
+    {
+      "name": "Dragonfire Potion",
+      "count": 2
+    },
+    {
+      "name": "Shadowreaper Anduin",
+      "count": 1
+    },
+    {
+      "name": "Loot Hoarder",
+      "count": 2
+    },
+    {
+      "name": "Volatile Elemental",
+      "count": 2
+    },
+    {
+      "name": "Barnes",
+      "count": 1
+    },
+    {
+      "name": "Spiritsinger Umbra",
+      "count": 1
+    },
+    {
+      "name": "Cairne Bloodhoof",
+      "count": 1
+    },
+    {
+      "name": "The Lich King",
+      "count": 1
+    },
+    {
+      "name": "Ysera",
+      "count": 1
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "UNG_940",
+    "UNG_032",
+    "UNG_032",
+    "UNG_029",
+    "UNG_029",
+    "EX1_622",
+    "EX1_622",
+    "CS2_234",
+    "CS2_234",
+    "UNG_022",
+    "UNG_022",
+    "UNG_037",
+    "UNG_037",
+    "KAR_204",
+    "KAR_204",
+    "OG_335",
+    "OG_335",
+    "CFM_662",
+    "CFM_662",
+    "ICC_830",
+    "EX1_096",
+    "EX1_096",
+    "UNG_818",
+    "UNG_818",
+    "KAR_114",
+    "UNG_900",
+    "EX1_110",
+    "ICC_314",
+    "EX1_572",
+    "OG_133"
+  ]
+}

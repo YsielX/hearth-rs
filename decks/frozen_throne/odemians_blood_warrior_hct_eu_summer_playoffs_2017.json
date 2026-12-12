@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-09: Odemian's Blood Warrior - HCT EU Summer Playoffs 2017",
+  "class": "warrior",
+  "hero_power": "HERO_01bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/odemians-blood-warrior-hct-eu-summer-playoffs-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Odemian's Blood Warrior - HCT EU Summer Playoffs 2017",
+  "source_published": "2017-09-03",
+  "source_cards": [
+    {
+      "name": "Blood To Ichor",
+      "count": 2
+    },
+    {
+      "name": "Execute",
+      "count": 2
+    },
+    {
+      "name": "Slam",
+      "count": 2
+    },
+    {
+      "name": "Whirlwind",
+      "count": 2
+    },
+    {
+      "name": "Armorsmith",
+      "count": 2
+    },
+    {
+      "name": "Battle Rage",
+      "count": 2
+    },
+    {
+      "name": "Dead Man's Hand",
+      "count": 2
+    },
+    {
+      "name": "Fiery War Axe",
+      "count": 2
+    },
+    {
+      "name": "Forge of Souls",
+      "count": 1
+    },
+    {
+      "name": "Shield Block",
+      "count": 2
+    },
+    {
+      "name": "Sleep with the Fishes",
+      "count": 2
+    },
+    {
+      "name": "Blood Warriors",
+      "count": 1
+    },
+    {
+      "name": "Blood Razor",
+      "count": 2
+    },
+    {
+      "name": "Scourgelord Garrosh",
+      "count": 1
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 2
+    },
+    {
+      "name": "Gluttonous Ooze",
+      "count": 1
+    },
+    {
+      "name": "Arcane Giant",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_314",
+    "OG_314",
+    "CS2_108",
+    "CS2_108",
+    "EX1_391",
+    "EX1_391",
+    "EX1_400",
+    "EX1_400",
+    "EX1_402",
+    "EX1_402",
+    "EX1_392",
+    "EX1_392",
+    "ICC_091",
+    "ICC_091",
+    "CS2_106",
+    "CS2_106",
+    "ICC_281",
+    "EX1_606",
+    "EX1_606",
+    "CFM_716",
+    "CFM_716",
+    "OG_276",
+    "ICC_064",
+    "ICC_064",
+    "ICC_834",
+    "EX1_007",
+    "EX1_007",
+    "UNG_946",
+    "KAR_711",
+    "KAR_711"
+  ]
+}

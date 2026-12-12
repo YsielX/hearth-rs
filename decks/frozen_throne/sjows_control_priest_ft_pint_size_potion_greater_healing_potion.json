@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2016-12: Sjow's Control Priest Ft. Pint-Size Potion, Greater Healing Potion",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/sjows-control-priest-ft-pint-size-potion-greater-healing-potion/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Sjow's Control Priest Ft. Pint-Size Potion, Greater Healing Potion",
+  "source_published": "2016-12-02",
+  "source_cards": [
+    {
+      "name": "Pint-Size Potion",
+      "count": 2
+    },
+    {
+      "name": "Potion of Madness",
+      "count": 2
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 2
+    },
+    {
+      "name": "Thoughtsteal",
+      "count": 2
+    },
+    {
+      "name": "Greater Healing Potion",
+      "count": 1
+    },
+    {
+      "name": "Priest of the Feast",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Horror",
+      "count": 2
+    },
+    {
+      "name": "Dragonfire Potion",
+      "count": 1
+    },
+    {
+      "name": "Excavated Evil",
+      "count": 1
+    },
+    {
+      "name": "Cabal Shadow Priest",
+      "count": 2
+    },
+    {
+      "name": "Loot Hoarder",
+      "count": 2
+    },
+    {
+      "name": "Wild Pyromancer",
+      "count": 2
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 2
+    },
+    {
+      "name": "Elise Starseeker",
+      "count": 1
+    },
+    {
+      "name": "Justicar Trueheart",
+      "count": 1
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CFM_661",
+    "CFM_661",
+    "CFM_603",
+    "CFM_603",
+    "CS2_004",
+    "CS2_004",
+    "EX1_622",
+    "EX1_622",
+    "CS2_234",
+    "CS2_234",
+    "EX1_339",
+    "EX1_339",
+    "CFM_604",
+    "KAR_035",
+    "KAR_035",
+    "OG_100",
+    "OG_100",
+    "CFM_662",
+    "LOE_111",
+    "EX1_091",
+    "EX1_091",
+    "EX1_096",
+    "EX1_096",
+    "NEW1_020",
+    "NEW1_020",
+    "EX1_007",
+    "EX1_007",
+    "LOE_079",
+    "AT_132",
+    "EX1_016"
+  ]
+}

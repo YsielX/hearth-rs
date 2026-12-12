@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2016-04: Update: Brian Kibler's WoTOG Standard Dragon Paladin",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/brian-kiblers-wotog-standard-dragon-paladin/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Update: Brian Kibler's WoTOG Standard Dragon Paladin",
+  "source_published": "2016-04-28",
+  "source_cards": [
+    {
+      "name": "Forbidden Healing",
+      "count": 2
+    },
+    {
+      "name": "Selfless Hero",
+      "count": 2
+    },
+    {
+      "name": "Equality",
+      "count": 1
+    },
+    {
+      "name": "Aldor Peacekeeper",
+      "count": 2
+    },
+    {
+      "name": "Consecration",
+      "count": 2
+    },
+    {
+      "name": "Keeper of Uldaman",
+      "count": 2
+    },
+    {
+      "name": "Truesilver Champion",
+      "count": 2
+    },
+    {
+      "name": "Dragon Consort",
+      "count": 2
+    },
+    {
+      "name": "Lay on Hands",
+      "count": 1
+    },
+    {
+      "name": "Flame Juggler",
+      "count": 2
+    },
+    {
+      "name": "Blackwing Technician",
+      "count": 2
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    },
+    {
+      "name": "Twilight Guardian",
+      "count": 2
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    },
+    {
+      "name": "Blackwing Corruptor",
+      "count": 2
+    },
+    {
+      "name": "Chillmaw",
+      "count": 1
+    },
+    {
+      "name": "Ysera",
+      "count": 1
+    },
+    {
+      "name": "Deathwing, Dragonlord",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_198",
+    "OG_198",
+    "OG_221",
+    "OG_221",
+    "EX1_619",
+    "EX1_382",
+    "EX1_382",
+    "CS2_093",
+    "CS2_093",
+    "LOE_017",
+    "LOE_017",
+    "CS2_097",
+    "CS2_097",
+    "BRM_018",
+    "BRM_018",
+    "EX1_354",
+    "AT_094",
+    "AT_094",
+    "BRM_033",
+    "BRM_033",
+    "LOE_077",
+    "AT_017",
+    "AT_017",
+    "EX1_284",
+    "EX1_284",
+    "BRM_034",
+    "BRM_034",
+    "AT_123",
+    "EX1_572",
+    "OG_317"
+  ]
+}

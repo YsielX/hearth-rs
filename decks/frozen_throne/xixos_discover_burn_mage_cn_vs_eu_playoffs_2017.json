@@ -1,0 +1,132 @@
+{
+  "name": "Ladder 2017-05: Xixo's Discover Burn Mage - CN vs. EU Playoffs 2017",
+  "class": "mage",
+  "hero_power": "HERO_08bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/xixos-discover-burn-mage-cn-vs-eu-playoffs-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Xixo's Discover Burn Mage - CN vs. EU Playoffs 2017",
+  "source_published": "2017-05-11",
+  "source_cards": [
+    {
+      "name": "Mana Wyrm",
+      "count": 2
+    },
+    {
+      "name": "Arcanologist",
+      "count": 2
+    },
+    {
+      "name": "Frostbolt",
+      "count": 2
+    },
+    {
+      "name": "Kabal Courier",
+      "count": 1
+    },
+    {
+      "name": "Medivh's Valet",
+      "count": 2
+    },
+    {
+      "name": "Primordial Glyph",
+      "count": 2
+    },
+    {
+      "name": "Sorcerer's Apprentice",
+      "count": 2
+    },
+    {
+      "name": "Arcane Intellect",
+      "count": 2
+    },
+    {
+      "name": "Ice Barrier",
+      "count": 1
+    },
+    {
+      "name": "Ice Block",
+      "count": 2
+    },
+    {
+      "name": "Volcanic Potion",
+      "count": 1
+    },
+    {
+      "name": "Fireball",
+      "count": 2
+    },
+    {
+      "name": "Polymorph",
+      "count": 1
+    },
+    {
+      "name": "Faceless Summoner",
+      "count": 1
+    },
+    {
+      "name": "Meteor",
+      "count": 1
+    },
+    {
+      "name": "Firelands Portal",
+      "count": 2
+    },
+    {
+      "name": "Pyroblast",
+      "count": 1
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 1
+    },
+    {
+      "name": "Medivh, the Guardian",
+      "count": 1
+    },
+    {
+      "name": "Alexstrasza",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "NEW1_012",
+    "NEW1_012",
+    "UNG_020",
+    "UNG_020",
+    "CS2_024",
+    "CS2_024",
+    "CFM_649",
+    "KAR_092",
+    "KAR_092",
+    "UNG_941",
+    "UNG_941",
+    "EX1_608",
+    "EX1_608",
+    "CS2_023",
+    "CS2_023",
+    "EX1_289",
+    "EX1_295",
+    "EX1_295",
+    "CFM_065",
+    "CS2_029",
+    "CS2_029",
+    "CS2_022",
+    "OG_207",
+    "UNG_955",
+    "KAR_076",
+    "KAR_076",
+    "EX1_279",
+    "EX1_007",
+    "KAR_097",
+    "EX1_561"
+  ]
+}

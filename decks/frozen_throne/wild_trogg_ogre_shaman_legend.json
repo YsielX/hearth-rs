@@ -1,0 +1,132 @@
+{
+  "name": "Ladder 2016-08: Wild Trogg Ogre Shaman (Legend)",
+  "class": "shaman",
+  "hero_power": "HERO_02bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "midrange",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/wild-trogg-ogre-shaman-legend/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Wild Trogg Ogre Shaman (Legend)",
+  "source_published": "2016-08-04",
+  "source_cards": [
+    {
+      "name": "Earth Shock",
+      "count": 1
+    },
+    {
+      "name": "Tunnel Trogg",
+      "count": 2
+    },
+    {
+      "name": "Ancestral Spirit",
+      "count": 1
+    },
+    {
+      "name": "Flametongue Totem",
+      "count": 2
+    },
+    {
+      "name": "Rockbiter Weapon",
+      "count": 1
+    },
+    {
+      "name": "Totem Golem",
+      "count": 2
+    },
+    {
+      "name": "Vitality Totem",
+      "count": 1
+    },
+    {
+      "name": "Elemental Destruction",
+      "count": 1
+    },
+    {
+      "name": "Feral Spirit",
+      "count": 2
+    },
+    {
+      "name": "Healing Wave",
+      "count": 1
+    },
+    {
+      "name": "Hex",
+      "count": 2
+    },
+    {
+      "name": "Dunemaul Shaman",
+      "count": 2
+    },
+    {
+      "name": "Master of Evolution",
+      "count": 2
+    },
+    {
+      "name": "Bloodlust",
+      "count": 1
+    },
+    {
+      "name": "Al'Akir the Windlord",
+      "count": 1
+    },
+    {
+      "name": "Stonesplinter Trogg",
+      "count": 2
+    },
+    {
+      "name": "Ogre Brute",
+      "count": 2
+    },
+    {
+      "name": "Burly Rockjaw Trogg",
+      "count": 2
+    },
+    {
+      "name": "Mogor the Ogre",
+      "count": 1
+    },
+    {
+      "name": "Troggzor the Earthinator",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_245",
+    "LOE_018",
+    "LOE_018",
+    "CS2_038",
+    "EX1_565",
+    "EX1_565",
+    "CS2_045",
+    "AT_052",
+    "AT_052",
+    "GVG_039",
+    "AT_051",
+    "EX1_248",
+    "EX1_248",
+    "AT_048",
+    "EX1_246",
+    "EX1_246",
+    "GVG_066",
+    "GVG_066",
+    "OG_328",
+    "OG_328",
+    "CS2_046",
+    "NEW1_010",
+    "GVG_067",
+    "GVG_067",
+    "GVG_065",
+    "GVG_065",
+    "GVG_068",
+    "GVG_068",
+    "GVG_112",
+    "GVG_118"
+  ]
+}

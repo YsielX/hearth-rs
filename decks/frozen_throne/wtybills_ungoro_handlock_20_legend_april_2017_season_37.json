@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-04: wtybill's Un'Goro Handlock - #20 Legend (April 2017, Season 37)",
+  "class": "warlock",
+  "hero_power": "HERO_07bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "handlock",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/wtybills-ungoro-handlock-20-legend-april-2017-season-37/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "wtybill's Un'Goro Handlock - #20 Legend (April 2017, Season 37)",
+  "source_published": "2017-04-11",
+  "source_cards": [
+    {
+      "name": "Mortal Coil",
+      "count": 2
+    },
+    {
+      "name": "Hellfire",
+      "count": 1
+    },
+    {
+      "name": "Shadow Bolt",
+      "count": 2
+    },
+    {
+      "name": "Shadowflame",
+      "count": 2
+    },
+    {
+      "name": "Lord Jaraxxus",
+      "count": 1
+    },
+    {
+      "name": "Ancient Watcher",
+      "count": 2
+    },
+    {
+      "name": "Doomsayer",
+      "count": 2
+    },
+    {
+      "name": "Sunfury Protector",
+      "count": 2
+    },
+    {
+      "name": "Earthen Ring Farseer",
+      "count": 2
+    },
+    {
+      "name": "Humongous Razorleaf",
+      "count": 2
+    },
+    {
+      "name": "Cult Apothecary",
+      "count": 1
+    },
+    {
+      "name": "Defender of Argus",
+      "count": 1
+    },
+    {
+      "name": "Faceless Shambler",
+      "count": 2
+    },
+    {
+      "name": "Spellbreaker",
+      "count": 2
+    },
+    {
+      "name": "Twilight Drake",
+      "count": 2
+    },
+    {
+      "name": "Faceless Manipulator",
+      "count": 2
+    },
+    {
+      "name": "Mountain Giant",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_302",
+    "EX1_302",
+    "CS2_062",
+    "CS2_057",
+    "CS2_057",
+    "EX1_303",
+    "EX1_303",
+    "EX1_323",
+    "EX1_045",
+    "EX1_045",
+    "NEW1_021",
+    "NEW1_021",
+    "EX1_058",
+    "EX1_058",
+    "CS2_117",
+    "CS2_117",
+    "UNG_844",
+    "UNG_844",
+    "OG_295",
+    "EX1_093",
+    "OG_174",
+    "OG_174",
+    "EX1_048",
+    "EX1_048",
+    "EX1_043",
+    "EX1_043",
+    "EX1_564",
+    "EX1_564",
+    "EX1_105",
+    "EX1_105"
+  ]
+}

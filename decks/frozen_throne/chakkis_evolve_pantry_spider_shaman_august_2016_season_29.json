@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2016-08: Chakki's Evolve Pantry Spider Shaman (August 2016, Season 29)",
+  "class": "shaman",
+  "hero_power": "HERO_02bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "evolve",
+  "strategy": "midrange",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/chakkis-evolve-pantry-spider-shaman-august-2016-season-29/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Chakki's Evolve Pantry Spider Shaman (August 2016, Season 29)",
+  "source_published": "2016-08-12",
+  "source_cards": [
+    {
+      "name": "Evolve",
+      "count": 2
+    },
+    {
+      "name": "Flametongue Totem",
+      "count": 2
+    },
+    {
+      "name": "Rockbiter Weapon",
+      "count": 2
+    },
+    {
+      "name": "Totem Golem",
+      "count": 2
+    },
+    {
+      "name": "Tuskarr Totemic",
+      "count": 2
+    },
+    {
+      "name": "Mana Tide Totem",
+      "count": 1
+    },
+    {
+      "name": "Master of Evolution",
+      "count": 2
+    },
+    {
+      "name": "Bloodlust",
+      "count": 1
+    },
+    {
+      "name": "Fire Elemental",
+      "count": 1
+    },
+    {
+      "name": "Abusive Sergeant",
+      "count": 2
+    },
+    {
+      "name": "Argent Squire",
+      "count": 2
+    },
+    {
+      "name": "Bilefin Tidehunter",
+      "count": 2
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    },
+    {
+      "name": "Pantry Spider",
+      "count": 2
+    },
+    {
+      "name": "Arcanosmith",
+      "count": 2
+    },
+    {
+      "name": "Gormok the Impaler",
+      "count": 1
+    },
+    {
+      "name": "Nerubian Prophet",
+      "count": 2
+    },
+    {
+      "name": "Sea Giant",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_027",
+    "OG_027",
+    "EX1_565",
+    "EX1_565",
+    "CS2_045",
+    "CS2_045",
+    "AT_052",
+    "AT_052",
+    "AT_046",
+    "AT_046",
+    "EX1_575",
+    "OG_328",
+    "OG_328",
+    "CS2_046",
+    "CS2_042",
+    "CS2_188",
+    "CS2_188",
+    "EX1_008",
+    "EX1_008",
+    "OG_156",
+    "OG_156",
+    "LOE_077",
+    "KAR_030a",
+    "KAR_030a",
+    "KAR_710",
+    "KAR_710",
+    "AT_122",
+    "OG_138",
+    "OG_138",
+    "EX1_586"
+  ]
+}

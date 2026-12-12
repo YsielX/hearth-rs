@@ -1,0 +1,172 @@
+{
+  "name": "Ladder 2017-05: Niizuma's Kazakus Priest - #92 Legend (May 2017, Season 38)",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "highlander",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/niizumas-kazakus-priest-92-legend-may-2017-season-38/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Niizuma's Kazakus Priest - #92 Legend (May 2017, Season 38)",
+  "source_published": "2017-05-18",
+  "source_cards": [
+    {
+      "name": "Binding Heal",
+      "count": 1
+    },
+    {
+      "name": "Crystalline Oracle",
+      "count": 1
+    },
+    {
+      "name": "Northshire Cleric",
+      "count": 1
+    },
+    {
+      "name": "Potion of Madness",
+      "count": 1
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 1
+    },
+    {
+      "name": "Kabal Courier",
+      "count": 1
+    },
+    {
+      "name": "Radiant Elemental",
+      "count": 1
+    },
+    {
+      "name": "Shadow Visions",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 1
+    },
+    {
+      "name": "Curious Glimmerroot",
+      "count": 1
+    },
+    {
+      "name": "Holy Nova",
+      "count": 1
+    },
+    {
+      "name": "Kabal Talonpriest",
+      "count": 1
+    },
+    {
+      "name": "Tortollan Shellraiser",
+      "count": 1
+    },
+    {
+      "name": "Kazakus",
+      "count": 1
+    },
+    {
+      "name": "Lyra the Sunshard",
+      "count": 1
+    },
+    {
+      "name": "Priest of the Feast",
+      "count": 1
+    },
+    {
+      "name": "Dragonfire Potion",
+      "count": 1
+    },
+    {
+      "name": "Kabal Songstealer",
+      "count": 1
+    },
+    {
+      "name": "Raza the Chained",
+      "count": 1
+    },
+    {
+      "name": "Free From Amber",
+      "count": 1
+    },
+    {
+      "name": "Mind Control",
+      "count": 1
+    },
+    {
+      "name": "Dirty Rat",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 1
+    },
+    {
+      "name": "Wild Pyromancer",
+      "count": 1
+    },
+    {
+      "name": "Giant Wasp",
+      "count": 1
+    },
+    {
+      "name": "Gluttonous Ooze",
+      "count": 1
+    },
+    {
+      "name": "Burgly Bully",
+      "count": 1
+    },
+    {
+      "name": "Elise the Trailblazer",
+      "count": 1
+    },
+    {
+      "name": "Medivh, the Guardian",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "UNG_030",
+    "UNG_032",
+    "CS2_235",
+    "CFM_603",
+    "CS2_004",
+    "CFM_649",
+    "UNG_034",
+    "UNG_029",
+    "EX1_622",
+    "CS2_234",
+    "UNG_035",
+    "CS1_112",
+    "CFM_626",
+    "UNG_037",
+    "CFM_621",
+    "UNG_963",
+    "KAR_035",
+    "CFM_662",
+    "CFM_657",
+    "CFM_020",
+    "UNG_854",
+    "CS1_113",
+    "CFM_790",
+    "NEW1_021",
+    "NEW1_020",
+    "UNG_814",
+    "UNG_946",
+    "CFM_669",
+    "UNG_851",
+    "KAR_097"
+  ]
+}

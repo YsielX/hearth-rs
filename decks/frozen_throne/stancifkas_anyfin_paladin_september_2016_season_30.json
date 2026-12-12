@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2016-09: StanCifka's Anyfin Paladin (September 2016, Season 30)",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/stancifkas-anyfin-paladin-september-2016-season-30/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "StanCifka's Anyfin Paladin (September 2016, Season 30)",
+  "source_published": "2016-09-03",
+  "source_cards": [
+    {
+      "name": "Forbidden Healing",
+      "count": 2
+    },
+    {
+      "name": "Humility",
+      "count": 1
+    },
+    {
+      "name": "Equality",
+      "count": 2
+    },
+    {
+      "name": "Aldor Peacekeeper",
+      "count": 2
+    },
+    {
+      "name": "Consecration",
+      "count": 2
+    },
+    {
+      "name": "Enter the Coliseum",
+      "count": 2
+    },
+    {
+      "name": "Ivory Knight",
+      "count": 2
+    },
+    {
+      "name": "Truesilver Champion",
+      "count": 2
+    },
+    {
+      "name": "Lay on Hands",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros, Lightlord",
+      "count": 1
+    },
+    {
+      "name": "Anyfin Can Happen",
+      "count": 2
+    },
+    {
+      "name": "Bluegill Warrior",
+      "count": 2
+    },
+    {
+      "name": "Doomsayer",
+      "count": 2
+    },
+    {
+      "name": "Wild Pyromancer",
+      "count": 2
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 2
+    },
+    {
+      "name": "Murloc Warleader",
+      "count": 2
+    },
+    {
+      "name": "Harrison Jones",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_198",
+    "OG_198",
+    "EX1_360",
+    "EX1_619",
+    "EX1_619",
+    "EX1_382",
+    "EX1_382",
+    "CS2_093",
+    "CS2_093",
+    "AT_078",
+    "AT_078",
+    "KAR_057",
+    "KAR_057",
+    "CS2_097",
+    "CS2_097",
+    "EX1_354",
+    "OG_229",
+    "LOE_026",
+    "LOE_026",
+    "CS2_173",
+    "CS2_173",
+    "NEW1_021",
+    "NEW1_021",
+    "NEW1_020",
+    "NEW1_020",
+    "EX1_007",
+    "EX1_007",
+    "EX1_507",
+    "EX1_507",
+    "EX1_558"
+  ]
+}

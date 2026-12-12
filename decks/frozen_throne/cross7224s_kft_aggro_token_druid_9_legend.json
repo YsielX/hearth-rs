@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-08: Cross7224's KFT Aggro Token Druid - #9 Legend",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "token",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/cross7224s-kft-aggro-token-druid-9-legend/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Cross7224's KFT Aggro Token Druid - #9 Legend",
+  "source_published": "2017-08-13",
+  "source_cards": [
+    {
+      "name": "Innervate",
+      "count": 2
+    },
+    {
+      "name": "Enchanted Raven",
+      "count": 2
+    },
+    {
+      "name": "Mark of the Lotus",
+      "count": 2
+    },
+    {
+      "name": "Druid of the Swarm",
+      "count": 2
+    },
+    {
+      "name": "Mark of Y'Shaarj",
+      "count": 2
+    },
+    {
+      "name": "Power of the Wild",
+      "count": 2
+    },
+    {
+      "name": "Crypt Lord",
+      "count": 2
+    },
+    {
+      "name": "Shellshifter",
+      "count": 2
+    },
+    {
+      "name": "Strongshell Scavenger",
+      "count": 1
+    },
+    {
+      "name": "Living Mana",
+      "count": 2
+    },
+    {
+      "name": "Bloodsail Corsair",
+      "count": 2
+    },
+    {
+      "name": "Fire Fly",
+      "count": 2
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Vicious Fledgling",
+      "count": 1
+    },
+    {
+      "name": "The Black Knight",
+      "count": 1
+    },
+    {
+      "name": "Bittertide Hydra",
+      "count": 2
+    },
+    {
+      "name": "Bonemare",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_169",
+    "EX1_169",
+    "KAR_300",
+    "KAR_300",
+    "CFM_614",
+    "CFM_614",
+    "ICC_051",
+    "ICC_051",
+    "OG_048",
+    "OG_048",
+    "EX1_160",
+    "EX1_160",
+    "ICC_808",
+    "ICC_808",
+    "UNG_101",
+    "UNG_101",
+    "ICC_807",
+    "UNG_111",
+    "UNG_111",
+    "NEW1_025",
+    "NEW1_025",
+    "UNG_809",
+    "UNG_809",
+    "CFM_637",
+    "UNG_075",
+    "EX1_002",
+    "UNG_087",
+    "UNG_087",
+    "ICC_705",
+    "ICC_705"
+  ]
+}

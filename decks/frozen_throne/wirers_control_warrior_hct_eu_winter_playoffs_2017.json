@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-02: wiRer's Control Warrior – HCT EU Winter Playoffs 2017",
+  "class": "warrior",
+  "hero_power": "HERO_01bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/wirers-control-warrior-hct-eu-winter-playoffs-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "wiRer's Control Warrior – HCT EU Winter Playoffs 2017",
+  "source_published": "2017-02-09",
+  "source_cards": [
+    {
+      "name": "Execute",
+      "count": 2
+    },
+    {
+      "name": "Shield Slam",
+      "count": 2
+    },
+    {
+      "name": "Slam",
+      "count": 2
+    },
+    {
+      "name": "Bash",
+      "count": 2
+    },
+    {
+      "name": "Fiery War Axe",
+      "count": 2
+    },
+    {
+      "name": "Revenge",
+      "count": 2
+    },
+    {
+      "name": "Shield Block",
+      "count": 2
+    },
+    {
+      "name": "Ravaging Ghoul",
+      "count": 2
+    },
+    {
+      "name": "Alley Armorsmith",
+      "count": 2
+    },
+    {
+      "name": "Brawl",
+      "count": 2
+    },
+    {
+      "name": "Gorehowl",
+      "count": 2
+    },
+    {
+      "name": "Grommash Hellscream",
+      "count": 1
+    },
+    {
+      "name": "Dirty Rat",
+      "count": 2
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 2
+    },
+    {
+      "name": "Elise Starseeker",
+      "count": 1
+    },
+    {
+      "name": "Justicar Trueheart",
+      "count": 1
+    },
+    {
+      "name": "Prince Malchezaar",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_108",
+    "CS2_108",
+    "EX1_410",
+    "EX1_410",
+    "EX1_391",
+    "EX1_391",
+    "AT_064",
+    "AT_064",
+    "CS2_106",
+    "CS2_106",
+    "BRM_015",
+    "BRM_015",
+    "EX1_606",
+    "EX1_606",
+    "OG_149",
+    "OG_149",
+    "CFM_756",
+    "CFM_756",
+    "EX1_407",
+    "EX1_407",
+    "EX1_411",
+    "EX1_411",
+    "EX1_414",
+    "CFM_790",
+    "CFM_790",
+    "EX1_007",
+    "EX1_007",
+    "LOE_079",
+    "AT_132",
+    "KAR_096"
+  ]
+}

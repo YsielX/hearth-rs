@@ -1,0 +1,144 @@
+{
+  "name": "Ladder 2016-08: GameKing's N'Zoth Paladin (August 2016, Season 29)",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "nzoth_deathrattle",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/gamekings-nzoth-paladin-august-2016-season-29/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "GameKing's N'Zoth Paladin (August 2016, Season 29)",
+  "source_published": "2016-08-19",
+  "source_cards": [
+    {
+      "name": "Forbidden Healing",
+      "count": 1
+    },
+    {
+      "name": "Humility",
+      "count": 1
+    },
+    {
+      "name": "Equality",
+      "count": 2
+    },
+    {
+      "name": "Aldor Peacekeeper",
+      "count": 2
+    },
+    {
+      "name": "Consecration",
+      "count": 2
+    },
+    {
+      "name": "Keeper of Uldaman",
+      "count": 1
+    },
+    {
+      "name": "Rallying Blade",
+      "count": 1
+    },
+    {
+      "name": "Ivory Knight",
+      "count": 1
+    },
+    {
+      "name": "Truesilver Champion",
+      "count": 2
+    },
+    {
+      "name": "Solemn Vigil",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros, Lightlord",
+      "count": 1
+    },
+    {
+      "name": "Tirion Fordring",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 2
+    },
+    {
+      "name": "Loot Hoarder",
+      "count": 1
+    },
+    {
+      "name": "Wild Pyromancer",
+      "count": 2
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 2
+    },
+    {
+      "name": "Twilight Summoner",
+      "count": 1
+    },
+    {
+      "name": "Barnes",
+      "count": 1
+    },
+    {
+      "name": "Stampeding Kodo",
+      "count": 1
+    },
+    {
+      "name": "Cairne Bloodhoof",
+      "count": 1
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros the Firelord",
+      "count": 1
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_198",
+    "EX1_360",
+    "EX1_619",
+    "EX1_619",
+    "EX1_382",
+    "EX1_382",
+    "CS2_093",
+    "CS2_093",
+    "LOE_017",
+    "OG_222",
+    "KAR_057",
+    "CS2_097",
+    "CS2_097",
+    "BRM_001",
+    "OG_229",
+    "EX1_383",
+    "NEW1_021",
+    "NEW1_021",
+    "EX1_096",
+    "NEW1_020",
+    "NEW1_020",
+    "EX1_007",
+    "EX1_007",
+    "OG_272",
+    "KAR_114",
+    "NEW1_041",
+    "EX1_110",
+    "EX1_016",
+    "EX1_298",
+    "OG_133"
+  ]
+}

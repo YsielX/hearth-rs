@@ -1,0 +1,132 @@
+{
+  "name": "Ladder 2016-11: blisterguy's Miniature Warfare Druid Deck",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/blisterguys-miniature-warfare-druid-deck/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "blisterguy's Miniature Warfare Druid Deck",
+  "source_published": "2016-11-10",
+  "source_cards": [
+    {
+      "name": "Innervate",
+      "count": 2
+    },
+    {
+      "name": "Power of the Wild",
+      "count": 2
+    },
+    {
+      "name": "Cenarius",
+      "count": 1
+    },
+    {
+      "name": "Novice Engineer",
+      "count": 2
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    },
+    {
+      "name": "Coldlight Oracle",
+      "count": 2
+    },
+    {
+      "name": "Hobgoblin",
+      "count": 2
+    },
+    {
+      "name": "Questing Adventurer",
+      "count": 2
+    },
+    {
+      "name": "Ancient Brewmaster",
+      "count": 2
+    },
+    {
+      "name": "Gnomish Inventor",
+      "count": 2
+    },
+    {
+      "name": "Antique Healbot",
+      "count": 1
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    },
+    {
+      "name": "Loatheb",
+      "count": 1
+    },
+    {
+      "name": "Mukla's Champion",
+      "count": 1
+    },
+    {
+      "name": "Baron Geddon",
+      "count": 1
+    },
+    {
+      "name": "Dr. Boom",
+      "count": 1
+    },
+    {
+      "name": "Chromaggus",
+      "count": 1
+    },
+    {
+      "name": "Alexstrasza",
+      "count": 1
+    },
+    {
+      "name": "North Sea Kraken",
+      "count": 2
+    },
+    {
+      "name": "Onyxia",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_169",
+    "EX1_169",
+    "EX1_160",
+    "EX1_160",
+    "EX1_573",
+    "EX1_015",
+    "EX1_015",
+    "LOE_077",
+    "EX1_050",
+    "EX1_050",
+    "GVG_104",
+    "GVG_104",
+    "EX1_044",
+    "EX1_044",
+    "EX1_057",
+    "EX1_057",
+    "CS2_147",
+    "CS2_147",
+    "GVG_069",
+    "EX1_284",
+    "EX1_284",
+    "FP1_030",
+    "AT_090",
+    "EX1_249",
+    "GVG_110",
+    "BRM_031",
+    "EX1_561",
+    "AT_103",
+    "AT_103",
+    "EX1_562"
+  ]
+}

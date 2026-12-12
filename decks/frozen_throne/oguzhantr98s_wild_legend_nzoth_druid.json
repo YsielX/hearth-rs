@@ -1,0 +1,136 @@
+{
+  "name": "Ladder 2017-05: oguzhanTR98's Wild Legend N'Zoth Druid",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "nzoth_deathrattle",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/oguzhantr98s-wild-legend-nzoth-druid/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "oguzhanTR98's Wild Legend N'Zoth Druid",
+  "source_published": "2017-05-04",
+  "source_cards": [
+    {
+      "name": "Innervate",
+      "count": 2
+    },
+    {
+      "name": "Living Roots",
+      "count": 2
+    },
+    {
+      "name": "Wild Growth",
+      "count": 2
+    },
+    {
+      "name": "Wrath",
+      "count": 2
+    },
+    {
+      "name": "Feral Rage",
+      "count": 2
+    },
+    {
+      "name": "Mulch",
+      "count": 1
+    },
+    {
+      "name": "Swipe",
+      "count": 2
+    },
+    {
+      "name": "Fandral Staghelm",
+      "count": 1
+    },
+    {
+      "name": "Nourish",
+      "count": 2
+    },
+    {
+      "name": "Ancient of War",
+      "count": 1
+    },
+    {
+      "name": "Malorne",
+      "count": 1
+    },
+    {
+      "name": "Aviana",
+      "count": 1
+    },
+    {
+      "name": "Kun the Forgotten King",
+      "count": 1
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Piloted Shredder",
+      "count": 2
+    },
+    {
+      "name": "Sludge Belcher",
+      "count": 2
+    },
+    {
+      "name": "Spiritsinger Umbra",
+      "count": 1
+    },
+    {
+      "name": "Cairne Bloodhoof",
+      "count": 1
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "Sneed's Old Shredder",
+      "count": 1
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_169",
+    "EX1_169",
+    "AT_037",
+    "AT_037",
+    "CS2_013",
+    "CS2_013",
+    "EX1_154",
+    "EX1_154",
+    "OG_047",
+    "OG_047",
+    "AT_044",
+    "CS2_012",
+    "CS2_012",
+    "OG_044",
+    "EX1_164",
+    "EX1_164",
+    "EX1_178",
+    "GVG_035",
+    "AT_045",
+    "CFM_308",
+    "EX1_012",
+    "GVG_096",
+    "GVG_096",
+    "FP1_012",
+    "FP1_012",
+    "UNG_900",
+    "EX1_110",
+    "EX1_016",
+    "GVG_114",
+    "OG_133"
+  ]
+}

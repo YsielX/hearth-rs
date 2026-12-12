@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2017-04: Meta Breaker #2",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/meta-breaker-2/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Meta Breaker #2",
+  "source_published": "2017-04-05",
+  "source_cards": [
+    {
+      "name": "Awaken the Makers",
+      "count": 1
+    },
+    {
+      "name": "Crystalline Oracle",
+      "count": 2
+    },
+    {
+      "name": "Pint-Size Potion",
+      "count": 2
+    },
+    {
+      "name": "Potion of Madness",
+      "count": 2
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 2
+    },
+    {
+      "name": "Radiant Elemental",
+      "count": 2
+    },
+    {
+      "name": "Shadow Visions",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 2
+    },
+    {
+      "name": "Holy Nova",
+      "count": 1
+    },
+    {
+      "name": "Tortollan Shellraiser",
+      "count": 1
+    },
+    {
+      "name": "Lyra the Sunshard",
+      "count": 1
+    },
+    {
+      "name": "Shifting Shade",
+      "count": 2
+    },
+    {
+      "name": "Dragonfire Potion",
+      "count": 1
+    },
+    {
+      "name": "Free From Amber",
+      "count": 2
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Loot Hoarder",
+      "count": 2
+    },
+    {
+      "name": "Cairne Bloodhoof",
+      "count": 1
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "UNG_940",
+    "UNG_032",
+    "UNG_032",
+    "CFM_661",
+    "CFM_661",
+    "CFM_603",
+    "CFM_603",
+    "CS2_004",
+    "CS2_004",
+    "UNG_034",
+    "UNG_034",
+    "UNG_029",
+    "UNG_029",
+    "EX1_622",
+    "EX1_622",
+    "CS2_234",
+    "CS2_234",
+    "CS1_112",
+    "UNG_037",
+    "UNG_963",
+    "OG_335",
+    "OG_335",
+    "CFM_662",
+    "UNG_854",
+    "UNG_854",
+    "EX1_012",
+    "EX1_096",
+    "EX1_096",
+    "EX1_110",
+    "OG_133"
+  ]
+}

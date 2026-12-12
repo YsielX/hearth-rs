@@ -213,7 +213,7 @@ class TrainingTest(unittest.TestCase):
 
     def test_frozen_throne_deck_corpus_is_runnable(self) -> None:
         paths = sorted((ROOT / "decks/frozen_throne").glob("*.json"))
-        self.assertEqual(len(paths), 354)
+        self.assertEqual(len(paths), 2052)
         decks = [Deck.from_file(path) for path in paths]
         self.assertEqual({deck.card_class for deck in decks}, set(DEFAULT_CLASSES))
         self.assertGreaterEqual(sum(deck.bc_eligible for deck in decks), 25)

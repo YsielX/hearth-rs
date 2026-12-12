@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2017-05: Fibonacci's Un'Goro Control Dragon Warrior (May 2017, Season 38)",
+  "class": "warrior",
+  "hero_power": "HERO_01bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/fibonaccis-ungoro-control-dragon-warrior-may-2017-season-38/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Fibonacci's Un'Goro Control Dragon Warrior (May 2017, Season 38)",
+  "source_published": "2017-05-07",
+  "source_cards": [
+    {
+      "name": "Execute",
+      "count": 2
+    },
+    {
+      "name": "Shield Slam",
+      "count": 2
+    },
+    {
+      "name": "Whirlwind",
+      "count": 1
+    },
+    {
+      "name": "Armorsmith",
+      "count": 1
+    },
+    {
+      "name": "Fiery War Axe",
+      "count": 2
+    },
+    {
+      "name": "Shield Block",
+      "count": 2
+    },
+    {
+      "name": "Sleep with the Fishes",
+      "count": 2
+    },
+    {
+      "name": "Ravaging Ghoul",
+      "count": 2
+    },
+    {
+      "name": "Alley Armorsmith",
+      "count": 2
+    },
+    {
+      "name": "Brawl",
+      "count": 1
+    },
+    {
+      "name": "Grommash Hellscream",
+      "count": 1
+    },
+    {
+      "name": "Netherspite Historian",
+      "count": 2
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 2
+    },
+    {
+      "name": "Gluttonous Ooze",
+      "count": 1
+    },
+    {
+      "name": "Elise the Trailblazer",
+      "count": 1
+    },
+    {
+      "name": "Book Wyrm",
+      "count": 2
+    },
+    {
+      "name": "Primordial Drake",
+      "count": 2
+    },
+    {
+      "name": "Alexstrasza",
+      "count": 1
+    },
+    {
+      "name": "Ysera",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_108",
+    "CS2_108",
+    "EX1_410",
+    "EX1_410",
+    "EX1_400",
+    "EX1_402",
+    "CS2_106",
+    "CS2_106",
+    "EX1_606",
+    "EX1_606",
+    "CFM_716",
+    "CFM_716",
+    "OG_149",
+    "OG_149",
+    "CFM_756",
+    "CFM_756",
+    "EX1_407",
+    "EX1_414",
+    "KAR_062",
+    "KAR_062",
+    "EX1_007",
+    "EX1_007",
+    "UNG_946",
+    "UNG_851",
+    "KAR_033",
+    "KAR_033",
+    "UNG_848",
+    "UNG_848",
+    "EX1_561",
+    "EX1_572"
+  ]
+}

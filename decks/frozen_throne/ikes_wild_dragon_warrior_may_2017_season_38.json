@@ -1,0 +1,132 @@
+{
+  "name": "Ladder 2017-05: Ike's Wild Dragon Warrior (May 2017, Season 38)",
+  "class": "warrior",
+  "hero_power": "HERO_01bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/ikes-wild-dragon-warrior-may-2017-season-38/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Ike's Wild Dragon Warrior (May 2017, Season 38)",
+  "source_published": "2017-05-14",
+  "source_cards": [
+    {
+      "name": "N'Zoth's First Mate",
+      "count": 2
+    },
+    {
+      "name": "Alexstrasza's Champion",
+      "count": 2
+    },
+    {
+      "name": "Fiery War Axe",
+      "count": 2
+    },
+    {
+      "name": "Frothing Berserker",
+      "count": 2
+    },
+    {
+      "name": "Death's Bite",
+      "count": 2
+    },
+    {
+      "name": "Kor'kron Elite",
+      "count": 2
+    },
+    {
+      "name": "Malkorok",
+      "count": 1
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Sir Finley Mrrgglton",
+      "count": 1
+    },
+    {
+      "name": "Faerie Dragon",
+      "count": 2
+    },
+    {
+      "name": "Golakka Crawler",
+      "count": 1
+    },
+    {
+      "name": "Blackwing Technician",
+      "count": 1
+    },
+    {
+      "name": "Twilight Guardian",
+      "count": 2
+    },
+    {
+      "name": "Blackwing Corruptor",
+      "count": 2
+    },
+    {
+      "name": "Loatheb",
+      "count": 1
+    },
+    {
+      "name": "Book Wyrm",
+      "count": 1
+    },
+    {
+      "name": "Drakonid Crusher",
+      "count": 2
+    },
+    {
+      "name": "Dr. Boom",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros the Firelord",
+      "count": 1
+    },
+    {
+      "name": "Deathwing",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_312",
+    "OG_312",
+    "AT_071",
+    "AT_071",
+    "CS2_106",
+    "CS2_106",
+    "EX1_604",
+    "EX1_604",
+    "FP1_021",
+    "FP1_021",
+    "NEW1_011",
+    "NEW1_011",
+    "OG_220",
+    "CFM_637",
+    "LOE_076",
+    "NEW1_023",
+    "NEW1_023",
+    "UNG_807",
+    "BRM_033",
+    "AT_017",
+    "AT_017",
+    "BRM_034",
+    "BRM_034",
+    "FP1_030",
+    "KAR_033",
+    "BRM_024",
+    "BRM_024",
+    "GVG_110",
+    "EX1_298",
+    "NEW1_030"
+  ]
+}

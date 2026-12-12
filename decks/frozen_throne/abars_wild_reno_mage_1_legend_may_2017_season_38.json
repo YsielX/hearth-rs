@@ -1,0 +1,172 @@
+{
+  "name": "Ladder 2017-05: Abar's Wild Reno Mage - #1 Legend (May 2017, Season 38)",
+  "class": "mage",
+  "hero_power": "HERO_08bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/abars-wild-reno-mage-1-legend-may-2017-season-38/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Abar's Wild Reno Mage - #1 Legend (May 2017, Season 38)",
+  "source_published": "2017-05-20",
+  "source_cards": [
+    {
+      "name": "Forbidden Flame",
+      "count": 1
+    },
+    {
+      "name": "Flamecannon",
+      "count": 1
+    },
+    {
+      "name": "Frostbolt",
+      "count": 1
+    },
+    {
+      "name": "Primordial Glyph",
+      "count": 1
+    },
+    {
+      "name": "Arcane Intellect",
+      "count": 1
+    },
+    {
+      "name": "Forgotten Torch",
+      "count": 1
+    },
+    {
+      "name": "Frost Nova",
+      "count": 1
+    },
+    {
+      "name": "Ice Barrier",
+      "count": 1
+    },
+    {
+      "name": "Ice Block",
+      "count": 1
+    },
+    {
+      "name": "Volcanic Potion",
+      "count": 1
+    },
+    {
+      "name": "Fireball",
+      "count": 1
+    },
+    {
+      "name": "Kazakus",
+      "count": 1
+    },
+    {
+      "name": "Polymorph",
+      "count": 1
+    },
+    {
+      "name": "Meteor",
+      "count": 1
+    },
+    {
+      "name": "Archmage Antonidas",
+      "count": 1
+    },
+    {
+      "name": "Firelands Portal",
+      "count": 1
+    },
+    {
+      "name": "Flamestrike",
+      "count": 1
+    },
+    {
+      "name": "Inkmaster Solia",
+      "count": 1
+    },
+    {
+      "name": "Acidic Swamp Ooze",
+      "count": 1
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 1
+    },
+    {
+      "name": "Mad Scientist",
+      "count": 1
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    },
+    {
+      "name": "Antique Healbot",
+      "count": 1
+    },
+    {
+      "name": "Azure Drake",
+      "count": 1
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Sludge Belcher",
+      "count": 1
+    },
+    {
+      "name": "Reno Jackson",
+      "count": 1
+    },
+    {
+      "name": "Dr. Boom",
+      "count": 1
+    },
+    {
+      "name": "Alexstrasza",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_086",
+    "GVG_001",
+    "CS2_024",
+    "UNG_941",
+    "CS2_023",
+    "LOE_002",
+    "CS2_026",
+    "EX1_289",
+    "EX1_295",
+    "CFM_065",
+    "CS2_029",
+    "CFM_621",
+    "CS2_022",
+    "UNG_955",
+    "EX1_559",
+    "KAR_076",
+    "CS2_032",
+    "CFM_687",
+    "EX1_066",
+    "EX1_012",
+    "NEW1_021",
+    "FP1_004",
+    "LOE_077",
+    "GVG_069",
+    "EX1_284",
+    "BRM_028",
+    "FP1_012",
+    "LOE_011",
+    "GVG_110",
+    "EX1_561"
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-07: Control's Aggro Token Druid - Hearthstone Wild Open Finals 2017",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "token",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/controls-aggro-token-druid-hearthstone-wild-open-finals-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Control's Aggro Token Druid - Hearthstone Wild Open Finals 2017",
+  "source_published": "2017-07-01",
+  "source_cards": [
+    {
+      "name": "Innervate",
+      "count": 2
+    },
+    {
+      "name": "Living Roots",
+      "count": 2
+    },
+    {
+      "name": "Mark of the Lotus",
+      "count": 2
+    },
+    {
+      "name": "Mark of the Wild",
+      "count": 1
+    },
+    {
+      "name": "Mark of Y'Shaarj",
+      "count": 2
+    },
+    {
+      "name": "Power of the Wild",
+      "count": 2
+    },
+    {
+      "name": "Savage Roar",
+      "count": 2
+    },
+    {
+      "name": "Living Mana",
+      "count": 2
+    },
+    {
+      "name": "Bloodsail Corsair",
+      "count": 2
+    },
+    {
+      "name": "Dragon Egg",
+      "count": 2
+    },
+    {
+      "name": "Fire Fly",
+      "count": 1
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Sir Finley Mrrgglton",
+      "count": 1
+    },
+    {
+      "name": "Echoing Ooze",
+      "count": 2
+    },
+    {
+      "name": "Golakka Crawler",
+      "count": 2
+    },
+    {
+      "name": "Haunted Creeper",
+      "count": 2
+    },
+    {
+      "name": "Jeeves",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_169",
+    "EX1_169",
+    "AT_037",
+    "AT_037",
+    "CFM_614",
+    "CFM_614",
+    "CS2_009",
+    "OG_048",
+    "OG_048",
+    "EX1_160",
+    "EX1_160",
+    "CS2_011",
+    "CS2_011",
+    "UNG_111",
+    "UNG_111",
+    "NEW1_025",
+    "NEW1_025",
+    "BRM_022",
+    "BRM_022",
+    "UNG_809",
+    "CFM_637",
+    "LOE_076",
+    "FP1_003",
+    "FP1_003",
+    "UNG_807",
+    "UNG_807",
+    "FP1_002",
+    "FP1_002",
+    "GVG_094",
+    "GVG_094"
+  ]
+}

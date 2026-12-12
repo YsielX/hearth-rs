@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-08: Theo Top 20 Legend DK Tempo Warrior",
+  "class": "warrior",
+  "hero_power": "HERO_01bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "tempo",
+  "strategy": "tempo",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/theo-top-20-legend-dk-tempo-warrior/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Theo Top 20 Legend DK Tempo Warrior",
+  "source_published": "2017-08-30",
+  "source_cards": [
+    {
+      "name": "Blood To Ichor",
+      "count": 2
+    },
+    {
+      "name": "Execute",
+      "count": 2
+    },
+    {
+      "name": "Slam",
+      "count": 2
+    },
+    {
+      "name": "Armorsmith",
+      "count": 2
+    },
+    {
+      "name": "Battle Rage",
+      "count": 2
+    },
+    {
+      "name": "Fiery War Axe",
+      "count": 2
+    },
+    {
+      "name": "Frothing Berserker",
+      "count": 2
+    },
+    {
+      "name": "Ravaging Ghoul",
+      "count": 2
+    },
+    {
+      "name": "Blood Razor",
+      "count": 2
+    },
+    {
+      "name": "Bloodhoof Brave",
+      "count": 2
+    },
+    {
+      "name": "Kor'kron Elite",
+      "count": 2
+    },
+    {
+      "name": "Grommash Hellscream",
+      "count": 1
+    },
+    {
+      "name": "Scourgelord Garrosh",
+      "count": 1
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 2
+    },
+    {
+      "name": "The Black Knight",
+      "count": 1
+    },
+    {
+      "name": "Cairne Bloodhoof",
+      "count": 1
+    },
+    {
+      "name": "Bonemare",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_314",
+    "OG_314",
+    "CS2_108",
+    "CS2_108",
+    "EX1_391",
+    "EX1_391",
+    "EX1_402",
+    "EX1_402",
+    "EX1_392",
+    "EX1_392",
+    "CS2_106",
+    "CS2_106",
+    "EX1_604",
+    "EX1_604",
+    "OG_149",
+    "OG_149",
+    "ICC_064",
+    "ICC_064",
+    "OG_218",
+    "OG_218",
+    "NEW1_011",
+    "NEW1_011",
+    "EX1_414",
+    "ICC_834",
+    "EX1_007",
+    "EX1_007",
+    "EX1_002",
+    "EX1_110",
+    "ICC_705",
+    "ICC_705"
+  ]
+}

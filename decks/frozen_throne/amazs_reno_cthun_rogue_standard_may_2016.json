@@ -1,0 +1,172 @@
+{
+  "name": "Ladder 2016-05: Amaz's Reno C'Thun Rogue (Standard, May 2016)",
+  "class": "rogue",
+  "hero_power": "HERO_03bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/amazs-reno-cthun-rogue-standard-may-2016/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Amaz's Reno C'Thun Rogue (Standard, May 2016)",
+  "source_published": "2016-05-25",
+  "source_cards": [
+    {
+      "name": "Backstab",
+      "count": 1
+    },
+    {
+      "name": "Preparation",
+      "count": 1
+    },
+    {
+      "name": "Shadowstep",
+      "count": 1
+    },
+    {
+      "name": "Eviscerate",
+      "count": 1
+    },
+    {
+      "name": "Fan of Knives",
+      "count": 1
+    },
+    {
+      "name": "Patient Assassin",
+      "count": 1
+    },
+    {
+      "name": "Sap",
+      "count": 1
+    },
+    {
+      "name": "Undercity Huckster",
+      "count": 1
+    },
+    {
+      "name": "Edwin VanCleef",
+      "count": 1
+    },
+    {
+      "name": "Perdition's Blade",
+      "count": 1
+    },
+    {
+      "name": "Shadow Strike",
+      "count": 1
+    },
+    {
+      "name": "SI:7 Agent",
+      "count": 1
+    },
+    {
+      "name": "Dark Iron Skulker",
+      "count": 1
+    },
+    {
+      "name": "Tomb Pillager",
+      "count": 1
+    },
+    {
+      "name": "Shadowcaster",
+      "count": 1
+    },
+    {
+      "name": "Sprint",
+      "count": 1
+    },
+    {
+      "name": "Blade of C'Thun",
+      "count": 1
+    },
+    {
+      "name": "Acidic Swamp Ooze",
+      "count": 1
+    },
+    {
+      "name": "Beckoner of Evil",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 1
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    },
+    {
+      "name": "Disciple of C'Thun",
+      "count": 1
+    },
+    {
+      "name": "Twilight Elder",
+      "count": 1
+    },
+    {
+      "name": "C'Thun's Chosen",
+      "count": 1
+    },
+    {
+      "name": "Crazed Worshipper",
+      "count": 1
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Harrison Jones",
+      "count": 1
+    },
+    {
+      "name": "Reno Jackson",
+      "count": 1
+    },
+    {
+      "name": "Twin Emperor Vek'lor",
+      "count": 1
+    },
+    {
+      "name": "C'Thun",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_072",
+    "EX1_145",
+    "EX1_144",
+    "EX1_124",
+    "EX1_129",
+    "EX1_522",
+    "EX1_581",
+    "OG_330",
+    "EX1_613",
+    "EX1_133",
+    "OG_176",
+    "EX1_134",
+    "BRM_008",
+    "LOE_012",
+    "OG_291",
+    "CS2_077",
+    "OG_282",
+    "EX1_066",
+    "OG_281",
+    "NEW1_021",
+    "LOE_077",
+    "OG_162",
+    "OG_286",
+    "OG_283",
+    "OG_321",
+    "BRM_028",
+    "EX1_558",
+    "LOE_011",
+    "OG_131",
+    "OG_280"
+  ]
+}

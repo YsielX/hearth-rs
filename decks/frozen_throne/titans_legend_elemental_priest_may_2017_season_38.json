@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2017-05: Titan's Legend Elemental Priest (May 2017, Season 38)",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "elemental",
+  "strategy": "midrange",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/titans-legend-elemental-priest-may-2017-season-38/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Titan's Legend Elemental Priest (May 2017, Season 38)",
+  "source_published": "2017-05-08",
+  "source_cards": [
+    {
+      "name": "Inner Fire",
+      "count": 2
+    },
+    {
+      "name": "Northshire Cleric",
+      "count": 2
+    },
+    {
+      "name": "Potion of Madness",
+      "count": 2
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 2
+    },
+    {
+      "name": "Divine Spirit",
+      "count": 2
+    },
+    {
+      "name": "Radiant Elemental",
+      "count": 2
+    },
+    {
+      "name": "Shadow Visions",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 2
+    },
+    {
+      "name": "Kabal Talonpriest",
+      "count": 2
+    },
+    {
+      "name": "Lyra the Sunshard",
+      "count": 1
+    },
+    {
+      "name": "Priest of the Feast",
+      "count": 1
+    },
+    {
+      "name": "Fire Fly",
+      "count": 1
+    },
+    {
+      "name": "Igneous Elemental",
+      "count": 1
+    },
+    {
+      "name": "Tar Creeper",
+      "count": 2
+    },
+    {
+      "name": "Kooky Chemist",
+      "count": 1
+    },
+    {
+      "name": "Elise the Trailblazer",
+      "count": 1
+    },
+    {
+      "name": "Servant of Kalimos",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS1_129",
+    "CS1_129",
+    "CS2_235",
+    "CS2_235",
+    "CFM_603",
+    "CFM_603",
+    "CS2_004",
+    "CS2_004",
+    "CS2_236",
+    "CS2_236",
+    "UNG_034",
+    "UNG_034",
+    "UNG_029",
+    "UNG_029",
+    "EX1_622",
+    "EX1_622",
+    "CS2_234",
+    "CS2_234",
+    "CFM_626",
+    "CFM_626",
+    "UNG_963",
+    "KAR_035",
+    "UNG_809",
+    "UNG_845",
+    "UNG_928",
+    "UNG_928",
+    "CFM_063",
+    "UNG_851",
+    "UNG_816",
+    "UNG_816"
+  ]
+}

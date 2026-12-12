@@ -1,0 +1,112 @@
+{
+  "name": "Ladder 2017-10: Warlock Zoo Deck List - A Peek to the Past",
+  "class": "warlock",
+  "hero_power": "HERO_07bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "zoo",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/warlock-zoo-deck-list-peek-past/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Warlock Zoo Deck List - A Peek to the Past",
+  "source_published": "2017-10-04",
+  "source_cards": [
+    {
+      "name": "Flame Imp",
+      "count": 2
+    },
+    {
+      "name": "Soulfire",
+      "count": 2
+    },
+    {
+      "name": "Voidwalker",
+      "count": 2
+    },
+    {
+      "name": "Doomguard",
+      "count": 2
+    },
+    {
+      "name": "Young Priestess",
+      "count": 2
+    },
+    {
+      "name": "Acidic Swamp Ooze",
+      "count": 2
+    },
+    {
+      "name": "Dire Wolf Alpha",
+      "count": 2
+    },
+    {
+      "name": "Faerie Dragon",
+      "count": 2
+    },
+    {
+      "name": "Knife Juggler",
+      "count": 2
+    },
+    {
+      "name": "Harvest Golem",
+      "count": 2
+    },
+    {
+      "name": "Scarlet Crusader",
+      "count": 2
+    },
+    {
+      "name": "Shattered Sun Cleric",
+      "count": 2
+    },
+    {
+      "name": "Chillwind Yeti",
+      "count": 2
+    },
+    {
+      "name": "Dark Iron Dwarf",
+      "count": 2
+    },
+    {
+      "name": "Argent Commander",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_319",
+    "EX1_319",
+    "EX1_308",
+    "EX1_308",
+    "CS2_065",
+    "CS2_065",
+    "EX1_310",
+    "EX1_310",
+    "EX1_004",
+    "EX1_004",
+    "EX1_066",
+    "EX1_066",
+    "EX1_162",
+    "EX1_162",
+    "NEW1_023",
+    "NEW1_023",
+    "NEW1_019",
+    "NEW1_019",
+    "EX1_556",
+    "EX1_556",
+    "EX1_020",
+    "EX1_020",
+    "EX1_019",
+    "EX1_019",
+    "CS2_182",
+    "CS2_182",
+    "EX1_046",
+    "EX1_046",
+    "EX1_067",
+    "EX1_067"
+  ]
+}

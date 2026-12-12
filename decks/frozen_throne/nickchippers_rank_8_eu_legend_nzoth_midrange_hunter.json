@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2016-06: NickChipper's Rank 8 EU Legend N'Zoth Midrange Hunter",
+  "class": "hunter",
+  "hero_power": "HERO_05bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "nzoth_deathrattle",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/nickchippers-rank-8-eu-legend-nzoth-midrange-hunter/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "NickChipper's Rank 8 EU Legend N'Zoth Midrange Hunter",
+  "source_published": "2016-06-01",
+  "source_cards": [
+    {
+      "name": "Fiery Bat",
+      "count": 2
+    },
+    {
+      "name": "Bear Trap",
+      "count": 1
+    },
+    {
+      "name": "King's Elekk",
+      "count": 2
+    },
+    {
+      "name": "Quick Shot",
+      "count": 1
+    },
+    {
+      "name": "Snake Trap",
+      "count": 1
+    },
+    {
+      "name": "Animal Companion",
+      "count": 2
+    },
+    {
+      "name": "Eaglehorn Bow",
+      "count": 1
+    },
+    {
+      "name": "Kill Command",
+      "count": 2
+    },
+    {
+      "name": "Unleash the Hounds",
+      "count": 2
+    },
+    {
+      "name": "Houndmaster",
+      "count": 2
+    },
+    {
+      "name": "Infested Wolf",
+      "count": 2
+    },
+    {
+      "name": "Tundra Rhino",
+      "count": 2
+    },
+    {
+      "name": "Savannah Highmane",
+      "count": 2
+    },
+    {
+      "name": "Call of the Wild",
+      "count": 2
+    },
+    {
+      "name": "Huge Toad",
+      "count": 2
+    },
+    {
+      "name": "Knife Juggler",
+      "count": 2
+    },
+    {
+      "name": "Stampeding Kodo",
+      "count": 1
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_179",
+    "OG_179",
+    "AT_060",
+    "AT_058",
+    "AT_058",
+    "BRM_013",
+    "EX1_554",
+    "NEW1_031",
+    "NEW1_031",
+    "EX1_536",
+    "EX1_539",
+    "EX1_539",
+    "EX1_538",
+    "EX1_538",
+    "DS1_070",
+    "DS1_070",
+    "OG_216",
+    "OG_216",
+    "DS1_178",
+    "DS1_178",
+    "EX1_534",
+    "EX1_534",
+    "OG_211",
+    "OG_211",
+    "LOE_046",
+    "LOE_046",
+    "NEW1_019",
+    "NEW1_019",
+    "NEW1_041",
+    "OG_133"
+  ]
+}

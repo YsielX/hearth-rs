@@ -1,0 +1,172 @@
+{
+  "name": "Ladder 2016-05: Full legendary deck, played just for fun!!! (Standard Season 26)",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/full-legendary-deck-played-just-for-fun-standard-season-26/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Full legendary deck, played just for fun!!! (Standard Season 26)",
+  "source_published": "2016-05-26",
+  "source_cards": [
+    {
+      "name": "Ragnaros, Lightlord",
+      "count": 1
+    },
+    {
+      "name": "Tirion Fordring",
+      "count": 1
+    },
+    {
+      "name": "Shifter Zerus",
+      "count": 1
+    },
+    {
+      "name": "Sir Finley Mrrgglton",
+      "count": 1
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Lorewalker Cho",
+      "count": 1
+    },
+    {
+      "name": "Millhouse Manastorm",
+      "count": 1
+    },
+    {
+      "name": "Eydis Darkbane",
+      "count": 1
+    },
+    {
+      "name": "Fjola Lightbane",
+      "count": 1
+    },
+    {
+      "name": "King Mukla",
+      "count": 1
+    },
+    {
+      "name": "Tinkmaster Overspark",
+      "count": 1
+    },
+    {
+      "name": "Elise Starseeker",
+      "count": 1
+    },
+    {
+      "name": "The Black Knight",
+      "count": 1
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Harrison Jones",
+      "count": 1
+    },
+    {
+      "name": "Justicar Trueheart",
+      "count": 1
+    },
+    {
+      "name": "Leeroy Jenkins",
+      "count": 1
+    },
+    {
+      "name": "Nexus-Champion Saraad",
+      "count": 1
+    },
+    {
+      "name": "Cairne Bloodhoof",
+      "count": 1
+    },
+    {
+      "name": "Hogger",
+      "count": 1
+    },
+    {
+      "name": "Mukla, Tyrant of the Vale",
+      "count": 1
+    },
+    {
+      "name": "Reno Jackson",
+      "count": 1
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "Baron Geddon",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros the Firelord",
+      "count": 1
+    },
+    {
+      "name": "Alexstrasza",
+      "count": 1
+    },
+    {
+      "name": "Nefarian",
+      "count": 1
+    },
+    {
+      "name": "Deathwing, Dragonlord",
+      "count": 1
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    },
+    {
+      "name": "Y'Shaarj, Rage Unbound",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_229",
+    "EX1_383",
+    "OG_123",
+    "LOE_076",
+    "EX1_012",
+    "EX1_100",
+    "NEW1_029",
+    "AT_131",
+    "AT_129",
+    "EX1_014",
+    "EX1_083",
+    "LOE_079",
+    "EX1_002",
+    "BRM_028",
+    "EX1_558",
+    "AT_132",
+    "EX1_116",
+    "AT_127",
+    "EX1_110",
+    "NEW1_040",
+    "OG_122",
+    "LOE_011",
+    "EX1_016",
+    "EX1_249",
+    "EX1_298",
+    "EX1_561",
+    "BRM_030",
+    "OG_317",
+    "OG_133",
+    "OG_042"
+  ]
+}

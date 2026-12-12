@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2017-08: Titan's Frozen Throne C'Thun Warrior (August 2017)",
+  "class": "warrior",
+  "hero_power": "HERO_01bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/titans-frozen-throne-cthun-warrior-august-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Titan's Frozen Throne C'Thun Warrior (August 2017)",
+  "source_published": "2017-08-18",
+  "source_cards": [
+    {
+      "name": "Execute",
+      "count": 2
+    },
+    {
+      "name": "Shield Slam",
+      "count": 2
+    },
+    {
+      "name": "Fiery War Axe",
+      "count": 2
+    },
+    {
+      "name": "Shield Block",
+      "count": 2
+    },
+    {
+      "name": "Sleep with the Fishes",
+      "count": 1
+    },
+    {
+      "name": "Ravaging Ghoul",
+      "count": 1
+    },
+    {
+      "name": "Blood Razor",
+      "count": 1
+    },
+    {
+      "name": "Brawl",
+      "count": 2
+    },
+    {
+      "name": "Ancient Shieldbearer",
+      "count": 2
+    },
+    {
+      "name": "Scourgelord Garrosh",
+      "count": 1
+    },
+    {
+      "name": "Beckoner of Evil",
+      "count": 2
+    },
+    {
+      "name": "Dirty Rat",
+      "count": 2
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 2
+    },
+    {
+      "name": "Disciple of C'Thun",
+      "count": 2
+    },
+    {
+      "name": "Stonehill Defender",
+      "count": 1
+    },
+    {
+      "name": "C'Thun's Chosen",
+      "count": 2
+    },
+    {
+      "name": "Skulking Geist",
+      "count": 1
+    },
+    {
+      "name": "Twin Emperor Vek'lor",
+      "count": 1
+    },
+    {
+      "name": "C'Thun",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_108",
+    "CS2_108",
+    "EX1_410",
+    "EX1_410",
+    "CS2_106",
+    "CS2_106",
+    "EX1_606",
+    "EX1_606",
+    "CFM_716",
+    "OG_149",
+    "ICC_064",
+    "EX1_407",
+    "EX1_407",
+    "OG_301",
+    "OG_301",
+    "ICC_834",
+    "OG_281",
+    "OG_281",
+    "CFM_790",
+    "CFM_790",
+    "EX1_007",
+    "EX1_007",
+    "OG_162",
+    "OG_162",
+    "UNG_072",
+    "OG_283",
+    "OG_283",
+    "ICC_701",
+    "OG_131",
+    "OG_280"
+  ]
+}

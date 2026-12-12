@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-05: Control's Wild Legend Egg Druid (May 2017, Season 38)",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/controls-wild-legend-egg-druid-may-2017-season-38/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Control's Wild Legend Egg Druid (May 2017, Season 38)",
+  "source_published": "2017-05-13",
+  "source_cards": [
+    {
+      "name": "Living Roots",
+      "count": 2
+    },
+    {
+      "name": "Mark of the Lotus",
+      "count": 2
+    },
+    {
+      "name": "Mark of the Wild",
+      "count": 2
+    },
+    {
+      "name": "Power of the Wild",
+      "count": 2
+    },
+    {
+      "name": "Savage Roar",
+      "count": 2
+    },
+    {
+      "name": "Soul of the Forest",
+      "count": 2
+    },
+    {
+      "name": "Living Mana",
+      "count": 1
+    },
+    {
+      "name": "Bloodsail Corsair",
+      "count": 2
+    },
+    {
+      "name": "Dragon Egg",
+      "count": 2
+    },
+    {
+      "name": "Fire Fly",
+      "count": 2
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Sir Finley Mrrgglton",
+      "count": 1
+    },
+    {
+      "name": "Echoing Ooze",
+      "count": 2
+    },
+    {
+      "name": "Haunted Creeper",
+      "count": 2
+    },
+    {
+      "name": "Nerubian Egg",
+      "count": 2
+    },
+    {
+      "name": "Defender of Argus",
+      "count": 1
+    },
+    {
+      "name": "Jeeves",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "AT_037",
+    "AT_037",
+    "CFM_614",
+    "CFM_614",
+    "CS2_009",
+    "CS2_009",
+    "EX1_160",
+    "EX1_160",
+    "CS2_011",
+    "CS2_011",
+    "EX1_158",
+    "EX1_158",
+    "UNG_111",
+    "NEW1_025",
+    "NEW1_025",
+    "BRM_022",
+    "BRM_022",
+    "UNG_809",
+    "UNG_809",
+    "CFM_637",
+    "LOE_076",
+    "FP1_003",
+    "FP1_003",
+    "FP1_002",
+    "FP1_002",
+    "FP1_007",
+    "FP1_007",
+    "EX1_093",
+    "GVG_094",
+    "GVG_094"
+  ]
+}

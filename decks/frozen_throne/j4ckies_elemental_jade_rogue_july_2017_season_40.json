@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-07: J4CKIE's Elemental Rogue (July 2017, Season 40)",
+  "class": "rogue",
+  "hero_power": "HERO_03bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "jade",
+  "strategy": "midrange",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/j4ckies-elemental-jade-rogue-july-2017-season-40/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "J4CKIE's Elemental Rogue (July 2017, Season 40)",
+  "source_published": "2017-07-20",
+  "source_cards": [
+    {
+      "name": "Backstab",
+      "count": 2
+    },
+    {
+      "name": "Swashburglar",
+      "count": 2
+    },
+    {
+      "name": "Eviscerate",
+      "count": 2
+    },
+    {
+      "name": "Undercity Huckster",
+      "count": 2
+    },
+    {
+      "name": "Edwin VanCleef",
+      "count": 1
+    },
+    {
+      "name": "Perdition's Blade",
+      "count": 1
+    },
+    {
+      "name": "SI:7 Agent",
+      "count": 2
+    },
+    {
+      "name": "Shadowcaster",
+      "count": 2
+    },
+    {
+      "name": "Vilespine Slayer",
+      "count": 2
+    },
+    {
+      "name": "Fire Fly",
+      "count": 2
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Igneous Elemental",
+      "count": 1
+    },
+    {
+      "name": "Tar Creeper",
+      "count": 2
+    },
+    {
+      "name": "Fire Plume Phoenix",
+      "count": 2
+    },
+    {
+      "name": "Tol'vir Stoneshaper",
+      "count": 2
+    },
+    {
+      "name": "Servant of Kalimos",
+      "count": 2
+    },
+    {
+      "name": "Blazecaller",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_072",
+    "CS2_072",
+    "KAR_069",
+    "KAR_069",
+    "EX1_124",
+    "EX1_124",
+    "OG_330",
+    "OG_330",
+    "EX1_613",
+    "EX1_133",
+    "EX1_134",
+    "EX1_134",
+    "OG_291",
+    "OG_291",
+    "UNG_064",
+    "UNG_064",
+    "UNG_809",
+    "UNG_809",
+    "CFM_637",
+    "UNG_845",
+    "UNG_928",
+    "UNG_928",
+    "UNG_084",
+    "UNG_084",
+    "UNG_070",
+    "UNG_070",
+    "UNG_816",
+    "UNG_816",
+    "UNG_847",
+    "UNG_847"
+  ]
+}

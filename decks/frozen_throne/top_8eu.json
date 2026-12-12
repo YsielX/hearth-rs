@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2016-07: ШтанУдачи's top 8 dragon warrior (S27 EU)",
+  "class": "warrior",
+  "hero_power": "HERO_01bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "tempo",
+  "strategy": "tempo",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/штанудачи-top-8eu/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "ШтанУдачи's top 8 dragon warrior (S27 EU)",
+  "source_published": "2016-07-02",
+  "source_cards": [
+    {
+      "name": "Blood To Ichor",
+      "count": 2
+    },
+    {
+      "name": "Execute",
+      "count": 2
+    },
+    {
+      "name": "Slam",
+      "count": 2
+    },
+    {
+      "name": "Alexstrasza's Champion",
+      "count": 2
+    },
+    {
+      "name": "Fiery War Axe",
+      "count": 2
+    },
+    {
+      "name": "Frothing Berserker",
+      "count": 2
+    },
+    {
+      "name": "Ravaging Ghoul",
+      "count": 2
+    },
+    {
+      "name": "Kor'kron Elite",
+      "count": 2
+    },
+    {
+      "name": "Malkorok",
+      "count": 1
+    },
+    {
+      "name": "Grommash Hellscream",
+      "count": 1
+    },
+    {
+      "name": "Sir Finley Mrrgglton",
+      "count": 1
+    },
+    {
+      "name": "Faerie Dragon",
+      "count": 1
+    },
+    {
+      "name": "Twilight Guardian",
+      "count": 2
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    },
+    {
+      "name": "Blackwing Corruptor",
+      "count": 2
+    },
+    {
+      "name": "Drakonid Crusher",
+      "count": 2
+    },
+    {
+      "name": "Ragnaros the Firelord",
+      "count": 1
+    },
+    {
+      "name": "Onyxia",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_314",
+    "OG_314",
+    "CS2_108",
+    "CS2_108",
+    "EX1_391",
+    "EX1_391",
+    "AT_071",
+    "AT_071",
+    "CS2_106",
+    "CS2_106",
+    "EX1_604",
+    "EX1_604",
+    "OG_149",
+    "OG_149",
+    "NEW1_011",
+    "NEW1_011",
+    "OG_220",
+    "EX1_414",
+    "LOE_076",
+    "NEW1_023",
+    "AT_017",
+    "AT_017",
+    "EX1_284",
+    "EX1_284",
+    "BRM_034",
+    "BRM_034",
+    "BRM_024",
+    "BRM_024",
+    "EX1_298",
+    "EX1_562"
+  ]
+}

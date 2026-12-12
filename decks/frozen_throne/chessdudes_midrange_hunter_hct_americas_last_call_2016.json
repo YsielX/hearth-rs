@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2016-10: Chessdude's Midrange Hunter - HCT Americas Last Call 2016",
+  "class": "hunter",
+  "hero_power": "HERO_05bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "midrange",
+  "strategy": "midrange",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/chessdudes-midrange-hunter-hct-americas-last-call-2016/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Chessdude's Midrange Hunter - HCT Americas Last Call 2016",
+  "source_published": "2016-10-13",
+  "source_cards": [
+    {
+      "name": "Fiery Bat",
+      "count": 2
+    },
+    {
+      "name": "Kindly Grandmother",
+      "count": 2
+    },
+    {
+      "name": "Quick Shot",
+      "count": 2
+    },
+    {
+      "name": "Animal Companion",
+      "count": 2
+    },
+    {
+      "name": "Deadly Shot",
+      "count": 1
+    },
+    {
+      "name": "Eaglehorn Bow",
+      "count": 2
+    },
+    {
+      "name": "Kill Command",
+      "count": 2
+    },
+    {
+      "name": "Unleash the Hounds",
+      "count": 2
+    },
+    {
+      "name": "Houndmaster",
+      "count": 2
+    },
+    {
+      "name": "Infested Wolf",
+      "count": 2
+    },
+    {
+      "name": "Savannah Highmane",
+      "count": 2
+    },
+    {
+      "name": "Call of the Wild",
+      "count": 1
+    },
+    {
+      "name": "Argent Squire",
+      "count": 2
+    },
+    {
+      "name": "Dire Wolf Alpha",
+      "count": 1
+    },
+    {
+      "name": "Knife Juggler",
+      "count": 2
+    },
+    {
+      "name": "Argent Horserider",
+      "count": 1
+    },
+    {
+      "name": "Barnes",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros the Firelord",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_179",
+    "OG_179",
+    "KAR_005",
+    "KAR_005",
+    "BRM_013",
+    "BRM_013",
+    "NEW1_031",
+    "NEW1_031",
+    "EX1_617",
+    "EX1_536",
+    "EX1_536",
+    "EX1_539",
+    "EX1_539",
+    "EX1_538",
+    "EX1_538",
+    "DS1_070",
+    "DS1_070",
+    "OG_216",
+    "OG_216",
+    "EX1_534",
+    "EX1_534",
+    "OG_211",
+    "EX1_008",
+    "EX1_008",
+    "EX1_162",
+    "NEW1_019",
+    "NEW1_019",
+    "AT_087",
+    "KAR_114",
+    "EX1_298"
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "name": "Ladder 2016-12: MeanManipulationDraft#1",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/meanmanipulationdraft1/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "MeanManipulationDraft#1",
+  "source_published": "2016-12-04",
+  "source_cards": [
+    {
+      "name": "Circle of Healing",
+      "count": 1
+    },
+    {
+      "name": "Pint-Size Potion",
+      "count": 1
+    },
+    {
+      "name": "Potion of Madness",
+      "count": 1
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 2
+    },
+    {
+      "name": "Confuse",
+      "count": 1
+    },
+    {
+      "name": "Embrace the Shadow",
+      "count": 1
+    },
+    {
+      "name": "Kabal Courier",
+      "count": 2
+    },
+    {
+      "name": "Mana Geode",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 2
+    },
+    {
+      "name": "Kabal Talonpriest",
+      "count": 2
+    },
+    {
+      "name": "Auchenai Soulpriest",
+      "count": 1
+    },
+    {
+      "name": "Kabal Chemist",
+      "count": 1
+    },
+    {
+      "name": "Excavated Evil",
+      "count": 1
+    },
+    {
+      "name": "Kabal Songstealer",
+      "count": 2
+    },
+    {
+      "name": "Raza the Chained",
+      "count": 1
+    },
+    {
+      "name": "Cabal Shadow Priest",
+      "count": 2
+    },
+    {
+      "name": "Mistress of Mixtures",
+      "count": 2
+    },
+    {
+      "name": "Hozen Healer",
+      "count": 2
+    },
+    {
+      "name": "Prince Malchezaar",
+      "count": 1
+    },
+    {
+      "name": "Fight Promoter",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_621",
+    "CFM_661",
+    "CFM_603",
+    "CS2_004",
+    "CS2_004",
+    "AT_016",
+    "OG_104",
+    "CFM_649",
+    "CFM_649",
+    "CFM_606",
+    "CFM_606",
+    "EX1_622",
+    "EX1_622",
+    "CFM_626",
+    "CFM_626",
+    "EX1_591",
+    "CFM_619",
+    "LOE_111",
+    "CFM_657",
+    "CFM_657",
+    "CFM_020",
+    "EX1_091",
+    "EX1_091",
+    "CFM_120",
+    "CFM_120",
+    "CFM_067",
+    "CFM_067",
+    "KAR_096",
+    "CFM_328",
+    "CFM_328"
+  ]
+}

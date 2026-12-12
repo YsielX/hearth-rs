@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2016-06: MrYagut's Dragon Rogue (June 2016, Season 27)",
+  "class": "rogue",
+  "hero_power": "HERO_03bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "midrange",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/mryaguts-dragon-rogue-june-2016-season-27/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "MrYagut's Dragon Rogue (June 2016, Season 27)",
+  "source_published": "2016-06-07",
+  "source_cards": [
+    {
+      "name": "Backstab",
+      "count": 2
+    },
+    {
+      "name": "Preparation",
+      "count": 2
+    },
+    {
+      "name": "Deadly Poison",
+      "count": 1
+    },
+    {
+      "name": "Eviscerate",
+      "count": 2
+    },
+    {
+      "name": "Fan of Knives",
+      "count": 2
+    },
+    {
+      "name": "Sap",
+      "count": 2
+    },
+    {
+      "name": "Shiv",
+      "count": 2
+    },
+    {
+      "name": "Edwin VanCleef",
+      "count": 1
+    },
+    {
+      "name": "SI:7 Agent",
+      "count": 2
+    },
+    {
+      "name": "Tomb Pillager",
+      "count": 2
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Twilight Guardian",
+      "count": 2
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    },
+    {
+      "name": "Blackwing Corruptor",
+      "count": 2
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Chillmaw",
+      "count": 1
+    },
+    {
+      "name": "Gadgetzan Auctioneer",
+      "count": 2
+    },
+    {
+      "name": "Malygos",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_072",
+    "CS2_072",
+    "EX1_145",
+    "EX1_145",
+    "CS2_074",
+    "EX1_124",
+    "EX1_124",
+    "EX1_129",
+    "EX1_129",
+    "EX1_581",
+    "EX1_581",
+    "EX1_278",
+    "EX1_278",
+    "EX1_613",
+    "EX1_134",
+    "EX1_134",
+    "LOE_012",
+    "LOE_012",
+    "EX1_012",
+    "AT_017",
+    "AT_017",
+    "EX1_284",
+    "EX1_284",
+    "BRM_034",
+    "BRM_034",
+    "BRM_028",
+    "AT_123",
+    "EX1_095",
+    "EX1_095",
+    "EX1_563"
+  ]
+}

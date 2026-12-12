@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2017-05: Frodan's Wild Dragon Priest (May 2017, Season 38)",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/frodans-wild-dragon-priest-may-2017-season-38/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Frodan's Wild Dragon Priest (May 2017, Season 38)",
+  "source_published": "2017-05-08",
+  "source_cards": [
+    {
+      "name": "Northshire Cleric",
+      "count": 2
+    },
+    {
+      "name": "Potion of Madness",
+      "count": 2
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 2
+    },
+    {
+      "name": "Twilight Whelp",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 1
+    },
+    {
+      "name": "Wyrmrest Agent",
+      "count": 2
+    },
+    {
+      "name": "Kabal Talonpriest",
+      "count": 2
+    },
+    {
+      "name": "Drakonid Operative",
+      "count": 2
+    },
+    {
+      "name": "Dragonfire Potion",
+      "count": 1
+    },
+    {
+      "name": "Netherspite Historian",
+      "count": 2
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    },
+    {
+      "name": "Twilight Guardian",
+      "count": 2
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    },
+    {
+      "name": "Blackwing Corruptor",
+      "count": 2
+    },
+    {
+      "name": "Harrison Jones",
+      "count": 1
+    },
+    {
+      "name": "Book Wyrm",
+      "count": 2
+    },
+    {
+      "name": "Primordial Drake",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_235",
+    "CS2_235",
+    "CFM_603",
+    "CFM_603",
+    "CS2_004",
+    "CS2_004",
+    "BRM_004",
+    "BRM_004",
+    "EX1_622",
+    "CS2_234",
+    "AT_116",
+    "AT_116",
+    "CFM_626",
+    "CFM_626",
+    "CFM_605",
+    "CFM_605",
+    "CFM_662",
+    "KAR_062",
+    "KAR_062",
+    "LOE_077",
+    "AT_017",
+    "AT_017",
+    "EX1_284",
+    "EX1_284",
+    "BRM_034",
+    "BRM_034",
+    "EX1_558",
+    "KAR_033",
+    "KAR_033",
+    "UNG_848"
+  ]
+}

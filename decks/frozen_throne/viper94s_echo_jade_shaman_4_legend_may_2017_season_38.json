@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-05: Viper94's Echo Jade Shaman - #4 Legend (May 2017, Season 38)",
+  "class": "shaman",
+  "hero_power": "HERO_02bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "jade",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/viper94s-echo-jade-shaman-4-legend-may-2017-season-38/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Viper94's Echo Jade Shaman - #4 Legend (May 2017, Season 38)",
+  "source_published": "2017-05-26",
+  "source_cards": [
+    {
+      "name": "Devolve",
+      "count": 2
+    },
+    {
+      "name": "Jade Claws",
+      "count": 2
+    },
+    {
+      "name": "Maelstrom Portal",
+      "count": 2
+    },
+    {
+      "name": "Spirit Echo",
+      "count": 2
+    },
+    {
+      "name": "Hex",
+      "count": 2
+    },
+    {
+      "name": "Hot Spring Guardian",
+      "count": 2
+    },
+    {
+      "name": "Jade Lightning",
+      "count": 2
+    },
+    {
+      "name": "Lightning Storm",
+      "count": 1
+    },
+    {
+      "name": "Mana Tide Totem",
+      "count": 2
+    },
+    {
+      "name": "Jade Spirit",
+      "count": 2
+    },
+    {
+      "name": "Jinyu Waterspeaker",
+      "count": 2
+    },
+    {
+      "name": "Volcano",
+      "count": 2
+    },
+    {
+      "name": "White Eyes",
+      "count": 1
+    },
+    {
+      "name": "Aya Blackpaw",
+      "count": 1
+    },
+    {
+      "name": "Jade Chieftain",
+      "count": 1
+    },
+    {
+      "name": "Thing from Below",
+      "count": 2
+    },
+    {
+      "name": "Stonehill Defender",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CFM_696",
+    "CFM_696",
+    "CFM_717",
+    "CFM_717",
+    "KAR_073",
+    "KAR_073",
+    "UNG_956",
+    "UNG_956",
+    "EX1_246",
+    "EX1_246",
+    "UNG_938",
+    "UNG_938",
+    "CFM_707",
+    "CFM_707",
+    "EX1_259",
+    "EX1_575",
+    "EX1_575",
+    "CFM_715",
+    "CFM_715",
+    "CFM_061",
+    "CFM_061",
+    "UNG_025",
+    "UNG_025",
+    "CFM_324",
+    "CFM_902",
+    "CFM_312",
+    "OG_028",
+    "OG_028",
+    "UNG_072",
+    "UNG_072"
+  ]
+}

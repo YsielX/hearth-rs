@@ -32,7 +32,46 @@ from the simple heuristic bot. Combo, quest and control lists still participate
 in DMC self-play and evaluation, where the learned policy can discover their
 sequencing without treating weak heuristic play as expert data.
 
-Regenerate the corpus from the source pages with:
+## Ladder and tournament decks of 2016-2017
+
+The 354 records above are mostly tournament line-ups, so a class is often one
+list that dozens of players brought: 72 of the 80 Druid decks are Jade Druid,
+58 of 72 Priest decks are Highlander Priest, and only three Rogue decks are not
+combo decks. `scripts/import_ladder_decks.py` adds 1,698 records
+(`source_collection: topdecks_ladder_2016_2017`) from the same site's per-class
+deck listings, published between the release of Whispers of the Old Gods
+(2016-04-26) and the announcement of Kobolds & Catacombs (2017-11-02), when
+every published card was at most a Frozen Throne card. A listed deck was taken
+when the site's staff posted it (under their own name or a known player's) or
+its title names a Legend rank or a tournament; when it is not a combo deck;
+when every card is one this repository runs (none needed a substitution); and
+when fewer than three decks of its class already present were within four
+replaced cards of it, newest lists first. Every added deck was played through
+one game by the heuristic bot.
+
+| Class | Decks before | Decks now | Non-combo archetypes before | now |
+|---|---:|---:|---:|---:|
+| Druid | 80 | 263 | 7 | 108 |
+| Hunter | 11 | 184 | 8 | 113 |
+| Mage | 26 | 232 | 8 | 121 |
+| Paladin | 47 | 257 | 13 | 131 |
+| Priest | 72 | 275 | 8 | 153 |
+| Rogue | 13 | 119 | 3 | 79 |
+| Shaman | 25 | 273 | 7 | 144 |
+| Warlock | 32 | 212 | 13 | 119 |
+| Warrior | 48 | 237 | 10 | 108 |
+
+An archetype is a set of lists joined by steps of at most four replaced cards,
+the rule of the training deck split. The decks use 1,016 different cards (498
+before). The site has been redesigned since the first import: its Frozen Throne
+index no longer lists every deck, so `import_frozen_throne_decks.py` is kept
+for its card rules and should not be rerun to regenerate the first 354 records.
+
+```bash
+.venv/bin/python scripts/import_ladder_decks.py --cache /tmp/deck-pages
+```
+
+Regenerate the first 354 records from the source pages (see the note above) with:
 
 ```bash
 .venv/bin/python scripts/import_frozen_throne_decks.py

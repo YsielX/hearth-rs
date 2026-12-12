@@ -1,0 +1,112 @@
+{
+  "name": "Ladder 2017-04: Cassia's Elemental Mage - Top 100 Legend (April 2017, Season 37)",
+  "class": "mage",
+  "hero_power": "HERO_08bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "elemental",
+  "strategy": "midrange",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/cassias-elemental-mage-top-100-legend-april-2017-season-37/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Cassia's Elemental Mage - Top 100 Legend (April 2017, Season 37)",
+  "source_published": "2017-04-23",
+  "source_cards": [
+    {
+      "name": "Flame Geyser",
+      "count": 2
+    },
+    {
+      "name": "Mana Wyrm",
+      "count": 2
+    },
+    {
+      "name": "Frostbolt",
+      "count": 2
+    },
+    {
+      "name": "Primordial Glyph",
+      "count": 2
+    },
+    {
+      "name": "Shatter",
+      "count": 2
+    },
+    {
+      "name": "Sorcerer's Apprentice",
+      "count": 2
+    },
+    {
+      "name": "Arcane Intellect",
+      "count": 2
+    },
+    {
+      "name": "Fireball",
+      "count": 2
+    },
+    {
+      "name": "Steam Surger",
+      "count": 2
+    },
+    {
+      "name": "Water Elemental",
+      "count": 2
+    },
+    {
+      "name": "Fire Fly",
+      "count": 2
+    },
+    {
+      "name": "Glacial Shard",
+      "count": 2
+    },
+    {
+      "name": "Fire Plume Phoenix",
+      "count": 2
+    },
+    {
+      "name": "Servant of Kalimos",
+      "count": 2
+    },
+    {
+      "name": "Blazecaller",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "UNG_018",
+    "UNG_018",
+    "NEW1_012",
+    "NEW1_012",
+    "CS2_024",
+    "CS2_024",
+    "UNG_941",
+    "UNG_941",
+    "OG_081",
+    "OG_081",
+    "EX1_608",
+    "EX1_608",
+    "CS2_023",
+    "CS2_023",
+    "CS2_029",
+    "CS2_029",
+    "UNG_021",
+    "UNG_021",
+    "CS2_033",
+    "CS2_033",
+    "UNG_809",
+    "UNG_809",
+    "UNG_205",
+    "UNG_205",
+    "UNG_084",
+    "UNG_084",
+    "UNG_816",
+    "UNG_816",
+    "UNG_847",
+    "UNG_847"
+  ]
+}

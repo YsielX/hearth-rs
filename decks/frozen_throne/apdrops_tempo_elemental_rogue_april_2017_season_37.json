@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-04: apDrop's Tempo Elemental Rogue (April 2017, Season 37)",
+  "class": "rogue",
+  "hero_power": "HERO_03bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "elemental",
+  "strategy": "tempo",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/apdrops-tempo-elemental-rogue-april-2017-season-37/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "apDrop's Tempo Elemental Rogue (April 2017, Season 37)",
+  "source_published": "2017-04-24",
+  "source_cards": [
+    {
+      "name": "Backstab",
+      "count": 2
+    },
+    {
+      "name": "Spore Hallucination",
+      "count": 2
+    },
+    {
+      "name": "Swashburglar",
+      "count": 2
+    },
+    {
+      "name": "Eviscerate",
+      "count": 2
+    },
+    {
+      "name": "Fan of Knives",
+      "count": 1
+    },
+    {
+      "name": "Razorpetal Lasher",
+      "count": 2
+    },
+    {
+      "name": "Edwin VanCleef",
+      "count": 1
+    },
+    {
+      "name": "Shaku, the Collector",
+      "count": 1
+    },
+    {
+      "name": "SI:7 Agent",
+      "count": 2
+    },
+    {
+      "name": "Shadowcaster",
+      "count": 2
+    },
+    {
+      "name": "Vilespine Slayer",
+      "count": 2
+    },
+    {
+      "name": "Fire Fly",
+      "count": 2
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Defender of Argus",
+      "count": 2
+    },
+    {
+      "name": "Fire Plume Phoenix",
+      "count": 2
+    },
+    {
+      "name": "Servant of Kalimos",
+      "count": 2
+    },
+    {
+      "name": "Blazecaller",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_072",
+    "CS2_072",
+    "UNG_856",
+    "UNG_856",
+    "KAR_069",
+    "KAR_069",
+    "EX1_124",
+    "EX1_124",
+    "EX1_129",
+    "UNG_058",
+    "UNG_058",
+    "EX1_613",
+    "CFM_781",
+    "EX1_134",
+    "EX1_134",
+    "OG_291",
+    "OG_291",
+    "UNG_064",
+    "UNG_064",
+    "UNG_809",
+    "UNG_809",
+    "CFM_637",
+    "EX1_093",
+    "EX1_093",
+    "UNG_084",
+    "UNG_084",
+    "UNG_816",
+    "UNG_816",
+    "UNG_847",
+    "UNG_847"
+  ]
+}

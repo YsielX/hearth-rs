@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-08: J4CKIECHAN's KFT Elemental Tempo Rogue",
+  "class": "rogue",
+  "hero_power": "HERO_03bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "elemental",
+  "strategy": "tempo",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/j4ckiechans-kft-elemental-tempo-rogue/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "J4CKIECHAN's KFT Elemental Tempo Rogue",
+  "source_published": "2017-08-11",
+  "source_cards": [
+    {
+      "name": "Backstab",
+      "count": 2
+    },
+    {
+      "name": "Swashburglar",
+      "count": 2
+    },
+    {
+      "name": "Edwin VanCleef",
+      "count": 1
+    },
+    {
+      "name": "Plague Scientist",
+      "count": 2
+    },
+    {
+      "name": "SI:7 Agent",
+      "count": 2
+    },
+    {
+      "name": "Shadowcaster",
+      "count": 2
+    },
+    {
+      "name": "Vilespine Slayer",
+      "count": 2
+    },
+    {
+      "name": "Argent Squire",
+      "count": 1
+    },
+    {
+      "name": "Fire Fly",
+      "count": 2
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Prince Keleseth",
+      "count": 1
+    },
+    {
+      "name": "Tar Creeper",
+      "count": 2
+    },
+    {
+      "name": "Fire Plume Phoenix",
+      "count": 2
+    },
+    {
+      "name": "Tol'vir Stoneshaper",
+      "count": 2
+    },
+    {
+      "name": "Servant of Kalimos",
+      "count": 2
+    },
+    {
+      "name": "Blazecaller",
+      "count": 2
+    },
+    {
+      "name": "Bonemare",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_072",
+    "CS2_072",
+    "KAR_069",
+    "KAR_069",
+    "EX1_613",
+    "ICC_809",
+    "ICC_809",
+    "EX1_134",
+    "EX1_134",
+    "OG_291",
+    "OG_291",
+    "UNG_064",
+    "UNG_064",
+    "EX1_008",
+    "UNG_809",
+    "UNG_809",
+    "CFM_637",
+    "ICC_851",
+    "UNG_928",
+    "UNG_928",
+    "UNG_084",
+    "UNG_084",
+    "UNG_070",
+    "UNG_070",
+    "UNG_816",
+    "UNG_816",
+    "UNG_847",
+    "UNG_847",
+    "ICC_705",
+    "ICC_705"
+  ]
+}

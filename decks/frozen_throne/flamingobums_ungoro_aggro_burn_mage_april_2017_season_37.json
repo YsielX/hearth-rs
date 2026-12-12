@@ -1,0 +1,116 @@
+{
+  "name": "Ladder 2017-04: Flamingobums' Un'Goro Aggro Burn Mage (April 2017, Season 37)",
+  "class": "mage",
+  "hero_power": "HERO_08bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "aggro",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/flamingobums-ungoro-aggro-burn-mage-april-2017-season-37/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Flamingobums' Un'Goro Aggro Burn Mage (April 2017, Season 37)",
+  "source_published": "2017-04-07",
+  "source_cards": [
+    {
+      "name": "Arcane Missiles",
+      "count": 2
+    },
+    {
+      "name": "Babbling Book",
+      "count": 2
+    },
+    {
+      "name": "Mana Wyrm",
+      "count": 2
+    },
+    {
+      "name": "Mirror Image",
+      "count": 2
+    },
+    {
+      "name": "Arcanologist",
+      "count": 2
+    },
+    {
+      "name": "Frostbolt",
+      "count": 2
+    },
+    {
+      "name": "Medivh's Valet",
+      "count": 2
+    },
+    {
+      "name": "Primordial Glyph",
+      "count": 2
+    },
+    {
+      "name": "Sorcerer's Apprentice",
+      "count": 2
+    },
+    {
+      "name": "Arcane Intellect",
+      "count": 2
+    },
+    {
+      "name": "Ice Block",
+      "count": 2
+    },
+    {
+      "name": "Fireball",
+      "count": 2
+    },
+    {
+      "name": "Pyroblast",
+      "count": 1
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Loot Hoarder",
+      "count": 2
+    },
+    {
+      "name": "Coldlight Oracle",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_277",
+    "EX1_277",
+    "KAR_009",
+    "KAR_009",
+    "NEW1_012",
+    "NEW1_012",
+    "CS2_027",
+    "CS2_027",
+    "UNG_020",
+    "UNG_020",
+    "CS2_024",
+    "CS2_024",
+    "KAR_092",
+    "KAR_092",
+    "UNG_941",
+    "UNG_941",
+    "EX1_608",
+    "EX1_608",
+    "CS2_023",
+    "CS2_023",
+    "EX1_295",
+    "EX1_295",
+    "CS2_029",
+    "CS2_029",
+    "EX1_279",
+    "EX1_012",
+    "EX1_096",
+    "EX1_096",
+    "EX1_050",
+    "EX1_050"
+  ]
+}

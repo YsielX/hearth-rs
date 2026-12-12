@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2017-08: wiRer's KFT Giant Control Shaman",
+  "class": "shaman",
+  "hero_power": "HERO_02bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/wirers-kft-giant-control-shaman/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "wiRer's KFT Giant Control Shaman",
+  "source_published": "2017-08-13",
+  "source_cards": [
+    {
+      "name": "Lightning Bolt",
+      "count": 2
+    },
+    {
+      "name": "Ancestral Spirit",
+      "count": 2
+    },
+    {
+      "name": "Devolve",
+      "count": 2
+    },
+    {
+      "name": "Maelstrom Portal",
+      "count": 2
+    },
+    {
+      "name": "Drakkari Defender",
+      "count": 2
+    },
+    {
+      "name": "Far Sight",
+      "count": 2
+    },
+    {
+      "name": "Hex",
+      "count": 2
+    },
+    {
+      "name": "Lightning Storm",
+      "count": 2
+    },
+    {
+      "name": "Flamewreathed Faceless",
+      "count": 2
+    },
+    {
+      "name": "Earth Elemental",
+      "count": 2
+    },
+    {
+      "name": "White Eyes",
+      "count": 1
+    },
+    {
+      "name": "Thing from Below",
+      "count": 2
+    },
+    {
+      "name": "Snowfury Giant",
+      "count": 2
+    },
+    {
+      "name": "Barnes",
+      "count": 1
+    },
+    {
+      "name": "Nerubian Unraveler",
+      "count": 1
+    },
+    {
+      "name": "The Lich King",
+      "count": 1
+    },
+    {
+      "name": "Ysera",
+      "count": 1
+    },
+    {
+      "name": "Y'Shaarj, Rage Unbound",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_238",
+    "EX1_238",
+    "CS2_038",
+    "CS2_038",
+    "CFM_696",
+    "CFM_696",
+    "KAR_073",
+    "KAR_073",
+    "ICC_081",
+    "ICC_081",
+    "CS2_053",
+    "CS2_053",
+    "EX1_246",
+    "EX1_246",
+    "EX1_259",
+    "EX1_259",
+    "OG_024",
+    "OG_024",
+    "EX1_250",
+    "EX1_250",
+    "CFM_324",
+    "OG_028",
+    "OG_028",
+    "ICC_090",
+    "ICC_090",
+    "KAR_114",
+    "ICC_706",
+    "ICC_314",
+    "EX1_572",
+    "OG_042"
+  ]
+}

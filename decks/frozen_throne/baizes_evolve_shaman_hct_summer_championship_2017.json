@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-10: Baize's Evolve Shaman - HCT Summer Championship 2017",
+  "class": "shaman",
+  "hero_power": "HERO_02bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "evolve",
+  "strategy": "midrange",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/baizes-evolve-shaman-hct-summer-championship-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Baize's Evolve Shaman - HCT Summer Championship 2017",
+  "source_published": "2017-10-05",
+  "source_cards": [
+    {
+      "name": "Evolve",
+      "count": 2
+    },
+    {
+      "name": "Devolve",
+      "count": 2
+    },
+    {
+      "name": "Flametongue Totem",
+      "count": 2
+    },
+    {
+      "name": "Jade Claws",
+      "count": 2
+    },
+    {
+      "name": "Maelstrom Portal",
+      "count": 2
+    },
+    {
+      "name": "Primalfin Totem",
+      "count": 2
+    },
+    {
+      "name": "Jade Lightning",
+      "count": 2
+    },
+    {
+      "name": "Master of Evolution",
+      "count": 2
+    },
+    {
+      "name": "Bloodlust",
+      "count": 2
+    },
+    {
+      "name": "Thrall, Deathseer",
+      "count": 1
+    },
+    {
+      "name": "Aya Blackpaw",
+      "count": 1
+    },
+    {
+      "name": "Bloodsail Corsair",
+      "count": 2
+    },
+    {
+      "name": "Fire Fly",
+      "count": 2
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Prince Taldaram",
+      "count": 1
+    },
+    {
+      "name": "Cult Master",
+      "count": 2
+    },
+    {
+      "name": "Doppelgangster",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_027",
+    "OG_027",
+    "CFM_696",
+    "CFM_696",
+    "EX1_565",
+    "EX1_565",
+    "CFM_717",
+    "CFM_717",
+    "KAR_073",
+    "KAR_073",
+    "UNG_201",
+    "UNG_201",
+    "CFM_707",
+    "CFM_707",
+    "OG_328",
+    "OG_328",
+    "CS2_046",
+    "CS2_046",
+    "ICC_481",
+    "CFM_902",
+    "NEW1_025",
+    "NEW1_025",
+    "UNG_809",
+    "UNG_809",
+    "CFM_637",
+    "ICC_852",
+    "EX1_595",
+    "EX1_595",
+    "CFM_668",
+    "CFM_668"
+  ]
+}

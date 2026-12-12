@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2017-10: Dr Hefe's EoT Drakkari Priest: HCT Summer Championship 2017",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "tempo",
+  "strategy": "tempo",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/dr-hefes-rank-2-eot-tempo-priest-october-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Dr Hefe's EoT Drakkari Priest: HCT Summer Championship 2017",
+  "source_published": "2017-10-26",
+  "source_cards": [
+    {
+      "name": "Circle of Healing",
+      "count": 1
+    },
+    {
+      "name": "Northshire Cleric",
+      "count": 2
+    },
+    {
+      "name": "Potion of Madness",
+      "count": 2
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 2
+    },
+    {
+      "name": "Shadow Ascendant",
+      "count": 2
+    },
+    {
+      "name": "Shadow Visions",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 2
+    },
+    {
+      "name": "Kabal Talonpriest",
+      "count": 2
+    },
+    {
+      "name": "Mirage Caller",
+      "count": 1
+    },
+    {
+      "name": "Herald Volazj",
+      "count": 1
+    },
+    {
+      "name": "Mistress of Mixtures",
+      "count": 1
+    },
+    {
+      "name": "Young Priestess",
+      "count": 2
+    },
+    {
+      "name": "Zealous Initiate",
+      "count": 2
+    },
+    {
+      "name": "Drakkari Enchanter",
+      "count": 2
+    },
+    {
+      "name": "Tar Creeper",
+      "count": 1
+    },
+    {
+      "name": "Barnes",
+      "count": 1
+    },
+    {
+      "name": "Cobalt Scalebane",
+      "count": 2
+    },
+    {
+      "name": "Hogger",
+      "count": 1
+    },
+    {
+      "name": "Ysera",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_621",
+    "CS2_235",
+    "CS2_235",
+    "CFM_603",
+    "CFM_603",
+    "CS2_004",
+    "CS2_004",
+    "ICC_210",
+    "ICC_210",
+    "UNG_029",
+    "UNG_029",
+    "CS2_234",
+    "CS2_234",
+    "CFM_626",
+    "CFM_626",
+    "UNG_022",
+    "OG_316",
+    "CFM_120",
+    "EX1_004",
+    "EX1_004",
+    "OG_158",
+    "OG_158",
+    "ICC_901",
+    "ICC_901",
+    "UNG_928",
+    "KAR_114",
+    "ICC_029",
+    "ICC_029",
+    "NEW1_040",
+    "EX1_572"
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "name": "Ladder 2017-04: RayC's Living Mana Egg Token Druid (April 2017, Season 37)",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "token",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/raycs-living-mana-egg-token-druid-april-2017-season-37/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "RayC's Living Mana Egg Token Druid (April 2017, Season 37)",
+  "source_published": "2017-04-08",
+  "source_cards": [
+    {
+      "name": "Innervate",
+      "count": 2
+    },
+    {
+      "name": "Enchanted Raven",
+      "count": 2
+    },
+    {
+      "name": "Mark of the Lotus",
+      "count": 2
+    },
+    {
+      "name": "Mark of Y'Shaarj",
+      "count": 2
+    },
+    {
+      "name": "Power of the Wild",
+      "count": 2
+    },
+    {
+      "name": "Savage Roar",
+      "count": 2
+    },
+    {
+      "name": "Soul of the Forest",
+      "count": 2
+    },
+    {
+      "name": "Swipe",
+      "count": 2
+    },
+    {
+      "name": "Living Mana",
+      "count": 2
+    },
+    {
+      "name": "Bloodsail Corsair",
+      "count": 2
+    },
+    {
+      "name": "Fire Fly",
+      "count": 2
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Devilsaur Egg",
+      "count": 2
+    },
+    {
+      "name": "Eggnapper",
+      "count": 2
+    },
+    {
+      "name": "Violet Teacher",
+      "count": 2
+    },
+    {
+      "name": "Spiritsinger Umbra",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_169",
+    "EX1_169",
+    "KAR_300",
+    "KAR_300",
+    "CFM_614",
+    "CFM_614",
+    "OG_048",
+    "OG_048",
+    "EX1_160",
+    "EX1_160",
+    "CS2_011",
+    "CS2_011",
+    "EX1_158",
+    "EX1_158",
+    "CS2_012",
+    "CS2_012",
+    "UNG_111",
+    "UNG_111",
+    "NEW1_025",
+    "NEW1_025",
+    "UNG_809",
+    "UNG_809",
+    "CFM_637",
+    "UNG_083",
+    "UNG_083",
+    "UNG_076",
+    "UNG_076",
+    "NEW1_026",
+    "NEW1_026",
+    "UNG_900"
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "name": "Ladder 2017-08: Thijs' KFT EZ Big Shadowreaper Control Priest",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/thijs-kft-ez-big-shadowreaper-control-priest/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Thijs' KFT EZ Big Shadowreaper Control Priest",
+  "source_published": "2017-08-13",
+  "source_cards": [
+    {
+      "name": "Holy Smite",
+      "count": 1
+    },
+    {
+      "name": "Pint-Size Potion",
+      "count": 2
+    },
+    {
+      "name": "Potion of Madness",
+      "count": 1
+    },
+    {
+      "name": "Shadow Visions",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 2
+    },
+    {
+      "name": "Spirit Lash",
+      "count": 2
+    },
+    {
+      "name": "Eternal Servitude",
+      "count": 2
+    },
+    {
+      "name": "Greater Healing Potion",
+      "count": 1
+    },
+    {
+      "name": "Mass Dispel",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Horror",
+      "count": 2
+    },
+    {
+      "name": "Devour Mind",
+      "count": 1
+    },
+    {
+      "name": "Dragonfire Potion",
+      "count": 2
+    },
+    {
+      "name": "Shadow Essence",
+      "count": 2
+    },
+    {
+      "name": "Shadowreaper Anduin",
+      "count": 1
+    },
+    {
+      "name": "Obsidian Statue",
+      "count": 2
+    },
+    {
+      "name": "Barnes",
+      "count": 1
+    },
+    {
+      "name": "The Lich King",
+      "count": 1
+    },
+    {
+      "name": "Ysera",
+      "count": 1
+    },
+    {
+      "name": "Y'Shaarj, Rage Unbound",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS1_130",
+    "CFM_661",
+    "CFM_661",
+    "CFM_603",
+    "UNG_029",
+    "UNG_029",
+    "EX1_622",
+    "EX1_622",
+    "CS2_234",
+    "CS2_234",
+    "ICC_802",
+    "ICC_802",
+    "ICC_213",
+    "ICC_213",
+    "CFM_604",
+    "EX1_626",
+    "OG_100",
+    "OG_100",
+    "ICC_207",
+    "CFM_662",
+    "CFM_662",
+    "ICC_235",
+    "ICC_235",
+    "ICC_830",
+    "ICC_214",
+    "ICC_214",
+    "KAR_114",
+    "ICC_314",
+    "EX1_572",
+    "OG_042"
+  ]
+}

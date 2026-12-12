@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2017-03: Hobgoblin Druid [Legend Rank ]",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "aggro",
+  "strategy": "aggro",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/druid-combo-buff/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Hobgoblin Druid [Legend Rank ]",
+  "source_published": "2017-03-20",
+  "source_cards": [
+    {
+      "name": "Innervate",
+      "count": 2
+    },
+    {
+      "name": "Living Roots",
+      "count": 2
+    },
+    {
+      "name": "Mark of the Lotus",
+      "count": 2
+    },
+    {
+      "name": "Addled Grizzly",
+      "count": 1
+    },
+    {
+      "name": "Mark of the Wild",
+      "count": 1
+    },
+    {
+      "name": "Power of the Wild",
+      "count": 2
+    },
+    {
+      "name": "Evolving Spores",
+      "count": 1
+    },
+    {
+      "name": "Murloc Tinyfin",
+      "count": 2
+    },
+    {
+      "name": "Wisp",
+      "count": 2
+    },
+    {
+      "name": "Argent Squire",
+      "count": 2
+    },
+    {
+      "name": "Bloodsail Corsair",
+      "count": 2
+    },
+    {
+      "name": "Fire Fly",
+      "count": 2
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Sir Finley Mrrgglton",
+      "count": 1
+    },
+    {
+      "name": "Stonetusk Boar",
+      "count": 1
+    },
+    {
+      "name": "Echoing Ooze",
+      "count": 2
+    },
+    {
+      "name": "Hobgoblin",
+      "count": 2
+    },
+    {
+      "name": "Jeeves",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_169",
+    "EX1_169",
+    "AT_037",
+    "AT_037",
+    "CFM_614",
+    "CFM_614",
+    "OG_313",
+    "CS2_009",
+    "EX1_160",
+    "EX1_160",
+    "UNG_103",
+    "LOEA10_3",
+    "LOEA10_3",
+    "CS2_231",
+    "CS2_231",
+    "EX1_008",
+    "EX1_008",
+    "NEW1_025",
+    "NEW1_025",
+    "UNG_809",
+    "UNG_809",
+    "CFM_637",
+    "LOE_076",
+    "CS2_171",
+    "FP1_003",
+    "FP1_003",
+    "GVG_104",
+    "GVG_104",
+    "GVG_094",
+    "GVG_094"
+  ]
+}

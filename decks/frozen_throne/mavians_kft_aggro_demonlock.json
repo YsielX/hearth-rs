@@ -1,0 +1,116 @@
+{
+  "name": "Ladder 2017-08: Mavian's Legend KFT Aggro Demonlock",
+  "class": "warlock",
+  "hero_power": "HERO_07bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "aggro",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/mavians-kft-aggro-demonlock/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Mavian's Legend KFT Aggro Demonlock",
+  "source_published": "2017-08-18",
+  "source_cards": [
+    {
+      "name": "Flame Imp",
+      "count": 2
+    },
+    {
+      "name": "Soulfire",
+      "count": 2
+    },
+    {
+      "name": "Voidwalker",
+      "count": 2
+    },
+    {
+      "name": "Demonfire",
+      "count": 2
+    },
+    {
+      "name": "Felstalker",
+      "count": 2
+    },
+    {
+      "name": "Malchezaar's Imp",
+      "count": 2
+    },
+    {
+      "name": "Bloodfury Potion",
+      "count": 2
+    },
+    {
+      "name": "Darkshire Councilman",
+      "count": 2
+    },
+    {
+      "name": "Hellfire",
+      "count": 2
+    },
+    {
+      "name": "Sense Demons",
+      "count": 1
+    },
+    {
+      "name": "Silverware Golem",
+      "count": 2
+    },
+    {
+      "name": "Blastcrystal Potion",
+      "count": 2
+    },
+    {
+      "name": "Crystalweaver",
+      "count": 2
+    },
+    {
+      "name": "Lakkari Felhound",
+      "count": 2
+    },
+    {
+      "name": "Despicable Dreadlord",
+      "count": 1
+    },
+    {
+      "name": "Doomguard",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_319",
+    "EX1_319",
+    "EX1_308",
+    "EX1_308",
+    "CS2_065",
+    "CS2_065",
+    "EX1_596",
+    "EX1_596",
+    "EX1_306",
+    "EX1_306",
+    "KAR_089",
+    "KAR_089",
+    "CFM_611",
+    "CFM_611",
+    "OG_113",
+    "OG_113",
+    "CS2_062",
+    "CS2_062",
+    "EX1_317",
+    "KAR_205",
+    "KAR_205",
+    "CFM_608",
+    "CFM_608",
+    "CFM_610",
+    "CFM_610",
+    "UNG_833",
+    "UNG_833",
+    "ICC_075",
+    "EX1_310",
+    "EX1_310"
+  ]
+}

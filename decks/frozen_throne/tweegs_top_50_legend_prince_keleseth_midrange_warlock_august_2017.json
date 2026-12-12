@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2017-08: Tweeg's Top 50 Legend Prince Keleseth Midrange Warlock (August 2017)",
+  "class": "warlock",
+  "hero_power": "HERO_07bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "midrange",
+  "strategy": "midrange",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/tweegs-top-50-legend-prince-keleseth-midrange-warlock-august-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Tweeg's Top 50 Legend Prince Keleseth Midrange Warlock (August 2017)",
+  "source_published": "2017-08-17",
+  "source_cards": [
+    {
+      "name": "Flame Imp",
+      "count": 2
+    },
+    {
+      "name": "Possessed Villager",
+      "count": 2
+    },
+    {
+      "name": "Voidwalker",
+      "count": 1
+    },
+    {
+      "name": "Darkshire Councilman",
+      "count": 2
+    },
+    {
+      "name": "Ravenous Pterrordax",
+      "count": 2
+    },
+    {
+      "name": "Despicable Dreadlord",
+      "count": 2
+    },
+    {
+      "name": "Acherus Veteran",
+      "count": 2
+    },
+    {
+      "name": "Argent Squire",
+      "count": 2
+    },
+    {
+      "name": "Fire Fly",
+      "count": 1
+    },
+    {
+      "name": "Prince Keleseth",
+      "count": 1
+    },
+    {
+      "name": "Deathspeaker",
+      "count": 2
+    },
+    {
+      "name": "Devilsaur Egg",
+      "count": 2
+    },
+    {
+      "name": "Defender of Argus",
+      "count": 2
+    },
+    {
+      "name": "Spellbreaker",
+      "count": 1
+    },
+    {
+      "name": "The Black Knight",
+      "count": 1
+    },
+    {
+      "name": "Cobalt Scalebane",
+      "count": 1
+    },
+    {
+      "name": "Bonemare",
+      "count": 2
+    },
+    {
+      "name": "Sea Giant",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_319",
+    "EX1_319",
+    "OG_241",
+    "OG_241",
+    "CS2_065",
+    "OG_113",
+    "OG_113",
+    "UNG_047",
+    "UNG_047",
+    "ICC_075",
+    "ICC_075",
+    "ICC_092",
+    "ICC_092",
+    "EX1_008",
+    "EX1_008",
+    "UNG_809",
+    "ICC_851",
+    "ICC_467",
+    "ICC_467",
+    "UNG_083",
+    "UNG_083",
+    "EX1_093",
+    "EX1_093",
+    "EX1_048",
+    "EX1_002",
+    "ICC_029",
+    "ICC_705",
+    "ICC_705",
+    "EX1_586",
+    "EX1_586"
+  ]
+}

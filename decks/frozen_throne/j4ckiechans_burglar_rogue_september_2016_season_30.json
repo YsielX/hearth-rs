@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2016-09: J4CKIECHAN's Burglar Rogue (September 2016, Season 30)",
+  "class": "rogue",
+  "hero_power": "HERO_03bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "midrange",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/j4ckiechans-burglar-rogue-september-2016-season-30/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "J4CKIECHAN's Burglar Rogue (September 2016, Season 30)",
+  "source_published": "2016-09-18",
+  "source_cards": [
+    {
+      "name": "Backstab",
+      "count": 2
+    },
+    {
+      "name": "Preparation",
+      "count": 2
+    },
+    {
+      "name": "Swashburglar",
+      "count": 2
+    },
+    {
+      "name": "Eviscerate",
+      "count": 2
+    },
+    {
+      "name": "Fan of Knives",
+      "count": 2
+    },
+    {
+      "name": "Sap",
+      "count": 2
+    },
+    {
+      "name": "Undercity Huckster",
+      "count": 2
+    },
+    {
+      "name": "Burgle",
+      "count": 2
+    },
+    {
+      "name": "Edwin VanCleef",
+      "count": 1
+    },
+    {
+      "name": "Shadow Strike",
+      "count": 1
+    },
+    {
+      "name": "SI:7 Agent",
+      "count": 2
+    },
+    {
+      "name": "Tomb Pillager",
+      "count": 2
+    },
+    {
+      "name": "Ethereal Peddler",
+      "count": 2
+    },
+    {
+      "name": "Sprint",
+      "count": 1
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    },
+    {
+      "name": "Ragnaros the Firelord",
+      "count": 1
+    },
+    {
+      "name": "Yogg-Saron, Hope's End",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_072",
+    "CS2_072",
+    "EX1_145",
+    "EX1_145",
+    "KAR_069",
+    "KAR_069",
+    "EX1_124",
+    "EX1_124",
+    "EX1_129",
+    "EX1_129",
+    "EX1_581",
+    "EX1_581",
+    "OG_330",
+    "OG_330",
+    "AT_033",
+    "AT_033",
+    "EX1_613",
+    "OG_176",
+    "EX1_134",
+    "EX1_134",
+    "LOE_012",
+    "LOE_012",
+    "KAR_070",
+    "KAR_070",
+    "CS2_077",
+    "EX1_012",
+    "EX1_284",
+    "EX1_284",
+    "EX1_298",
+    "OG_134"
+  ]
+}

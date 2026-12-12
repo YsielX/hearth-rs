@@ -1,0 +1,116 @@
+{
+  "name": "Ladder 2017-04: [Legend] Tazz's Finja Druid",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "token",
+  "strategy": "aggro",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/legend-tazzs-finja-druid/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "[Legend] Tazz's Finja Druid",
+  "source_published": "2017-04-15",
+  "source_cards": [
+    {
+      "name": "Innervate",
+      "count": 2
+    },
+    {
+      "name": "Enchanted Raven",
+      "count": 2
+    },
+    {
+      "name": "Mark of the Lotus",
+      "count": 2
+    },
+    {
+      "name": "Mark of Y'Shaarj",
+      "count": 2
+    },
+    {
+      "name": "Savage Roar",
+      "count": 2
+    },
+    {
+      "name": "Swipe",
+      "count": 2
+    },
+    {
+      "name": "Druid of the Claw",
+      "count": 2
+    },
+    {
+      "name": "Argent Squire",
+      "count": 2
+    },
+    {
+      "name": "Fire Fly",
+      "count": 2
+    },
+    {
+      "name": "Bluegill Warrior",
+      "count": 2
+    },
+    {
+      "name": "Golakka Crawler",
+      "count": 2
+    },
+    {
+      "name": "Murloc Warleader",
+      "count": 2
+    },
+    {
+      "name": "Pantry Spider",
+      "count": 2
+    },
+    {
+      "name": "Defender of Argus",
+      "count": 1
+    },
+    {
+      "name": "Violet Teacher",
+      "count": 2
+    },
+    {
+      "name": "Finja, the Flying Star",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_169",
+    "EX1_169",
+    "KAR_300",
+    "KAR_300",
+    "CFM_614",
+    "CFM_614",
+    "OG_048",
+    "OG_048",
+    "CS2_011",
+    "CS2_011",
+    "CS2_012",
+    "CS2_012",
+    "EX1_165",
+    "EX1_165",
+    "EX1_008",
+    "EX1_008",
+    "UNG_809",
+    "UNG_809",
+    "CS2_173",
+    "CS2_173",
+    "UNG_807",
+    "UNG_807",
+    "EX1_507",
+    "EX1_507",
+    "KAR_030a",
+    "KAR_030a",
+    "EX1_093",
+    "NEW1_026",
+    "NEW1_026",
+    "CFM_344"
+  ]
+}

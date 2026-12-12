@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2017-08: Ike's KFT Bonemare Dragon Priest (August 2017, Season 41)",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/ikes-kft-bonemare-dragon-priest/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Ike's KFT Bonemare Dragon Priest (August 2017, Season 41)",
+  "source_published": "2017-08-14",
+  "source_cards": [
+    {
+      "name": "Inner Fire",
+      "count": 2
+    },
+    {
+      "name": "Northshire Cleric",
+      "count": 2
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 2
+    },
+    {
+      "name": "Divine Spirit",
+      "count": 2
+    },
+    {
+      "name": "Radiant Elemental",
+      "count": 2
+    },
+    {
+      "name": "Shadow Visions",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 1
+    },
+    {
+      "name": "Kabal Talonpriest",
+      "count": 2
+    },
+    {
+      "name": "Drakonid Operative",
+      "count": 2
+    },
+    {
+      "name": "Dragonfire Potion",
+      "count": 1
+    },
+    {
+      "name": "Netherspite Historian",
+      "count": 2
+    },
+    {
+      "name": "The Black Knight",
+      "count": 1
+    },
+    {
+      "name": "Twilight Drake",
+      "count": 2
+    },
+    {
+      "name": "Cobalt Scalebane",
+      "count": 2
+    },
+    {
+      "name": "Bone Drake",
+      "count": 1
+    },
+    {
+      "name": "Book Wyrm",
+      "count": 1
+    },
+    {
+      "name": "Bonemare",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS1_129",
+    "CS1_129",
+    "CS2_235",
+    "CS2_235",
+    "CS2_004",
+    "CS2_004",
+    "CS2_236",
+    "CS2_236",
+    "UNG_034",
+    "UNG_034",
+    "UNG_029",
+    "UNG_029",
+    "EX1_622",
+    "CS2_234",
+    "CFM_626",
+    "CFM_626",
+    "CFM_605",
+    "CFM_605",
+    "CFM_662",
+    "KAR_062",
+    "KAR_062",
+    "EX1_002",
+    "EX1_043",
+    "EX1_043",
+    "ICC_029",
+    "ICC_029",
+    "ICC_027",
+    "KAR_033",
+    "ICC_705",
+    "ICC_705"
+  ]
+}

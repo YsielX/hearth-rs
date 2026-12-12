@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2017-04: Something to test #3",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/something-to-test-3/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Something to test #3",
+  "source_published": "2017-04-06",
+  "source_cards": [
+    {
+      "name": "Innervate",
+      "count": 2
+    },
+    {
+      "name": "Moonfire",
+      "count": 2
+    },
+    {
+      "name": "Jungle Giants",
+      "count": 1
+    },
+    {
+      "name": "Earthen Scales",
+      "count": 1
+    },
+    {
+      "name": "Tortollan Forager",
+      "count": 2
+    },
+    {
+      "name": "Wild Growth",
+      "count": 2
+    },
+    {
+      "name": "Elder Longneck",
+      "count": 2
+    },
+    {
+      "name": "Feral Rage",
+      "count": 1
+    },
+    {
+      "name": "Jade Blossom",
+      "count": 2
+    },
+    {
+      "name": "Swipe",
+      "count": 2
+    },
+    {
+      "name": "Fandral Staghelm",
+      "count": 1
+    },
+    {
+      "name": "Shellshifter",
+      "count": 2
+    },
+    {
+      "name": "Nourish",
+      "count": 2
+    },
+    {
+      "name": "Ancient of War",
+      "count": 2
+    },
+    {
+      "name": "Kun the Forgotten King",
+      "count": 1
+    },
+    {
+      "name": "Tyrantus",
+      "count": 1
+    },
+    {
+      "name": "The Curator",
+      "count": 1
+    },
+    {
+      "name": "Gadgetzan Auctioneer",
+      "count": 2
+    },
+    {
+      "name": "Malygos",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_169",
+    "EX1_169",
+    "CS2_008",
+    "CS2_008",
+    "UNG_116",
+    "UNG_108",
+    "UNG_078",
+    "UNG_078",
+    "CS2_013",
+    "CS2_013",
+    "UNG_109",
+    "UNG_109",
+    "OG_047",
+    "CFM_713",
+    "CFM_713",
+    "CS2_012",
+    "CS2_012",
+    "OG_044",
+    "UNG_101",
+    "UNG_101",
+    "EX1_164",
+    "EX1_164",
+    "EX1_178",
+    "EX1_178",
+    "CFM_308",
+    "UNG_852",
+    "KAR_061",
+    "EX1_095",
+    "EX1_095",
+    "EX1_563"
+  ]
+}

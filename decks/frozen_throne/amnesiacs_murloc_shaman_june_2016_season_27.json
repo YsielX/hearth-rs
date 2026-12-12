@@ -1,0 +1,116 @@
+{
+  "name": "Ladder 2016-06: Amnesiac's Murloc Shaman (June 2016, Season 27)",
+  "class": "shaman",
+  "hero_power": "HERO_02bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "murloc",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/amnesiacs-murloc-shaman-june-2016-season-27/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Amnesiac's Murloc Shaman (June 2016, Season 27)",
+  "source_published": "2016-06-26",
+  "source_cards": [
+    {
+      "name": "Evolve",
+      "count": 1
+    },
+    {
+      "name": "Tunnel Trogg",
+      "count": 2
+    },
+    {
+      "name": "Flametongue Totem",
+      "count": 2
+    },
+    {
+      "name": "Rockbiter Weapon",
+      "count": 2
+    },
+    {
+      "name": "Totem Golem",
+      "count": 2
+    },
+    {
+      "name": "Everyfin is Awesome",
+      "count": 2
+    },
+    {
+      "name": "Murloc Tinyfin",
+      "count": 2
+    },
+    {
+      "name": "Abusive Sergeant",
+      "count": 2
+    },
+    {
+      "name": "Argent Squire",
+      "count": 2
+    },
+    {
+      "name": "Murloc Tidecaller",
+      "count": 2
+    },
+    {
+      "name": "Sir Finley Mrrgglton",
+      "count": 1
+    },
+    {
+      "name": "Bilefin Tidehunter",
+      "count": 2
+    },
+    {
+      "name": "Bluegill Warrior",
+      "count": 2
+    },
+    {
+      "name": "Murloc Tidehunter",
+      "count": 2
+    },
+    {
+      "name": "Coldlight Seer",
+      "count": 2
+    },
+    {
+      "name": "Murloc Warleader",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_027",
+    "LOE_018",
+    "LOE_018",
+    "EX1_565",
+    "EX1_565",
+    "CS2_045",
+    "CS2_045",
+    "AT_052",
+    "AT_052",
+    "LOE_113",
+    "LOE_113",
+    "LOEA10_3",
+    "LOEA10_3",
+    "CS2_188",
+    "CS2_188",
+    "EX1_008",
+    "EX1_008",
+    "EX1_509",
+    "EX1_509",
+    "LOE_076",
+    "OG_156",
+    "OG_156",
+    "CS2_173",
+    "CS2_173",
+    "EX1_506",
+    "EX1_506",
+    "EX1_103",
+    "EX1_103",
+    "EX1_507",
+    "EX1_507"
+  ]
+}

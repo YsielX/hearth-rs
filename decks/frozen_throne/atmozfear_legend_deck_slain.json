@@ -1,0 +1,136 @@
+{
+  "name": "Ladder 2017-10: atmozfeaR #LEGEND Deck (October 2017) - SLAINING",
+  "class": "rogue",
+  "hero_power": "HERO_03bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "midrange",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/atmozfear-legend-deck-slain/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "atmozfeaR #LEGEND Deck (October 2017) - SLAINING",
+  "source_published": "2017-10-31",
+  "source_cards": [
+    {
+      "name": "Backstab",
+      "count": 2
+    },
+    {
+      "name": "Shadowstep",
+      "count": 1
+    },
+    {
+      "name": "Swashburglar",
+      "count": 2
+    },
+    {
+      "name": "Edwin VanCleef",
+      "count": 1
+    },
+    {
+      "name": "Plague Scientist",
+      "count": 1
+    },
+    {
+      "name": "Shaku, the Collector",
+      "count": 1
+    },
+    {
+      "name": "SI:7 Agent",
+      "count": 2
+    },
+    {
+      "name": "Vilespine Slayer",
+      "count": 2
+    },
+    {
+      "name": "Fire Fly",
+      "count": 2
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Southsea Deckhand",
+      "count": 1
+    },
+    {
+      "name": "Prince Keleseth",
+      "count": 1
+    },
+    {
+      "name": "Southsea Captain",
+      "count": 2
+    },
+    {
+      "name": "Tar Creeper",
+      "count": 2
+    },
+    {
+      "name": "Naga Corsair",
+      "count": 1
+    },
+    {
+      "name": "The Black Knight",
+      "count": 1
+    },
+    {
+      "name": "Cobalt Scalebane",
+      "count": 2
+    },
+    {
+      "name": "Leeroy Jenkins",
+      "count": 1
+    },
+    {
+      "name": "Cairne Bloodhoof",
+      "count": 1
+    },
+    {
+      "name": "Bonemare",
+      "count": 2
+    },
+    {
+      "name": "The Lich King",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_072",
+    "CS2_072",
+    "EX1_144",
+    "KAR_069",
+    "KAR_069",
+    "EX1_613",
+    "ICC_809",
+    "CFM_781",
+    "EX1_134",
+    "EX1_134",
+    "UNG_064",
+    "UNG_064",
+    "UNG_809",
+    "UNG_809",
+    "CFM_637",
+    "CS2_146",
+    "ICC_851",
+    "NEW1_027",
+    "NEW1_027",
+    "UNG_928",
+    "UNG_928",
+    "CFM_651",
+    "EX1_002",
+    "ICC_029",
+    "ICC_029",
+    "EX1_116",
+    "EX1_110",
+    "ICC_705",
+    "ICC_705",
+    "ICC_314"
+  ]
+}

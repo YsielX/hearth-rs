@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2017-06: Titan's N'Zoth Control Warrior - #7 Legend (June 2017, Season 39)",
+  "class": "warrior",
+  "hero_power": "HERO_01bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "nzoth_deathrattle",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/titans-nzoth-control-warrior-7-legend-june-2017-season-39/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Titan's N'Zoth Control Warrior - #7 Legend (June 2017, Season 39)",
+  "source_published": "2017-06-17",
+  "source_cards": [
+    {
+      "name": "Execute",
+      "count": 2
+    },
+    {
+      "name": "Shield Slam",
+      "count": 2
+    },
+    {
+      "name": "Armorsmith",
+      "count": 2
+    },
+    {
+      "name": "Fiery War Axe",
+      "count": 2
+    },
+    {
+      "name": "Grimestreet Informant",
+      "count": 1
+    },
+    {
+      "name": "Shield Block",
+      "count": 2
+    },
+    {
+      "name": "Sleep with the Fishes",
+      "count": 1
+    },
+    {
+      "name": "Ravaging Ghoul",
+      "count": 2
+    },
+    {
+      "name": "Brawl",
+      "count": 2
+    },
+    {
+      "name": "Direhorn Hatchling",
+      "count": 2
+    },
+    {
+      "name": "Dirty Rat",
+      "count": 2
+    },
+    {
+      "name": "Doomsayer",
+      "count": 1
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 2
+    },
+    {
+      "name": "Twilight Summoner",
+      "count": 1
+    },
+    {
+      "name": "The Curator",
+      "count": 1
+    },
+    {
+      "name": "Cairne Bloodhoof",
+      "count": 1
+    },
+    {
+      "name": "Primordial Drake",
+      "count": 2
+    },
+    {
+      "name": "Ysera",
+      "count": 1
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_108",
+    "CS2_108",
+    "EX1_410",
+    "EX1_410",
+    "EX1_402",
+    "EX1_402",
+    "CS2_106",
+    "CS2_106",
+    "CFM_321",
+    "EX1_606",
+    "EX1_606",
+    "CFM_716",
+    "OG_149",
+    "OG_149",
+    "EX1_407",
+    "EX1_407",
+    "UNG_957",
+    "UNG_957",
+    "CFM_790",
+    "CFM_790",
+    "NEW1_021",
+    "EX1_007",
+    "EX1_007",
+    "OG_272",
+    "KAR_061",
+    "EX1_110",
+    "UNG_848",
+    "UNG_848",
+    "EX1_572",
+    "OG_133"
+  ]
+}

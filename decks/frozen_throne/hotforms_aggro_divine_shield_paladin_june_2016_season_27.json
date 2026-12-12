@@ -1,0 +1,112 @@
+{
+  "name": "Ladder 2016-06: Hotform's Aggro Divine Shield Paladin (June 2016, Season 27)",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "aggro",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/hotforms-aggro-divine-shield-paladin-june-2016-season-27/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Hotform's Aggro Divine Shield Paladin (June 2016, Season 27)",
+  "source_published": "2016-06-08",
+  "source_cards": [
+    {
+      "name": "Selfless Hero",
+      "count": 2
+    },
+    {
+      "name": "Argent Protector",
+      "count": 2
+    },
+    {
+      "name": "Divine Favor",
+      "count": 2
+    },
+    {
+      "name": "Keeper of Uldaman",
+      "count": 2
+    },
+    {
+      "name": "Rallying Blade",
+      "count": 2
+    },
+    {
+      "name": "Seal of Champions",
+      "count": 2
+    },
+    {
+      "name": "Steward of Darkshire",
+      "count": 2
+    },
+    {
+      "name": "Truesilver Champion",
+      "count": 2
+    },
+    {
+      "name": "Abusive Sergeant",
+      "count": 2
+    },
+    {
+      "name": "Argent Squire",
+      "count": 2
+    },
+    {
+      "name": "Southsea Deckhand",
+      "count": 2
+    },
+    {
+      "name": "Worgen Infiltrator",
+      "count": 2
+    },
+    {
+      "name": "Bilefin Tidehunter",
+      "count": 2
+    },
+    {
+      "name": "Knife Juggler",
+      "count": 2
+    },
+    {
+      "name": "Wolfrider",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_221",
+    "OG_221",
+    "EX1_362",
+    "EX1_362",
+    "EX1_349",
+    "EX1_349",
+    "LOE_017",
+    "LOE_017",
+    "OG_222",
+    "OG_222",
+    "AT_074",
+    "AT_074",
+    "OG_310",
+    "OG_310",
+    "CS2_097",
+    "CS2_097",
+    "CS2_188",
+    "CS2_188",
+    "EX1_008",
+    "EX1_008",
+    "CS2_146",
+    "CS2_146",
+    "EX1_010",
+    "EX1_010",
+    "OG_156",
+    "OG_156",
+    "NEW1_019",
+    "NEW1_019",
+    "CS2_124",
+    "CS2_124"
+  ]
+}

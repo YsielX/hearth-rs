@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2016-06: Tournament Cthun",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/tournament-cthun/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Tournament Cthun",
+  "source_published": "2016-06-03",
+  "source_cards": [
+    {
+      "name": "Innervate",
+      "count": 2
+    },
+    {
+      "name": "Living Roots",
+      "count": 1
+    },
+    {
+      "name": "Wild Growth",
+      "count": 2
+    },
+    {
+      "name": "Wrath",
+      "count": 2
+    },
+    {
+      "name": "Swipe",
+      "count": 2
+    },
+    {
+      "name": "Mire Keeper",
+      "count": 2
+    },
+    {
+      "name": "Dark Arakkoa",
+      "count": 2
+    },
+    {
+      "name": "Druid of the Claw",
+      "count": 2
+    },
+    {
+      "name": "Ancient of War",
+      "count": 2
+    },
+    {
+      "name": "Disciple of C'Thun",
+      "count": 2
+    },
+    {
+      "name": "Twilight Elder",
+      "count": 2
+    },
+    {
+      "name": "C'Thun's Chosen",
+      "count": 2
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    },
+    {
+      "name": "Cairne Bloodhoof",
+      "count": 1
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "Twin Emperor Vek'lor",
+      "count": 1
+    },
+    {
+      "name": "C'Thun",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros the Firelord",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_169",
+    "EX1_169",
+    "AT_037",
+    "CS2_013",
+    "CS2_013",
+    "EX1_154",
+    "EX1_154",
+    "CS2_012",
+    "CS2_012",
+    "OG_202",
+    "OG_202",
+    "OG_293",
+    "OG_293",
+    "EX1_165",
+    "EX1_165",
+    "EX1_178",
+    "EX1_178",
+    "OG_162",
+    "OG_162",
+    "OG_286",
+    "OG_286",
+    "OG_283",
+    "OG_283",
+    "EX1_284",
+    "EX1_284",
+    "EX1_110",
+    "EX1_016",
+    "OG_131",
+    "OG_280",
+    "EX1_298"
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2016-05: Dodje's Ramp Druid - Hearthstone EU Spring Prelims 2016",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "ramp",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/dodjes-ramp-druid-hearthstone-eu-spring-prelims-2016/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Dodje's Ramp Druid - Hearthstone EU Spring Prelims 2016",
+  "source_published": "2016-05-14",
+  "source_cards": [
+    {
+      "name": "Innervate",
+      "count": 2
+    },
+    {
+      "name": "Raven Idol",
+      "count": 1
+    },
+    {
+      "name": "Wild Growth",
+      "count": 2
+    },
+    {
+      "name": "Wrath",
+      "count": 2
+    },
+    {
+      "name": "Feral Rage",
+      "count": 2
+    },
+    {
+      "name": "Mulch",
+      "count": 1
+    },
+    {
+      "name": "Swipe",
+      "count": 2
+    },
+    {
+      "name": "Mire Keeper",
+      "count": 2
+    },
+    {
+      "name": "Nourish",
+      "count": 2
+    },
+    {
+      "name": "Dark Arakkoa",
+      "count": 2
+    },
+    {
+      "name": "Druid of the Claw",
+      "count": 2
+    },
+    {
+      "name": "Starfire",
+      "count": 1
+    },
+    {
+      "name": "Ancient of War",
+      "count": 2
+    },
+    {
+      "name": "Cenarius",
+      "count": 1
+    },
+    {
+      "name": "Cairne Bloodhoof",
+      "count": 1
+    },
+    {
+      "name": "Sunwalker",
+      "count": 2
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros the Firelord",
+      "count": 1
+    },
+    {
+      "name": "Ysera",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_169",
+    "EX1_169",
+    "LOE_115",
+    "CS2_013",
+    "CS2_013",
+    "EX1_154",
+    "EX1_154",
+    "OG_047",
+    "OG_047",
+    "AT_044",
+    "CS2_012",
+    "CS2_012",
+    "OG_202",
+    "OG_202",
+    "EX1_164",
+    "EX1_164",
+    "OG_293",
+    "OG_293",
+    "EX1_165",
+    "EX1_165",
+    "EX1_173",
+    "EX1_178",
+    "EX1_178",
+    "EX1_573",
+    "EX1_110",
+    "EX1_032",
+    "EX1_032",
+    "EX1_016",
+    "EX1_298",
+    "EX1_572"
+  ]
+}

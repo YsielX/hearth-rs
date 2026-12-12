@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-04: Fibonacci's Giants Warrior (September) Rank 17 Legend",
+  "class": "warrior",
+  "hero_power": "HERO_01bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/quest-control-warrior/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Fibonacci's Giants Warrior (September) Rank 17 Legend",
+  "source_published": "2017-04-04",
+  "source_cards": [
+    {
+      "name": "Execute",
+      "count": 2
+    },
+    {
+      "name": "Slam",
+      "count": 2
+    },
+    {
+      "name": "Whirlwind",
+      "count": 2
+    },
+    {
+      "name": "Armorsmith",
+      "count": 2
+    },
+    {
+      "name": "Battle Rage",
+      "count": 2
+    },
+    {
+      "name": "Bring It On!",
+      "count": 1
+    },
+    {
+      "name": "Dead Man's Hand",
+      "count": 2
+    },
+    {
+      "name": "Fiery War Axe",
+      "count": 2
+    },
+    {
+      "name": "Sleep with the Fishes",
+      "count": 2
+    },
+    {
+      "name": "Blood Warriors",
+      "count": 2
+    },
+    {
+      "name": "Ravaging Ghoul",
+      "count": 2
+    },
+    {
+      "name": "Bloodhoof Brave",
+      "count": 1
+    },
+    {
+      "name": "Brawl",
+      "count": 2
+    },
+    {
+      "name": "Grommash Hellscream",
+      "count": 1
+    },
+    {
+      "name": "Scourgelord Garrosh",
+      "count": 1
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 2
+    },
+    {
+      "name": "Arcane Giant",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_108",
+    "CS2_108",
+    "EX1_391",
+    "EX1_391",
+    "EX1_400",
+    "EX1_400",
+    "EX1_402",
+    "EX1_402",
+    "EX1_392",
+    "EX1_392",
+    "ICC_837",
+    "ICC_091",
+    "ICC_091",
+    "CS2_106",
+    "CS2_106",
+    "CFM_716",
+    "CFM_716",
+    "OG_276",
+    "OG_276",
+    "OG_149",
+    "OG_149",
+    "OG_218",
+    "EX1_407",
+    "EX1_407",
+    "EX1_414",
+    "ICC_834",
+    "EX1_007",
+    "EX1_007",
+    "KAR_711",
+    "KAR_711"
+  ]
+}

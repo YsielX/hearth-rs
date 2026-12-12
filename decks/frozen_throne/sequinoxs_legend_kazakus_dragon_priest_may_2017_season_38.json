@@ -1,0 +1,172 @@
+{
+  "name": "Ladder 2017-05: Sequinox's Legend Kazakus Dragon Priest (May 2017, Season 38)",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "highlander",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/sequinoxs-legend-kazakus-dragon-priest-may-2017-season-38/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Sequinox's Legend Kazakus Dragon Priest (May 2017, Season 38)",
+  "source_published": "2017-05-18",
+  "source_cards": [
+    {
+      "name": "Northshire Cleric",
+      "count": 1
+    },
+    {
+      "name": "Potion of Madness",
+      "count": 1
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 1
+    },
+    {
+      "name": "Kabal Courier",
+      "count": 1
+    },
+    {
+      "name": "Shadow Visions",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 1
+    },
+    {
+      "name": "Curious Glimmerroot",
+      "count": 1
+    },
+    {
+      "name": "Holy Nova",
+      "count": 1
+    },
+    {
+      "name": "Kabal Talonpriest",
+      "count": 1
+    },
+    {
+      "name": "Drakonid Operative",
+      "count": 1
+    },
+    {
+      "name": "Greater Healing Potion",
+      "count": 1
+    },
+    {
+      "name": "Kabal Chemist",
+      "count": 1
+    },
+    {
+      "name": "Kazakus",
+      "count": 1
+    },
+    {
+      "name": "Dragonfire Potion",
+      "count": 1
+    },
+    {
+      "name": "Kabal Songstealer",
+      "count": 1
+    },
+    {
+      "name": "Raza the Chained",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 1
+    },
+    {
+      "name": "Golakka Crawler",
+      "count": 1
+    },
+    {
+      "name": "Netherspite Historian",
+      "count": 1
+    },
+    {
+      "name": "Giant Wasp",
+      "count": 1
+    },
+    {
+      "name": "Gluttonous Ooze",
+      "count": 1
+    },
+    {
+      "name": "Defender of Argus",
+      "count": 1
+    },
+    {
+      "name": "Twilight Drake",
+      "count": 1
+    },
+    {
+      "name": "Elise the Trailblazer",
+      "count": 1
+    },
+    {
+      "name": "The Curator",
+      "count": 1
+    },
+    {
+      "name": "Book Wyrm",
+      "count": 1
+    },
+    {
+      "name": "Charged Devilsaur",
+      "count": 1
+    },
+    {
+      "name": "Primordial Drake",
+      "count": 1
+    },
+    {
+      "name": "Ysera",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_235",
+    "CFM_603",
+    "CS2_004",
+    "CFM_649",
+    "UNG_029",
+    "EX1_622",
+    "CS2_234",
+    "UNG_035",
+    "CS1_112",
+    "CFM_626",
+    "CFM_605",
+    "CFM_604",
+    "CFM_619",
+    "CFM_621",
+    "CFM_662",
+    "CFM_657",
+    "CFM_020",
+    "NEW1_021",
+    "UNG_807",
+    "KAR_062",
+    "UNG_814",
+    "UNG_946",
+    "EX1_093",
+    "EX1_043",
+    "UNG_851",
+    "KAR_061",
+    "KAR_033",
+    "UNG_099",
+    "UNG_848",
+    "EX1_572"
+  ]
+}

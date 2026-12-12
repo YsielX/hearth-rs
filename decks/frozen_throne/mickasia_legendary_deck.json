@@ -1,0 +1,148 @@
+{
+  "name": "Ladder 2016-09: Mickasia Legendary Deck",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/mickasia-legendary-deck/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Mickasia Legendary Deck",
+  "source_published": "2016-09-20",
+  "source_cards": [
+    {
+      "name": "Innervate",
+      "count": 2
+    },
+    {
+      "name": "Raven Idol",
+      "count": 2
+    },
+    {
+      "name": "Darnassus Aspirant",
+      "count": 2
+    },
+    {
+      "name": "Wild Growth",
+      "count": 1
+    },
+    {
+      "name": "Wrath",
+      "count": 1
+    },
+    {
+      "name": "Swipe",
+      "count": 1
+    },
+    {
+      "name": "Mire Keeper",
+      "count": 2
+    },
+    {
+      "name": "Nourish",
+      "count": 2
+    },
+    {
+      "name": "Starfall",
+      "count": 2
+    },
+    {
+      "name": "Aviana",
+      "count": 1
+    },
+    {
+      "name": "Tree of Life",
+      "count": 1
+    },
+    {
+      "name": "Moroes",
+      "count": 1
+    },
+    {
+      "name": "The Black Knight",
+      "count": 1
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Reno Jackson",
+      "count": 1
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "Chromaggus",
+      "count": 1
+    },
+    {
+      "name": "Foe Reaper 4000",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros the Firelord",
+      "count": 1
+    },
+    {
+      "name": "Nefarian",
+      "count": 1
+    },
+    {
+      "name": "Nozdormu",
+      "count": 1
+    },
+    {
+      "name": "Soggoth the Slitherer",
+      "count": 1
+    },
+    {
+      "name": "Ysera",
+      "count": 1
+    },
+    {
+      "name": "Y'Shaarj, Rage Unbound",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_169",
+    "EX1_169",
+    "LOE_115",
+    "LOE_115",
+    "AT_038",
+    "AT_038",
+    "CS2_013",
+    "EX1_154",
+    "CS2_012",
+    "OG_202",
+    "OG_202",
+    "EX1_164",
+    "EX1_164",
+    "NEW1_007",
+    "NEW1_007",
+    "AT_045",
+    "GVG_033",
+    "KAR_044",
+    "EX1_002",
+    "BRM_028",
+    "LOE_011",
+    "EX1_016",
+    "BRM_031",
+    "GVG_113",
+    "EX1_298",
+    "BRM_030",
+    "EX1_560",
+    "OG_340",
+    "EX1_572",
+    "OG_042"
+  ]
+}

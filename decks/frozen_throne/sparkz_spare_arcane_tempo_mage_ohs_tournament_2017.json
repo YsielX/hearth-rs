@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-05: Sparkz' - Spare Arcane Tempo Mage (2017 OHS Wild Tournament#2)",
+  "class": "mage",
+  "hero_power": "HERO_08bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "tempo",
+  "strategy": "tempo",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/sparkz-spare-arcane-tempo-mage-ohs-tournament-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Sparkz' - Spare Arcane Tempo Mage (2017 OHS Wild Tournament#2)",
+  "source_published": "2017-05-09",
+  "source_cards": [
+    {
+      "name": "Arcane Missiles",
+      "count": 2
+    },
+    {
+      "name": "Mana Wyrm",
+      "count": 2
+    },
+    {
+      "name": "Arcanologist",
+      "count": 2
+    },
+    {
+      "name": "Frostbolt",
+      "count": 2
+    },
+    {
+      "name": "Primordial Glyph",
+      "count": 2
+    },
+    {
+      "name": "Sorcerer's Apprentice",
+      "count": 2
+    },
+    {
+      "name": "Arcane Intellect",
+      "count": 2
+    },
+    {
+      "name": "Counterspell",
+      "count": 1
+    },
+    {
+      "name": "Duplicate",
+      "count": 2
+    },
+    {
+      "name": "Flamewaker",
+      "count": 2
+    },
+    {
+      "name": "Fireball",
+      "count": 2
+    },
+    {
+      "name": "Blizzard",
+      "count": 1
+    },
+    {
+      "name": "Clockwork Gnome",
+      "count": 2
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Mechanical Yeti",
+      "count": 2
+    },
+    {
+      "name": "Dr. Boom",
+      "count": 1
+    },
+    {
+      "name": "Arcane Giant",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_277",
+    "EX1_277",
+    "NEW1_012",
+    "NEW1_012",
+    "UNG_020",
+    "UNG_020",
+    "CS2_024",
+    "CS2_024",
+    "UNG_941",
+    "UNG_941",
+    "EX1_608",
+    "EX1_608",
+    "CS2_023",
+    "CS2_023",
+    "EX1_287",
+    "FP1_018",
+    "FP1_018",
+    "BRM_002",
+    "BRM_002",
+    "CS2_029",
+    "CS2_029",
+    "CS2_028",
+    "GVG_082",
+    "GVG_082",
+    "EX1_012",
+    "GVG_078",
+    "GVG_078",
+    "GVG_110",
+    "KAR_711",
+    "KAR_711"
+  ]
+}

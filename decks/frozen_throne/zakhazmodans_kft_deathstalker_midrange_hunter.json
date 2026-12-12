@@ -1,0 +1,132 @@
+{
+  "name": "Ladder 2017-08: Zakhazmodan's KFT Deathstalker Midrange Hunter",
+  "class": "hunter",
+  "hero_power": "HERO_05bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "midrange",
+  "strategy": "midrange",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/zakhazmodans-kft-deathstalker-midrange-hunter/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Zakhazmodan's KFT Deathstalker Midrange Hunter",
+  "source_published": "2017-08-15",
+  "source_cards": [
+    {
+      "name": "Alleycat",
+      "count": 2
+    },
+    {
+      "name": "Crackling Razormaw",
+      "count": 2
+    },
+    {
+      "name": "Explosive Trap",
+      "count": 1
+    },
+    {
+      "name": "Freezing Trap",
+      "count": 1
+    },
+    {
+      "name": "Kindly Grandmother",
+      "count": 2
+    },
+    {
+      "name": "Scavenging Hyena",
+      "count": 2
+    },
+    {
+      "name": "Animal Companion",
+      "count": 2
+    },
+    {
+      "name": "Deadly Shot",
+      "count": 1
+    },
+    {
+      "name": "Eaglehorn Bow",
+      "count": 2
+    },
+    {
+      "name": "Kill Command",
+      "count": 2
+    },
+    {
+      "name": "Stitched Tracker",
+      "count": 2
+    },
+    {
+      "name": "Unleash the Hounds",
+      "count": 1
+    },
+    {
+      "name": "Houndmaster",
+      "count": 2
+    },
+    {
+      "name": "Tundra Rhino",
+      "count": 1
+    },
+    {
+      "name": "Deathstalker Rexxar",
+      "count": 1
+    },
+    {
+      "name": "Savannah Highmane",
+      "count": 2
+    },
+    {
+      "name": "Cult Master",
+      "count": 1
+    },
+    {
+      "name": "The Black Knight",
+      "count": 1
+    },
+    {
+      "name": "Bonemare",
+      "count": 1
+    },
+    {
+      "name": "The Lich King",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CFM_315",
+    "CFM_315",
+    "UNG_915",
+    "UNG_915",
+    "EX1_610",
+    "EX1_611",
+    "KAR_005",
+    "KAR_005",
+    "EX1_531",
+    "EX1_531",
+    "NEW1_031",
+    "NEW1_031",
+    "EX1_617",
+    "EX1_536",
+    "EX1_536",
+    "EX1_539",
+    "EX1_539",
+    "ICC_415",
+    "ICC_415",
+    "EX1_538",
+    "DS1_070",
+    "DS1_070",
+    "DS1_178",
+    "ICC_828",
+    "EX1_534",
+    "EX1_534",
+    "EX1_595",
+    "EX1_002",
+    "ICC_705",
+    "ICC_314"
+  ]
+}

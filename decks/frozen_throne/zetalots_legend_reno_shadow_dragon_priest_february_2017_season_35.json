@@ -1,0 +1,172 @@
+{
+  "name": "Ladder 2017-02: Zetalot's Legend Reno Shadow Dragon Priest (February 2017, Season 35)",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/zetalots-legend-reno-shadow-dragon-priest-february-2017-season-35/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Zetalot's Legend Reno Shadow Dragon Priest (February 2017, Season 35)",
+  "source_published": "2017-02-10",
+  "source_cards": [
+    {
+      "name": "Holy Smite",
+      "count": 1
+    },
+    {
+      "name": "Northshire Cleric",
+      "count": 1
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 1
+    },
+    {
+      "name": "Twilight Whelp",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 1
+    },
+    {
+      "name": "Shadowform",
+      "count": 1
+    },
+    {
+      "name": "Wyrmrest Agent",
+      "count": 1
+    },
+    {
+      "name": "Holy Nova",
+      "count": 1
+    },
+    {
+      "name": "Kabal Talonpriest",
+      "count": 1
+    },
+    {
+      "name": "Drakonid Operative",
+      "count": 1
+    },
+    {
+      "name": "Greater Healing Potion",
+      "count": 1
+    },
+    {
+      "name": "Kazakus",
+      "count": 1
+    },
+    {
+      "name": "Dragonfire Potion",
+      "count": 1
+    },
+    {
+      "name": "Excavated Evil",
+      "count": 1
+    },
+    {
+      "name": "Kabal Songstealer",
+      "count": 1
+    },
+    {
+      "name": "Raza the Chained",
+      "count": 1
+    },
+    {
+      "name": "Entomb",
+      "count": 1
+    },
+    {
+      "name": "Acidic Swamp Ooze",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 1
+    },
+    {
+      "name": "Netherspite Historian",
+      "count": 1
+    },
+    {
+      "name": "Blackwing Technician",
+      "count": 1
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    },
+    {
+      "name": "Twilight Drake",
+      "count": 1
+    },
+    {
+      "name": "Twilight Guardian",
+      "count": 1
+    },
+    {
+      "name": "Azure Drake",
+      "count": 1
+    },
+    {
+      "name": "Blackwing Corruptor",
+      "count": 1
+    },
+    {
+      "name": "Book Wyrm",
+      "count": 1
+    },
+    {
+      "name": "Reno Jackson",
+      "count": 1
+    },
+    {
+      "name": "Ysera",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS1_130",
+    "CS2_235",
+    "CS2_004",
+    "BRM_004",
+    "EX1_622",
+    "CS2_234",
+    "EX1_625",
+    "AT_116",
+    "CS1_112",
+    "CFM_626",
+    "CFM_605",
+    "CFM_604",
+    "CFM_621",
+    "CFM_662",
+    "LOE_111",
+    "CFM_657",
+    "CFM_020",
+    "LOE_104",
+    "EX1_066",
+    "NEW1_021",
+    "KAR_062",
+    "BRM_033",
+    "LOE_077",
+    "EX1_043",
+    "AT_017",
+    "EX1_284",
+    "BRM_034",
+    "KAR_033",
+    "LOE_011",
+    "EX1_572"
+  ]
+}

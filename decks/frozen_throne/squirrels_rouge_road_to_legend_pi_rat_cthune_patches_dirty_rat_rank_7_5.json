@@ -1,0 +1,132 @@
+{
+  "name": "Ladder 2017-06: Squirrel's rouge road to legend. Pi-Rat Cthune. Patches, Dirty Rat. Rank 7-5.",
+  "class": "warrior",
+  "hero_power": "HERO_01bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/squirrels-rouge-road-to-legend-pi-rat-cthune-patches-dirty-rat-rank-7-5/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Squirrel's rouge road to legend. Pi-Rat Cthune. Patches, Dirty Rat. Rank 7-5.",
+  "source_published": "2017-06-19",
+  "source_cards": [
+    {
+      "name": "N'Zoth's First Mate",
+      "count": 2
+    },
+    {
+      "name": "Shield Slam",
+      "count": 2
+    },
+    {
+      "name": "Slam",
+      "count": 2
+    },
+    {
+      "name": "Fiery War Axe",
+      "count": 2
+    },
+    {
+      "name": "Shield Block",
+      "count": 2
+    },
+    {
+      "name": "Ravaging Ghoul",
+      "count": 2
+    },
+    {
+      "name": "Brawl",
+      "count": 2
+    },
+    {
+      "name": "Ancient Shieldbearer",
+      "count": 2
+    },
+    {
+      "name": "Gorehowl",
+      "count": 1
+    },
+    {
+      "name": "Grommash Hellscream",
+      "count": 1
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Beckoner of Evil",
+      "count": 1
+    },
+    {
+      "name": "Dirty Rat",
+      "count": 1
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 1
+    },
+    {
+      "name": "Disciple of C'Thun",
+      "count": 2
+    },
+    {
+      "name": "Stonehill Defender",
+      "count": 1
+    },
+    {
+      "name": "C'Thun's Chosen",
+      "count": 2
+    },
+    {
+      "name": "Twin Emperor Vek'lor",
+      "count": 1
+    },
+    {
+      "name": "C'Thun",
+      "count": 1
+    },
+    {
+      "name": "Doomcaller",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_312",
+    "OG_312",
+    "EX1_410",
+    "EX1_410",
+    "EX1_391",
+    "EX1_391",
+    "CS2_106",
+    "CS2_106",
+    "EX1_606",
+    "EX1_606",
+    "OG_149",
+    "OG_149",
+    "EX1_407",
+    "EX1_407",
+    "OG_301",
+    "OG_301",
+    "EX1_411",
+    "EX1_414",
+    "CFM_637",
+    "OG_281",
+    "CFM_790",
+    "EX1_007",
+    "OG_162",
+    "OG_162",
+    "UNG_072",
+    "OG_283",
+    "OG_283",
+    "OG_131",
+    "OG_280",
+    "OG_255"
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2016-11: Pala #1",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/pala-1/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Pala #1",
+  "source_published": "2016-11-23",
+  "source_cards": [
+    {
+      "name": "Forbidden Healing",
+      "count": 1
+    },
+    {
+      "name": "Getaway Kodo",
+      "count": 1
+    },
+    {
+      "name": "Smuggler's Run",
+      "count": 2
+    },
+    {
+      "name": "Equality",
+      "count": 2
+    },
+    {
+      "name": "Grimestreet Outfitter",
+      "count": 2
+    },
+    {
+      "name": "Aldor Peacekeeper",
+      "count": 2
+    },
+    {
+      "name": "Consecration",
+      "count": 2
+    },
+    {
+      "name": "Keeper of Uldaman",
+      "count": 2
+    },
+    {
+      "name": "Grimestreet Enforcer",
+      "count": 2
+    },
+    {
+      "name": "Ivory Knight",
+      "count": 1
+    },
+    {
+      "name": "Truesilver Champion",
+      "count": 2
+    },
+    {
+      "name": "Don Han'Cho",
+      "count": 1
+    },
+    {
+      "name": "Tirion Fordring",
+      "count": 1
+    },
+    {
+      "name": "Wild Pyromancer",
+      "count": 2
+    },
+    {
+      "name": "Hired Gun",
+      "count": 2
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "Baron Geddon",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros the Firelord",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_198",
+    "CFM_800",
+    "CFM_305",
+    "CFM_305",
+    "EX1_619",
+    "EX1_619",
+    "CFM_753",
+    "CFM_753",
+    "EX1_382",
+    "EX1_382",
+    "CS2_093",
+    "CS2_093",
+    "LOE_017",
+    "LOE_017",
+    "CFM_639",
+    "CFM_639",
+    "KAR_057",
+    "CS2_097",
+    "CS2_097",
+    "CFM_685",
+    "EX1_383",
+    "NEW1_020",
+    "NEW1_020",
+    "CFM_653",
+    "CFM_653",
+    "EX1_284",
+    "EX1_284",
+    "EX1_016",
+    "EX1_249",
+    "EX1_298"
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2017-06: Hamukatsu's Elemental Control Paladin - #8 Legend (June 2017, Season 39)",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "elemental",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/hamukatsus-elemental-control-paladin-8-legend-june-2017-season-39/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Hamukatsu's Elemental Control Paladin - #8 Legend (June 2017, Season 39)",
+  "source_published": "2017-06-15",
+  "source_cards": [
+    {
+      "name": "Forbidden Healing",
+      "count": 1
+    },
+    {
+      "name": "Equality",
+      "count": 2
+    },
+    {
+      "name": "Hydrologist",
+      "count": 2
+    },
+    {
+      "name": "Aldor Peacekeeper",
+      "count": 1
+    },
+    {
+      "name": "Consecration",
+      "count": 2
+    },
+    {
+      "name": "Rallying Blade",
+      "count": 1
+    },
+    {
+      "name": "Truesilver Champion",
+      "count": 1
+    },
+    {
+      "name": "Spikeridged Steed",
+      "count": 2
+    },
+    {
+      "name": "Sunkeeper Tarim",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros, Lightlord",
+      "count": 1
+    },
+    {
+      "name": "Tirion Fordring",
+      "count": 1
+    },
+    {
+      "name": "Fire Fly",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 2
+    },
+    {
+      "name": "Wild Pyromancer",
+      "count": 2
+    },
+    {
+      "name": "Stonehill Defender",
+      "count": 2
+    },
+    {
+      "name": "Tar Creeper",
+      "count": 2
+    },
+    {
+      "name": "Fire Plume Phoenix",
+      "count": 2
+    },
+    {
+      "name": "Servant of Kalimos",
+      "count": 2
+    },
+    {
+      "name": "Blazecaller",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_198",
+    "EX1_619",
+    "EX1_619",
+    "UNG_011",
+    "UNG_011",
+    "EX1_382",
+    "CS2_093",
+    "CS2_093",
+    "OG_222",
+    "CS2_097",
+    "UNG_952",
+    "UNG_952",
+    "UNG_015",
+    "OG_229",
+    "EX1_383",
+    "UNG_809",
+    "NEW1_021",
+    "NEW1_021",
+    "NEW1_020",
+    "NEW1_020",
+    "UNG_072",
+    "UNG_072",
+    "UNG_928",
+    "UNG_928",
+    "UNG_084",
+    "UNG_084",
+    "UNG_816",
+    "UNG_816",
+    "UNG_847",
+    "UNG_847"
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "name": "Ladder 2016-07: Celestial Breeze's Tempo Rogue (July 2016, Season 28)",
+  "class": "rogue",
+  "hero_power": "HERO_03bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "tempo",
+  "strategy": "tempo",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/celestial-breezes-tempo-rogue-july-2016-season-28/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Celestial Breeze's Tempo Rogue (July 2016, Season 28)",
+  "source_published": "2016-07-07",
+  "source_cards": [
+    {
+      "name": "Backstab",
+      "count": 2
+    },
+    {
+      "name": "Cold Blood",
+      "count": 2
+    },
+    {
+      "name": "Defias Ringleader",
+      "count": 2
+    },
+    {
+      "name": "Eviscerate",
+      "count": 2
+    },
+    {
+      "name": "Fan of Knives",
+      "count": 1
+    },
+    {
+      "name": "Sap",
+      "count": 2
+    },
+    {
+      "name": "Undercity Huckster",
+      "count": 2
+    },
+    {
+      "name": "SI:7 Agent",
+      "count": 2
+    },
+    {
+      "name": "Argent Squire",
+      "count": 2
+    },
+    {
+      "name": "Loot Hoarder",
+      "count": 2
+    },
+    {
+      "name": "Silithid Swarmer",
+      "count": 2
+    },
+    {
+      "name": "Dark Iron Dwarf",
+      "count": 1
+    },
+    {
+      "name": "Defender of Argus",
+      "count": 2
+    },
+    {
+      "name": "Gnomish Inventor",
+      "count": 2
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    },
+    {
+      "name": "Argent Commander",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_072",
+    "CS2_072",
+    "CS2_073",
+    "CS2_073",
+    "EX1_131",
+    "EX1_131",
+    "EX1_124",
+    "EX1_124",
+    "EX1_129",
+    "EX1_581",
+    "EX1_581",
+    "OG_330",
+    "OG_330",
+    "EX1_134",
+    "EX1_134",
+    "EX1_008",
+    "EX1_008",
+    "EX1_096",
+    "EX1_096",
+    "OG_034",
+    "OG_034",
+    "EX1_046",
+    "EX1_093",
+    "EX1_093",
+    "CS2_147",
+    "CS2_147",
+    "EX1_284",
+    "EX1_284",
+    "EX1_067",
+    "EX1_067"
+  ]
+}

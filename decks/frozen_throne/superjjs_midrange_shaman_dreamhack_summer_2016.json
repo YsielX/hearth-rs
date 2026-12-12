@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2016-06: SuperJJ's Midrange Shaman - DreamHack Summer 2016",
+  "class": "shaman",
+  "hero_power": "HERO_02bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "midrange",
+  "strategy": "midrange",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/superjjs-midrange-shaman-dreamhack-summer-2016/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "SuperJJ's Midrange Shaman - DreamHack Summer 2016",
+  "source_published": "2016-06-20",
+  "source_cards": [
+    {
+      "name": "Earth Shock",
+      "count": 1
+    },
+    {
+      "name": "Primal Fusion",
+      "count": 1
+    },
+    {
+      "name": "Tunnel Trogg",
+      "count": 2
+    },
+    {
+      "name": "Flametongue Totem",
+      "count": 2
+    },
+    {
+      "name": "Rockbiter Weapon",
+      "count": 2
+    },
+    {
+      "name": "Totem Golem",
+      "count": 2
+    },
+    {
+      "name": "Tuskarr Totemic",
+      "count": 2
+    },
+    {
+      "name": "Feral Spirit",
+      "count": 2
+    },
+    {
+      "name": "Hex",
+      "count": 2
+    },
+    {
+      "name": "Lightning Storm",
+      "count": 1
+    },
+    {
+      "name": "Mana Tide Totem",
+      "count": 2
+    },
+    {
+      "name": "Draenei Totemcarver",
+      "count": 1
+    },
+    {
+      "name": "Master of Evolution",
+      "count": 1
+    },
+    {
+      "name": "Doomhammer",
+      "count": 1
+    },
+    {
+      "name": "Thunder Bluff Valiant",
+      "count": 2
+    },
+    {
+      "name": "Thing from Below",
+      "count": 2
+    },
+    {
+      "name": "Argent Squire",
+      "count": 2
+    },
+    {
+      "name": "Flame Juggler",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_245",
+    "OG_023",
+    "LOE_018",
+    "LOE_018",
+    "EX1_565",
+    "EX1_565",
+    "CS2_045",
+    "CS2_045",
+    "AT_052",
+    "AT_052",
+    "AT_046",
+    "AT_046",
+    "EX1_248",
+    "EX1_248",
+    "EX1_246",
+    "EX1_246",
+    "EX1_259",
+    "EX1_575",
+    "EX1_575",
+    "AT_047",
+    "OG_328",
+    "EX1_567",
+    "AT_049",
+    "AT_049",
+    "OG_028",
+    "OG_028",
+    "EX1_008",
+    "EX1_008",
+    "AT_094",
+    "AT_094"
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2017-09: Gusonaj's Aggro Token Druid - HCT EU Summer Playoffs 2017",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "token",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/gusonajs-aggro-token-druid-hct-eu-summer-playoffs-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Gusonaj's Aggro Token Druid - HCT EU Summer Playoffs 2017",
+  "source_published": "2017-09-03",
+  "source_cards": [
+    {
+      "name": "Innervate",
+      "count": 2
+    },
+    {
+      "name": "Mark of the Lotus",
+      "count": 2
+    },
+    {
+      "name": "Druid of the Swarm",
+      "count": 2
+    },
+    {
+      "name": "Power of the Wild",
+      "count": 2
+    },
+    {
+      "name": "Wild Growth",
+      "count": 2
+    },
+    {
+      "name": "Wrath",
+      "count": 2
+    },
+    {
+      "name": "Swipe",
+      "count": 1
+    },
+    {
+      "name": "Fandral Staghelm",
+      "count": 1
+    },
+    {
+      "name": "Mire Keeper",
+      "count": 2
+    },
+    {
+      "name": "Strongshell Scavenger",
+      "count": 1
+    },
+    {
+      "name": "Nourish",
+      "count": 2
+    },
+    {
+      "name": "Spreading Plague",
+      "count": 2
+    },
+    {
+      "name": "Malfurion the Pestilent",
+      "count": 1
+    },
+    {
+      "name": "Ultimate Infestation",
+      "count": 2
+    },
+    {
+      "name": "Tar Creeper",
+      "count": 1
+    },
+    {
+      "name": "Big Game Hunter",
+      "count": 1
+    },
+    {
+      "name": "Bonemare",
+      "count": 2
+    },
+    {
+      "name": "Medivh, the Guardian",
+      "count": 1
+    },
+    {
+      "name": "Primordial Drake",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_169",
+    "EX1_169",
+    "CFM_614",
+    "CFM_614",
+    "ICC_051",
+    "ICC_051",
+    "EX1_160",
+    "EX1_160",
+    "CS2_013",
+    "CS2_013",
+    "EX1_154",
+    "EX1_154",
+    "CS2_012",
+    "OG_044",
+    "OG_202",
+    "OG_202",
+    "ICC_807",
+    "EX1_164",
+    "EX1_164",
+    "ICC_054",
+    "ICC_054",
+    "ICC_832",
+    "ICC_085",
+    "ICC_085",
+    "UNG_928",
+    "EX1_005",
+    "ICC_705",
+    "ICC_705",
+    "KAR_097",
+    "UNG_848"
+  ]
+}

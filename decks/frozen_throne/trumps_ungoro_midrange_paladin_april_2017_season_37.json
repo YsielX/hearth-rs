@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-04: Trump's Un'Goro Midrange Paladin (April 2017, Season 37)",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "midrange",
+  "strategy": "midrange",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/trumps-ungoro-midrange-paladin-april-2017-season-37/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Trump's Un'Goro Midrange Paladin (April 2017, Season 37)",
+  "source_published": "2017-04-11",
+  "source_cards": [
+    {
+      "name": "Lost in the Jungle",
+      "count": 2
+    },
+    {
+      "name": "Equality",
+      "count": 2
+    },
+    {
+      "name": "Hydrologist",
+      "count": 2
+    },
+    {
+      "name": "Aldor Peacekeeper",
+      "count": 2
+    },
+    {
+      "name": "Consecration",
+      "count": 2
+    },
+    {
+      "name": "Ivory Knight",
+      "count": 2
+    },
+    {
+      "name": "Truesilver Champion",
+      "count": 2
+    },
+    {
+      "name": "Spikeridged Steed",
+      "count": 2
+    },
+    {
+      "name": "Sunkeeper Tarim",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros, Lightlord",
+      "count": 1
+    },
+    {
+      "name": "Tirion Fordring",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 2
+    },
+    {
+      "name": "Wild Pyromancer",
+      "count": 2
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 2
+    },
+    {
+      "name": "Stonehill Defender",
+      "count": 2
+    },
+    {
+      "name": "Tar Creeper",
+      "count": 2
+    },
+    {
+      "name": "Elise the Trailblazer",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "UNG_960",
+    "UNG_960",
+    "EX1_619",
+    "EX1_619",
+    "UNG_011",
+    "UNG_011",
+    "EX1_382",
+    "EX1_382",
+    "CS2_093",
+    "CS2_093",
+    "KAR_057",
+    "KAR_057",
+    "CS2_097",
+    "CS2_097",
+    "UNG_952",
+    "UNG_952",
+    "UNG_015",
+    "OG_229",
+    "EX1_383",
+    "NEW1_021",
+    "NEW1_021",
+    "NEW1_020",
+    "NEW1_020",
+    "EX1_007",
+    "EX1_007",
+    "UNG_072",
+    "UNG_072",
+    "UNG_928",
+    "UNG_928",
+    "UNG_851"
+  ]
+}

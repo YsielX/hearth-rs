@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2016-10: Aaron's Hybrid Hunter - HCT Asia Pacific Last Call 2016",
+  "class": "hunter",
+  "hero_power": "HERO_05bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/aarons-hybrid-hunter-hct-asia-pacific-last-call-2016/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Aaron's Hybrid Hunter - HCT Asia Pacific Last Call 2016",
+  "source_published": "2016-10-09",
+  "source_cards": [
+    {
+      "name": "Fiery Bat",
+      "count": 2
+    },
+    {
+      "name": "Kindly Grandmother",
+      "count": 2
+    },
+    {
+      "name": "Quick Shot",
+      "count": 2
+    },
+    {
+      "name": "Animal Companion",
+      "count": 2
+    },
+    {
+      "name": "Deadly Shot",
+      "count": 1
+    },
+    {
+      "name": "Eaglehorn Bow",
+      "count": 1
+    },
+    {
+      "name": "Kill Command",
+      "count": 2
+    },
+    {
+      "name": "Unleash the Hounds",
+      "count": 2
+    },
+    {
+      "name": "Houndmaster",
+      "count": 2
+    },
+    {
+      "name": "Infested Wolf",
+      "count": 2
+    },
+    {
+      "name": "Tundra Rhino",
+      "count": 1
+    },
+    {
+      "name": "Savannah Highmane",
+      "count": 2
+    },
+    {
+      "name": "Call of the Wild",
+      "count": 1
+    },
+    {
+      "name": "Abusive Sergeant",
+      "count": 1
+    },
+    {
+      "name": "Dire Wolf Alpha",
+      "count": 2
+    },
+    {
+      "name": "Huge Toad",
+      "count": 2
+    },
+    {
+      "name": "Argent Horserider",
+      "count": 1
+    },
+    {
+      "name": "Barnes",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros the Firelord",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_179",
+    "OG_179",
+    "KAR_005",
+    "KAR_005",
+    "BRM_013",
+    "BRM_013",
+    "NEW1_031",
+    "NEW1_031",
+    "EX1_617",
+    "EX1_536",
+    "EX1_539",
+    "EX1_539",
+    "EX1_538",
+    "EX1_538",
+    "DS1_070",
+    "DS1_070",
+    "OG_216",
+    "OG_216",
+    "DS1_178",
+    "EX1_534",
+    "EX1_534",
+    "OG_211",
+    "CS2_188",
+    "EX1_162",
+    "EX1_162",
+    "LOE_046",
+    "LOE_046",
+    "AT_087",
+    "KAR_114",
+    "EX1_298"
+  ]
+}

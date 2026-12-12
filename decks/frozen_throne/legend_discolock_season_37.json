@@ -1,0 +1,132 @@
+{
+  "name": "Ladder 2017-04: Legend Discolock (Season 37)",
+  "class": "warlock",
+  "hero_power": "HERO_07bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "midrange",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/legend-discolock-season-37/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Legend Discolock (Season 37)",
+  "source_published": "2017-04-27",
+  "source_cards": [
+    {
+      "name": "Lakkari Sacrifice",
+      "count": 1
+    },
+    {
+      "name": "Soulfire",
+      "count": 2
+    },
+    {
+      "name": "Clutchmother Zavas",
+      "count": 1
+    },
+    {
+      "name": "Darkshire Librarian",
+      "count": 2
+    },
+    {
+      "name": "Felstalker",
+      "count": 1
+    },
+    {
+      "name": "Malchezaar's Imp",
+      "count": 2
+    },
+    {
+      "name": "Hellfire",
+      "count": 1
+    },
+    {
+      "name": "Silverware Golem",
+      "count": 2
+    },
+    {
+      "name": "Lakkari Felhound",
+      "count": 2
+    },
+    {
+      "name": "Siphon Soul",
+      "count": 2
+    },
+    {
+      "name": "Doomguard",
+      "count": 2
+    },
+    {
+      "name": "Lord Jaraxxus",
+      "count": 1
+    },
+    {
+      "name": "Twisting Nether",
+      "count": 1
+    },
+    {
+      "name": "Mistress of Mixtures",
+      "count": 2
+    },
+    {
+      "name": "Earthen Ring Farseer",
+      "count": 2
+    },
+    {
+      "name": "Stonehill Defender",
+      "count": 1
+    },
+    {
+      "name": "Tar Creeper",
+      "count": 2
+    },
+    {
+      "name": "The Black Knight",
+      "count": 1
+    },
+    {
+      "name": "Alexstrasza",
+      "count": 1
+    },
+    {
+      "name": "Deathwing",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "UNG_829",
+    "EX1_308",
+    "EX1_308",
+    "UNG_836",
+    "OG_109",
+    "OG_109",
+    "EX1_306",
+    "KAR_089",
+    "KAR_089",
+    "CS2_062",
+    "KAR_205",
+    "KAR_205",
+    "UNG_833",
+    "UNG_833",
+    "EX1_309",
+    "EX1_309",
+    "EX1_310",
+    "EX1_310",
+    "EX1_323",
+    "EX1_312",
+    "CFM_120",
+    "CFM_120",
+    "CS2_117",
+    "CS2_117",
+    "UNG_072",
+    "UNG_928",
+    "UNG_928",
+    "EX1_002",
+    "EX1_561",
+    "NEW1_030"
+  ]
+}

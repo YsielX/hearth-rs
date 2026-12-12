@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2017-10: Uya's Jade Druid - HCT Summer Championship 2017",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "jade",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/uyas-jade-druid-hct-summer-championship-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Uya's Jade Druid - HCT Summer Championship 2017",
+  "source_published": "2017-10-05",
+  "source_cards": [
+    {
+      "name": "Jade Idol",
+      "count": 2
+    },
+    {
+      "name": "Wild Growth",
+      "count": 2
+    },
+    {
+      "name": "Wrath",
+      "count": 2
+    },
+    {
+      "name": "Jade Blossom",
+      "count": 2
+    },
+    {
+      "name": "Swipe",
+      "count": 2
+    },
+    {
+      "name": "Fandral Staghelm",
+      "count": 1
+    },
+    {
+      "name": "Jade Spirit",
+      "count": 2
+    },
+    {
+      "name": "Mire Keeper",
+      "count": 2
+    },
+    {
+      "name": "Jade Behemoth",
+      "count": 2
+    },
+    {
+      "name": "Nourish",
+      "count": 2
+    },
+    {
+      "name": "Aya Blackpaw",
+      "count": 1
+    },
+    {
+      "name": "Spreading Plague",
+      "count": 2
+    },
+    {
+      "name": "Malfurion the Pestilent",
+      "count": 1
+    },
+    {
+      "name": "Kun the Forgotten King",
+      "count": 1
+    },
+    {
+      "name": "Ultimate Infestation",
+      "count": 2
+    },
+    {
+      "name": "Golakka Crawler",
+      "count": 2
+    },
+    {
+      "name": "Medivh, the Guardian",
+      "count": 1
+    },
+    {
+      "name": "Alexstrasza",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CFM_602",
+    "CFM_602",
+    "CS2_013",
+    "CS2_013",
+    "EX1_154",
+    "EX1_154",
+    "CFM_713",
+    "CFM_713",
+    "CS2_012",
+    "CS2_012",
+    "OG_044",
+    "CFM_715",
+    "CFM_715",
+    "OG_202",
+    "OG_202",
+    "CFM_343",
+    "CFM_343",
+    "EX1_164",
+    "EX1_164",
+    "CFM_902",
+    "ICC_054",
+    "ICC_054",
+    "ICC_832",
+    "CFM_308",
+    "ICC_085",
+    "ICC_085",
+    "UNG_807",
+    "UNG_807",
+    "KAR_097",
+    "EX1_561"
+  ]
+}

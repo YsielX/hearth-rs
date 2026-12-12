@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2016-07: Thijs' Ancestral Control Shaman (July 2016, Season 28)",
+  "class": "shaman",
+  "hero_power": "HERO_02bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/thijs-ancestral-control-shaman-june-2016-season-28/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Thijs' Ancestral Control Shaman (July 2016, Season 28)",
+  "source_published": "2016-07-05",
+  "source_cards": [
+    {
+      "name": "Ancestral Knowledge",
+      "count": 2
+    },
+    {
+      "name": "Ancestral Spirit",
+      "count": 2
+    },
+    {
+      "name": "Lava Shock",
+      "count": 2
+    },
+    {
+      "name": "Stormcrack",
+      "count": 1
+    },
+    {
+      "name": "Elemental Destruction",
+      "count": 2
+    },
+    {
+      "name": "Far Sight",
+      "count": 2
+    },
+    {
+      "name": "Healing Wave",
+      "count": 2
+    },
+    {
+      "name": "Hex",
+      "count": 2
+    },
+    {
+      "name": "Lightning Storm",
+      "count": 2
+    },
+    {
+      "name": "Flamewreathed Faceless",
+      "count": 2
+    },
+    {
+      "name": "Earth Elemental",
+      "count": 2
+    },
+    {
+      "name": "Hallazeal the Ascended",
+      "count": 1
+    },
+    {
+      "name": "Fire Elemental",
+      "count": 2
+    },
+    {
+      "name": "Thing from Below",
+      "count": 2
+    },
+    {
+      "name": "Doomsayer",
+      "count": 2
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Faceless Manipulator",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "AT_053",
+    "AT_053",
+    "CS2_038",
+    "CS2_038",
+    "BRM_011",
+    "BRM_011",
+    "OG_206",
+    "AT_051",
+    "AT_051",
+    "CS2_053",
+    "CS2_053",
+    "AT_048",
+    "AT_048",
+    "EX1_246",
+    "EX1_246",
+    "EX1_259",
+    "EX1_259",
+    "OG_024",
+    "OG_024",
+    "EX1_250",
+    "EX1_250",
+    "OG_209",
+    "CS2_042",
+    "CS2_042",
+    "OG_028",
+    "OG_028",
+    "NEW1_021",
+    "NEW1_021",
+    "BRM_028",
+    "EX1_564"
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2017-08: Brian Kibler's Frozen Throne Valeera the Hollow Thief Rogue",
+  "class": "rogue",
+  "hero_power": "HERO_03bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "midrange",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/brian-kiblers-frozen-throne-valeera-hollow-thief-rogue/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Brian Kibler's Frozen Throne Valeera the Hollow Thief Rogue",
+  "source_published": "2017-08-11",
+  "source_cards": [
+    {
+      "name": "Backstab",
+      "count": 2
+    },
+    {
+      "name": "Spore Hallucination",
+      "count": 2
+    },
+    {
+      "name": "Swashburglar",
+      "count": 2
+    },
+    {
+      "name": "Eviscerate",
+      "count": 2
+    },
+    {
+      "name": "Fan of Knives",
+      "count": 1
+    },
+    {
+      "name": "Mimic Pod",
+      "count": 1
+    },
+    {
+      "name": "Razorpetal Lasher",
+      "count": 2
+    },
+    {
+      "name": "Undercity Huckster",
+      "count": 2
+    },
+    {
+      "name": "Plague Scientist",
+      "count": 1
+    },
+    {
+      "name": "Shadowblade",
+      "count": 2
+    },
+    {
+      "name": "Shaku, the Collector",
+      "count": 1
+    },
+    {
+      "name": "SI:7 Agent",
+      "count": 2
+    },
+    {
+      "name": "Lilian Voss",
+      "count": 1
+    },
+    {
+      "name": "Ethereal Peddler",
+      "count": 2
+    },
+    {
+      "name": "Vilespine Slayer",
+      "count": 2
+    },
+    {
+      "name": "Valeera the Hollow",
+      "count": 1
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Tar Creeper",
+      "count": 2
+    },
+    {
+      "name": "The Lich King",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_072",
+    "CS2_072",
+    "UNG_856",
+    "UNG_856",
+    "KAR_069",
+    "KAR_069",
+    "EX1_124",
+    "EX1_124",
+    "EX1_129",
+    "UNG_060",
+    "UNG_058",
+    "UNG_058",
+    "OG_330",
+    "OG_330",
+    "ICC_809",
+    "ICC_850",
+    "ICC_850",
+    "CFM_781",
+    "EX1_134",
+    "EX1_134",
+    "ICC_811",
+    "KAR_070",
+    "KAR_070",
+    "UNG_064",
+    "UNG_064",
+    "ICC_827",
+    "CFM_637",
+    "UNG_928",
+    "UNG_928",
+    "ICC_314"
+  ]
+}

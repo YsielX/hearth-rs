@@ -1,0 +1,172 @@
+{
+  "name": "Ladder 2017-07: Noriggoon's Reno Kazakus Mage - Hearthstone Wild Open Finals 2017",
+  "class": "mage",
+  "hero_power": "HERO_08bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "highlander",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/noriggoons-reno-kazakus-mage-hearthstone-wild-open-finals-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Noriggoon's Reno Kazakus Mage - Hearthstone Wild Open Finals 2017",
+  "source_published": "2017-07-01",
+  "source_cards": [
+    {
+      "name": "Forbidden Flame",
+      "count": 1
+    },
+    {
+      "name": "Arcanologist",
+      "count": 1
+    },
+    {
+      "name": "Flamecannon",
+      "count": 1
+    },
+    {
+      "name": "Frostbolt",
+      "count": 1
+    },
+    {
+      "name": "Primordial Glyph",
+      "count": 1
+    },
+    {
+      "name": "Arcane Intellect",
+      "count": 1
+    },
+    {
+      "name": "Counterspell",
+      "count": 1
+    },
+    {
+      "name": "Ice Barrier",
+      "count": 1
+    },
+    {
+      "name": "Ice Block",
+      "count": 1
+    },
+    {
+      "name": "Volcanic Potion",
+      "count": 1
+    },
+    {
+      "name": "Fireball",
+      "count": 1
+    },
+    {
+      "name": "Kazakus",
+      "count": 1
+    },
+    {
+      "name": "Polymorph",
+      "count": 1
+    },
+    {
+      "name": "Blizzard",
+      "count": 1
+    },
+    {
+      "name": "Archmage Antonidas",
+      "count": 1
+    },
+    {
+      "name": "Flamestrike",
+      "count": 1
+    },
+    {
+      "name": "Mistress of Mixtures",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 1
+    },
+    {
+      "name": "Golakka Crawler",
+      "count": 1
+    },
+    {
+      "name": "Mad Scientist",
+      "count": 1
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    },
+    {
+      "name": "Deathlord",
+      "count": 1
+    },
+    {
+      "name": "Gluttonous Ooze",
+      "count": 1
+    },
+    {
+      "name": "Piloted Shredder",
+      "count": 1
+    },
+    {
+      "name": "Antique Healbot",
+      "count": 1
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Sludge Belcher",
+      "count": 1
+    },
+    {
+      "name": "Reno Jackson",
+      "count": 1
+    },
+    {
+      "name": "Toshley",
+      "count": 1
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_086",
+    "UNG_020",
+    "GVG_001",
+    "CS2_024",
+    "UNG_941",
+    "CS2_023",
+    "EX1_287",
+    "EX1_289",
+    "EX1_295",
+    "CFM_065",
+    "CS2_029",
+    "CFM_621",
+    "CS2_022",
+    "CS2_028",
+    "EX1_559",
+    "CS2_032",
+    "CFM_120",
+    "NEW1_021",
+    "UNG_807",
+    "FP1_004",
+    "LOE_077",
+    "FP1_009",
+    "UNG_946",
+    "GVG_096",
+    "GVG_069",
+    "BRM_028",
+    "FP1_012",
+    "LOE_011",
+    "GVG_115",
+    "OG_133"
+  ]
+}

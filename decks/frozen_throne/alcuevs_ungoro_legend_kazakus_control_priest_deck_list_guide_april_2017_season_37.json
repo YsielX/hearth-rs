@@ -1,0 +1,172 @@
+{
+  "name": "Ladder 2017-04: Alcuev's Un'Goro Legend Kazakus Control Priest Deck List Guide (April 2017, Season 37)",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "highlander",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/alcuevs-ungoro-legend-kazakus-control-priest-deck-list-guide-april-2017-season-37/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Alcuev's Un'Goro Legend Kazakus Control Priest Deck List Guide (April 2017, Season 37)",
+  "source_published": "2017-04-23",
+  "source_cards": [
+    {
+      "name": "Silence",
+      "count": 1
+    },
+    {
+      "name": "Northshire Cleric",
+      "count": 1
+    },
+    {
+      "name": "Potion of Madness",
+      "count": 1
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 1
+    },
+    {
+      "name": "Shadow Visions",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 1
+    },
+    {
+      "name": "Shadowform",
+      "count": 1
+    },
+    {
+      "name": "Holy Nova",
+      "count": 1
+    },
+    {
+      "name": "Auchenai Soulpriest",
+      "count": 1
+    },
+    {
+      "name": "Greater Healing Potion",
+      "count": 1
+    },
+    {
+      "name": "Kazakus",
+      "count": 1
+    },
+    {
+      "name": "Priest of the Feast",
+      "count": 1
+    },
+    {
+      "name": "Dragonfire Potion",
+      "count": 1
+    },
+    {
+      "name": "Raza the Chained",
+      "count": 1
+    },
+    {
+      "name": "Cabal Shadow Priest",
+      "count": 1
+    },
+    {
+      "name": "Holy Fire",
+      "count": 1
+    },
+    {
+      "name": "Free From Amber",
+      "count": 1
+    },
+    {
+      "name": "Mind Control",
+      "count": 1
+    },
+    {
+      "name": "Hungry Crab",
+      "count": 1
+    },
+    {
+      "name": "Dirty Rat",
+      "count": 1
+    },
+    {
+      "name": "Loot Hoarder",
+      "count": 1
+    },
+    {
+      "name": "Wild Pyromancer",
+      "count": 1
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 1
+    },
+    {
+      "name": "Auctionmaster Beardo",
+      "count": 1
+    },
+    {
+      "name": "Gluttonous Ooze",
+      "count": 1
+    },
+    {
+      "name": "Tar Creeper",
+      "count": 1
+    },
+    {
+      "name": "Elise the Trailblazer",
+      "count": 1
+    },
+    {
+      "name": "Bog Creeper",
+      "count": 1
+    },
+    {
+      "name": "Medivh, the Guardian",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_332",
+    "CS2_235",
+    "CFM_603",
+    "CS2_004",
+    "UNG_029",
+    "EX1_622",
+    "CS2_234",
+    "EX1_625",
+    "CS1_112",
+    "EX1_591",
+    "CFM_604",
+    "CFM_621",
+    "KAR_035",
+    "CFM_662",
+    "CFM_020",
+    "EX1_091",
+    "EX1_624",
+    "UNG_854",
+    "CS1_113",
+    "NEW1_017",
+    "CFM_790",
+    "EX1_096",
+    "NEW1_020",
+    "EX1_007",
+    "CFM_807",
+    "UNG_946",
+    "UNG_928",
+    "UNG_851",
+    "OG_153",
+    "KAR_097"
+  ]
+}

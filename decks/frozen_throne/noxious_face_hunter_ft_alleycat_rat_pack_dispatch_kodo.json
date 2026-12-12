@@ -1,0 +1,116 @@
+{
+  "name": "Ladder 2016-12: Noxious' Face Hunter Ft. Alleycat, Rat Pack, Dispatch Kodo",
+  "class": "hunter",
+  "hero_power": "HERO_05bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/noxious-face-hunter-ft-alleycat-rat-pack-dispatch-kodo/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Noxious' Face Hunter Ft. Alleycat, Rat Pack, Dispatch Kodo",
+  "source_published": "2016-12-02",
+  "source_cards": [
+    {
+      "name": "Alleycat",
+      "count": 2
+    },
+    {
+      "name": "Fiery Bat",
+      "count": 2
+    },
+    {
+      "name": "On the Hunt",
+      "count": 2
+    },
+    {
+      "name": "Explosive Trap",
+      "count": 2
+    },
+    {
+      "name": "Kindly Grandmother",
+      "count": 2
+    },
+    {
+      "name": "Quick Shot",
+      "count": 2
+    },
+    {
+      "name": "Animal Companion",
+      "count": 2
+    },
+    {
+      "name": "Eaglehorn Bow",
+      "count": 2
+    },
+    {
+      "name": "Kill Command",
+      "count": 2
+    },
+    {
+      "name": "Rat Pack",
+      "count": 2
+    },
+    {
+      "name": "Unleash the Hounds",
+      "count": 1
+    },
+    {
+      "name": "Dispatch Kodo",
+      "count": 2
+    },
+    {
+      "name": "Houndmaster",
+      "count": 2
+    },
+    {
+      "name": "Infested Wolf",
+      "count": 2
+    },
+    {
+      "name": "Huge Toad",
+      "count": 2
+    },
+    {
+      "name": "Argent Horserider",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CFM_315",
+    "CFM_315",
+    "OG_179",
+    "OG_179",
+    "OG_061",
+    "OG_061",
+    "EX1_610",
+    "EX1_610",
+    "KAR_005",
+    "KAR_005",
+    "BRM_013",
+    "BRM_013",
+    "NEW1_031",
+    "NEW1_031",
+    "EX1_536",
+    "EX1_536",
+    "EX1_539",
+    "EX1_539",
+    "CFM_316",
+    "CFM_316",
+    "EX1_538",
+    "CFM_335",
+    "CFM_335",
+    "DS1_070",
+    "DS1_070",
+    "OG_216",
+    "OG_216",
+    "LOE_046",
+    "LOE_046",
+    "AT_087"
+  ]
+}

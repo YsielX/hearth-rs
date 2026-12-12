@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-04: StanCifka's Un'Goro Control Warlock - Throne of Cards IV",
+  "class": "warlock",
+  "hero_power": "HERO_07bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/stancifkas-ungoro-control-warlock-throne-cards-iv/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "StanCifka's Un'Goro Control Warlock - Throne of Cards IV",
+  "source_published": "2017-04-09",
+  "source_cards": [
+    {
+      "name": "Mortal Coil",
+      "count": 2
+    },
+    {
+      "name": "Voidwalker",
+      "count": 2
+    },
+    {
+      "name": "Hellfire",
+      "count": 2
+    },
+    {
+      "name": "Bloodbloom",
+      "count": 2
+    },
+    {
+      "name": "Siphon Soul",
+      "count": 2
+    },
+    {
+      "name": "Bane of Doom",
+      "count": 2
+    },
+    {
+      "name": "Lord Jaraxxus",
+      "count": 1
+    },
+    {
+      "name": "DOOM!",
+      "count": 2
+    },
+    {
+      "name": "Fire Fly",
+      "count": 2
+    },
+    {
+      "name": "Mistress of Mixtures",
+      "count": 2
+    },
+    {
+      "name": "Voodoo Doctor",
+      "count": 2
+    },
+    {
+      "name": "Dirty Rat",
+      "count": 2
+    },
+    {
+      "name": "Earthen Ring Farseer",
+      "count": 1
+    },
+    {
+      "name": "Tar Creeper",
+      "count": 2
+    },
+    {
+      "name": "Twilight Drake",
+      "count": 2
+    },
+    {
+      "name": "Elise the Trailblazer",
+      "count": 1
+    },
+    {
+      "name": "Medivh, the Guardian",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_302",
+    "EX1_302",
+    "CS2_065",
+    "CS2_065",
+    "CS2_062",
+    "CS2_062",
+    "UNG_832",
+    "UNG_832",
+    "EX1_309",
+    "EX1_309",
+    "EX1_320",
+    "EX1_320",
+    "EX1_323",
+    "OG_239",
+    "OG_239",
+    "UNG_809",
+    "UNG_809",
+    "CFM_120",
+    "CFM_120",
+    "EX1_011",
+    "EX1_011",
+    "CFM_790",
+    "CFM_790",
+    "CS2_117",
+    "UNG_928",
+    "UNG_928",
+    "EX1_043",
+    "EX1_043",
+    "UNG_851",
+    "KAR_097"
+  ]
+}

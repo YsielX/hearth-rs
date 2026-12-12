@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-05: Cabeça de Porc Midrange hunter rank 5 to legend 70% win ratio (May 2017)",
+  "class": "hunter",
+  "hero_power": "HERO_05bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "midrange",
+  "strategy": "midrange",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/midrange-hunter-rank-5-to-legend-70-win-ratio/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Cabeça de Porc Midrange hunter rank 5 to legend 70% win ratio (May 2017)",
+  "source_published": "2017-05-16",
+  "source_cards": [
+    {
+      "name": "Alleycat",
+      "count": 2
+    },
+    {
+      "name": "Flare",
+      "count": 1
+    },
+    {
+      "name": "Hunter's Mark",
+      "count": 1
+    },
+    {
+      "name": "Jeweled Macaw",
+      "count": 2
+    },
+    {
+      "name": "Crackling Razormaw",
+      "count": 2
+    },
+    {
+      "name": "Kindly Grandmother",
+      "count": 2
+    },
+    {
+      "name": "Scavenging Hyena",
+      "count": 2
+    },
+    {
+      "name": "Animal Companion",
+      "count": 2
+    },
+    {
+      "name": "Eaglehorn Bow",
+      "count": 2
+    },
+    {
+      "name": "Kill Command",
+      "count": 2
+    },
+    {
+      "name": "Rat Pack",
+      "count": 1
+    },
+    {
+      "name": "Houndmaster",
+      "count": 2
+    },
+    {
+      "name": "Tundra Rhino",
+      "count": 1
+    },
+    {
+      "name": "Savannah Highmane",
+      "count": 2
+    },
+    {
+      "name": "Hungry Crab",
+      "count": 2
+    },
+    {
+      "name": "Golakka Crawler",
+      "count": 2
+    },
+    {
+      "name": "Nesting Roc",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CFM_315",
+    "CFM_315",
+    "EX1_544",
+    "CS2_084",
+    "UNG_912",
+    "UNG_912",
+    "UNG_915",
+    "UNG_915",
+    "KAR_005",
+    "KAR_005",
+    "EX1_531",
+    "EX1_531",
+    "NEW1_031",
+    "NEW1_031",
+    "EX1_536",
+    "EX1_536",
+    "EX1_539",
+    "EX1_539",
+    "CFM_316",
+    "DS1_070",
+    "DS1_070",
+    "DS1_178",
+    "EX1_534",
+    "EX1_534",
+    "NEW1_017",
+    "NEW1_017",
+    "UNG_807",
+    "UNG_807",
+    "UNG_801",
+    "UNG_801"
+  ]
+}

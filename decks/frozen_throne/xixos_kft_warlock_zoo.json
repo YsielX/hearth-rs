@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-08: Xixo's KFT Warlock Zoo",
+  "class": "warlock",
+  "hero_power": "HERO_07bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "zoo",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/xixos-kft-warlock-zoo/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Xixo's KFT Warlock Zoo",
+  "source_published": "2017-08-13",
+  "source_cards": [
+    {
+      "name": "Flame Imp",
+      "count": 2
+    },
+    {
+      "name": "Possessed Villager",
+      "count": 2
+    },
+    {
+      "name": "Soulfire",
+      "count": 2
+    },
+    {
+      "name": "Voidwalker",
+      "count": 2
+    },
+    {
+      "name": "Malchezaar's Imp",
+      "count": 2
+    },
+    {
+      "name": "Darkshire Councilman",
+      "count": 2
+    },
+    {
+      "name": "Ravenous Pterrordax",
+      "count": 2
+    },
+    {
+      "name": "Silverware Golem",
+      "count": 2
+    },
+    {
+      "name": "Doomguard",
+      "count": 2
+    },
+    {
+      "name": "Acherus Veteran",
+      "count": 2
+    },
+    {
+      "name": "Argent Squire",
+      "count": 2
+    },
+    {
+      "name": "Bloodsail Corsair",
+      "count": 2
+    },
+    {
+      "name": "Fire Fly",
+      "count": 1
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Prince Keleseth",
+      "count": 1
+    },
+    {
+      "name": "Dark Iron Dwarf",
+      "count": 2
+    },
+    {
+      "name": "Saronite Chain Gang",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_319",
+    "EX1_319",
+    "OG_241",
+    "OG_241",
+    "EX1_308",
+    "EX1_308",
+    "CS2_065",
+    "CS2_065",
+    "KAR_089",
+    "KAR_089",
+    "OG_113",
+    "OG_113",
+    "UNG_047",
+    "UNG_047",
+    "KAR_205",
+    "KAR_205",
+    "EX1_310",
+    "EX1_310",
+    "ICC_092",
+    "ICC_092",
+    "EX1_008",
+    "EX1_008",
+    "NEW1_025",
+    "NEW1_025",
+    "UNG_809",
+    "CFM_637",
+    "ICC_851",
+    "EX1_046",
+    "EX1_046",
+    "ICC_466"
+  ]
+}

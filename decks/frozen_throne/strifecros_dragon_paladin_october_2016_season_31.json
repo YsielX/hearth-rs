@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2016-10: StrifeCro's Dragon Paladin (October 2016, Season 31)",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/strifecros-dragon-paladin-october-2016-season-31/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "StrifeCro's Dragon Paladin (October 2016, Season 31)",
+  "source_published": "2016-10-09",
+  "source_cards": [
+    {
+      "name": "Equality",
+      "count": 1
+    },
+    {
+      "name": "Aldor Peacekeeper",
+      "count": 2
+    },
+    {
+      "name": "Consecration",
+      "count": 2
+    },
+    {
+      "name": "Nightbane Templar",
+      "count": 2
+    },
+    {
+      "name": "Ivory Knight",
+      "count": 1
+    },
+    {
+      "name": "Truesilver Champion",
+      "count": 2
+    },
+    {
+      "name": "Dragon Consort",
+      "count": 2
+    },
+    {
+      "name": "Ragnaros, Lightlord",
+      "count": 1
+    },
+    {
+      "name": "Tirion Fordring",
+      "count": 1
+    },
+    {
+      "name": "Sir Finley Mrrgglton",
+      "count": 1
+    },
+    {
+      "name": "Jeweled Scarab",
+      "count": 2
+    },
+    {
+      "name": "Netherspite Historian",
+      "count": 2
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    },
+    {
+      "name": "Twilight Guardian",
+      "count": 2
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    },
+    {
+      "name": "Blackwing Corruptor",
+      "count": 2
+    },
+    {
+      "name": "The Curator",
+      "count": 1
+    },
+    {
+      "name": "Book Wyrm",
+      "count": 2
+    },
+    {
+      "name": "Chillmaw",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_619",
+    "EX1_382",
+    "EX1_382",
+    "CS2_093",
+    "CS2_093",
+    "KAR_010",
+    "KAR_010",
+    "KAR_057",
+    "CS2_097",
+    "CS2_097",
+    "BRM_018",
+    "BRM_018",
+    "OG_229",
+    "EX1_383",
+    "LOE_076",
+    "LOE_029",
+    "LOE_029",
+    "KAR_062",
+    "KAR_062",
+    "LOE_077",
+    "AT_017",
+    "AT_017",
+    "EX1_284",
+    "EX1_284",
+    "BRM_034",
+    "BRM_034",
+    "KAR_061",
+    "KAR_033",
+    "KAR_033",
+    "AT_123"
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-08: Trump's KFT Warlock Bonemare Zoo",
+  "class": "warlock",
+  "hero_power": "HERO_07bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "zoo",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/trumps-kft-warlock-bonemare-zoo/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Trump's KFT Warlock Bonemare Zoo",
+  "source_published": "2017-08-12",
+  "source_cards": [
+    {
+      "name": "Flame Imp",
+      "count": 2
+    },
+    {
+      "name": "Mortal Coil",
+      "count": 1
+    },
+    {
+      "name": "Possessed Villager",
+      "count": 2
+    },
+    {
+      "name": "Darkshire Councilman",
+      "count": 2
+    },
+    {
+      "name": "Despicable Dreadlord",
+      "count": 2
+    },
+    {
+      "name": "Acherus Veteran",
+      "count": 2
+    },
+    {
+      "name": "Argent Squire",
+      "count": 2
+    },
+    {
+      "name": "Bloodsail Corsair",
+      "count": 2
+    },
+    {
+      "name": "Fire Fly",
+      "count": 2
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Prince Keleseth",
+      "count": 1
+    },
+    {
+      "name": "Tar Creeper",
+      "count": 2
+    },
+    {
+      "name": "Defender of Argus",
+      "count": 2
+    },
+    {
+      "name": "The Black Knight",
+      "count": 1
+    },
+    {
+      "name": "Cobalt Scalebane",
+      "count": 2
+    },
+    {
+      "name": "Bonemare",
+      "count": 2
+    },
+    {
+      "name": "Sea Giant",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_319",
+    "EX1_319",
+    "EX1_302",
+    "OG_241",
+    "OG_241",
+    "OG_113",
+    "OG_113",
+    "ICC_075",
+    "ICC_075",
+    "ICC_092",
+    "ICC_092",
+    "EX1_008",
+    "EX1_008",
+    "NEW1_025",
+    "NEW1_025",
+    "UNG_809",
+    "UNG_809",
+    "CFM_637",
+    "ICC_851",
+    "UNG_928",
+    "UNG_928",
+    "EX1_093",
+    "EX1_093",
+    "EX1_002",
+    "ICC_029",
+    "ICC_029",
+    "ICC_705",
+    "ICC_705",
+    "EX1_586",
+    "EX1_586"
+  ]
+}

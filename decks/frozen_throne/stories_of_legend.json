@@ -1,0 +1,132 @@
+{
+  "name": "Ladder 2017-08: Stories of Legend",
+  "class": "warrior",
+  "hero_power": "HERO_01bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/stories-of-legend/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Stories of Legend",
+  "source_published": "2017-08-26",
+  "source_cards": [
+    {
+      "name": "Execute",
+      "count": 1
+    },
+    {
+      "name": "I Know a Guy",
+      "count": 2
+    },
+    {
+      "name": "Molten Blade",
+      "count": 1
+    },
+    {
+      "name": "Dead Man's Hand",
+      "count": 2
+    },
+    {
+      "name": "Fiery War Axe",
+      "count": 1
+    },
+    {
+      "name": "Public Defender",
+      "count": 2
+    },
+    {
+      "name": "Blood Warriors",
+      "count": 2
+    },
+    {
+      "name": "Grimy Gadgeteer",
+      "count": 2
+    },
+    {
+      "name": "Direhorn Hatchling",
+      "count": 2
+    },
+    {
+      "name": "Ornery Direhorn",
+      "count": 2
+    },
+    {
+      "name": "Tar Lord",
+      "count": 1
+    },
+    {
+      "name": "Pompous Thespian",
+      "count": 1
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 1
+    },
+    {
+      "name": "Alarm-o-Bot",
+      "count": 2
+    },
+    {
+      "name": "Defender of Argus",
+      "count": 1
+    },
+    {
+      "name": "Eater of Secrets",
+      "count": 1
+    },
+    {
+      "name": "Barnes",
+      "count": 1
+    },
+    {
+      "name": "Faceless Manipulator",
+      "count": 2
+    },
+    {
+      "name": "The Lich King",
+      "count": 1
+    },
+    {
+      "name": "Blood of The Ancient One",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_108",
+    "CFM_940",
+    "CFM_940",
+    "UNG_929",
+    "ICC_091",
+    "ICC_091",
+    "CS2_106",
+    "CFM_300",
+    "CFM_300",
+    "OG_276",
+    "OG_276",
+    "CFM_754",
+    "CFM_754",
+    "UNG_957",
+    "UNG_957",
+    "UNG_925",
+    "UNG_925",
+    "UNG_838",
+    "KAR_011",
+    "EX1_007",
+    "EX1_006",
+    "EX1_006",
+    "EX1_093",
+    "OG_254",
+    "KAR_114",
+    "EX1_564",
+    "EX1_564",
+    "ICC_314",
+    "OG_173",
+    "OG_173"
+  ]
+}

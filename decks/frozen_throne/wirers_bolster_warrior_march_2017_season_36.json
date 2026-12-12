@@ -1,0 +1,116 @@
+{
+  "name": "Ladder 2017-03: wiRer's Bolster Warrior (March 2017, Season 36)",
+  "class": "warrior",
+  "hero_power": "HERO_01bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/wirers-bolster-warrior-march-2017-season-36/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "wiRer's Bolster Warrior (March 2017, Season 36)",
+  "source_published": "2017-03-03",
+  "source_cards": [
+    {
+      "name": "Execute",
+      "count": 2
+    },
+    {
+      "name": "I Know a Guy",
+      "count": 2
+    },
+    {
+      "name": "Slam",
+      "count": 2
+    },
+    {
+      "name": "Bolster",
+      "count": 2
+    },
+    {
+      "name": "Fiery War Axe",
+      "count": 2
+    },
+    {
+      "name": "Public Defender",
+      "count": 2
+    },
+    {
+      "name": "Stolen Goods",
+      "count": 2
+    },
+    {
+      "name": "Protect the King!",
+      "count": 2
+    },
+    {
+      "name": "Ravaging Ghoul",
+      "count": 2
+    },
+    {
+      "name": "Bloodhoof Brave",
+      "count": 2
+    },
+    {
+      "name": "Alley Armorsmith",
+      "count": 2
+    },
+    {
+      "name": "Don Han'Cho",
+      "count": 1
+    },
+    {
+      "name": "Dirty Rat",
+      "count": 2
+    },
+    {
+      "name": "Doomsayer",
+      "count": 2
+    },
+    {
+      "name": "Harrison Jones",
+      "count": 1
+    },
+    {
+      "name": "Fight Promoter",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_108",
+    "CS2_108",
+    "CFM_940",
+    "CFM_940",
+    "EX1_391",
+    "EX1_391",
+    "AT_068",
+    "AT_068",
+    "CS2_106",
+    "CS2_106",
+    "CFM_300",
+    "CFM_300",
+    "CFM_752",
+    "CFM_752",
+    "KAR_026",
+    "KAR_026",
+    "OG_149",
+    "OG_149",
+    "OG_218",
+    "OG_218",
+    "CFM_756",
+    "CFM_756",
+    "CFM_685",
+    "CFM_790",
+    "CFM_790",
+    "NEW1_021",
+    "NEW1_021",
+    "EX1_558",
+    "CFM_328",
+    "CFM_328"
+  ]
+}

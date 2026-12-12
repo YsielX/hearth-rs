@@ -1,0 +1,172 @@
+{
+  "name": "Ladder 2016-06: Legendary",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/legendary/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Legendary",
+  "source_published": "2016-06-14",
+  "source_cards": [
+    {
+      "name": "A Light in the Darkness",
+      "count": 1
+    },
+    {
+      "name": "Argent Protector",
+      "count": 1
+    },
+    {
+      "name": "Shielded Minibot",
+      "count": 1
+    },
+    {
+      "name": "Aldor Peacekeeper",
+      "count": 1
+    },
+    {
+      "name": "Coghammer",
+      "count": 1
+    },
+    {
+      "name": "Consecration",
+      "count": 1
+    },
+    {
+      "name": "Hammer of Wrath",
+      "count": 1
+    },
+    {
+      "name": "Muster for Battle",
+      "count": 1
+    },
+    {
+      "name": "Sword of Justice",
+      "count": 1
+    },
+    {
+      "name": "Blessing of Kings",
+      "count": 1
+    },
+    {
+      "name": "Truesilver Champion",
+      "count": 1
+    },
+    {
+      "name": "Bolvar Fordragon",
+      "count": 1
+    },
+    {
+      "name": "Avenging Wrath",
+      "count": 1
+    },
+    {
+      "name": "Lay on Hands",
+      "count": 1
+    },
+    {
+      "name": "Eadric the Pure",
+      "count": 1
+    },
+    {
+      "name": "Guardian of Kings",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros, Lightlord",
+      "count": 1
+    },
+    {
+      "name": "Tirion Fordring",
+      "count": 1
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Harrison Jones",
+      "count": 1
+    },
+    {
+      "name": "Leeroy Jenkins",
+      "count": 1
+    },
+    {
+      "name": "Cairne Bloodhoof",
+      "count": 1
+    },
+    {
+      "name": "Hogger",
+      "count": 1
+    },
+    {
+      "name": "Reno Jackson",
+      "count": 1
+    },
+    {
+      "name": "Dr. Boom",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros the Firelord",
+      "count": 1
+    },
+    {
+      "name": "Alexstrasza",
+      "count": 1
+    },
+    {
+      "name": "Malygos",
+      "count": 1
+    },
+    {
+      "name": "Nefarian",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_311",
+    "EX1_362",
+    "GVG_058",
+    "EX1_382",
+    "GVG_059",
+    "CS2_093",
+    "CS2_094",
+    "GVG_061",
+    "EX1_366",
+    "CS2_092",
+    "CS2_097",
+    "GVG_063",
+    "EX1_384",
+    "EX1_354",
+    "AT_081",
+    "CS2_088",
+    "OG_229",
+    "EX1_383",
+    "EX1_012",
+    "BRM_028",
+    "EX1_558",
+    "EX1_116",
+    "EX1_110",
+    "NEW1_040",
+    "LOE_011",
+    "GVG_110",
+    "EX1_298",
+    "EX1_561",
+    "EX1_563",
+    "BRM_030"
+  ]
+}

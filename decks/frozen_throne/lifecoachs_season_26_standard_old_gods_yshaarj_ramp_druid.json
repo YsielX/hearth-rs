@@ -1,0 +1,132 @@
+{
+  "name": "Ladder 2016-05: LifeCoach's Season 26 (Standard, Old Gods) Y'Shaarj Ramp Druid",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "ramp",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/lifecoachs-season-26-standard-old-gods-yshaarj-ramp-druid/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "LifeCoach's Season 26 (Standard, Old Gods) Y'Shaarj Ramp Druid",
+  "source_published": "2016-05-02",
+  "source_cards": [
+    {
+      "name": "Innervate",
+      "count": 2
+    },
+    {
+      "name": "Living Roots",
+      "count": 2
+    },
+    {
+      "name": "Darnassus Aspirant",
+      "count": 2
+    },
+    {
+      "name": "Wild Growth",
+      "count": 2
+    },
+    {
+      "name": "Wrath",
+      "count": 2
+    },
+    {
+      "name": "Mulch",
+      "count": 1
+    },
+    {
+      "name": "Swipe",
+      "count": 2
+    },
+    {
+      "name": "Fandral Staghelm",
+      "count": 1
+    },
+    {
+      "name": "Mire Keeper",
+      "count": 2
+    },
+    {
+      "name": "Nourish",
+      "count": 1
+    },
+    {
+      "name": "Druid of the Claw",
+      "count": 2
+    },
+    {
+      "name": "Ancient of War",
+      "count": 2
+    },
+    {
+      "name": "Spellbreaker",
+      "count": 1
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "Naga Sea Witch",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros the Firelord",
+      "count": 1
+    },
+    {
+      "name": "Ysera",
+      "count": 1
+    },
+    {
+      "name": "Y'Shaarj, Rage Unbound",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_169",
+    "EX1_169",
+    "AT_037",
+    "AT_037",
+    "AT_038",
+    "AT_038",
+    "CS2_013",
+    "CS2_013",
+    "EX1_154",
+    "EX1_154",
+    "AT_044",
+    "CS2_012",
+    "CS2_012",
+    "OG_044",
+    "OG_202",
+    "OG_202",
+    "EX1_164",
+    "EX1_165",
+    "EX1_165",
+    "EX1_178",
+    "EX1_178",
+    "EX1_048",
+    "EX1_284",
+    "EX1_284",
+    "BRM_028",
+    "EX1_016",
+    "LOE_038",
+    "EX1_298",
+    "EX1_572",
+    "OG_042"
+  ]
+}

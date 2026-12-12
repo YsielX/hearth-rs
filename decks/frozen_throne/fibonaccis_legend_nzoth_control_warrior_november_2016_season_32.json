@@ -1,0 +1,132 @@
+{
+  "name": "Ladder 2016-11: Fibonacci's Legend N'Zoth Control Warrior (November 2016, Season 32)",
+  "class": "warrior",
+  "hero_power": "HERO_01bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "nzoth_deathrattle",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/fibonaccis-legend-nzoth-control-warrior-november-2016-season-32/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Fibonacci's Legend N'Zoth Control Warrior (November 2016, Season 32)",
+  "source_published": "2016-11-06",
+  "source_cards": [
+    {
+      "name": "Blood To Ichor",
+      "count": 1
+    },
+    {
+      "name": "Execute",
+      "count": 2
+    },
+    {
+      "name": "Shield Slam",
+      "count": 2
+    },
+    {
+      "name": "Slam",
+      "count": 2
+    },
+    {
+      "name": "Bash",
+      "count": 2
+    },
+    {
+      "name": "Fiery War Axe",
+      "count": 2
+    },
+    {
+      "name": "Revenge",
+      "count": 2
+    },
+    {
+      "name": "Shield Block",
+      "count": 2
+    },
+    {
+      "name": "Ironforge Portal",
+      "count": 2
+    },
+    {
+      "name": "Brawl",
+      "count": 2
+    },
+    {
+      "name": "Grommash Hellscream",
+      "count": 1
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 1
+    },
+    {
+      "name": "Twilight Summoner",
+      "count": 2
+    },
+    {
+      "name": "Barnes",
+      "count": 1
+    },
+    {
+      "name": "Harrison Jones",
+      "count": 1
+    },
+    {
+      "name": "Justicar Trueheart",
+      "count": 1
+    },
+    {
+      "name": "Cairne Bloodhoof",
+      "count": 1
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "Baron Geddon",
+      "count": 1
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_314",
+    "CS2_108",
+    "CS2_108",
+    "EX1_410",
+    "EX1_410",
+    "EX1_391",
+    "EX1_391",
+    "AT_064",
+    "AT_064",
+    "CS2_106",
+    "CS2_106",
+    "BRM_015",
+    "BRM_015",
+    "EX1_606",
+    "EX1_606",
+    "KAR_091",
+    "KAR_091",
+    "EX1_407",
+    "EX1_407",
+    "EX1_414",
+    "EX1_007",
+    "OG_272",
+    "OG_272",
+    "KAR_114",
+    "EX1_558",
+    "AT_132",
+    "EX1_110",
+    "EX1_016",
+    "EX1_249",
+    "OG_133"
+  ]
+}

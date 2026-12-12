@@ -1,0 +1,132 @@
+{
+  "name": "Ladder 2017-09: Pokrovac's Control Paladin - HCT EU Summer Playoffs 2017",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/pokrovacs-control-paladin-hct-eu-summer-playoffs-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Pokrovac's Control Paladin - HCT EU Summer Playoffs 2017",
+  "source_published": "2017-09-03",
+  "source_cards": [
+    {
+      "name": "Forbidden Healing",
+      "count": 1
+    },
+    {
+      "name": "Righteous Protector",
+      "count": 2
+    },
+    {
+      "name": "Equality",
+      "count": 2
+    },
+    {
+      "name": "Hydrologist",
+      "count": 2
+    },
+    {
+      "name": "Aldor Peacekeeper",
+      "count": 2
+    },
+    {
+      "name": "Consecration",
+      "count": 1
+    },
+    {
+      "name": "Rallying Blade",
+      "count": 2
+    },
+    {
+      "name": "Wickerflame Burnbristle",
+      "count": 1
+    },
+    {
+      "name": "Truesilver Champion",
+      "count": 2
+    },
+    {
+      "name": "Spikeridged Steed",
+      "count": 2
+    },
+    {
+      "name": "Sunkeeper Tarim",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros, Lightlord",
+      "count": 1
+    },
+    {
+      "name": "Uther of the Ebon Blade",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 2
+    },
+    {
+      "name": "Wild Pyromancer",
+      "count": 2
+    },
+    {
+      "name": "Stonehill Defender",
+      "count": 2
+    },
+    {
+      "name": "Harrison Jones",
+      "count": 1
+    },
+    {
+      "name": "Stampeding Kodo",
+      "count": 1
+    },
+    {
+      "name": "The Curator",
+      "count": 1
+    },
+    {
+      "name": "Primordial Drake",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_198",
+    "ICC_038",
+    "ICC_038",
+    "EX1_619",
+    "EX1_619",
+    "UNG_011",
+    "UNG_011",
+    "EX1_382",
+    "EX1_382",
+    "CS2_093",
+    "OG_222",
+    "OG_222",
+    "CFM_815",
+    "CS2_097",
+    "CS2_097",
+    "UNG_952",
+    "UNG_952",
+    "UNG_015",
+    "OG_229",
+    "ICC_829",
+    "NEW1_021",
+    "NEW1_021",
+    "NEW1_020",
+    "NEW1_020",
+    "UNG_072",
+    "UNG_072",
+    "EX1_558",
+    "NEW1_041",
+    "KAR_061",
+    "UNG_848"
+  ]
+}

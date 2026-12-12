@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2016-05: Zetalot's Standard Control Priest (May 2016, Season 26)",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/zetalots-standard-control-priest-may-2016-season-26/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Zetalot's Standard Control Priest (May 2016, Season 26)",
+  "source_published": "2016-05-10",
+  "source_cards": [
+    {
+      "name": "Circle of Healing",
+      "count": 2
+    },
+    {
+      "name": "Forbidden Shaping",
+      "count": 1
+    },
+    {
+      "name": "Flash Heal",
+      "count": 2
+    },
+    {
+      "name": "Northshire Cleric",
+      "count": 2
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 1
+    },
+    {
+      "name": "Thoughtsteal",
+      "count": 2
+    },
+    {
+      "name": "Holy Nova",
+      "count": 1
+    },
+    {
+      "name": "Auchenai Soulpriest",
+      "count": 2
+    },
+    {
+      "name": "Darkshire Alchemist",
+      "count": 2
+    },
+    {
+      "name": "Cabal Shadow Priest",
+      "count": 2
+    },
+    {
+      "name": "Entomb",
+      "count": 2
+    },
+    {
+      "name": "Acidic Swamp Ooze",
+      "count": 1
+    },
+    {
+      "name": "Wild Pyromancer",
+      "count": 2
+    },
+    {
+      "name": "Injured Blademaster",
+      "count": 2
+    },
+    {
+      "name": "Justicar Trueheart",
+      "count": 1
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_621",
+    "EX1_621",
+    "OG_101",
+    "AT_055",
+    "AT_055",
+    "CS2_235",
+    "CS2_235",
+    "CS2_004",
+    "CS2_004",
+    "EX1_622",
+    "EX1_622",
+    "CS2_234",
+    "EX1_339",
+    "EX1_339",
+    "CS1_112",
+    "EX1_591",
+    "EX1_591",
+    "OG_234",
+    "OG_234",
+    "EX1_091",
+    "EX1_091",
+    "LOE_104",
+    "LOE_104",
+    "EX1_066",
+    "NEW1_020",
+    "NEW1_020",
+    "CS2_181",
+    "CS2_181",
+    "AT_132",
+    "EX1_016"
+  ]
+}

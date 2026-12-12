@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2017-08: Paladin new legendary",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/paladin-new-legendary/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Paladin new legendary",
+  "source_published": "2017-08-11",
+  "source_cards": [
+    {
+      "name": "Blessing of Might",
+      "count": 2
+    },
+    {
+      "name": "Hand of Protection",
+      "count": 2
+    },
+    {
+      "name": "Light's Justice",
+      "count": 2
+    },
+    {
+      "name": "Righteous Protector",
+      "count": 1
+    },
+    {
+      "name": "Holy Light",
+      "count": 2
+    },
+    {
+      "name": "Hammer of Wrath",
+      "count": 2
+    },
+    {
+      "name": "Truesilver Champion",
+      "count": 1
+    },
+    {
+      "name": "Bolvar, Fireblood",
+      "count": 1
+    },
+    {
+      "name": "River Crocolisk",
+      "count": 2
+    },
+    {
+      "name": "Ironforge Rifleman",
+      "count": 2
+    },
+    {
+      "name": "Ironfur Grizzly",
+      "count": 2
+    },
+    {
+      "name": "Corpsetaker",
+      "count": 1
+    },
+    {
+      "name": "Phantom Freebooter",
+      "count": 1
+    },
+    {
+      "name": "Sen'jin Shieldmasta",
+      "count": 2
+    },
+    {
+      "name": "Bloodworm",
+      "count": 1
+    },
+    {
+      "name": "Sunborne Val'kyr",
+      "count": 1
+    },
+    {
+      "name": "Big-Time Racketeer",
+      "count": 1
+    },
+    {
+      "name": "Lord of the Arena",
+      "count": 2
+    },
+    {
+      "name": "Stormwind Champion",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_087",
+    "CS2_087",
+    "EX1_371",
+    "EX1_371",
+    "CS2_091",
+    "CS2_091",
+    "ICC_038",
+    "CS2_089",
+    "CS2_089",
+    "CS2_094",
+    "CS2_094",
+    "CS2_097",
+    "ICC_858",
+    "CS2_120",
+    "CS2_120",
+    "CS2_141",
+    "CS2_141",
+    "CS2_125",
+    "CS2_125",
+    "ICC_912",
+    "ICC_018",
+    "CS2_179",
+    "CS2_179",
+    "ICC_905",
+    "ICC_028",
+    "CFM_648",
+    "CS2_162",
+    "CS2_162",
+    "CS2_222",
+    "CS2_222"
+  ]
+}

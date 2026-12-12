@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2016-12: BoarControl's Dragon Pirate Warrior Ft. Small-Time Buccaneer, Grimy Gadgeteer",
+  "class": "warrior",
+  "hero_power": "HERO_01bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "pirate",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/boarcontrols-dragon-pirate-warrior-ft-small-time-buccaneer-grimy-gadgeteer/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "BoarControl's Dragon Pirate Warrior Ft. Small-Time Buccaneer, Grimy Gadgeteer",
+  "source_published": "2016-12-01",
+  "source_cards": [
+    {
+      "name": "N'Zoth's First Mate",
+      "count": 2
+    },
+    {
+      "name": "Alexstrasza's Champion",
+      "count": 2
+    },
+    {
+      "name": "Fiery War Axe",
+      "count": 2
+    },
+    {
+      "name": "Fierce Monkey",
+      "count": 2
+    },
+    {
+      "name": "Frothing Berserker",
+      "count": 2
+    },
+    {
+      "name": "Grimy Gadgeteer",
+      "count": 2
+    },
+    {
+      "name": "Ravaging Ghoul",
+      "count": 1
+    },
+    {
+      "name": "Arathi Weaponsmith",
+      "count": 2
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Sir Finley Mrrgglton",
+      "count": 1
+    },
+    {
+      "name": "Small-Time Buccaneer",
+      "count": 2
+    },
+    {
+      "name": "Faerie Dragon",
+      "count": 2
+    },
+    {
+      "name": "Twilight Guardian",
+      "count": 2
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    },
+    {
+      "name": "Blackwing Corruptor",
+      "count": 2
+    },
+    {
+      "name": "The Curator",
+      "count": 1
+    },
+    {
+      "name": "Drakonid Crusher",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_312",
+    "OG_312",
+    "AT_071",
+    "AT_071",
+    "CS2_106",
+    "CS2_106",
+    "LOE_022",
+    "LOE_022",
+    "EX1_604",
+    "EX1_604",
+    "CFM_754",
+    "CFM_754",
+    "OG_149",
+    "EX1_398",
+    "EX1_398",
+    "CFM_637",
+    "LOE_076",
+    "CFM_325",
+    "CFM_325",
+    "NEW1_023",
+    "NEW1_023",
+    "AT_017",
+    "AT_017",
+    "EX1_284",
+    "EX1_284",
+    "BRM_034",
+    "BRM_034",
+    "KAR_061",
+    "BRM_024",
+    "BRM_024"
+  ]
+}

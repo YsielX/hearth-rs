@@ -1,0 +1,172 @@
+{
+  "name": "Ladder 2017-09: Hotform's Legend Highlander Krul Demonlock (September 2017)",
+  "class": "warlock",
+  "hero_power": "HERO_07bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "highlander",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/hotforms-legend-highlander-krul-demonlock-september-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Hotform's Legend Highlander Krul Demonlock (September 2017)",
+  "source_published": "2017-09-23",
+  "source_cards": [
+    {
+      "name": "Flame Imp",
+      "count": 1
+    },
+    {
+      "name": "Mortal Coil",
+      "count": 1
+    },
+    {
+      "name": "Voidwalker",
+      "count": 1
+    },
+    {
+      "name": "Corrupting Mist",
+      "count": 1
+    },
+    {
+      "name": "Defile",
+      "count": 1
+    },
+    {
+      "name": "Gnomeferatu",
+      "count": 1
+    },
+    {
+      "name": "Hellfire",
+      "count": 1
+    },
+    {
+      "name": "Shadow Bolt",
+      "count": 1
+    },
+    {
+      "name": "Kazakus",
+      "count": 1
+    },
+    {
+      "name": "Siphon Soul",
+      "count": 1
+    },
+    {
+      "name": "Bane of Doom",
+      "count": 1
+    },
+    {
+      "name": "Despicable Dreadlord",
+      "count": 1
+    },
+    {
+      "name": "Doomguard",
+      "count": 1
+    },
+    {
+      "name": "Dread Infernal",
+      "count": 1
+    },
+    {
+      "name": "Kabal Trafficker",
+      "count": 1
+    },
+    {
+      "name": "Abyssal Enforcer",
+      "count": 1
+    },
+    {
+      "name": "Lord Jaraxxus",
+      "count": 1
+    },
+    {
+      "name": "Twisting Nether",
+      "count": 1
+    },
+    {
+      "name": "Krul the Unshackled",
+      "count": 1
+    },
+    {
+      "name": "Bloodreaver Gul'dan",
+      "count": 1
+    },
+    {
+      "name": "Mistress of Mixtures",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 1
+    },
+    {
+      "name": "Tainted Zealot",
+      "count": 1
+    },
+    {
+      "name": "Earthen Ring Farseer",
+      "count": 1
+    },
+    {
+      "name": "Gluttonous Ooze",
+      "count": 1
+    },
+    {
+      "name": "Tar Creeper",
+      "count": 1
+    },
+    {
+      "name": "Twilight Drake",
+      "count": 1
+    },
+    {
+      "name": "Elise the Trailblazer",
+      "count": 1
+    },
+    {
+      "name": "Bonemare",
+      "count": 1
+    },
+    {
+      "name": "The Lich King",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_319",
+    "EX1_302",
+    "CS2_065",
+    "UNG_831",
+    "ICC_041",
+    "ICC_407",
+    "CS2_062",
+    "CS2_057",
+    "CFM_621",
+    "EX1_309",
+    "EX1_320",
+    "ICC_075",
+    "EX1_310",
+    "CS2_064",
+    "CFM_663",
+    "CFM_751",
+    "EX1_323",
+    "EX1_312",
+    "CFM_750",
+    "ICC_831",
+    "CFM_120",
+    "NEW1_021",
+    "ICC_913",
+    "CS2_117",
+    "UNG_946",
+    "UNG_928",
+    "EX1_043",
+    "UNG_851",
+    "ICC_705",
+    "ICC_314"
+  ]
+}

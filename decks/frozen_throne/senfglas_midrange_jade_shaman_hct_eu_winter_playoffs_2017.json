@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2017-02: Senfglas' Midrange Jade Shaman – HCT EU Winter Playoffs 2017",
+  "class": "shaman",
+  "hero_power": "HERO_02bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "jade",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/senfglas-midrange-jade-shaman-hct-eu-winter-playoffs-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Senfglas' Midrange Jade Shaman – HCT EU Winter Playoffs 2017",
+  "source_published": "2017-02-09",
+  "source_cards": [
+    {
+      "name": "Jade Claws",
+      "count": 2
+    },
+    {
+      "name": "Lava Shock",
+      "count": 2
+    },
+    {
+      "name": "Maelstrom Portal",
+      "count": 2
+    },
+    {
+      "name": "Elemental Destruction",
+      "count": 2
+    },
+    {
+      "name": "Healing Wave",
+      "count": 2
+    },
+    {
+      "name": "Hex",
+      "count": 2
+    },
+    {
+      "name": "Jade Lightning",
+      "count": 2
+    },
+    {
+      "name": "Lightning Storm",
+      "count": 2
+    },
+    {
+      "name": "Mana Tide Totem",
+      "count": 2
+    },
+    {
+      "name": "Jade Spirit",
+      "count": 2
+    },
+    {
+      "name": "Jinyu Waterspeaker",
+      "count": 1
+    },
+    {
+      "name": "Hallazeal the Ascended",
+      "count": 1
+    },
+    {
+      "name": "White Eyes",
+      "count": 1
+    },
+    {
+      "name": "Aya Blackpaw",
+      "count": 1
+    },
+    {
+      "name": "Jade Chieftain",
+      "count": 2
+    },
+    {
+      "name": "Thing from Below",
+      "count": 2
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    },
+    {
+      "name": "Harrison Jones",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CFM_717",
+    "CFM_717",
+    "BRM_011",
+    "BRM_011",
+    "KAR_073",
+    "KAR_073",
+    "AT_051",
+    "AT_051",
+    "AT_048",
+    "AT_048",
+    "EX1_246",
+    "EX1_246",
+    "CFM_707",
+    "CFM_707",
+    "EX1_259",
+    "EX1_259",
+    "EX1_575",
+    "EX1_575",
+    "CFM_715",
+    "CFM_715",
+    "CFM_061",
+    "OG_209",
+    "CFM_324",
+    "CFM_902",
+    "CFM_312",
+    "CFM_312",
+    "OG_028",
+    "OG_028",
+    "LOE_077",
+    "EX1_558"
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-04: Gcttirth's Un'Goro Dragon Priest (April 2017, Season 37)",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/gcttirths-ungoro-dragon-priest-april-2017-season-37/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Gcttirth's Un'Goro Dragon Priest (April 2017, Season 37)",
+  "source_published": "2017-04-07",
+  "source_cards": [
+    {
+      "name": "Inner Fire",
+      "count": 1
+    },
+    {
+      "name": "Northshire Cleric",
+      "count": 2
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 2
+    },
+    {
+      "name": "Divine Spirit",
+      "count": 1
+    },
+    {
+      "name": "Radiant Elemental",
+      "count": 2
+    },
+    {
+      "name": "Shadow Visions",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 2
+    },
+    {
+      "name": "Kabal Talonpriest",
+      "count": 2
+    },
+    {
+      "name": "Drakonid Operative",
+      "count": 2
+    },
+    {
+      "name": "Lyra the Sunshard",
+      "count": 1
+    },
+    {
+      "name": "Dragonfire Potion",
+      "count": 2
+    },
+    {
+      "name": "Netherspite Historian",
+      "count": 2
+    },
+    {
+      "name": "Twilight Drake",
+      "count": 2
+    },
+    {
+      "name": "Elise the Trailblazer",
+      "count": 1
+    },
+    {
+      "name": "Book Wyrm",
+      "count": 2
+    },
+    {
+      "name": "Primordial Drake",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS1_129",
+    "CS2_235",
+    "CS2_235",
+    "CS2_004",
+    "CS2_004",
+    "CS2_236",
+    "UNG_034",
+    "UNG_034",
+    "UNG_029",
+    "UNG_029",
+    "EX1_622",
+    "EX1_622",
+    "CS2_234",
+    "CS2_234",
+    "CFM_626",
+    "CFM_626",
+    "CFM_605",
+    "CFM_605",
+    "UNG_963",
+    "CFM_662",
+    "CFM_662",
+    "KAR_062",
+    "KAR_062",
+    "EX1_043",
+    "EX1_043",
+    "UNG_851",
+    "KAR_033",
+    "KAR_033",
+    "UNG_848",
+    "UNG_848"
+  ]
+}

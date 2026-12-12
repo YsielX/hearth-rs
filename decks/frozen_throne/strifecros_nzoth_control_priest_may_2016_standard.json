@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2016-05: StrifeCro's N'Zoth Control Priest (May 2016, Standard)",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "nzoth_deathrattle",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/strifecros-nzoth-control-priest-may-2016-standard/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "StrifeCro's N'Zoth Control Priest (May 2016, Standard)",
+  "source_published": "2016-05-25",
+  "source_cards": [
+    {
+      "name": "Circle of Healing",
+      "count": 2
+    },
+    {
+      "name": "Forbidden Shaping",
+      "count": 2
+    },
+    {
+      "name": "Flash Heal",
+      "count": 1
+    },
+    {
+      "name": "Museum Curator",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 2
+    },
+    {
+      "name": "Holy Nova",
+      "count": 1
+    },
+    {
+      "name": "Auchenai Soulpriest",
+      "count": 2
+    },
+    {
+      "name": "Shifting Shade",
+      "count": 2
+    },
+    {
+      "name": "Darkshire Alchemist",
+      "count": 2
+    },
+    {
+      "name": "Excavated Evil",
+      "count": 2
+    },
+    {
+      "name": "Cabal Shadow Priest",
+      "count": 2
+    },
+    {
+      "name": "Entomb",
+      "count": 2
+    },
+    {
+      "name": "Doomsayer",
+      "count": 2
+    },
+    {
+      "name": "Harvest Golem",
+      "count": 1
+    },
+    {
+      "name": "Harrison Jones",
+      "count": 1
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_621",
+    "EX1_621",
+    "OG_101",
+    "OG_101",
+    "AT_055",
+    "LOE_006",
+    "LOE_006",
+    "EX1_622",
+    "EX1_622",
+    "CS2_234",
+    "CS2_234",
+    "CS1_112",
+    "EX1_591",
+    "EX1_591",
+    "OG_335",
+    "OG_335",
+    "OG_234",
+    "OG_234",
+    "LOE_111",
+    "LOE_111",
+    "EX1_091",
+    "EX1_091",
+    "LOE_104",
+    "LOE_104",
+    "NEW1_021",
+    "NEW1_021",
+    "EX1_556",
+    "EX1_558",
+    "EX1_016",
+    "OG_133"
+  ]
+}

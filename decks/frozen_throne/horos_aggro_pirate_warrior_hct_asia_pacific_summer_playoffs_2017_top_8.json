@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-09: horo's Aggro Pirate Warrior - HCT Asia-Pacific Summer Playoffs 2017 - Top 8",
+  "class": "warrior",
+  "hero_power": "HERO_01bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "pirate",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/horos-aggro-pirate-warrior-hct-asia-pacific-summer-playoffs-2017-top-8/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "horo's Aggro Pirate Warrior - HCT Asia-Pacific Summer Playoffs 2017 - Top 8",
+  "source_published": "2017-09-10",
+  "source_cards": [
+    {
+      "name": "N'Zoth's First Mate",
+      "count": 2
+    },
+    {
+      "name": "Upgrade!",
+      "count": 2
+    },
+    {
+      "name": "Fiery War Axe",
+      "count": 2
+    },
+    {
+      "name": "Heroic Strike",
+      "count": 2
+    },
+    {
+      "name": "Bloodsail Cultist",
+      "count": 2
+    },
+    {
+      "name": "Frothing Berserker",
+      "count": 2
+    },
+    {
+      "name": "Kor'kron Elite",
+      "count": 2
+    },
+    {
+      "name": "Arcanite Reaper",
+      "count": 2
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Southsea Deckhand",
+      "count": 1
+    },
+    {
+      "name": "Bloodsail Raider",
+      "count": 2
+    },
+    {
+      "name": "Southsea Captain",
+      "count": 2
+    },
+    {
+      "name": "Dread Corsair",
+      "count": 2
+    },
+    {
+      "name": "Naga Corsair",
+      "count": 1
+    },
+    {
+      "name": "Spellbreaker",
+      "count": 2
+    },
+    {
+      "name": "Bittertide Hydra",
+      "count": 2
+    },
+    {
+      "name": "Captain Greenskin",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_312",
+    "OG_312",
+    "EX1_409",
+    "EX1_409",
+    "CS2_106",
+    "CS2_106",
+    "CS2_105",
+    "CS2_105",
+    "OG_315",
+    "OG_315",
+    "EX1_604",
+    "EX1_604",
+    "NEW1_011",
+    "NEW1_011",
+    "CS2_112",
+    "CS2_112",
+    "CFM_637",
+    "CS2_146",
+    "NEW1_018",
+    "NEW1_018",
+    "NEW1_027",
+    "NEW1_027",
+    "NEW1_022",
+    "NEW1_022",
+    "CFM_651",
+    "EX1_048",
+    "EX1_048",
+    "UNG_087",
+    "UNG_087",
+    "NEW1_024"
+  ]
+}

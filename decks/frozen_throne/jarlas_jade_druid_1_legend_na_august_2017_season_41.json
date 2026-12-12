@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-08: Jarla's Jade Druid - #1 Legend NA (August 2017, Season 41)",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "jade",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/jarlas-jade-druid-1-legend-na-august-2017-season-41/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Jarla's Jade Druid - #1 Legend NA (August 2017, Season 41)",
+  "source_published": "2017-08-01",
+  "source_cards": [
+    {
+      "name": "Innervate",
+      "count": 2
+    },
+    {
+      "name": "Jade Idol",
+      "count": 2
+    },
+    {
+      "name": "Earthen Scales",
+      "count": 2
+    },
+    {
+      "name": "Wild Growth",
+      "count": 2
+    },
+    {
+      "name": "Wrath",
+      "count": 2
+    },
+    {
+      "name": "Feral Rage",
+      "count": 2
+    },
+    {
+      "name": "Jade Blossom",
+      "count": 2
+    },
+    {
+      "name": "Swipe",
+      "count": 2
+    },
+    {
+      "name": "Fandral Staghelm",
+      "count": 1
+    },
+    {
+      "name": "Jade Spirit",
+      "count": 2
+    },
+    {
+      "name": "Jade Behemoth",
+      "count": 2
+    },
+    {
+      "name": "Nourish",
+      "count": 2
+    },
+    {
+      "name": "Aya Blackpaw",
+      "count": 1
+    },
+    {
+      "name": "Gluttonous Ooze",
+      "count": 1
+    },
+    {
+      "name": "Gadgetzan Auctioneer",
+      "count": 2
+    },
+    {
+      "name": "Primordial Drake",
+      "count": 2
+    },
+    {
+      "name": "Yogg-Saron, Hope's End",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_169",
+    "EX1_169",
+    "CFM_602",
+    "CFM_602",
+    "UNG_108",
+    "UNG_108",
+    "CS2_013",
+    "CS2_013",
+    "EX1_154",
+    "EX1_154",
+    "OG_047",
+    "OG_047",
+    "CFM_713",
+    "CFM_713",
+    "CS2_012",
+    "CS2_012",
+    "OG_044",
+    "CFM_715",
+    "CFM_715",
+    "CFM_343",
+    "CFM_343",
+    "EX1_164",
+    "EX1_164",
+    "CFM_902",
+    "UNG_946",
+    "EX1_095",
+    "EX1_095",
+    "UNG_848",
+    "UNG_848",
+    "OG_134"
+  ]
+}

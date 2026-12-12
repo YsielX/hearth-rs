@@ -1,0 +1,172 @@
+{
+  "name": "Ladder 2017-10: Capilano's Wild Reno Kazakus Highlander Priest - #1 Legend (October 2017)",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "highlander",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/capilanos-wild-reno-kazakus-highlander-priest-1-legend-october-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Capilano's Wild Reno Kazakus Highlander Priest - #1 Legend (October 2017)",
+  "source_published": "2017-10-03",
+  "source_cards": [
+    {
+      "name": "Circle of Healing",
+      "count": 1
+    },
+    {
+      "name": "Silence",
+      "count": 1
+    },
+    {
+      "name": "Binding Heal",
+      "count": 1
+    },
+    {
+      "name": "Flash Heal",
+      "count": 1
+    },
+    {
+      "name": "Holy Smite",
+      "count": 1
+    },
+    {
+      "name": "Northshire Cleric",
+      "count": 1
+    },
+    {
+      "name": "Potion of Madness",
+      "count": 1
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 1
+    },
+    {
+      "name": "Radiant Elemental",
+      "count": 1
+    },
+    {
+      "name": "Shadow Visions",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 1
+    },
+    {
+      "name": "Spirit Lash",
+      "count": 1
+    },
+    {
+      "name": "Auchenai Soulpriest",
+      "count": 1
+    },
+    {
+      "name": "Kazakus",
+      "count": 1
+    },
+    {
+      "name": "Lyra the Sunshard",
+      "count": 1
+    },
+    {
+      "name": "Excavated Evil",
+      "count": 1
+    },
+    {
+      "name": "Raza the Chained",
+      "count": 1
+    },
+    {
+      "name": "Spawn of Shadows",
+      "count": 1
+    },
+    {
+      "name": "Lightbomb",
+      "count": 1
+    },
+    {
+      "name": "Shadowreaper Anduin",
+      "count": 1
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Dirty Rat",
+      "count": 1
+    },
+    {
+      "name": "Loot Hoarder",
+      "count": 1
+    },
+    {
+      "name": "Novice Engineer",
+      "count": 1
+    },
+    {
+      "name": "Wild Pyromancer",
+      "count": 1
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 1
+    },
+    {
+      "name": "Azure Drake",
+      "count": 1
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Reno Jackson",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_621",
+    "EX1_332",
+    "UNG_030",
+    "AT_055",
+    "CS1_130",
+    "CS2_235",
+    "CFM_603",
+    "CS2_004",
+    "UNG_034",
+    "UNG_029",
+    "EX1_622",
+    "CS2_234",
+    "ICC_802",
+    "EX1_591",
+    "CFM_621",
+    "UNG_963",
+    "LOE_111",
+    "CFM_020",
+    "AT_012",
+    "GVG_008",
+    "ICC_830",
+    "EX1_012",
+    "CFM_790",
+    "EX1_096",
+    "EX1_015",
+    "NEW1_020",
+    "EX1_007",
+    "EX1_284",
+    "BRM_028",
+    "LOE_011"
+  ]
+}

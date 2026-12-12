@@ -600,13 +600,25 @@ def page_cards(page: str) -> list[tuple[str, int]]:
         r'<span class="card-count">(\d+)</span>',
         page,
         re.DOTALL,
+    ) or re.findall(
+        # The site as redesigned later: a star stands for the one copy of a
+        # legendary card.
+        r'<span class="deck-list-name"[^>]*><span>(.*?)</span></span>'
+        r'<span class="deck-list-count">(\d+|★)</span>',
+        page,
+        re.DOTALL,
     ):
-        cards.append((html.unescape(re.sub(r"<[^>]+>", "", name)).strip(), int(count)))
+        cards.append(
+            (
+                html.unescape(re.sub(r"<[^>]+>", "", name)).strip(),
+                1 if count == "★" else int(count),
+            )
+        )
     return cards
 
 
 def card_class(page: str) -> str:
-    match = re.search(r"Class:.*?>([A-Za-z]+)</a>", page, re.DOTALL)
+    match = re.search(r"Class(?:<!-- -->)?:.*?>([A-Za-z]+)</a>", page, re.DOTALL)
     if not match:
         raise ValueError("deck page has no class")
     return match.group(1).lower()
@@ -627,6 +639,66 @@ def legal_for(card: dict[str, Any], card_class_name: str) -> bool:
     )
 
 
+def runnable_cards(
+    source_cards: list[tuple[str, int]],
+    deck_class: str,
+    local_by_name: dict[str, dict[str, Any]],
+    label: str,
+) -> tuple[list[str], list[dict[str, Any]]]:
+    """The card ids a published list runs as here, and what had to be replaced."""
+    counts: Counter[str] = Counter()
+    playable_cards: list[str] = []
+    replacements: list[dict[str, Any]] = []
+
+    for source_name, source_count in source_cards:
+        source_key = normalize(source_name)
+        local = local_by_name.get(source_key)
+        if local is not None and legal_for(local, deck_class):
+            playable_cards.extend([local["id"]] * source_count)
+            counts[local["id"]] += source_count
+            continue
+
+        options = SUBSTITUTIONS.get(source_key, [])
+        for _ in range(source_count):
+            selected = None
+            for replacement_name in options:
+                candidate = local_by_name.get(normalize(replacement_name))
+                if candidate is None or not legal_for(candidate, deck_class):
+                    continue
+                maximum = (
+                    1 if str(candidate.get("rarity", "")).lower() == "legendary" else 2
+                )
+                if counts[candidate["id"]] < maximum:
+                    selected = candidate
+                    break
+            if selected is None:
+                raise ValueError(
+                    f"{label}: no runnable replacement for {source_name!r}; "
+                    f"tried {options}"
+                )
+            playable_cards.append(selected["id"])
+            counts[selected["id"]] += 1
+            replacements.append(
+                {
+                    "source": source_name,
+                    "replacement": selected["name"],
+                    "replacement_id": selected["id"],
+                }
+            )
+    return playable_cards, replacements
+
+
+def local_cards_by_name(root: Path) -> dict[str, dict[str, Any]]:
+    local_cards = json.loads(
+        (root / "data/hearthstonejson/selected.enUS.json").read_text(encoding="utf-8")
+    )
+    return {
+        normalize(card["name"]): card
+        for card in local_cards
+        if card.get("collectible", False) and card.get("set") in FROZEN_THRONE_SETS
+    }
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--output", type=Path, default=Path("decks/frozen_throne"))
@@ -634,14 +706,7 @@ def main() -> None:
     args = parser.parse_args()
 
     root = Path(__file__).resolve().parents[1]
-    local_cards = json.loads(
-        (root / "data/hearthstonejson/selected.enUS.json").read_text(encoding="utf-8")
-    )
-    local_by_name = {
-        normalize(card["name"]): card
-        for card in local_cards
-        if card.get("collectible", False) and card.get("set") in FROZEN_THRONE_SETS
-    }
+    local_by_name = local_cards_by_name(root)
 
     indexes = {url: index_links(fetch(url)) for url in {spec.index for spec in SPECS}}
     overrides: dict[str, ImportSpec] = {}
@@ -699,47 +764,9 @@ def main() -> None:
         except ValueError as error:
             skipped.append((source_url, str(error)))
             continue
-        counts: Counter[str] = Counter()
-        playable_cards: list[str] = []
-        replacements: list[dict[str, Any]] = []
-
-        for source_name, source_count in source_cards:
-            source_key = normalize(source_name)
-            local = local_by_name.get(source_key)
-            if local is not None and legal_for(local, deck_class):
-                playable_cards.extend([local["id"]] * source_count)
-                counts[local["id"]] += source_count
-                continue
-
-            options = SUBSTITUTIONS.get(source_key, [])
-            for _ in range(source_count):
-                selected = None
-                for replacement_name in options:
-                    candidate = local_by_name.get(normalize(replacement_name))
-                    if candidate is None or not legal_for(candidate, deck_class):
-                        continue
-                    maximum = (
-                        1
-                        if str(candidate.get("rarity", "")).lower() == "legendary"
-                        else 2
-                    )
-                    if counts[candidate["id"]] < maximum:
-                        selected = candidate
-                        break
-                if selected is None:
-                    raise ValueError(
-                        f"{spec.slug}: no runnable replacement for {source_name!r}; "
-                        f"tried {options}"
-                    )
-                playable_cards.append(selected["id"])
-                counts[selected["id"]] += 1
-                replacements.append(
-                    {
-                        "source": source_name,
-                        "replacement": selected["name"],
-                        "replacement_id": selected["id"],
-                    }
-                )
+        playable_cards, replacements = runnable_cards(
+            source_cards, deck_class, local_by_name, spec.slug
+        )
 
         original = [
             {"name": source_name, "count": count} for source_name, count in source_cards
@@ -787,8 +814,13 @@ def main() -> None:
         )
         written.add(destination)
 
+    own = {"kft_deck_index", "hct_americas_summer_playoffs_2017"}
     for stale in output.glob("*.json"):
-        if stale not in written:
+        # Decks from other sources share the directory (import_ladder_decks.py).
+        collection = json.loads(stale.read_text(encoding="utf-8")).get(
+            "source_collection"
+        )
+        if stale not in written and collection in own:
             stale.unlink()
     print(
         f"wrote {len(written)} runnable decks from {len(sources)} source pages; "

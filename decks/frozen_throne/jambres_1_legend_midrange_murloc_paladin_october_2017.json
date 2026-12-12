@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-10: Jambre's #1 Legend Midrange Murloc Paladin (October 2017)",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "murloc",
+  "strategy": "midrange",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/jambres-1-legend-midrange-murloc-paladin-october-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Jambre's #1 Legend Midrange Murloc Paladin (October 2017)",
+  "source_published": "2017-10-22",
+  "source_cards": [
+    {
+      "name": "Grimscale Chum",
+      "count": 2
+    },
+    {
+      "name": "Vilefin Inquisitor",
+      "count": 2
+    },
+    {
+      "name": "Hydrologist",
+      "count": 2
+    },
+    {
+      "name": "Rallying Blade",
+      "count": 2
+    },
+    {
+      "name": "Blessing of Kings",
+      "count": 2
+    },
+    {
+      "name": "Truesilver Champion",
+      "count": 2
+    },
+    {
+      "name": "Spikeridged Steed",
+      "count": 2
+    },
+    {
+      "name": "Sunkeeper Tarim",
+      "count": 1
+    },
+    {
+      "name": "Murloc Tidecaller",
+      "count": 2
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Rockpool Hunter",
+      "count": 2
+    },
+    {
+      "name": "Murloc Warleader",
+      "count": 2
+    },
+    {
+      "name": "Dread Corsair",
+      "count": 2
+    },
+    {
+      "name": "Gentle Megasaur",
+      "count": 2
+    },
+    {
+      "name": "Cobalt Scalebane",
+      "count": 2
+    },
+    {
+      "name": "Finja, the Flying Star",
+      "count": 1
+    },
+    {
+      "name": "The Curator",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CFM_650",
+    "CFM_650",
+    "OG_006",
+    "OG_006",
+    "UNG_011",
+    "UNG_011",
+    "OG_222",
+    "OG_222",
+    "CS2_092",
+    "CS2_092",
+    "CS2_097",
+    "CS2_097",
+    "UNG_952",
+    "UNG_952",
+    "UNG_015",
+    "EX1_509",
+    "EX1_509",
+    "CFM_637",
+    "UNG_073",
+    "UNG_073",
+    "EX1_507",
+    "EX1_507",
+    "NEW1_022",
+    "NEW1_022",
+    "UNG_089",
+    "UNG_089",
+    "ICC_029",
+    "ICC_029",
+    "CFM_344",
+    "KAR_061"
+  ]
+}

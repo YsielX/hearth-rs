@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2017-09: easy legend<3",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "aggro",
+  "strategy": "aggro",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/easy-legend3/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "easy legend<3",
+  "source_published": "2017-09-21",
+  "source_cards": [
+    {
+      "name": "Blessing of Might",
+      "count": 2
+    },
+    {
+      "name": "Righteous Protector",
+      "count": 2
+    },
+    {
+      "name": "Selfless Hero",
+      "count": 2
+    },
+    {
+      "name": "Divine Favor",
+      "count": 2
+    },
+    {
+      "name": "Rallying Blade",
+      "count": 2
+    },
+    {
+      "name": "Small-Time Recruits",
+      "count": 2
+    },
+    {
+      "name": "Wickerflame Burnbristle",
+      "count": 1
+    },
+    {
+      "name": "Blessing of Kings",
+      "count": 2
+    },
+    {
+      "name": "Truesilver Champion",
+      "count": 2
+    },
+    {
+      "name": "Sunkeeper Tarim",
+      "count": 1
+    },
+    {
+      "name": "Acherus Veteran",
+      "count": 2
+    },
+    {
+      "name": "Argent Squire",
+      "count": 2
+    },
+    {
+      "name": "Fire Fly",
+      "count": 2
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Southsea Deckhand",
+      "count": 1
+    },
+    {
+      "name": "Prince Keleseth",
+      "count": 1
+    },
+    {
+      "name": "Leeroy Jenkins",
+      "count": 1
+    },
+    {
+      "name": "Sea Giant",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_087",
+    "CS2_087",
+    "ICC_038",
+    "ICC_038",
+    "OG_221",
+    "OG_221",
+    "EX1_349",
+    "EX1_349",
+    "OG_222",
+    "OG_222",
+    "CFM_905",
+    "CFM_905",
+    "CFM_815",
+    "CS2_092",
+    "CS2_092",
+    "CS2_097",
+    "CS2_097",
+    "UNG_015",
+    "ICC_092",
+    "ICC_092",
+    "EX1_008",
+    "EX1_008",
+    "UNG_809",
+    "UNG_809",
+    "CFM_637",
+    "CS2_146",
+    "ICC_851",
+    "EX1_116",
+    "EX1_586",
+    "EX1_586"
+  ]
+}

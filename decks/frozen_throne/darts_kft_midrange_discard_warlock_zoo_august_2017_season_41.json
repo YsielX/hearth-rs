@@ -1,0 +1,116 @@
+{
+  "name": "Ladder 2017-08: Dart's KFT Midrange Discard Warlock Zoo (August 2017, Season 41)",
+  "class": "warlock",
+  "hero_power": "HERO_07bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "discard",
+  "strategy": "aggro",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/darts-kft-midrange-discard-warlock-zoo-august-2017-season-41/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Dart's KFT Midrange Discard Warlock Zoo (August 2017, Season 41)",
+  "source_published": "2017-08-15",
+  "source_cards": [
+    {
+      "name": "Flame Imp",
+      "count": 2
+    },
+    {
+      "name": "Mortal Coil",
+      "count": 2
+    },
+    {
+      "name": "Soulfire",
+      "count": 2
+    },
+    {
+      "name": "Voidwalker",
+      "count": 2
+    },
+    {
+      "name": "Malchezaar's Imp",
+      "count": 2
+    },
+    {
+      "name": "Silverware Golem",
+      "count": 2
+    },
+    {
+      "name": "Bane of Doom",
+      "count": 2
+    },
+    {
+      "name": "Despicable Dreadlord",
+      "count": 2
+    },
+    {
+      "name": "Doomguard",
+      "count": 2
+    },
+    {
+      "name": "Bloodreaver Gul'dan",
+      "count": 1
+    },
+    {
+      "name": "Acherus Veteran",
+      "count": 2
+    },
+    {
+      "name": "Mistress of Mixtures",
+      "count": 2
+    },
+    {
+      "name": "Prince Keleseth",
+      "count": 1
+    },
+    {
+      "name": "Deathspeaker",
+      "count": 2
+    },
+    {
+      "name": "Defender of Argus",
+      "count": 2
+    },
+    {
+      "name": "Bonemare",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_319",
+    "EX1_319",
+    "EX1_302",
+    "EX1_302",
+    "EX1_308",
+    "EX1_308",
+    "CS2_065",
+    "CS2_065",
+    "KAR_089",
+    "KAR_089",
+    "KAR_205",
+    "KAR_205",
+    "EX1_320",
+    "EX1_320",
+    "ICC_075",
+    "ICC_075",
+    "EX1_310",
+    "EX1_310",
+    "ICC_831",
+    "ICC_092",
+    "ICC_092",
+    "CFM_120",
+    "CFM_120",
+    "ICC_851",
+    "ICC_467",
+    "ICC_467",
+    "EX1_093",
+    "EX1_093",
+    "ICC_705",
+    "ICC_705"
+  ]
+}

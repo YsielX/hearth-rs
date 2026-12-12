@@ -1,0 +1,152 @@
+{
+  "name": "Ladder 2017-06: Wild ShadowPriest - Legend",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/wild-shadowpriest-legend/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Wild ShadowPriest - Legend",
+  "source_published": "2017-06-26",
+  "source_cards": [
+    {
+      "name": "Potion of Madness",
+      "count": 1
+    },
+    {
+      "name": "Shadow Visions",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 1
+    },
+    {
+      "name": "Shadowform",
+      "count": 2
+    },
+    {
+      "name": "Holy Nova",
+      "count": 1
+    },
+    {
+      "name": "Kabal Talonpriest",
+      "count": 2
+    },
+    {
+      "name": "Priest of the Feast",
+      "count": 1
+    },
+    {
+      "name": "Dragonfire Potion",
+      "count": 1
+    },
+    {
+      "name": "Excavated Evil",
+      "count": 1
+    },
+    {
+      "name": "Vol'jin",
+      "count": 1
+    },
+    {
+      "name": "Cabal Shadow Priest",
+      "count": 1
+    },
+    {
+      "name": "Entomb",
+      "count": 1
+    },
+    {
+      "name": "Holy Fire",
+      "count": 1
+    },
+    {
+      "name": "Lightbomb",
+      "count": 1
+    },
+    {
+      "name": "Free From Amber",
+      "count": 1
+    },
+    {
+      "name": "Dirty Rat",
+      "count": 1
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 1
+    },
+    {
+      "name": "Deathlord",
+      "count": 1
+    },
+    {
+      "name": "Tar Creeper",
+      "count": 2
+    },
+    {
+      "name": "Tournament Medic",
+      "count": 1
+    },
+    {
+      "name": "Elise the Trailblazer",
+      "count": 1
+    },
+    {
+      "name": "Nexus-Champion Saraad",
+      "count": 1
+    },
+    {
+      "name": "Sludge Belcher",
+      "count": 2
+    },
+    {
+      "name": "Kodorider",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CFM_603",
+    "UNG_029",
+    "EX1_622",
+    "CS2_234",
+    "EX1_625",
+    "EX1_625",
+    "CS1_112",
+    "CFM_626",
+    "CFM_626",
+    "KAR_035",
+    "CFM_662",
+    "LOE_111",
+    "GVG_014",
+    "EX1_091",
+    "LOE_104",
+    "EX1_624",
+    "GVG_008",
+    "UNG_854",
+    "CFM_790",
+    "EX1_007",
+    "FP1_009",
+    "UNG_928",
+    "UNG_928",
+    "AT_091",
+    "UNG_851",
+    "AT_127",
+    "FP1_012",
+    "FP1_012",
+    "AT_099",
+    "AT_099"
+  ]
+}

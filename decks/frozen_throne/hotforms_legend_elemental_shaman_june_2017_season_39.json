@@ -1,0 +1,116 @@
+{
+  "name": "Ladder 2017-06: Hotform's Legend Elemental Shaman (June 2017, Season 39)",
+  "class": "shaman",
+  "hero_power": "HERO_02bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "elemental",
+  "strategy": "midrange",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/hotforms-legend-elemental-shaman-june-2017-season-39/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Hotform's Legend Elemental Shaman (June 2017, Season 39)",
+  "source_published": "2017-06-09",
+  "source_cards": [
+    {
+      "name": "Devolve",
+      "count": 2
+    },
+    {
+      "name": "Flametongue Totem",
+      "count": 2
+    },
+    {
+      "name": "Jade Claws",
+      "count": 2
+    },
+    {
+      "name": "Maelstrom Portal",
+      "count": 2
+    },
+    {
+      "name": "Hex",
+      "count": 2
+    },
+    {
+      "name": "Jade Lightning",
+      "count": 2
+    },
+    {
+      "name": "Lightning Storm",
+      "count": 2
+    },
+    {
+      "name": "Mana Tide Totem",
+      "count": 2
+    },
+    {
+      "name": "Jinyu Waterspeaker",
+      "count": 2
+    },
+    {
+      "name": "Volcano",
+      "count": 2
+    },
+    {
+      "name": "Aya Blackpaw",
+      "count": 1
+    },
+    {
+      "name": "Fire Elemental",
+      "count": 2
+    },
+    {
+      "name": "Kalimos, Primal Lord",
+      "count": 1
+    },
+    {
+      "name": "Fire Fly",
+      "count": 2
+    },
+    {
+      "name": "Stonehill Defender",
+      "count": 2
+    },
+    {
+      "name": "Blazecaller",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CFM_696",
+    "CFM_696",
+    "EX1_565",
+    "EX1_565",
+    "CFM_717",
+    "CFM_717",
+    "KAR_073",
+    "KAR_073",
+    "EX1_246",
+    "EX1_246",
+    "CFM_707",
+    "CFM_707",
+    "EX1_259",
+    "EX1_259",
+    "EX1_575",
+    "EX1_575",
+    "CFM_061",
+    "CFM_061",
+    "UNG_025",
+    "UNG_025",
+    "CFM_902",
+    "CS2_042",
+    "CS2_042",
+    "UNG_211",
+    "UNG_809",
+    "UNG_809",
+    "UNG_072",
+    "UNG_072",
+    "UNG_847",
+    "UNG_847"
+  ]
+}

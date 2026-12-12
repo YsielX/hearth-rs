@@ -1,0 +1,116 @@
+{
+  "name": "Ladder 2017-05: Legendary Element Priest (Borisko)",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/legendary-element-priest-borisko/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Legendary Element Priest (Borisko)",
+  "source_published": "2017-05-02",
+  "source_cards": [
+    {
+      "name": "Crystalline Oracle",
+      "count": 2
+    },
+    {
+      "name": "Northshire Cleric",
+      "count": 2
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 2
+    },
+    {
+      "name": "Radiant Elemental",
+      "count": 2
+    },
+    {
+      "name": "Shadow Visions",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 2
+    },
+    {
+      "name": "Lyra the Sunshard",
+      "count": 1
+    },
+    {
+      "name": "Priest of the Feast",
+      "count": 2
+    },
+    {
+      "name": "Igneous Elemental",
+      "count": 2
+    },
+    {
+      "name": "Tar Creeper",
+      "count": 2
+    },
+    {
+      "name": "Tol'vir Stoneshaper",
+      "count": 2
+    },
+    {
+      "name": "Elise the Trailblazer",
+      "count": 1
+    },
+    {
+      "name": "Servant of Kalimos",
+      "count": 2
+    },
+    {
+      "name": "Blazecaller",
+      "count": 2
+    },
+    {
+      "name": "Arcane Giant",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "UNG_032",
+    "UNG_032",
+    "CS2_235",
+    "CS2_235",
+    "CS2_004",
+    "CS2_004",
+    "UNG_034",
+    "UNG_034",
+    "UNG_029",
+    "UNG_029",
+    "EX1_622",
+    "EX1_622",
+    "CS2_234",
+    "CS2_234",
+    "UNG_963",
+    "KAR_035",
+    "KAR_035",
+    "UNG_845",
+    "UNG_845",
+    "UNG_928",
+    "UNG_928",
+    "UNG_070",
+    "UNG_070",
+    "UNG_851",
+    "UNG_816",
+    "UNG_816",
+    "UNG_847",
+    "UNG_847",
+    "KAR_711",
+    "KAR_711"
+  ]
+}

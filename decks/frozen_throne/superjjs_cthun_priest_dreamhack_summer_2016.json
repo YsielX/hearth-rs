@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2016-06: SuperJJ's C'Thun Priest - DreamHack Summer 2016",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/superjjs-cthun-priest-dreamhack-summer-2016/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "SuperJJ's C'Thun Priest - DreamHack Summer 2016",
+  "source_published": "2016-06-20",
+  "source_cards": [
+    {
+      "name": "Circle of Healing",
+      "count": 2
+    },
+    {
+      "name": "Forbidden Shaping",
+      "count": 2
+    },
+    {
+      "name": "Flash Heal",
+      "count": 1
+    },
+    {
+      "name": "Northshire Cleric",
+      "count": 2
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 2
+    },
+    {
+      "name": "Auchenai Soulpriest",
+      "count": 2
+    },
+    {
+      "name": "Excavated Evil",
+      "count": 1
+    },
+    {
+      "name": "Twilight Darkmender",
+      "count": 2
+    },
+    {
+      "name": "Cabal Shadow Priest",
+      "count": 1
+    },
+    {
+      "name": "Beckoner of Evil",
+      "count": 2
+    },
+    {
+      "name": "Wild Pyromancer",
+      "count": 2
+    },
+    {
+      "name": "Disciple of C'Thun",
+      "count": 2
+    },
+    {
+      "name": "C'Thun's Chosen",
+      "count": 2
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "Twin Emperor Vek'lor",
+      "count": 1
+    },
+    {
+      "name": "C'Thun",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_621",
+    "EX1_621",
+    "OG_101",
+    "OG_101",
+    "AT_055",
+    "CS2_235",
+    "CS2_235",
+    "CS2_004",
+    "CS2_004",
+    "EX1_622",
+    "EX1_622",
+    "CS2_234",
+    "CS2_234",
+    "EX1_591",
+    "EX1_591",
+    "LOE_111",
+    "OG_096",
+    "OG_096",
+    "EX1_091",
+    "OG_281",
+    "OG_281",
+    "NEW1_020",
+    "NEW1_020",
+    "OG_162",
+    "OG_162",
+    "OG_283",
+    "OG_283",
+    "EX1_016",
+    "OG_131",
+    "OG_280"
+  ]
+}

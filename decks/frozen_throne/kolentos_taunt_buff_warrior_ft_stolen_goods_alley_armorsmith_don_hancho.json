@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2016-12: Kolento's Taunt Buff Warrior Ft. Stolen Goods, Alley Armorsmith, Don Han'Cho",
+  "class": "warrior",
+  "hero_power": "HERO_01bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "taunt",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/kolentos-taunt-buff-warrior-ft-stolen-goods-alley-armorsmith-don-hancho/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Kolento's Taunt Buff Warrior Ft. Stolen Goods, Alley Armorsmith, Don Han'Cho",
+  "source_published": "2016-12-01",
+  "source_cards": [
+    {
+      "name": "Shield Slam",
+      "count": 2
+    },
+    {
+      "name": "Armorsmith",
+      "count": 2
+    },
+    {
+      "name": "Battle Rage",
+      "count": 2
+    },
+    {
+      "name": "Fiery War Axe",
+      "count": 2
+    },
+    {
+      "name": "Public Defender",
+      "count": 2
+    },
+    {
+      "name": "Stolen Goods",
+      "count": 2
+    },
+    {
+      "name": "Brass Knuckles",
+      "count": 1
+    },
+    {
+      "name": "Fierce Monkey",
+      "count": 2
+    },
+    {
+      "name": "Frothing Berserker",
+      "count": 2
+    },
+    {
+      "name": "Grimestreet Smuggler",
+      "count": 2
+    },
+    {
+      "name": "Grimy Gadgeteer",
+      "count": 2
+    },
+    {
+      "name": "Bloodhoof Brave",
+      "count": 2
+    },
+    {
+      "name": "Alley Armorsmith",
+      "count": 2
+    },
+    {
+      "name": "Don Han'Cho",
+      "count": 1
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 2
+    },
+    {
+      "name": "Doppelgangster",
+      "count": 1
+    },
+    {
+      "name": "Fight Promoter",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_410",
+    "EX1_410",
+    "EX1_402",
+    "EX1_402",
+    "EX1_392",
+    "EX1_392",
+    "CS2_106",
+    "CS2_106",
+    "CFM_300",
+    "CFM_300",
+    "CFM_752",
+    "CFM_752",
+    "CFM_631",
+    "LOE_022",
+    "LOE_022",
+    "EX1_604",
+    "EX1_604",
+    "CFM_853",
+    "CFM_853",
+    "CFM_754",
+    "CFM_754",
+    "OG_218",
+    "OG_218",
+    "CFM_756",
+    "CFM_756",
+    "CFM_685",
+    "EX1_007",
+    "EX1_007",
+    "CFM_668",
+    "CFM_328"
+  ]
+}

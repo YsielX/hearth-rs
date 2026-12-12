@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-08: Greensheep's KFT Aggro Divine Shield Paladin",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "aggro",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/greensheeps-kft-aggro-divine-shield-paladin/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Greensheep's KFT Aggro Divine Shield Paladin",
+  "source_published": "2017-08-11",
+  "source_cards": [
+    {
+      "name": "Righteous Protector",
+      "count": 2
+    },
+    {
+      "name": "Argent Protector",
+      "count": 2
+    },
+    {
+      "name": "Hydrologist",
+      "count": 2
+    },
+    {
+      "name": "Divine Favor",
+      "count": 2
+    },
+    {
+      "name": "Rallying Blade",
+      "count": 2
+    },
+    {
+      "name": "Steward of Darkshire",
+      "count": 2
+    },
+    {
+      "name": "Wickerflame Burnbristle",
+      "count": 1
+    },
+    {
+      "name": "Blessing of Kings",
+      "count": 2
+    },
+    {
+      "name": "Truesilver Champion",
+      "count": 2
+    },
+    {
+      "name": "Bolvar, Fireblood",
+      "count": 1
+    },
+    {
+      "name": "Sunkeeper Tarim",
+      "count": 1
+    },
+    {
+      "name": "Acherus Veteran",
+      "count": 2
+    },
+    {
+      "name": "Argent Squire",
+      "count": 2
+    },
+    {
+      "name": "Fire Fly",
+      "count": 2
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Blood Knight",
+      "count": 2
+    },
+    {
+      "name": "Dread Corsair",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "ICC_038",
+    "ICC_038",
+    "EX1_362",
+    "EX1_362",
+    "UNG_011",
+    "UNG_011",
+    "EX1_349",
+    "EX1_349",
+    "OG_222",
+    "OG_222",
+    "OG_310",
+    "OG_310",
+    "CFM_815",
+    "CS2_092",
+    "CS2_092",
+    "CS2_097",
+    "CS2_097",
+    "ICC_858",
+    "UNG_015",
+    "ICC_092",
+    "ICC_092",
+    "EX1_008",
+    "EX1_008",
+    "UNG_809",
+    "UNG_809",
+    "CFM_637",
+    "EX1_590",
+    "EX1_590",
+    "NEW1_022",
+    "NEW1_022"
+  ]
+}

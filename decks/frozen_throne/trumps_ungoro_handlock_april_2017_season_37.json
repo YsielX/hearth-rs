@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2017-04: Trump's Un'Goro Handlock (April 2017, Season 37)",
+  "class": "warlock",
+  "hero_power": "HERO_07bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "handlock",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/trumps-ungoro-handlock-april-2017-season-37/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Trump's Un'Goro Handlock (April 2017, Season 37)",
+  "source_published": "2017-04-06",
+  "source_cards": [
+    {
+      "name": "Mortal Coil",
+      "count": 2
+    },
+    {
+      "name": "Hellfire",
+      "count": 2
+    },
+    {
+      "name": "Shadow Bolt",
+      "count": 1
+    },
+    {
+      "name": "Shadowflame",
+      "count": 1
+    },
+    {
+      "name": "Siphon Soul",
+      "count": 1
+    },
+    {
+      "name": "Abyssal Enforcer",
+      "count": 1
+    },
+    {
+      "name": "Lord Jaraxxus",
+      "count": 1
+    },
+    {
+      "name": "Mistress of Mixtures",
+      "count": 2
+    },
+    {
+      "name": "Ancient Watcher",
+      "count": 2
+    },
+    {
+      "name": "Doomsayer",
+      "count": 2
+    },
+    {
+      "name": "Sunfury Protector",
+      "count": 2
+    },
+    {
+      "name": "Earthen Ring Farseer",
+      "count": 2
+    },
+    {
+      "name": "Humongous Razorleaf",
+      "count": 2
+    },
+    {
+      "name": "Defender of Argus",
+      "count": 2
+    },
+    {
+      "name": "Faceless Shambler",
+      "count": 2
+    },
+    {
+      "name": "Twilight Drake",
+      "count": 2
+    },
+    {
+      "name": "Elise the Trailblazer",
+      "count": 1
+    },
+    {
+      "name": "Mountain Giant",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_302",
+    "EX1_302",
+    "CS2_062",
+    "CS2_062",
+    "CS2_057",
+    "EX1_303",
+    "EX1_309",
+    "CFM_751",
+    "EX1_323",
+    "CFM_120",
+    "CFM_120",
+    "EX1_045",
+    "EX1_045",
+    "NEW1_021",
+    "NEW1_021",
+    "EX1_058",
+    "EX1_058",
+    "CS2_117",
+    "CS2_117",
+    "UNG_844",
+    "UNG_844",
+    "EX1_093",
+    "EX1_093",
+    "OG_174",
+    "OG_174",
+    "EX1_043",
+    "EX1_043",
+    "UNG_851",
+    "EX1_105",
+    "EX1_105"
+  ]
+}

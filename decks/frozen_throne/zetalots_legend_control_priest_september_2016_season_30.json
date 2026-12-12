@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2016-09: Zetalot's Legend Control Priest (September 2016, Season 30)",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/zetalots-legend-control-priest-september-2016-season-30/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Zetalot's Legend Control Priest (September 2016, Season 30)",
+  "source_published": "2016-09-22",
+  "source_cards": [
+    {
+      "name": "Circle of Healing",
+      "count": 2
+    },
+    {
+      "name": "Flash Heal",
+      "count": 2
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 2
+    },
+    {
+      "name": "Resurrect",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 2
+    },
+    {
+      "name": "Auchenai Soulpriest",
+      "count": 2
+    },
+    {
+      "name": "Priest of the Feast",
+      "count": 2
+    },
+    {
+      "name": "Excavated Evil",
+      "count": 2
+    },
+    {
+      "name": "Entomb",
+      "count": 2
+    },
+    {
+      "name": "Wild Pyromancer",
+      "count": 2
+    },
+    {
+      "name": "Injured Blademaster",
+      "count": 2
+    },
+    {
+      "name": "Barnes",
+      "count": 1
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "Baron Geddon",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros the Firelord",
+      "count": 1
+    },
+    {
+      "name": "Ysera",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_621",
+    "EX1_621",
+    "AT_055",
+    "AT_055",
+    "CS2_004",
+    "CS2_004",
+    "BRM_017",
+    "BRM_017",
+    "EX1_622",
+    "EX1_622",
+    "CS2_234",
+    "CS2_234",
+    "EX1_591",
+    "EX1_591",
+    "KAR_035",
+    "KAR_035",
+    "LOE_111",
+    "LOE_111",
+    "LOE_104",
+    "LOE_104",
+    "NEW1_020",
+    "NEW1_020",
+    "CS2_181",
+    "CS2_181",
+    "KAR_114",
+    "BRM_028",
+    "EX1_016",
+    "EX1_249",
+    "EX1_298",
+    "EX1_572"
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "name": "Ladder 2017-03: DisguisedToast's Medivh Renolock - Top 200 Legend (March 2017, Season 36)",
+  "class": "warlock",
+  "hero_power": "HERO_07bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/disguisedtoasts-medivh-renolock-top-200-legend-march-2017-season-36/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "DisguisedToast's Medivh Renolock - Top 200 Legend (March 2017, Season 36)",
+  "source_published": "2017-03-01",
+  "source_cards": [
+    {
+      "name": "Mortal Coil",
+      "count": 1
+    },
+    {
+      "name": "Dark Peddler",
+      "count": 1
+    },
+    {
+      "name": "Kabal Courier",
+      "count": 1
+    },
+    {
+      "name": "Demonwrath",
+      "count": 1
+    },
+    {
+      "name": "Hellfire",
+      "count": 1
+    },
+    {
+      "name": "Imp Gang Boss",
+      "count": 1
+    },
+    {
+      "name": "Shadow Bolt",
+      "count": 1
+    },
+    {
+      "name": "Blastcrystal Potion",
+      "count": 1
+    },
+    {
+      "name": "Kazakus",
+      "count": 1
+    },
+    {
+      "name": "Siphon Soul",
+      "count": 1
+    },
+    {
+      "name": "Abyssal Enforcer",
+      "count": 1
+    },
+    {
+      "name": "Twisting Nether",
+      "count": 1
+    },
+    {
+      "name": "DOOM!",
+      "count": 1
+    },
+    {
+      "name": "Mistress of Mixtures",
+      "count": 1
+    },
+    {
+      "name": "Acidic Swamp Ooze",
+      "count": 1
+    },
+    {
+      "name": "Dirty Rat",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 1
+    },
+    {
+      "name": "Youthful Brewmaster",
+      "count": 1
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    },
+    {
+      "name": "Earthen Ring Farseer",
+      "count": 1
+    },
+    {
+      "name": "Tinkmaster Overspark",
+      "count": 1
+    },
+    {
+      "name": "Defender of Argus",
+      "count": 1
+    },
+    {
+      "name": "Elise Starseeker",
+      "count": 1
+    },
+    {
+      "name": "Refreshment Vendor",
+      "count": 1
+    },
+    {
+      "name": "Twilight Drake",
+      "count": 1
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Mind Control Tech",
+      "count": 1
+    },
+    {
+      "name": "Second-Rate Bruiser",
+      "count": 1
+    },
+    {
+      "name": "Reno Jackson",
+      "count": 1
+    },
+    {
+      "name": "Medivh, the Guardian",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_302",
+    "LOE_023",
+    "CFM_649",
+    "BRM_005",
+    "CS2_062",
+    "BRM_006",
+    "CS2_057",
+    "CFM_608",
+    "CFM_621",
+    "EX1_309",
+    "CFM_751",
+    "EX1_312",
+    "OG_239",
+    "CFM_120",
+    "EX1_066",
+    "CFM_790",
+    "NEW1_021",
+    "EX1_049",
+    "LOE_077",
+    "CS2_117",
+    "EX1_083",
+    "EX1_093",
+    "LOE_079",
+    "AT_111",
+    "EX1_043",
+    "BRM_028",
+    "EX1_085",
+    "CFM_652",
+    "LOE_011",
+    "KAR_097"
+  ]
+}

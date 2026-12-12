@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2016-11: HotMEOWTH's Arcane Giant Blood Warrior - Hearthstone World Championship Top-8 (BlizzCon 2016)",
+  "class": "warrior",
+  "hero_power": "HERO_01bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/hotmeowths-arcane-giant-blood-warrior-hearthstone-world-championship-top-8-blizzcon-2016/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "HotMEOWTH's Arcane Giant Blood Warrior - Hearthstone World Championship Top-8 (BlizzCon 2016)",
+  "source_published": "2016-11-02",
+  "source_cards": [
+    {
+      "name": "Inner Rage",
+      "count": 2
+    },
+    {
+      "name": "Blood To Ichor",
+      "count": 2
+    },
+    {
+      "name": "Execute",
+      "count": 1
+    },
+    {
+      "name": "Slam",
+      "count": 2
+    },
+    {
+      "name": "Whirlwind",
+      "count": 2
+    },
+    {
+      "name": "Armorsmith",
+      "count": 2
+    },
+    {
+      "name": "Battle Rage",
+      "count": 2
+    },
+    {
+      "name": "Commanding Shout",
+      "count": 2
+    },
+    {
+      "name": "Fiery War Axe",
+      "count": 2
+    },
+    {
+      "name": "Shield Block",
+      "count": 2
+    },
+    {
+      "name": "Blood Warriors",
+      "count": 1
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Wild Pyromancer",
+      "count": 2
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 2
+    },
+    {
+      "name": "Elise Starseeker",
+      "count": 1
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Grim Patron",
+      "count": 1
+    },
+    {
+      "name": "Arcane Giant",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_607",
+    "EX1_607",
+    "OG_314",
+    "OG_314",
+    "CS2_108",
+    "EX1_391",
+    "EX1_391",
+    "EX1_400",
+    "EX1_400",
+    "EX1_402",
+    "EX1_402",
+    "EX1_392",
+    "EX1_392",
+    "NEW1_036",
+    "NEW1_036",
+    "CS2_106",
+    "CS2_106",
+    "EX1_606",
+    "EX1_606",
+    "OG_276",
+    "EX1_012",
+    "NEW1_020",
+    "NEW1_020",
+    "EX1_007",
+    "EX1_007",
+    "LOE_079",
+    "BRM_028",
+    "BRM_019",
+    "KAR_711",
+    "KAR_711"
+  ]
+}

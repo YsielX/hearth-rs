@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2016-08: Kolento's Cloaked Huntress Yogg'n'Load Hunter (August 2016, Season 29)",
+  "class": "hunter",
+  "hero_power": "HERO_05bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "midrange",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/kolentos-cloaked-huntress-yoggnload-hunter-august-2016-season-29/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Kolento's Cloaked Huntress Yogg'n'Load Hunter (August 2016, Season 29)",
+  "source_published": "2016-08-12",
+  "source_cards": [
+    {
+      "name": "Lock and Load",
+      "count": 2
+    },
+    {
+      "name": "Arcane Shot",
+      "count": 2
+    },
+    {
+      "name": "Tracking",
+      "count": 2
+    },
+    {
+      "name": "Bear Trap",
+      "count": 2
+    },
+    {
+      "name": "Explosive Trap",
+      "count": 2
+    },
+    {
+      "name": "Freezing Trap",
+      "count": 2
+    },
+    {
+      "name": "King's Elekk",
+      "count": 1
+    },
+    {
+      "name": "Quick Shot",
+      "count": 2
+    },
+    {
+      "name": "Snake Trap",
+      "count": 1
+    },
+    {
+      "name": "Snipe",
+      "count": 1
+    },
+    {
+      "name": "Animal Companion",
+      "count": 2
+    },
+    {
+      "name": "Cloaked Huntress",
+      "count": 2
+    },
+    {
+      "name": "Deadly Shot",
+      "count": 1
+    },
+    {
+      "name": "Eaglehorn Bow",
+      "count": 2
+    },
+    {
+      "name": "Unleash the Hounds",
+      "count": 1
+    },
+    {
+      "name": "Explosive Shot",
+      "count": 1
+    },
+    {
+      "name": "Call of the Wild",
+      "count": 2
+    },
+    {
+      "name": "Azure Drake",
+      "count": 1
+    },
+    {
+      "name": "Yogg-Saron, Hope's End",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "AT_061",
+    "AT_061",
+    "DS1_185",
+    "DS1_185",
+    "DS1_184",
+    "DS1_184",
+    "AT_060",
+    "AT_060",
+    "EX1_610",
+    "EX1_610",
+    "EX1_611",
+    "EX1_611",
+    "AT_058",
+    "BRM_013",
+    "BRM_013",
+    "EX1_554",
+    "EX1_609",
+    "NEW1_031",
+    "NEW1_031",
+    "KAR_006",
+    "KAR_006",
+    "EX1_617",
+    "EX1_536",
+    "EX1_536",
+    "EX1_538",
+    "EX1_537",
+    "OG_211",
+    "OG_211",
+    "EX1_284",
+    "OG_134"
+  ]
+}

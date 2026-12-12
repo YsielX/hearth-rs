@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2017-04: Thijs' Un'Goro Tempo Warrior (April 2017, Season 37)",
+  "class": "warrior",
+  "hero_power": "HERO_01bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "tempo",
+  "strategy": "tempo",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/thijs-ungoro-tempo-warrior-april-2017-season-37/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Thijs' Un'Goro Tempo Warrior (April 2017, Season 37)",
+  "source_published": "2017-04-21",
+  "source_cards": [
+    {
+      "name": "Inner Rage",
+      "count": 1
+    },
+    {
+      "name": "Blood To Ichor",
+      "count": 2
+    },
+    {
+      "name": "Execute",
+      "count": 1
+    },
+    {
+      "name": "Slam",
+      "count": 2
+    },
+    {
+      "name": "Whirlwind",
+      "count": 2
+    },
+    {
+      "name": "Armorsmith",
+      "count": 2
+    },
+    {
+      "name": "Battle Rage",
+      "count": 2
+    },
+    {
+      "name": "Fiery War Axe",
+      "count": 2
+    },
+    {
+      "name": "Frothing Berserker",
+      "count": 2
+    },
+    {
+      "name": "Ravaging Ghoul",
+      "count": 2
+    },
+    {
+      "name": "Bloodhoof Brave",
+      "count": 2
+    },
+    {
+      "name": "Kor'kron Elite",
+      "count": 2
+    },
+    {
+      "name": "Direhorn Hatchling",
+      "count": 2
+    },
+    {
+      "name": "Malkorok",
+      "count": 1
+    },
+    {
+      "name": "Grommash Hellscream",
+      "count": 1
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 2
+    },
+    {
+      "name": "Cairne Bloodhoof",
+      "count": 1
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_607",
+    "OG_314",
+    "OG_314",
+    "CS2_108",
+    "EX1_391",
+    "EX1_391",
+    "EX1_400",
+    "EX1_400",
+    "EX1_402",
+    "EX1_402",
+    "EX1_392",
+    "EX1_392",
+    "CS2_106",
+    "CS2_106",
+    "EX1_604",
+    "EX1_604",
+    "OG_149",
+    "OG_149",
+    "OG_218",
+    "OG_218",
+    "NEW1_011",
+    "NEW1_011",
+    "UNG_957",
+    "UNG_957",
+    "OG_220",
+    "EX1_414",
+    "EX1_007",
+    "EX1_007",
+    "EX1_110",
+    "OG_133"
+  ]
+}

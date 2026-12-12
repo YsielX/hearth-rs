@@ -1,0 +1,172 @@
+{
+  "name": "Ladder 2016-10: RADEH'S THIEVING LEGENDARIES",
+  "class": "rogue",
+  "hero_power": "HERO_03bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/radehs-thief-reno/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "RADEH'S THIEVING LEGENDARIES",
+  "source_published": "2016-10-16",
+  "source_cards": [
+    {
+      "name": "Shadowstep",
+      "count": 1
+    },
+    {
+      "name": "Cold Blood",
+      "count": 1
+    },
+    {
+      "name": "Swashburglar",
+      "count": 1
+    },
+    {
+      "name": "Betrayal",
+      "count": 1
+    },
+    {
+      "name": "Eviscerate",
+      "count": 1
+    },
+    {
+      "name": "Fan of Knives",
+      "count": 1
+    },
+    {
+      "name": "Burgle",
+      "count": 1
+    },
+    {
+      "name": "Edwin VanCleef",
+      "count": 1
+    },
+    {
+      "name": "Shadow Strike",
+      "count": 1
+    },
+    {
+      "name": "SI:7 Agent",
+      "count": 1
+    },
+    {
+      "name": "Assassinate",
+      "count": 1
+    },
+    {
+      "name": "Dark Iron Skulker",
+      "count": 1
+    },
+    {
+      "name": "Tomb Pillager",
+      "count": 1
+    },
+    {
+      "name": "Shadowcaster",
+      "count": 1
+    },
+    {
+      "name": "Anub'arak",
+      "count": 1
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    },
+    {
+      "name": "Defender of Argus",
+      "count": 1
+    },
+    {
+      "name": "Abomination",
+      "count": 1
+    },
+    {
+      "name": "Azure Drake",
+      "count": 1
+    },
+    {
+      "name": "Barnes",
+      "count": 1
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Cairne Bloodhoof",
+      "count": 1
+    },
+    {
+      "name": "Hogger",
+      "count": 1
+    },
+    {
+      "name": "Reno Jackson",
+      "count": 1
+    },
+    {
+      "name": "Scaled Nightmare",
+      "count": 1
+    },
+    {
+      "name": "Sunwalker",
+      "count": 1
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "Arch-Thief Rafaam",
+      "count": 1
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_144",
+    "CS2_073",
+    "KAR_069",
+    "EX1_126",
+    "EX1_124",
+    "EX1_129",
+    "AT_033",
+    "EX1_613",
+    "OG_176",
+    "EX1_134",
+    "CS2_076",
+    "BRM_008",
+    "LOE_012",
+    "OG_291",
+    "AT_036",
+    "EX1_012",
+    "LOE_077",
+    "EX1_093",
+    "EX1_097",
+    "EX1_284",
+    "KAR_114",
+    "BRM_028",
+    "EX1_110",
+    "NEW1_040",
+    "LOE_011",
+    "OG_271",
+    "EX1_032",
+    "EX1_016",
+    "LOE_092",
+    "OG_133"
+  ]
+}

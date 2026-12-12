@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2016-05: Savjz's Yogg-Saron Token Druid (May 2016, Season 26)",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "token",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/savjzs-yogg-saron-druid-may-2016-season-26/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Savjz's Yogg-Saron Token Druid (May 2016, Season 26)",
+  "source_published": "2016-05-26",
+  "source_cards": [
+    {
+      "name": "Innervate",
+      "count": 2
+    },
+    {
+      "name": "Living Roots",
+      "count": 2
+    },
+    {
+      "name": "Raven Idol",
+      "count": 2
+    },
+    {
+      "name": "Power of the Wild",
+      "count": 2
+    },
+    {
+      "name": "Wild Growth",
+      "count": 2
+    },
+    {
+      "name": "Wrath",
+      "count": 2
+    },
+    {
+      "name": "Mulch",
+      "count": 1
+    },
+    {
+      "name": "Swipe",
+      "count": 2
+    },
+    {
+      "name": "Fandral Staghelm",
+      "count": 1
+    },
+    {
+      "name": "Mire Keeper",
+      "count": 1
+    },
+    {
+      "name": "Nourish",
+      "count": 2
+    },
+    {
+      "name": "Cenarius",
+      "count": 1
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 2
+    },
+    {
+      "name": "Violet Teacher",
+      "count": 2
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Gadgetzan Auctioneer",
+      "count": 1
+    },
+    {
+      "name": "Yogg-Saron, Hope's End",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_169",
+    "EX1_169",
+    "AT_037",
+    "AT_037",
+    "LOE_115",
+    "LOE_115",
+    "EX1_160",
+    "EX1_160",
+    "CS2_013",
+    "CS2_013",
+    "EX1_154",
+    "EX1_154",
+    "AT_044",
+    "CS2_012",
+    "CS2_012",
+    "OG_044",
+    "OG_202",
+    "EX1_164",
+    "EX1_164",
+    "EX1_573",
+    "EX1_012",
+    "NEW1_021",
+    "NEW1_021",
+    "NEW1_026",
+    "NEW1_026",
+    "EX1_284",
+    "EX1_284",
+    "BRM_028",
+    "EX1_095",
+    "OG_134"
+  ]
+}

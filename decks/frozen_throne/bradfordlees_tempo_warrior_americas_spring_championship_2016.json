@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2016-06: Bradfordlee's Tempo Warrior - Americas Spring Championship 2016",
+  "class": "warrior",
+  "hero_power": "HERO_01bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "tempo",
+  "strategy": "tempo",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/bradfordlees-tempo-warrior-americas-spring-championship-2016/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Bradfordlee's Tempo Warrior - Americas Spring Championship 2016",
+  "source_published": "2016-06-21",
+  "source_cards": [
+    {
+      "name": "Blood To Ichor",
+      "count": 2
+    },
+    {
+      "name": "Execute",
+      "count": 2
+    },
+    {
+      "name": "Slam",
+      "count": 1
+    },
+    {
+      "name": "Armorsmith",
+      "count": 2
+    },
+    {
+      "name": "Battle Rage",
+      "count": 2
+    },
+    {
+      "name": "Cruel Taskmaster",
+      "count": 1
+    },
+    {
+      "name": "Fiery War Axe",
+      "count": 2
+    },
+    {
+      "name": "Fierce Monkey",
+      "count": 2
+    },
+    {
+      "name": "Frothing Berserker",
+      "count": 2
+    },
+    {
+      "name": "Ravaging Ghoul",
+      "count": 2
+    },
+    {
+      "name": "Bloodhoof Brave",
+      "count": 2
+    },
+    {
+      "name": "Kor'kron Elite",
+      "count": 2
+    },
+    {
+      "name": "Malkorok",
+      "count": 1
+    },
+    {
+      "name": "Grommash Hellscream",
+      "count": 1
+    },
+    {
+      "name": "Sir Finley Mrrgglton",
+      "count": 1
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 2
+    },
+    {
+      "name": "Leeroy Jenkins",
+      "count": 1
+    },
+    {
+      "name": "Argent Commander",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros the Firelord",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_314",
+    "OG_314",
+    "CS2_108",
+    "CS2_108",
+    "EX1_391",
+    "EX1_402",
+    "EX1_402",
+    "EX1_392",
+    "EX1_392",
+    "EX1_603",
+    "CS2_106",
+    "CS2_106",
+    "LOE_022",
+    "LOE_022",
+    "EX1_604",
+    "EX1_604",
+    "OG_149",
+    "OG_149",
+    "OG_218",
+    "OG_218",
+    "NEW1_011",
+    "NEW1_011",
+    "OG_220",
+    "EX1_414",
+    "LOE_076",
+    "EX1_007",
+    "EX1_007",
+    "EX1_116",
+    "EX1_067",
+    "EX1_298"
+  ]
+}

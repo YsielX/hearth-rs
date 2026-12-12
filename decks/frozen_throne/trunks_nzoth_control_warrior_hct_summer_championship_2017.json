@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2017-10: Trunks' N'Zoth Control Warrior - HCT Summer Championship 2017",
+  "class": "warrior",
+  "hero_power": "HERO_01bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "nzoth_deathrattle",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/trunks-nzoth-control-warrior-hct-summer-championship-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Trunks' N'Zoth Control Warrior - HCT Summer Championship 2017",
+  "source_published": "2017-10-05",
+  "source_cards": [
+    {
+      "name": "Execute",
+      "count": 2
+    },
+    {
+      "name": "Shield Slam",
+      "count": 1
+    },
+    {
+      "name": "Slam",
+      "count": 2
+    },
+    {
+      "name": "Whirlwind",
+      "count": 1
+    },
+    {
+      "name": "Armorsmith",
+      "count": 2
+    },
+    {
+      "name": "Battle Rage",
+      "count": 2
+    },
+    {
+      "name": "Dead Man's Hand",
+      "count": 2
+    },
+    {
+      "name": "Shield Block",
+      "count": 2
+    },
+    {
+      "name": "Sleep with the Fishes",
+      "count": 2
+    },
+    {
+      "name": "Mountainfire Armor",
+      "count": 2
+    },
+    {
+      "name": "Blood Razor",
+      "count": 2
+    },
+    {
+      "name": "Brawl",
+      "count": 1
+    },
+    {
+      "name": "Direhorn Hatchling",
+      "count": 2
+    },
+    {
+      "name": "Scourgelord Garrosh",
+      "count": 1
+    },
+    {
+      "name": "Dirty Rat",
+      "count": 2
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 2
+    },
+    {
+      "name": "Skulking Geist",
+      "count": 1
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_108",
+    "CS2_108",
+    "EX1_410",
+    "EX1_391",
+    "EX1_391",
+    "EX1_400",
+    "EX1_402",
+    "EX1_402",
+    "EX1_392",
+    "EX1_392",
+    "ICC_091",
+    "ICC_091",
+    "EX1_606",
+    "EX1_606",
+    "CFM_716",
+    "CFM_716",
+    "ICC_062",
+    "ICC_062",
+    "ICC_064",
+    "ICC_064",
+    "EX1_407",
+    "UNG_957",
+    "UNG_957",
+    "ICC_834",
+    "CFM_790",
+    "CFM_790",
+    "EX1_007",
+    "EX1_007",
+    "ICC_701",
+    "OG_133"
+  ]
+}

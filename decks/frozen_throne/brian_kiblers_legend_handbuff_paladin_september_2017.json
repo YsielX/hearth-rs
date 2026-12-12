@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-09: Brian Kibler's Legend Handbuff Paladin (September 2017)",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "midrange",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/brian-kiblers-legend-handbuff-paladin-september-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Brian Kibler's Legend Handbuff Paladin (September 2017)",
+  "source_published": "2017-09-20",
+  "source_cards": [
+    {
+      "name": "Righteous Protector",
+      "count": 2
+    },
+    {
+      "name": "Smuggler's Run",
+      "count": 2
+    },
+    {
+      "name": "Aldor Peacekeeper",
+      "count": 2
+    },
+    {
+      "name": "Rallying Blade",
+      "count": 2
+    },
+    {
+      "name": "Wickerflame Burnbristle",
+      "count": 1
+    },
+    {
+      "name": "Chillblade Champion",
+      "count": 2
+    },
+    {
+      "name": "Grimestreet Enforcer",
+      "count": 2
+    },
+    {
+      "name": "Spikeridged Steed",
+      "count": 2
+    },
+    {
+      "name": "Sunkeeper Tarim",
+      "count": 1
+    },
+    {
+      "name": "Tirion Fordring",
+      "count": 1
+    },
+    {
+      "name": "Fire Fly",
+      "count": 2
+    },
+    {
+      "name": "Prince Keleseth",
+      "count": 1
+    },
+    {
+      "name": "Stonehill Defender",
+      "count": 2
+    },
+    {
+      "name": "Corpsetaker",
+      "count": 2
+    },
+    {
+      "name": "Spellbreaker",
+      "count": 2
+    },
+    {
+      "name": "Cobalt Scalebane",
+      "count": 2
+    },
+    {
+      "name": "Bonemare",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "ICC_038",
+    "ICC_038",
+    "CFM_305",
+    "CFM_305",
+    "EX1_382",
+    "EX1_382",
+    "OG_222",
+    "OG_222",
+    "CFM_815",
+    "ICC_820",
+    "ICC_820",
+    "CFM_639",
+    "CFM_639",
+    "UNG_952",
+    "UNG_952",
+    "UNG_015",
+    "EX1_383",
+    "UNG_809",
+    "UNG_809",
+    "ICC_851",
+    "UNG_072",
+    "UNG_072",
+    "ICC_912",
+    "ICC_912",
+    "EX1_048",
+    "EX1_048",
+    "ICC_029",
+    "ICC_029",
+    "ICC_705",
+    "ICC_705"
+  ]
+}

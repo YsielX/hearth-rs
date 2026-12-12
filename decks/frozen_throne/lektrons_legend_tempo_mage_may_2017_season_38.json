@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2017-05: Lektron's Legend Tempo Mage (May 2017, Season 38)",
+  "class": "mage",
+  "hero_power": "HERO_08bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "tempo",
+  "strategy": "tempo",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/lektrons-legend-tempo-mage-may-2017-season-38/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Lektron's Legend Tempo Mage (May 2017, Season 38)",
+  "source_published": "2017-05-02",
+  "source_cards": [
+    {
+      "name": "Arcane Missiles",
+      "count": 2
+    },
+    {
+      "name": "Babbling Book",
+      "count": 2
+    },
+    {
+      "name": "Mana Wyrm",
+      "count": 2
+    },
+    {
+      "name": "Mirror Image",
+      "count": 2
+    },
+    {
+      "name": "Arcanologist",
+      "count": 2
+    },
+    {
+      "name": "Frostbolt",
+      "count": 2
+    },
+    {
+      "name": "Primordial Glyph",
+      "count": 2
+    },
+    {
+      "name": "Sorcerer's Apprentice",
+      "count": 2
+    },
+    {
+      "name": "Arcane Intellect",
+      "count": 2
+    },
+    {
+      "name": "Counterspell",
+      "count": 1
+    },
+    {
+      "name": "Mirror Entity",
+      "count": 1
+    },
+    {
+      "name": "Fireball",
+      "count": 2
+    },
+    {
+      "name": "Water Elemental",
+      "count": 1
+    },
+    {
+      "name": "Meteor",
+      "count": 1
+    },
+    {
+      "name": "Archmage Antonidas",
+      "count": 1
+    },
+    {
+      "name": "Firelands Portal",
+      "count": 2
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 1
+    },
+    {
+      "name": "Burgly Bully",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_277",
+    "EX1_277",
+    "KAR_009",
+    "KAR_009",
+    "NEW1_012",
+    "NEW1_012",
+    "CS2_027",
+    "CS2_027",
+    "UNG_020",
+    "UNG_020",
+    "CS2_024",
+    "CS2_024",
+    "UNG_941",
+    "UNG_941",
+    "EX1_608",
+    "EX1_608",
+    "CS2_023",
+    "CS2_023",
+    "EX1_287",
+    "EX1_294",
+    "CS2_029",
+    "CS2_029",
+    "CS2_033",
+    "UNG_955",
+    "EX1_559",
+    "KAR_076",
+    "KAR_076",
+    "EX1_007",
+    "CFM_669",
+    "CFM_669"
+  ]
+}

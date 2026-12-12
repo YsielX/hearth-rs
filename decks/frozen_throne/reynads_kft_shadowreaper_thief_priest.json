@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-08: Reynad's KFT Shadowreaper Thief Priest",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/reynads-kft-shadowreaper-thief-priest/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Reynad's KFT Shadowreaper Thief Priest",
+  "source_published": "2017-08-10",
+  "source_cards": [
+    {
+      "name": "Pint-Size Potion",
+      "count": 2
+    },
+    {
+      "name": "Potion of Madness",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 2
+    },
+    {
+      "name": "Thoughtsteal",
+      "count": 2
+    },
+    {
+      "name": "Curious Glimmerroot",
+      "count": 2
+    },
+    {
+      "name": "Holy Nova",
+      "count": 1
+    },
+    {
+      "name": "Priest of the Feast",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Horror",
+      "count": 2
+    },
+    {
+      "name": "Darkshire Alchemist",
+      "count": 2
+    },
+    {
+      "name": "Devour Mind",
+      "count": 2
+    },
+    {
+      "name": "Dragonfire Potion",
+      "count": 2
+    },
+    {
+      "name": "Embrace Darkness",
+      "count": 2
+    },
+    {
+      "name": "Archbishop Benedictus",
+      "count": 1
+    },
+    {
+      "name": "Shadowreaper Anduin",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 2
+    },
+    {
+      "name": "Skulking Geist",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CFM_661",
+    "CFM_661",
+    "CFM_603",
+    "CFM_603",
+    "EX1_622",
+    "EX1_622",
+    "CS2_234",
+    "CS2_234",
+    "EX1_339",
+    "EX1_339",
+    "UNG_035",
+    "UNG_035",
+    "CS1_112",
+    "KAR_035",
+    "KAR_035",
+    "OG_100",
+    "OG_100",
+    "OG_234",
+    "OG_234",
+    "ICC_207",
+    "ICC_207",
+    "CFM_662",
+    "CFM_662",
+    "ICC_849",
+    "ICC_849",
+    "ICC_215",
+    "ICC_830",
+    "NEW1_021",
+    "NEW1_021",
+    "ICC_701"
+  ]
+}

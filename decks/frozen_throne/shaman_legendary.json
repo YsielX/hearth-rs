@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-04: shaman legendary",
+  "class": "shaman",
+  "hero_power": "HERO_02bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "midrange",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/shaman-legendary/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "shaman legendary",
+  "source_published": "2017-04-14",
+  "source_cards": [
+    {
+      "name": "Flametongue Totem",
+      "count": 2
+    },
+    {
+      "name": "Jade Claws",
+      "count": 2
+    },
+    {
+      "name": "Maelstrom Portal",
+      "count": 2
+    },
+    {
+      "name": "Primalfin Totem",
+      "count": 2
+    },
+    {
+      "name": "Stormforged Axe",
+      "count": 1
+    },
+    {
+      "name": "Hex",
+      "count": 2
+    },
+    {
+      "name": "Jade Lightning",
+      "count": 2
+    },
+    {
+      "name": "Mana Tide Totem",
+      "count": 2
+    },
+    {
+      "name": "Jade Spirit",
+      "count": 2
+    },
+    {
+      "name": "Bloodlust",
+      "count": 2
+    },
+    {
+      "name": "Aya Blackpaw",
+      "count": 1
+    },
+    {
+      "name": "Thing from Below",
+      "count": 2
+    },
+    {
+      "name": "Argent Squire",
+      "count": 2
+    },
+    {
+      "name": "Fire Fly",
+      "count": 2
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Southsea Deckhand",
+      "count": 2
+    },
+    {
+      "name": "Cult Master",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_565",
+    "EX1_565",
+    "CFM_717",
+    "CFM_717",
+    "KAR_073",
+    "KAR_073",
+    "UNG_201",
+    "UNG_201",
+    "EX1_247",
+    "EX1_246",
+    "EX1_246",
+    "CFM_707",
+    "CFM_707",
+    "EX1_575",
+    "EX1_575",
+    "CFM_715",
+    "CFM_715",
+    "CS2_046",
+    "CS2_046",
+    "CFM_902",
+    "OG_028",
+    "OG_028",
+    "EX1_008",
+    "EX1_008",
+    "UNG_809",
+    "UNG_809",
+    "CFM_637",
+    "CS2_146",
+    "CS2_146",
+    "EX1_595"
+  ]
+}

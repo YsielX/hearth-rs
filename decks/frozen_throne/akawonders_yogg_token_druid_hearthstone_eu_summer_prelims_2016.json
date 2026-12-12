@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2016-08: AKAWonder's Yogg Token Druid – Hearthstone EU Summer Prelims 2016",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "token",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/akawonders-yogg-token-druid-hearthstone-eu-summer-prelims-2016/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "AKAWonder's Yogg Token Druid – Hearthstone EU Summer Prelims 2016",
+  "source_published": "2016-08-09",
+  "source_cards": [
+    {
+      "name": "Innervate",
+      "count": 2
+    },
+    {
+      "name": "Living Roots",
+      "count": 2
+    },
+    {
+      "name": "Raven Idol",
+      "count": 2
+    },
+    {
+      "name": "Druid of the Saber",
+      "count": 2
+    },
+    {
+      "name": "Mark of Y'Shaarj",
+      "count": 2
+    },
+    {
+      "name": "Power of the Wild",
+      "count": 2
+    },
+    {
+      "name": "Wild Growth",
+      "count": 2
+    },
+    {
+      "name": "Wrath",
+      "count": 2
+    },
+    {
+      "name": "Swipe",
+      "count": 2
+    },
+    {
+      "name": "Fandral Staghelm",
+      "count": 1
+    },
+    {
+      "name": "Savage Combatant",
+      "count": 2
+    },
+    {
+      "name": "Nourish",
+      "count": 1
+    },
+    {
+      "name": "Druid of the Claw",
+      "count": 2
+    },
+    {
+      "name": "Ancient of War",
+      "count": 1
+    },
+    {
+      "name": "Violet Teacher",
+      "count": 2
+    },
+    {
+      "name": "Azure Drake",
+      "count": 1
+    },
+    {
+      "name": "Onyxia",
+      "count": 1
+    },
+    {
+      "name": "Yogg-Saron, Hope's End",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_169",
+    "EX1_169",
+    "AT_037",
+    "AT_037",
+    "LOE_115",
+    "LOE_115",
+    "AT_042",
+    "AT_042",
+    "OG_048",
+    "OG_048",
+    "EX1_160",
+    "EX1_160",
+    "CS2_013",
+    "CS2_013",
+    "EX1_154",
+    "EX1_154",
+    "CS2_012",
+    "CS2_012",
+    "OG_044",
+    "AT_039",
+    "AT_039",
+    "EX1_164",
+    "EX1_165",
+    "EX1_165",
+    "EX1_178",
+    "NEW1_026",
+    "NEW1_026",
+    "EX1_284",
+    "EX1_562",
+    "OG_134"
+  ]
+}

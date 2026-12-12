@@ -1,0 +1,148 @@
+{
+  "name": "Ladder 2017-08: KFT Control Hunter (Test#1)",
+  "class": "hunter",
+  "hero_power": "HERO_05bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/kft-control-hunter-test1/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "KFT Control Hunter (Test#1)",
+  "source_published": "2017-08-09",
+  "source_cards": [
+    {
+      "name": "Hunter's Mark",
+      "count": 1
+    },
+    {
+      "name": "Cat Trick",
+      "count": 1
+    },
+    {
+      "name": "Explosive Trap",
+      "count": 2
+    },
+    {
+      "name": "Freezing Trap",
+      "count": 1
+    },
+    {
+      "name": "Snipe",
+      "count": 1
+    },
+    {
+      "name": "Deadly Shot",
+      "count": 1
+    },
+    {
+      "name": "Eaglehorn Bow",
+      "count": 1
+    },
+    {
+      "name": "Kill Command",
+      "count": 2
+    },
+    {
+      "name": "Stitched Tracker",
+      "count": 1
+    },
+    {
+      "name": "Infested Wolf",
+      "count": 1
+    },
+    {
+      "name": "Professor Putricide",
+      "count": 1
+    },
+    {
+      "name": "Explosive Shot",
+      "count": 1
+    },
+    {
+      "name": "Deathstalker Rexxar",
+      "count": 1
+    },
+    {
+      "name": "Savannah Highmane",
+      "count": 1
+    },
+    {
+      "name": "Gladiator's Longbow",
+      "count": 1
+    },
+    {
+      "name": "Mistress of Mixtures",
+      "count": 2
+    },
+    {
+      "name": "Doomsayer",
+      "count": 2
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 2
+    },
+    {
+      "name": "Gluttonous Ooze",
+      "count": 1
+    },
+    {
+      "name": "Tar Creeper",
+      "count": 2
+    },
+    {
+      "name": "Barnes",
+      "count": 1
+    },
+    {
+      "name": "Elise the Trailblazer",
+      "count": 1
+    },
+    {
+      "name": "Skulking Geist",
+      "count": 1
+    },
+    {
+      "name": "The Lich King",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_084",
+    "KAR_004",
+    "EX1_610",
+    "EX1_610",
+    "EX1_611",
+    "EX1_609",
+    "EX1_617",
+    "EX1_536",
+    "EX1_539",
+    "EX1_539",
+    "ICC_415",
+    "OG_216",
+    "ICC_204",
+    "EX1_537",
+    "ICC_828",
+    "EX1_534",
+    "DS1_188",
+    "CFM_120",
+    "CFM_120",
+    "NEW1_021",
+    "NEW1_021",
+    "EX1_007",
+    "EX1_007",
+    "UNG_946",
+    "UNG_928",
+    "UNG_928",
+    "KAR_114",
+    "UNG_851",
+    "ICC_701",
+    "ICC_314"
+  ]
+}

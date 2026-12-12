@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2017-08: NickChipper's KFT Deathstalker N'Zoth Hunter (August 2017, Season 41)",
+  "class": "hunter",
+  "hero_power": "HERO_05bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "nzoth_deathrattle",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/nickchippers-kft-deathstalker-nzoth-hunter-august-2017-season-41/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "NickChipper's KFT Deathstalker N'Zoth Hunter (August 2017, Season 41)",
+  "source_published": "2017-08-14",
+  "source_cards": [
+    {
+      "name": "Alleycat",
+      "count": 2
+    },
+    {
+      "name": "Crackling Razormaw",
+      "count": 2
+    },
+    {
+      "name": "Explosive Trap",
+      "count": 1
+    },
+    {
+      "name": "Freezing Trap",
+      "count": 1
+    },
+    {
+      "name": "Grievous Bite",
+      "count": 1
+    },
+    {
+      "name": "Kindly Grandmother",
+      "count": 2
+    },
+    {
+      "name": "Scavenging Hyena",
+      "count": 2
+    },
+    {
+      "name": "Animal Companion",
+      "count": 2
+    },
+    {
+      "name": "Deadly Shot",
+      "count": 1
+    },
+    {
+      "name": "Eaglehorn Bow",
+      "count": 2
+    },
+    {
+      "name": "Kill Command",
+      "count": 2
+    },
+    {
+      "name": "Unleash the Hounds",
+      "count": 1
+    },
+    {
+      "name": "Houndmaster",
+      "count": 2
+    },
+    {
+      "name": "Infested Wolf",
+      "count": 2
+    },
+    {
+      "name": "Corpse Widow",
+      "count": 2
+    },
+    {
+      "name": "Deathstalker Rexxar",
+      "count": 1
+    },
+    {
+      "name": "Savannah Highmane",
+      "count": 2
+    },
+    {
+      "name": "Barnes",
+      "count": 1
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CFM_315",
+    "CFM_315",
+    "UNG_915",
+    "UNG_915",
+    "EX1_610",
+    "EX1_611",
+    "UNG_910",
+    "KAR_005",
+    "KAR_005",
+    "EX1_531",
+    "EX1_531",
+    "NEW1_031",
+    "NEW1_031",
+    "EX1_617",
+    "EX1_536",
+    "EX1_536",
+    "EX1_539",
+    "EX1_539",
+    "EX1_538",
+    "DS1_070",
+    "DS1_070",
+    "OG_216",
+    "OG_216",
+    "ICC_243",
+    "ICC_243",
+    "ICC_828",
+    "EX1_534",
+    "EX1_534",
+    "KAR_114",
+    "OG_133"
+  ]
+}

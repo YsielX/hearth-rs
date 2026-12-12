@@ -1,0 +1,132 @@
+{
+  "name": "Ladder 2016-11: Buff it #1",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "midrange",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/buff-it-1/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Buff it #1",
+  "source_published": "2016-11-30",
+  "source_cards": [
+    {
+      "name": "Meanstreet Marshal",
+      "count": 2
+    },
+    {
+      "name": "Selfless Hero",
+      "count": 1
+    },
+    {
+      "name": "Equality",
+      "count": 2
+    },
+    {
+      "name": "Grimestreet Outfitter",
+      "count": 2
+    },
+    {
+      "name": "Aldor Peacekeeper",
+      "count": 2
+    },
+    {
+      "name": "Consecration",
+      "count": 2
+    },
+    {
+      "name": "Grimestreet Smuggler",
+      "count": 2
+    },
+    {
+      "name": "Silvermoon Portal",
+      "count": 1
+    },
+    {
+      "name": "Small-Time Recruits",
+      "count": 1
+    },
+    {
+      "name": "Wickerflame Burnbristle",
+      "count": 1
+    },
+    {
+      "name": "Blessing of Kings",
+      "count": 1
+    },
+    {
+      "name": "Grimestreet Enforcer",
+      "count": 2
+    },
+    {
+      "name": "Truesilver Champion",
+      "count": 1
+    },
+    {
+      "name": "Don Han'Cho",
+      "count": 1
+    },
+    {
+      "name": "Lay on Hands",
+      "count": 2
+    },
+    {
+      "name": "Grimestreet Protector",
+      "count": 1
+    },
+    {
+      "name": "Tirion Fordring",
+      "count": 1
+    },
+    {
+      "name": "Mistress of Mixtures",
+      "count": 2
+    },
+    {
+      "name": "Dirty Rat",
+      "count": 1
+    },
+    {
+      "name": "Doppelgangster",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CFM_759",
+    "CFM_759",
+    "OG_221",
+    "EX1_619",
+    "EX1_619",
+    "CFM_753",
+    "CFM_753",
+    "EX1_382",
+    "EX1_382",
+    "CS2_093",
+    "CS2_093",
+    "CFM_853",
+    "CFM_853",
+    "KAR_077",
+    "CFM_905",
+    "CFM_815",
+    "CS2_092",
+    "CFM_639",
+    "CFM_639",
+    "CS2_097",
+    "CFM_685",
+    "EX1_354",
+    "EX1_354",
+    "CFM_062",
+    "EX1_383",
+    "CFM_120",
+    "CFM_120",
+    "CFM_790",
+    "CFM_668",
+    "CFM_668"
+  ]
+}

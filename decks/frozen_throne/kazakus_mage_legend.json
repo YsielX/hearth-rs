@@ -1,0 +1,172 @@
+{
+  "name": "Ladder 2017-10: Kazakus Mage (Legend)",
+  "class": "mage",
+  "hero_power": "HERO_08bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "highlander",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/kazakus-mage-legend/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Kazakus Mage (Legend)",
+  "source_published": "2017-10-22",
+  "source_cards": [
+    {
+      "name": "Forbidden Flame",
+      "count": 1
+    },
+    {
+      "name": "Mana Wyrm",
+      "count": 1
+    },
+    {
+      "name": "Arcanologist",
+      "count": 1
+    },
+    {
+      "name": "Frostbolt",
+      "count": 1
+    },
+    {
+      "name": "Medivh's Valet",
+      "count": 1
+    },
+    {
+      "name": "Primordial Glyph",
+      "count": 1
+    },
+    {
+      "name": "Arcane Intellect",
+      "count": 1
+    },
+    {
+      "name": "Ice Barrier",
+      "count": 1
+    },
+    {
+      "name": "Ice Block",
+      "count": 1
+    },
+    {
+      "name": "Volcanic Potion",
+      "count": 1
+    },
+    {
+      "name": "Fireball",
+      "count": 1
+    },
+    {
+      "name": "Kazakus",
+      "count": 1
+    },
+    {
+      "name": "Polymorph",
+      "count": 1
+    },
+    {
+      "name": "Water Elemental",
+      "count": 1
+    },
+    {
+      "name": "Blizzard",
+      "count": 1
+    },
+    {
+      "name": "Meteor",
+      "count": 1
+    },
+    {
+      "name": "Firelands Portal",
+      "count": 1
+    },
+    {
+      "name": "Flamestrike",
+      "count": 1
+    },
+    {
+      "name": "Inkmaster Solia",
+      "count": 1
+    },
+    {
+      "name": "Frost Lich Jaina",
+      "count": 1
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 1
+    },
+    {
+      "name": "Golakka Crawler",
+      "count": 1
+    },
+    {
+      "name": "Loot Hoarder",
+      "count": 1
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 1
+    },
+    {
+      "name": "Tar Creeper",
+      "count": 1
+    },
+    {
+      "name": "Skulking Geist",
+      "count": 1
+    },
+    {
+      "name": "Baron Geddon",
+      "count": 1
+    },
+    {
+      "name": "Medivh, the Guardian",
+      "count": 1
+    },
+    {
+      "name": "Alexstrasza",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_086",
+    "NEW1_012",
+    "UNG_020",
+    "CS2_024",
+    "KAR_092",
+    "UNG_941",
+    "CS2_023",
+    "EX1_289",
+    "EX1_295",
+    "CFM_065",
+    "CS2_029",
+    "CFM_621",
+    "CS2_022",
+    "CS2_033",
+    "CS2_028",
+    "UNG_955",
+    "KAR_076",
+    "CS2_032",
+    "CFM_687",
+    "ICC_833",
+    "EX1_012",
+    "NEW1_021",
+    "UNG_807",
+    "EX1_096",
+    "EX1_007",
+    "UNG_928",
+    "ICC_701",
+    "EX1_249",
+    "KAR_097",
+    "EX1_561"
+  ]
+}

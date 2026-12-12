@@ -1,0 +1,132 @@
+{
+  "name": "Ladder 2017-04: Jungle jade giants SEASON #37 STANDARD",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "jade",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/jungle-jade-giants-season-37-standard/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Jungle jade giants SEASON #37 STANDARD",
+  "source_published": "2017-04-15",
+  "source_cards": [
+    {
+      "name": "Innervate",
+      "count": 2
+    },
+    {
+      "name": "Jade Idol",
+      "count": 2
+    },
+    {
+      "name": "Jungle Giants",
+      "count": 1
+    },
+    {
+      "name": "Wild Growth",
+      "count": 2
+    },
+    {
+      "name": "Wrath",
+      "count": 2
+    },
+    {
+      "name": "Feral Rage",
+      "count": 2
+    },
+    {
+      "name": "Jade Blossom",
+      "count": 2
+    },
+    {
+      "name": "Lotus Agents",
+      "count": 1
+    },
+    {
+      "name": "Swipe",
+      "count": 2
+    },
+    {
+      "name": "Fandral Staghelm",
+      "count": 1
+    },
+    {
+      "name": "Jade Spirit",
+      "count": 2
+    },
+    {
+      "name": "Shellshifter",
+      "count": 1
+    },
+    {
+      "name": "Jade Behemoth",
+      "count": 2
+    },
+    {
+      "name": "Nourish",
+      "count": 2
+    },
+    {
+      "name": "Aya Blackpaw",
+      "count": 1
+    },
+    {
+      "name": "Druid of the Claw",
+      "count": 1
+    },
+    {
+      "name": "Ancient of War",
+      "count": 1
+    },
+    {
+      "name": "Tyrantus",
+      "count": 1
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Alexstrasza",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_169",
+    "EX1_169",
+    "CFM_602",
+    "CFM_602",
+    "UNG_116",
+    "CS2_013",
+    "CS2_013",
+    "EX1_154",
+    "EX1_154",
+    "OG_047",
+    "OG_047",
+    "CFM_713",
+    "CFM_713",
+    "CFM_852",
+    "CS2_012",
+    "CS2_012",
+    "OG_044",
+    "CFM_715",
+    "CFM_715",
+    "UNG_101",
+    "CFM_343",
+    "CFM_343",
+    "EX1_164",
+    "EX1_164",
+    "CFM_902",
+    "EX1_165",
+    "EX1_178",
+    "UNG_852",
+    "EX1_012",
+    "EX1_561"
+  ]
+}

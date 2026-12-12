@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2017-04: Senfglas' Un'Goro Control Shaman (April 2017, Season 37)",
+  "class": "shaman",
+  "hero_power": "HERO_02bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/senfglas-ungoro-control-shaman-april-2017-season-37/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Senfglas' Un'Goro Control Shaman (April 2017, Season 37)",
+  "source_published": "2017-04-08",
+  "source_cards": [
+    {
+      "name": "Ancestral Spirit",
+      "count": 2
+    },
+    {
+      "name": "Devolve",
+      "count": 2
+    },
+    {
+      "name": "Maelstrom Portal",
+      "count": 2
+    },
+    {
+      "name": "Hex",
+      "count": 2
+    },
+    {
+      "name": "Hot Spring Guardian",
+      "count": 1
+    },
+    {
+      "name": "Lightning Storm",
+      "count": 2
+    },
+    {
+      "name": "Mana Tide Totem",
+      "count": 2
+    },
+    {
+      "name": "Tidal Surge",
+      "count": 1
+    },
+    {
+      "name": "Jinyu Waterspeaker",
+      "count": 2
+    },
+    {
+      "name": "Earth Elemental",
+      "count": 2
+    },
+    {
+      "name": "Hallazeal the Ascended",
+      "count": 1
+    },
+    {
+      "name": "Volcano",
+      "count": 2
+    },
+    {
+      "name": "White Eyes",
+      "count": 1
+    },
+    {
+      "name": "Thing from Below",
+      "count": 2
+    },
+    {
+      "name": "Stonehill Defender",
+      "count": 2
+    },
+    {
+      "name": "Harrison Jones",
+      "count": 1
+    },
+    {
+      "name": "Primordial Drake",
+      "count": 2
+    },
+    {
+      "name": "Ysera",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_038",
+    "CS2_038",
+    "CFM_696",
+    "CFM_696",
+    "KAR_073",
+    "KAR_073",
+    "EX1_246",
+    "EX1_246",
+    "UNG_938",
+    "EX1_259",
+    "EX1_259",
+    "EX1_575",
+    "EX1_575",
+    "UNG_817",
+    "CFM_061",
+    "CFM_061",
+    "EX1_250",
+    "EX1_250",
+    "OG_209",
+    "UNG_025",
+    "UNG_025",
+    "CFM_324",
+    "OG_028",
+    "OG_028",
+    "UNG_072",
+    "UNG_072",
+    "EX1_558",
+    "UNG_848",
+    "UNG_848",
+    "EX1_572"
+  ]
+}

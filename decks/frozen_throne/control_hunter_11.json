@@ -1,0 +1,144 @@
+{
+  "name": "Ladder 2017-04: Control Hunter LEGEND",
+  "class": "hunter",
+  "hero_power": "HERO_05bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/control-hunter-11/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Control Hunter LEGEND",
+  "source_published": "2017-04-25",
+  "source_cards": [
+    {
+      "name": "Alleycat",
+      "count": 2
+    },
+    {
+      "name": "Fiery Bat",
+      "count": 1
+    },
+    {
+      "name": "Jeweled Macaw",
+      "count": 1
+    },
+    {
+      "name": "Tracking",
+      "count": 1
+    },
+    {
+      "name": "Crackling Razormaw",
+      "count": 2
+    },
+    {
+      "name": "Kindly Grandmother",
+      "count": 2
+    },
+    {
+      "name": "Terrorscale Stalker",
+      "count": 2
+    },
+    {
+      "name": "Deadly Shot",
+      "count": 1
+    },
+    {
+      "name": "Eaglehorn Bow",
+      "count": 1
+    },
+    {
+      "name": "Kill Command",
+      "count": 1
+    },
+    {
+      "name": "Rat Pack",
+      "count": 1
+    },
+    {
+      "name": "Unleash the Hounds",
+      "count": 1
+    },
+    {
+      "name": "Houndmaster",
+      "count": 2
+    },
+    {
+      "name": "Infested Wolf",
+      "count": 1
+    },
+    {
+      "name": "Savannah Highmane",
+      "count": 2
+    },
+    {
+      "name": "Abusive Sergeant",
+      "count": 1
+    },
+    {
+      "name": "Mistress of Mixtures",
+      "count": 1
+    },
+    {
+      "name": "Crazed Alchemist",
+      "count": 1
+    },
+    {
+      "name": "Dire Wolf Alpha",
+      "count": 1
+    },
+    {
+      "name": "Devilsaur Egg",
+      "count": 2
+    },
+    {
+      "name": "Defender of Argus",
+      "count": 1
+    },
+    {
+      "name": "Cairne Bloodhoof",
+      "count": 1
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CFM_315",
+    "CFM_315",
+    "OG_179",
+    "UNG_912",
+    "DS1_184",
+    "UNG_915",
+    "UNG_915",
+    "KAR_005",
+    "KAR_005",
+    "UNG_800",
+    "UNG_800",
+    "EX1_617",
+    "EX1_536",
+    "EX1_539",
+    "CFM_316",
+    "EX1_538",
+    "DS1_070",
+    "DS1_070",
+    "OG_216",
+    "EX1_534",
+    "EX1_534",
+    "CS2_188",
+    "CFM_120",
+    "EX1_059",
+    "EX1_162",
+    "UNG_083",
+    "UNG_083",
+    "EX1_093",
+    "EX1_110",
+    "OG_133"
+  ]
+}

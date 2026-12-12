@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2017-03: open the waygate freeze mage",
+  "class": "mage",
+  "hero_power": "HERO_08bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "freeze",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/open-the-waygate-freeze-mage/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "open the waygate freeze mage",
+  "source_published": "2017-03-31",
+  "source_cards": [
+    {
+      "name": "Babbling Book",
+      "count": 2
+    },
+    {
+      "name": "Open the Waygate",
+      "count": 1
+    },
+    {
+      "name": "Arcanologist",
+      "count": 2
+    },
+    {
+      "name": "Frostbolt",
+      "count": 2
+    },
+    {
+      "name": "Primordial Glyph",
+      "count": 2
+    },
+    {
+      "name": "Shimmering Tempest",
+      "count": 2
+    },
+    {
+      "name": "Arcane Intellect",
+      "count": 1
+    },
+    {
+      "name": "Frost Nova",
+      "count": 2
+    },
+    {
+      "name": "Ice Block",
+      "count": 2
+    },
+    {
+      "name": "Mana Bind",
+      "count": 1
+    },
+    {
+      "name": "Volcanic Potion",
+      "count": 2
+    },
+    {
+      "name": "Cabalist's Tome",
+      "count": 1
+    },
+    {
+      "name": "Blizzard",
+      "count": 2
+    },
+    {
+      "name": "Meteor",
+      "count": 1
+    },
+    {
+      "name": "Flamestrike",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 2
+    },
+    {
+      "name": "Alexstrasza",
+      "count": 1
+    },
+    {
+      "name": "Arcane Giant",
+      "count": 2
+    },
+    {
+      "name": "Molten Giant",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "KAR_009",
+    "KAR_009",
+    "UNG_028",
+    "UNG_020",
+    "UNG_020",
+    "CS2_024",
+    "CS2_024",
+    "UNG_941",
+    "UNG_941",
+    "UNG_846",
+    "UNG_846",
+    "CS2_023",
+    "CS2_026",
+    "CS2_026",
+    "EX1_295",
+    "EX1_295",
+    "UNG_024",
+    "CFM_065",
+    "CFM_065",
+    "OG_090",
+    "CS2_028",
+    "CS2_028",
+    "UNG_955",
+    "CS2_032",
+    "NEW1_021",
+    "NEW1_021",
+    "EX1_561",
+    "KAR_711",
+    "KAR_711",
+    "EX1_620"
+  ]
+}

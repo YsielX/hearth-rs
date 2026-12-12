@@ -1,0 +1,116 @@
+{
+  "name": "Ladder 2016-07: Chakki's Top 10 Legend Aggro Beast Druid (Season 27)",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "aggro",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/chakkis-top-10-legend-aggro-beast-druid-season-27/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Chakki's Top 10 Legend Aggro Beast Druid (Season 27)",
+  "source_published": "2016-07-01",
+  "source_cards": [
+    {
+      "name": "Innervate",
+      "count": 2
+    },
+    {
+      "name": "Living Roots",
+      "count": 2
+    },
+    {
+      "name": "Druid of the Saber",
+      "count": 2
+    },
+    {
+      "name": "Mark of Y'Shaarj",
+      "count": 2
+    },
+    {
+      "name": "Power of the Wild",
+      "count": 2
+    },
+    {
+      "name": "Wrath",
+      "count": 2
+    },
+    {
+      "name": "Mounted Raptor",
+      "count": 2
+    },
+    {
+      "name": "Savage Roar",
+      "count": 2
+    },
+    {
+      "name": "Swipe",
+      "count": 2
+    },
+    {
+      "name": "Fandral Staghelm",
+      "count": 1
+    },
+    {
+      "name": "Druid of the Claw",
+      "count": 2
+    },
+    {
+      "name": "Abusive Sergeant",
+      "count": 2
+    },
+    {
+      "name": "Sir Finley Mrrgglton",
+      "count": 1
+    },
+    {
+      "name": "Dire Wolf Alpha",
+      "count": 2
+    },
+    {
+      "name": "Huge Toad",
+      "count": 2
+    },
+    {
+      "name": "Argent Horserider",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_169",
+    "EX1_169",
+    "AT_037",
+    "AT_037",
+    "AT_042",
+    "AT_042",
+    "OG_048",
+    "OG_048",
+    "EX1_160",
+    "EX1_160",
+    "EX1_154",
+    "EX1_154",
+    "LOE_050",
+    "LOE_050",
+    "CS2_011",
+    "CS2_011",
+    "CS2_012",
+    "CS2_012",
+    "OG_044",
+    "EX1_165",
+    "EX1_165",
+    "CS2_188",
+    "CS2_188",
+    "LOE_076",
+    "EX1_162",
+    "EX1_162",
+    "LOE_046",
+    "LOE_046",
+    "AT_087",
+    "AT_087"
+  ]
+}

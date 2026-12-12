@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2017-04: Abdul's Legend #1 Elemental Midrange Beast Hunter (April 2017, Season 37)",
+  "class": "hunter",
+  "hero_power": "HERO_05bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "elemental",
+  "strategy": "midrange",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/abduls-legend-1-elemental-midrange-beast-hunter-april-2017-season-37/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Abdul's Legend #1 Elemental Midrange Beast Hunter (April 2017, Season 37)",
+  "source_published": "2017-04-14",
+  "source_cards": [
+    {
+      "name": "Alleycat",
+      "count": 2
+    },
+    {
+      "name": "Jeweled Macaw",
+      "count": 2
+    },
+    {
+      "name": "Crackling Razormaw",
+      "count": 2
+    },
+    {
+      "name": "Kindly Grandmother",
+      "count": 2
+    },
+    {
+      "name": "Animal Companion",
+      "count": 2
+    },
+    {
+      "name": "Deadly Shot",
+      "count": 1
+    },
+    {
+      "name": "Eaglehorn Bow",
+      "count": 1
+    },
+    {
+      "name": "Kill Command",
+      "count": 2
+    },
+    {
+      "name": "Rat Pack",
+      "count": 2
+    },
+    {
+      "name": "Unleash the Hounds",
+      "count": 1
+    },
+    {
+      "name": "Houndmaster",
+      "count": 2
+    },
+    {
+      "name": "Savannah Highmane",
+      "count": 2
+    },
+    {
+      "name": "Swamp King Dred",
+      "count": 1
+    },
+    {
+      "name": "Fire Fly",
+      "count": 2
+    },
+    {
+      "name": "Golakka Crawler",
+      "count": 1
+    },
+    {
+      "name": "Igneous Elemental",
+      "count": 1
+    },
+    {
+      "name": "Tar Creeper",
+      "count": 2
+    },
+    {
+      "name": "Tol'vir Stoneshaper",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CFM_315",
+    "CFM_315",
+    "UNG_912",
+    "UNG_912",
+    "UNG_915",
+    "UNG_915",
+    "KAR_005",
+    "KAR_005",
+    "NEW1_031",
+    "NEW1_031",
+    "EX1_617",
+    "EX1_536",
+    "EX1_539",
+    "EX1_539",
+    "CFM_316",
+    "CFM_316",
+    "EX1_538",
+    "DS1_070",
+    "DS1_070",
+    "EX1_534",
+    "EX1_534",
+    "UNG_919",
+    "UNG_809",
+    "UNG_809",
+    "UNG_807",
+    "UNG_845",
+    "UNG_928",
+    "UNG_928",
+    "UNG_070",
+    "UNG_070"
+  ]
+}

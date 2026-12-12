@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2017-04: Major Domo is back with Amara",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/major-domo-is-back-with-amara/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Major Domo is back with Amara",
+  "source_published": "2017-04-04",
+  "source_cards": [
+    {
+      "name": "Awaken the Makers",
+      "count": 1
+    },
+    {
+      "name": "Crystalline Oracle",
+      "count": 2
+    },
+    {
+      "name": "Northshire Cleric",
+      "count": 2
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 2
+    },
+    {
+      "name": "Holy Nova",
+      "count": 2
+    },
+    {
+      "name": "Mirage Caller",
+      "count": 2
+    },
+    {
+      "name": "Tortollan Shellraiser",
+      "count": 2
+    },
+    {
+      "name": "Onyx Bishop",
+      "count": 1
+    },
+    {
+      "name": "Shifting Shade",
+      "count": 2
+    },
+    {
+      "name": "Cabal Shadow Priest",
+      "count": 1
+    },
+    {
+      "name": "Herald Volazj",
+      "count": 1
+    },
+    {
+      "name": "Free From Amber",
+      "count": 2
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Harvest Golem",
+      "count": 2
+    },
+    {
+      "name": "Spiritsinger Umbra",
+      "count": 1
+    },
+    {
+      "name": "Cairne Bloodhoof",
+      "count": 1
+    },
+    {
+      "name": "Majordomo Executus",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "UNG_940",
+    "UNG_032",
+    "UNG_032",
+    "CS2_235",
+    "CS2_235",
+    "CS2_004",
+    "CS2_004",
+    "EX1_622",
+    "EX1_622",
+    "CS2_234",
+    "CS2_234",
+    "CS1_112",
+    "CS1_112",
+    "UNG_022",
+    "UNG_022",
+    "UNG_037",
+    "UNG_037",
+    "KAR_204",
+    "OG_335",
+    "OG_335",
+    "EX1_091",
+    "OG_316",
+    "UNG_854",
+    "UNG_854",
+    "EX1_012",
+    "EX1_556",
+    "EX1_556",
+    "UNG_900",
+    "EX1_110",
+    "BRM_027"
+  ]
+}

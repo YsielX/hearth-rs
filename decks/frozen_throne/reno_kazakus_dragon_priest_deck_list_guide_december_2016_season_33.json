@@ -1,0 +1,172 @@
+{
+  "name": "Ladder 2017-01: Reno Kazakus Dragon Priest Deck List Guide (March 2017, Standard) - Season 36",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "highlander",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/reno-kazakus-dragon-priest-deck-list-guide-december-2016-season-33/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Reno Kazakus Dragon Priest Deck List Guide (March 2017, Standard) - Season 36",
+  "source_published": "2017-01-03",
+  "source_cards": [
+    {
+      "name": "Northshire Cleric",
+      "count": 1
+    },
+    {
+      "name": "Potion of Madness",
+      "count": 1
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 1
+    },
+    {
+      "name": "Twilight Whelp",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 1
+    },
+    {
+      "name": "Shadowform",
+      "count": 1
+    },
+    {
+      "name": "Wyrmrest Agent",
+      "count": 1
+    },
+    {
+      "name": "Holy Nova",
+      "count": 1
+    },
+    {
+      "name": "Kabal Talonpriest",
+      "count": 1
+    },
+    {
+      "name": "Drakonid Operative",
+      "count": 1
+    },
+    {
+      "name": "Kazakus",
+      "count": 1
+    },
+    {
+      "name": "Priest of the Feast",
+      "count": 1
+    },
+    {
+      "name": "Dragonfire Potion",
+      "count": 1
+    },
+    {
+      "name": "Raza the Chained",
+      "count": 1
+    },
+    {
+      "name": "Cabal Shadow Priest",
+      "count": 1
+    },
+    {
+      "name": "Entomb",
+      "count": 1
+    },
+    {
+      "name": "Acidic Swamp Ooze",
+      "count": 1
+    },
+    {
+      "name": "Dirty Rat",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 1
+    },
+    {
+      "name": "Netherspite Historian",
+      "count": 1
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    },
+    {
+      "name": "Twilight Drake",
+      "count": 1
+    },
+    {
+      "name": "Twilight Guardian",
+      "count": 1
+    },
+    {
+      "name": "Azure Drake",
+      "count": 1
+    },
+    {
+      "name": "Blackwing Corruptor",
+      "count": 1
+    },
+    {
+      "name": "Book Wyrm",
+      "count": 1
+    },
+    {
+      "name": "Reno Jackson",
+      "count": 1
+    },
+    {
+      "name": "Chillmaw",
+      "count": 1
+    },
+    {
+      "name": "Ysera",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_235",
+    "CFM_603",
+    "CS2_004",
+    "BRM_004",
+    "EX1_622",
+    "CS2_234",
+    "EX1_625",
+    "AT_116",
+    "CS1_112",
+    "CFM_626",
+    "CFM_605",
+    "CFM_621",
+    "KAR_035",
+    "CFM_662",
+    "CFM_020",
+    "EX1_091",
+    "LOE_104",
+    "EX1_066",
+    "CFM_790",
+    "NEW1_021",
+    "KAR_062",
+    "LOE_077",
+    "EX1_043",
+    "AT_017",
+    "EX1_284",
+    "BRM_034",
+    "KAR_033",
+    "LOE_011",
+    "AT_123",
+    "EX1_572"
+  ]
+}

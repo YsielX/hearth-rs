@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2016-12: Rufeng's Aggro Pirate Rogue - Rank 1 Legend (CN) - Mean Streets of Gadgetzan",
+  "class": "rogue",
+  "hero_power": "HERO_03bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "pirate",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/rufengs-aggro-pirate-rogue-rank-1-legend-cn-mean-streets-gadgetzan/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Rufeng's Aggro Pirate Rogue - Rank 1 Legend (CN) - Mean Streets of Gadgetzan",
+  "source_published": "2016-12-07",
+  "source_cards": [
+    {
+      "name": "Backstab",
+      "count": 2
+    },
+    {
+      "name": "Buccaneer",
+      "count": 2
+    },
+    {
+      "name": "Cold Blood",
+      "count": 2
+    },
+    {
+      "name": "Deadly Poison",
+      "count": 1
+    },
+    {
+      "name": "Swashburglar",
+      "count": 2
+    },
+    {
+      "name": "Defias Ringleader",
+      "count": 2
+    },
+    {
+      "name": "Eviscerate",
+      "count": 2
+    },
+    {
+      "name": "Sap",
+      "count": 1
+    },
+    {
+      "name": "Undercity Valiant",
+      "count": 1
+    },
+    {
+      "name": "Edwin VanCleef",
+      "count": 1
+    },
+    {
+      "name": "SI:7 Agent",
+      "count": 2
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Small-Time Buccaneer",
+      "count": 2
+    },
+    {
+      "name": "Southsea Deckhand",
+      "count": 2
+    },
+    {
+      "name": "Acidic Swamp Ooze",
+      "count": 1
+    },
+    {
+      "name": "Argent Horserider",
+      "count": 2
+    },
+    {
+      "name": "Southsea Captain",
+      "count": 2
+    },
+    {
+      "name": "Dread Corsair",
+      "count": 1
+    },
+    {
+      "name": "Leeroy Jenkins",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_072",
+    "CS2_072",
+    "AT_029",
+    "AT_029",
+    "CS2_073",
+    "CS2_073",
+    "CS2_074",
+    "KAR_069",
+    "KAR_069",
+    "EX1_131",
+    "EX1_131",
+    "EX1_124",
+    "EX1_124",
+    "EX1_581",
+    "AT_030",
+    "EX1_613",
+    "EX1_134",
+    "EX1_134",
+    "CFM_637",
+    "CFM_325",
+    "CFM_325",
+    "CS2_146",
+    "CS2_146",
+    "EX1_066",
+    "AT_087",
+    "AT_087",
+    "NEW1_027",
+    "NEW1_027",
+    "NEW1_022",
+    "EX1_116"
+  ]
+}

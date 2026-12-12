@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2017-04: Inderen's Elemental Jade Shaman (April 2017, Season 37)",
+  "class": "shaman",
+  "hero_power": "HERO_02bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "jade",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/inderens-elemental-jade-shaman-april-2017-season-37/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Inderen's Elemental Jade Shaman (April 2017, Season 37)",
+  "source_published": "2017-04-07",
+  "source_cards": [
+    {
+      "name": "Flametongue Totem",
+      "count": 2
+    },
+    {
+      "name": "Jade Claws",
+      "count": 2
+    },
+    {
+      "name": "Maelstrom Portal",
+      "count": 2
+    },
+    {
+      "name": "Hex",
+      "count": 2
+    },
+    {
+      "name": "Hot Spring Guardian",
+      "count": 2
+    },
+    {
+      "name": "Jade Lightning",
+      "count": 2
+    },
+    {
+      "name": "Mana Tide Totem",
+      "count": 2
+    },
+    {
+      "name": "Hammer of Twilight",
+      "count": 2
+    },
+    {
+      "name": "Aya Blackpaw",
+      "count": 1
+    },
+    {
+      "name": "Fire Elemental",
+      "count": 1
+    },
+    {
+      "name": "Kalimos, Primal Lord",
+      "count": 1
+    },
+    {
+      "name": "Bloodsail Corsair",
+      "count": 1
+    },
+    {
+      "name": "Fire Fly",
+      "count": 2
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Southsea Deckhand",
+      "count": 2
+    },
+    {
+      "name": "Tol'vir Stoneshaper",
+      "count": 2
+    },
+    {
+      "name": "Servant of Kalimos",
+      "count": 2
+    },
+    {
+      "name": "Blazecaller",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_565",
+    "EX1_565",
+    "CFM_717",
+    "CFM_717",
+    "KAR_073",
+    "KAR_073",
+    "EX1_246",
+    "EX1_246",
+    "UNG_938",
+    "UNG_938",
+    "CFM_707",
+    "CFM_707",
+    "EX1_575",
+    "EX1_575",
+    "OG_031",
+    "OG_031",
+    "CFM_902",
+    "CS2_042",
+    "UNG_211",
+    "NEW1_025",
+    "UNG_809",
+    "UNG_809",
+    "CFM_637",
+    "CS2_146",
+    "CS2_146",
+    "UNG_070",
+    "UNG_070",
+    "UNG_816",
+    "UNG_816",
+    "UNG_847"
+  ]
+}

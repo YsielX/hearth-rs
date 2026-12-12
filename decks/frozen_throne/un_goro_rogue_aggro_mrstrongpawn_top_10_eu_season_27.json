@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2017-04: Un' Goro Rogué Aggro MrStrongPawn Top 10 EU (Season 27)",
+  "class": "rogue",
+  "hero_power": "HERO_03bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "aggro",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/un-goro-rogue-aggro-mrstrongpawn-top-10-eu-season-27/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Un' Goro Rogué Aggro MrStrongPawn Top 10 EU (Season 27)",
+  "source_published": "2017-04-13",
+  "source_cards": [
+    {
+      "name": "Backstab",
+      "count": 2
+    },
+    {
+      "name": "Counterfeit Coin",
+      "count": 1
+    },
+    {
+      "name": "Shadowstep",
+      "count": 1
+    },
+    {
+      "name": "Cold Blood",
+      "count": 2
+    },
+    {
+      "name": "Deadly Poison",
+      "count": 2
+    },
+    {
+      "name": "Swashburglar",
+      "count": 2
+    },
+    {
+      "name": "Eviscerate",
+      "count": 2
+    },
+    {
+      "name": "Mimic Pod",
+      "count": 2
+    },
+    {
+      "name": "Razorpetal Lasher",
+      "count": 2
+    },
+    {
+      "name": "Undercity Huckster",
+      "count": 2
+    },
+    {
+      "name": "Edwin VanCleef",
+      "count": 1
+    },
+    {
+      "name": "Shaku, the Collector",
+      "count": 1
+    },
+    {
+      "name": "SI:7 Agent",
+      "count": 2
+    },
+    {
+      "name": "Vilespine Slayer",
+      "count": 2
+    },
+    {
+      "name": "Fire Fly",
+      "count": 2
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Southsea Deckhand",
+      "count": 2
+    },
+    {
+      "name": "Leeroy Jenkins",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_072",
+    "CS2_072",
+    "CFM_630",
+    "EX1_144",
+    "CS2_073",
+    "CS2_073",
+    "CS2_074",
+    "CS2_074",
+    "KAR_069",
+    "KAR_069",
+    "EX1_124",
+    "EX1_124",
+    "UNG_060",
+    "UNG_060",
+    "UNG_058",
+    "UNG_058",
+    "OG_330",
+    "OG_330",
+    "EX1_613",
+    "CFM_781",
+    "EX1_134",
+    "EX1_134",
+    "UNG_064",
+    "UNG_064",
+    "UNG_809",
+    "UNG_809",
+    "CFM_637",
+    "CS2_146",
+    "CS2_146",
+    "EX1_116"
+  ]
+}

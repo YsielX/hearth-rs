@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2016-11: Hotform's Legend Y'Shaarj Ramp Druid (November 2016, Season 32)",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "ramp",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/hotforms-yshaarj-ramp-druid-november-2016-season-32/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Hotform's Legend Y'Shaarj Ramp Druid (November 2016, Season 32)",
+  "source_published": "2016-11-15",
+  "source_cards": [
+    {
+      "name": "Innervate",
+      "count": 2
+    },
+    {
+      "name": "Living Roots",
+      "count": 2
+    },
+    {
+      "name": "Raven Idol",
+      "count": 2
+    },
+    {
+      "name": "Power of the Wild",
+      "count": 2
+    },
+    {
+      "name": "Wild Growth",
+      "count": 2
+    },
+    {
+      "name": "Wrath",
+      "count": 2
+    },
+    {
+      "name": "Feral Rage",
+      "count": 2
+    },
+    {
+      "name": "Swipe",
+      "count": 2
+    },
+    {
+      "name": "Fandral Staghelm",
+      "count": 1
+    },
+    {
+      "name": "Mire Keeper",
+      "count": 1
+    },
+    {
+      "name": "Nourish",
+      "count": 2
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    },
+    {
+      "name": "Barnes",
+      "count": 1
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "Baron Geddon",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros the Firelord",
+      "count": 1
+    },
+    {
+      "name": "Y'Shaarj, Rage Unbound",
+      "count": 1
+    },
+    {
+      "name": "Arcane Giant",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_169",
+    "EX1_169",
+    "AT_037",
+    "AT_037",
+    "LOE_115",
+    "LOE_115",
+    "EX1_160",
+    "EX1_160",
+    "CS2_013",
+    "CS2_013",
+    "EX1_154",
+    "EX1_154",
+    "OG_047",
+    "OG_047",
+    "CS2_012",
+    "CS2_012",
+    "OG_044",
+    "OG_202",
+    "EX1_164",
+    "EX1_164",
+    "EX1_284",
+    "EX1_284",
+    "KAR_114",
+    "BRM_028",
+    "EX1_016",
+    "EX1_249",
+    "EX1_298",
+    "OG_042",
+    "KAR_711",
+    "KAR_711"
+  ]
+}

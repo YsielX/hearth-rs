@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2016-11: Hamster's N'Zoth Anyfin Paladin - Hearthstone World Championship Top-8 (BlizzCon 2016)",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "nzoth_deathrattle",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/hamsters-nzoth-anyfin-paladin-hearthstone-world-championship-top-8-blizzcon-2016/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Hamster's N'Zoth Anyfin Paladin - Hearthstone World Championship Top-8 (BlizzCon 2016)",
+  "source_published": "2016-11-02",
+  "source_cards": [
+    {
+      "name": "Forbidden Healing",
+      "count": 1
+    },
+    {
+      "name": "Equality",
+      "count": 2
+    },
+    {
+      "name": "Aldor Peacekeeper",
+      "count": 2
+    },
+    {
+      "name": "Consecration",
+      "count": 2
+    },
+    {
+      "name": "Ivory Knight",
+      "count": 2
+    },
+    {
+      "name": "Truesilver Champion",
+      "count": 2
+    },
+    {
+      "name": "Lay on Hands",
+      "count": 2
+    },
+    {
+      "name": "Ragnaros, Lightlord",
+      "count": 1
+    },
+    {
+      "name": "Tirion Fordring",
+      "count": 1
+    },
+    {
+      "name": "Anyfin Can Happen",
+      "count": 2
+    },
+    {
+      "name": "Acidic Swamp Ooze",
+      "count": 1
+    },
+    {
+      "name": "Bluegill Warrior",
+      "count": 2
+    },
+    {
+      "name": "Doomsayer",
+      "count": 2
+    },
+    {
+      "name": "Wild Pyromancer",
+      "count": 2
+    },
+    {
+      "name": "Murloc Warleader",
+      "count": 2
+    },
+    {
+      "name": "Barnes",
+      "count": 1
+    },
+    {
+      "name": "Cairne Bloodhoof",
+      "count": 1
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_198",
+    "EX1_619",
+    "EX1_619",
+    "EX1_382",
+    "EX1_382",
+    "CS2_093",
+    "CS2_093",
+    "KAR_057",
+    "KAR_057",
+    "CS2_097",
+    "CS2_097",
+    "EX1_354",
+    "EX1_354",
+    "OG_229",
+    "EX1_383",
+    "LOE_026",
+    "LOE_026",
+    "EX1_066",
+    "CS2_173",
+    "CS2_173",
+    "NEW1_021",
+    "NEW1_021",
+    "NEW1_020",
+    "NEW1_020",
+    "EX1_507",
+    "EX1_507",
+    "KAR_114",
+    "EX1_110",
+    "EX1_016",
+    "OG_133"
+  ]
+}

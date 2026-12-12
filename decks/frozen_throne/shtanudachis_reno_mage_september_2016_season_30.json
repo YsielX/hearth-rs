@@ -1,0 +1,172 @@
+{
+  "name": "Ladder 2016-09: ShtanUdachi's Reno Mage (September 2016, Season 30)",
+  "class": "mage",
+  "hero_power": "HERO_08bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/shtanudachis-reno-mage-september-2016-season-30/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "ShtanUdachi's Reno Mage (September 2016, Season 30)",
+  "source_published": "2016-09-10",
+  "source_cards": [
+    {
+      "name": "Arcane Blast",
+      "count": 1
+    },
+    {
+      "name": "Babbling Book",
+      "count": 1
+    },
+    {
+      "name": "Mana Wyrm",
+      "count": 1
+    },
+    {
+      "name": "Mirror Image",
+      "count": 1
+    },
+    {
+      "name": "Frostbolt",
+      "count": 1
+    },
+    {
+      "name": "Sorcerer's Apprentice",
+      "count": 1
+    },
+    {
+      "name": "Arcane Intellect",
+      "count": 1
+    },
+    {
+      "name": "Flamewaker",
+      "count": 1
+    },
+    {
+      "name": "Forgotten Torch",
+      "count": 1
+    },
+    {
+      "name": "Frost Nova",
+      "count": 1
+    },
+    {
+      "name": "Cabalist's Tome",
+      "count": 1
+    },
+    {
+      "name": "Fireball",
+      "count": 1
+    },
+    {
+      "name": "Polymorph",
+      "count": 1
+    },
+    {
+      "name": "Water Elemental",
+      "count": 1
+    },
+    {
+      "name": "Ethereal Conjurer",
+      "count": 1
+    },
+    {
+      "name": "Blizzard",
+      "count": 1
+    },
+    {
+      "name": "Archmage Antonidas",
+      "count": 1
+    },
+    {
+      "name": "Firelands Portal",
+      "count": 1
+    },
+    {
+      "name": "Flamestrike",
+      "count": 1
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 1
+    },
+    {
+      "name": "Loot Hoarder",
+      "count": 1
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 1
+    },
+    {
+      "name": "Azure Drake",
+      "count": 1
+    },
+    {
+      "name": "Barnes",
+      "count": 1
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Reno Jackson",
+      "count": 1
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros the Firelord",
+      "count": 1
+    },
+    {
+      "name": "Yogg-Saron, Hope's End",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "AT_004",
+    "KAR_009",
+    "NEW1_012",
+    "CS2_027",
+    "CS2_024",
+    "EX1_608",
+    "CS2_023",
+    "BRM_002",
+    "LOE_002",
+    "CS2_026",
+    "OG_090",
+    "CS2_029",
+    "CS2_022",
+    "CS2_033",
+    "LOE_003",
+    "CS2_028",
+    "EX1_559",
+    "KAR_076",
+    "CS2_032",
+    "EX1_012",
+    "NEW1_021",
+    "EX1_096",
+    "EX1_007",
+    "EX1_284",
+    "KAR_114",
+    "BRM_028",
+    "LOE_011",
+    "EX1_016",
+    "EX1_298",
+    "OG_134"
+  ]
+}

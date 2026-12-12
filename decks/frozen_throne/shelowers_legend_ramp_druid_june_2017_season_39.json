@@ -1,0 +1,132 @@
+{
+  "name": "Ladder 2017-06: Shelower's Legend Ramp Druid (June 2017, Season 39)",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "ramp",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/shelowers-legend-ramp-druid-june-2017-season-39/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Shelower's Legend Ramp Druid (June 2017, Season 39)",
+  "source_published": "2017-06-15",
+  "source_cards": [
+    {
+      "name": "Innervate",
+      "count": 2
+    },
+    {
+      "name": "Earthen Scales",
+      "count": 2
+    },
+    {
+      "name": "Wild Growth",
+      "count": 2
+    },
+    {
+      "name": "Wrath",
+      "count": 2
+    },
+    {
+      "name": "Swipe",
+      "count": 2
+    },
+    {
+      "name": "Mire Keeper",
+      "count": 2
+    },
+    {
+      "name": "Nourish",
+      "count": 2
+    },
+    {
+      "name": "Dark Arakkoa",
+      "count": 2
+    },
+    {
+      "name": "Druid of the Claw",
+      "count": 1
+    },
+    {
+      "name": "Moonglade Portal",
+      "count": 2
+    },
+    {
+      "name": "Ancient of War",
+      "count": 1
+    },
+    {
+      "name": "Giant Anaconda",
+      "count": 1
+    },
+    {
+      "name": "Barnes",
+      "count": 1
+    },
+    {
+      "name": "The Curator",
+      "count": 1
+    },
+    {
+      "name": "Bog Creeper",
+      "count": 1
+    },
+    {
+      "name": "Primordial Drake",
+      "count": 2
+    },
+    {
+      "name": "Ysera",
+      "count": 1
+    },
+    {
+      "name": "Deathwing",
+      "count": 1
+    },
+    {
+      "name": "Deathwing, Dragonlord",
+      "count": 1
+    },
+    {
+      "name": "Y'Shaarj, Rage Unbound",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_169",
+    "EX1_169",
+    "UNG_108",
+    "UNG_108",
+    "CS2_013",
+    "CS2_013",
+    "EX1_154",
+    "EX1_154",
+    "CS2_012",
+    "CS2_012",
+    "OG_202",
+    "OG_202",
+    "EX1_164",
+    "EX1_164",
+    "OG_293",
+    "OG_293",
+    "EX1_165",
+    "KAR_075",
+    "KAR_075",
+    "EX1_178",
+    "UNG_086",
+    "KAR_114",
+    "KAR_061",
+    "OG_153",
+    "UNG_848",
+    "UNG_848",
+    "EX1_572",
+    "NEW1_030",
+    "OG_317",
+    "OG_042"
+  ]
+}

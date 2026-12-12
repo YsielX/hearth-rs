@@ -1,0 +1,132 @@
+{
+  "name": "Ladder 2016-06: Hoej's C'Thun Druid DreamHack Summer 2016",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/hoejs-cthun-druid-dreamhack-summer-2016/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Hoej's C'Thun Druid DreamHack Summer 2016",
+  "source_published": "2016-06-21",
+  "source_cards": [
+    {
+      "name": "Innervate",
+      "count": 2
+    },
+    {
+      "name": "Living Roots",
+      "count": 2
+    },
+    {
+      "name": "Raven Idol",
+      "count": 1
+    },
+    {
+      "name": "Wild Growth",
+      "count": 2
+    },
+    {
+      "name": "Wrath",
+      "count": 2
+    },
+    {
+      "name": "Swipe",
+      "count": 2
+    },
+    {
+      "name": "Fandral Staghelm",
+      "count": 1
+    },
+    {
+      "name": "Klaxxi Amber-Weaver",
+      "count": 2
+    },
+    {
+      "name": "Nourish",
+      "count": 1
+    },
+    {
+      "name": "Dark Arakkoa",
+      "count": 2
+    },
+    {
+      "name": "Druid of the Claw",
+      "count": 2
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    },
+    {
+      "name": "Disciple of C'Thun",
+      "count": 2
+    },
+    {
+      "name": "Twilight Elder",
+      "count": 1
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "Twin Emperor Vek'lor",
+      "count": 1
+    },
+    {
+      "name": "C'Thun",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros the Firelord",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_169",
+    "EX1_169",
+    "AT_037",
+    "AT_037",
+    "LOE_115",
+    "CS2_013",
+    "CS2_013",
+    "EX1_154",
+    "EX1_154",
+    "CS2_012",
+    "CS2_012",
+    "OG_044",
+    "OG_188",
+    "OG_188",
+    "EX1_164",
+    "OG_293",
+    "OG_293",
+    "EX1_165",
+    "EX1_165",
+    "EX1_012",
+    "LOE_077",
+    "OG_162",
+    "OG_162",
+    "OG_286",
+    "EX1_284",
+    "EX1_284",
+    "EX1_016",
+    "OG_131",
+    "OG_280",
+    "EX1_298"
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "name": "Ladder 2017-06: Arkena Legend Priest Kazamind",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/priest-kazamind/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Arkena Legend Priest Kazamind",
+  "source_published": "2017-06-12",
+  "source_cards": [
+    {
+      "name": "Binding Heal",
+      "count": 1
+    },
+    {
+      "name": "Northshire Cleric",
+      "count": 1
+    },
+    {
+      "name": "Pint-Size Potion",
+      "count": 1
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 1
+    },
+    {
+      "name": "Shadow Visions",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 1
+    },
+    {
+      "name": "Thoughtsteal",
+      "count": 1
+    },
+    {
+      "name": "Holy Nova",
+      "count": 1
+    },
+    {
+      "name": "Kabal Talonpriest",
+      "count": 1
+    },
+    {
+      "name": "Kazakus",
+      "count": 1
+    },
+    {
+      "name": "Priest of the Feast",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Horror",
+      "count": 1
+    },
+    {
+      "name": "Dragonfire Potion",
+      "count": 1
+    },
+    {
+      "name": "Kabal Songstealer",
+      "count": 1
+    },
+    {
+      "name": "Raza the Chained",
+      "count": 1
+    },
+    {
+      "name": "Cabal Shadow Priest",
+      "count": 1
+    },
+    {
+      "name": "Free From Amber",
+      "count": 1
+    },
+    {
+      "name": "Prophet Velen",
+      "count": 1
+    },
+    {
+      "name": "Mistress of Mixtures",
+      "count": 1
+    },
+    {
+      "name": "Acidic Swamp Ooze",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 1
+    },
+    {
+      "name": "Wild Pyromancer",
+      "count": 1
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 1
+    },
+    {
+      "name": "Stonehill Defender",
+      "count": 1
+    },
+    {
+      "name": "Tar Creeper",
+      "count": 1
+    },
+    {
+      "name": "Elise the Trailblazer",
+      "count": 1
+    },
+    {
+      "name": "Mind Control Tech",
+      "count": 1
+    },
+    {
+      "name": "Medivh, the Guardian",
+      "count": 1
+    },
+    {
+      "name": "Ysera",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "UNG_030",
+    "CS2_235",
+    "CFM_661",
+    "CS2_004",
+    "UNG_029",
+    "EX1_622",
+    "CS2_234",
+    "EX1_339",
+    "CS1_112",
+    "CFM_626",
+    "CFM_621",
+    "KAR_035",
+    "OG_100",
+    "CFM_662",
+    "CFM_657",
+    "CFM_020",
+    "EX1_091",
+    "UNG_854",
+    "EX1_350",
+    "CFM_120",
+    "EX1_066",
+    "NEW1_021",
+    "NEW1_020",
+    "EX1_007",
+    "UNG_072",
+    "UNG_928",
+    "UNG_851",
+    "EX1_085",
+    "KAR_097",
+    "EX1_572"
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "name": "Ladder 2016-09: Evolution Shaman - Standard (Rank 5 or Legendary) (Cards Drawer) (No Legendary / No Epic)",
+  "class": "shaman",
+  "hero_power": "HERO_02bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "aggro",
+  "strategy": "aggro",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/evolution-shaman-standard-rank-5-or-legendary-cards-drawer-no-legendary-no-epic/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Evolution Shaman - Standard (Rank 5 or Legendary) (Cards Drawer) (No Legendary / No Epic)",
+  "source_published": "2016-09-19",
+  "source_cards": [
+    {
+      "name": "Evolve",
+      "count": 2
+    },
+    {
+      "name": "Ancestral Knowledge",
+      "count": 2
+    },
+    {
+      "name": "Flametongue Totem",
+      "count": 2
+    },
+    {
+      "name": "Rockbiter Weapon",
+      "count": 2
+    },
+    {
+      "name": "Totem Golem",
+      "count": 2
+    },
+    {
+      "name": "Tuskarr Totemic",
+      "count": 2
+    },
+    {
+      "name": "Lightning Storm",
+      "count": 2
+    },
+    {
+      "name": "Mana Tide Totem",
+      "count": 2
+    },
+    {
+      "name": "Master of Evolution",
+      "count": 2
+    },
+    {
+      "name": "Thing from Below",
+      "count": 2
+    },
+    {
+      "name": "Argent Squire",
+      "count": 2
+    },
+    {
+      "name": "Loot Hoarder",
+      "count": 2
+    },
+    {
+      "name": "Argent Horserider",
+      "count": 2
+    },
+    {
+      "name": "Harvest Golem",
+      "count": 2
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_027",
+    "OG_027",
+    "AT_053",
+    "AT_053",
+    "EX1_565",
+    "EX1_565",
+    "CS2_045",
+    "CS2_045",
+    "AT_052",
+    "AT_052",
+    "AT_046",
+    "AT_046",
+    "EX1_259",
+    "EX1_259",
+    "EX1_575",
+    "EX1_575",
+    "OG_328",
+    "OG_328",
+    "OG_028",
+    "OG_028",
+    "EX1_008",
+    "EX1_008",
+    "EX1_096",
+    "EX1_096",
+    "AT_087",
+    "AT_087",
+    "EX1_556",
+    "EX1_556",
+    "EX1_284",
+    "EX1_284"
+  ]
+}

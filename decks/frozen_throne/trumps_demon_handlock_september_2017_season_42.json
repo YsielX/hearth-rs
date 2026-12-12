@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-09: Trump's Demon Handlock (September 2017, Season 42)",
+  "class": "warlock",
+  "hero_power": "HERO_07bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "handlock",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/trumps-demon-handlock-september-2017-season-42/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Trump's Demon Handlock (September 2017, Season 42)",
+  "source_published": "2017-09-01",
+  "source_cards": [
+    {
+      "name": "Mortal Coil",
+      "count": 2
+    },
+    {
+      "name": "Voidwalker",
+      "count": 2
+    },
+    {
+      "name": "Defile",
+      "count": 2
+    },
+    {
+      "name": "Drain Soul",
+      "count": 2
+    },
+    {
+      "name": "Hellfire",
+      "count": 1
+    },
+    {
+      "name": "Siphon Soul",
+      "count": 2
+    },
+    {
+      "name": "Despicable Dreadlord",
+      "count": 2
+    },
+    {
+      "name": "Abyssal Enforcer",
+      "count": 2
+    },
+    {
+      "name": "Bloodreaver Gul'dan",
+      "count": 1
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 2
+    },
+    {
+      "name": "Earthen Ring Farseer",
+      "count": 2
+    },
+    {
+      "name": "Happy Ghoul",
+      "count": 2
+    },
+    {
+      "name": "Faceless Shambler",
+      "count": 2
+    },
+    {
+      "name": "Twilight Drake",
+      "count": 2
+    },
+    {
+      "name": "Elise the Trailblazer",
+      "count": 1
+    },
+    {
+      "name": "Mountain Giant",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_302",
+    "EX1_302",
+    "CS2_065",
+    "CS2_065",
+    "ICC_041",
+    "ICC_041",
+    "ICC_055",
+    "ICC_055",
+    "CS2_062",
+    "EX1_309",
+    "EX1_309",
+    "ICC_075",
+    "ICC_075",
+    "CFM_751",
+    "CFM_751",
+    "ICC_831",
+    "EX1_012",
+    "NEW1_021",
+    "NEW1_021",
+    "CS2_117",
+    "CS2_117",
+    "ICC_700",
+    "ICC_700",
+    "OG_174",
+    "OG_174",
+    "EX1_043",
+    "EX1_043",
+    "UNG_851",
+    "EX1_105",
+    "EX1_105"
+  ]
+}

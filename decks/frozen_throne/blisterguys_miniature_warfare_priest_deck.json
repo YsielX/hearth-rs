@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2016-11: blisterguy's Miniature Warfare Priest Deck",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/blisterguys-miniature-warfare-priest-deck/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "blisterguy's Miniature Warfare Priest Deck",
+  "source_published": "2016-11-10",
+  "source_cards": [
+    {
+      "name": "Flash Heal",
+      "count": 2
+    },
+    {
+      "name": "Holy Smite",
+      "count": 2
+    },
+    {
+      "name": "Mind Blast",
+      "count": 2
+    },
+    {
+      "name": "Shadowfiend",
+      "count": 2
+    },
+    {
+      "name": "Auchenai Soulpriest",
+      "count": 2
+    },
+    {
+      "name": "Cabal Shadow Priest",
+      "count": 2
+    },
+    {
+      "name": "Herald Volazj",
+      "count": 1
+    },
+    {
+      "name": "Prophet Velen",
+      "count": 1
+    },
+    {
+      "name": "Novice Engineer",
+      "count": 2
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    },
+    {
+      "name": "Coldlight Oracle",
+      "count": 2
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Faceless Manipulator",
+      "count": 2
+    },
+    {
+      "name": "Dr. Boom",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros the Firelord",
+      "count": 1
+    },
+    {
+      "name": "Alexstrasza",
+      "count": 1
+    },
+    {
+      "name": "Malygos",
+      "count": 1
+    },
+    {
+      "name": "North Sea Kraken",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "AT_055",
+    "AT_055",
+    "CS1_130",
+    "CS1_130",
+    "DS1_233",
+    "DS1_233",
+    "AT_014",
+    "AT_014",
+    "EX1_591",
+    "EX1_591",
+    "EX1_091",
+    "EX1_091",
+    "OG_316",
+    "EX1_350",
+    "EX1_015",
+    "EX1_015",
+    "LOE_077",
+    "EX1_050",
+    "EX1_050",
+    "EX1_284",
+    "EX1_284",
+    "BRM_028",
+    "EX1_564",
+    "EX1_564",
+    "GVG_110",
+    "EX1_298",
+    "EX1_561",
+    "EX1_563",
+    "AT_103",
+    "AT_103"
+  ]
+}

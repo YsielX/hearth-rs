@@ -1,0 +1,132 @@
+{
+  "name": "Ladder 2016-11: Jasonzhou's Dragon Warrior - Hearthstone World Championship Top-8 (BlizzCon 2016)",
+  "class": "warrior",
+  "hero_power": "HERO_01bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/jasonzhous-dragon-warrior-hearthstone-world-championship-top-8-blizzcon-2016/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Jasonzhou's Dragon Warrior - Hearthstone World Championship Top-8 (BlizzCon 2016)",
+  "source_published": "2016-11-02",
+  "source_cards": [
+    {
+      "name": "Blood To Ichor",
+      "count": 2
+    },
+    {
+      "name": "Execute",
+      "count": 2
+    },
+    {
+      "name": "N'Zoth's First Mate",
+      "count": 1
+    },
+    {
+      "name": "Slam",
+      "count": 1
+    },
+    {
+      "name": "Alexstrasza's Champion",
+      "count": 2
+    },
+    {
+      "name": "Fiery War Axe",
+      "count": 2
+    },
+    {
+      "name": "Fierce Monkey",
+      "count": 1
+    },
+    {
+      "name": "Frothing Berserker",
+      "count": 2
+    },
+    {
+      "name": "Ravaging Ghoul",
+      "count": 1
+    },
+    {
+      "name": "Kor'kron Elite",
+      "count": 2
+    },
+    {
+      "name": "Grommash Hellscream",
+      "count": 1
+    },
+    {
+      "name": "Sir Finley Mrrgglton",
+      "count": 1
+    },
+    {
+      "name": "Faerie Dragon",
+      "count": 2
+    },
+    {
+      "name": "Twilight Guardian",
+      "count": 2
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    },
+    {
+      "name": "Blackwing Corruptor",
+      "count": 2
+    },
+    {
+      "name": "The Curator",
+      "count": 1
+    },
+    {
+      "name": "Drakonid Crusher",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros the Firelord",
+      "count": 1
+    },
+    {
+      "name": "Deathwing",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_314",
+    "OG_314",
+    "CS2_108",
+    "CS2_108",
+    "OG_312",
+    "EX1_391",
+    "AT_071",
+    "AT_071",
+    "CS2_106",
+    "CS2_106",
+    "LOE_022",
+    "EX1_604",
+    "EX1_604",
+    "OG_149",
+    "NEW1_011",
+    "NEW1_011",
+    "EX1_414",
+    "LOE_076",
+    "NEW1_023",
+    "NEW1_023",
+    "AT_017",
+    "AT_017",
+    "EX1_284",
+    "EX1_284",
+    "BRM_034",
+    "BRM_034",
+    "KAR_061",
+    "BRM_024",
+    "EX1_298",
+    "NEW1_030"
+  ]
+}

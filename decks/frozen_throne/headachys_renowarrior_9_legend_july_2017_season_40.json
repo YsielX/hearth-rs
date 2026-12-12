@@ -1,0 +1,168 @@
+{
+  "name": "Ladder 2017-07: Headachy`s  RenoWarrior– #9 Legend (July 2017, Season 40)",
+  "class": "warrior",
+  "hero_power": "HERO_01bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/headachys-renowarrior-9-legend-july-2017-season-40/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Headachy`s  RenoWarrior– #9 Legend (July 2017, Season 40)",
+  "source_published": "2017-07-06",
+  "source_cards": [
+    {
+      "name": "Execute",
+      "count": 1
+    },
+    {
+      "name": "Shield Slam",
+      "count": 1
+    },
+    {
+      "name": "Fiery War Axe",
+      "count": 1
+    },
+    {
+      "name": "Revenge",
+      "count": 1
+    },
+    {
+      "name": "Shield Block",
+      "count": 1
+    },
+    {
+      "name": "Sleep with the Fishes",
+      "count": 1
+    },
+    {
+      "name": "King's Defender",
+      "count": 1
+    },
+    {
+      "name": "Death's Bite",
+      "count": 1
+    },
+    {
+      "name": "Alley Armorsmith",
+      "count": 1
+    },
+    {
+      "name": "Brawl",
+      "count": 2
+    },
+    {
+      "name": "Direhorn Hatchling",
+      "count": 1
+    },
+    {
+      "name": "Dirty Rat",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 1
+    },
+    {
+      "name": "Youthful Brewmaster",
+      "count": 1
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 1
+    },
+    {
+      "name": "Elise Starseeker",
+      "count": 1
+    },
+    {
+      "name": "Twilight Summoner",
+      "count": 1
+    },
+    {
+      "name": "Elise the Trailblazer",
+      "count": 1
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Harrison Jones",
+      "count": 1
+    },
+    {
+      "name": "Justicar Trueheart",
+      "count": 1
+    },
+    {
+      "name": "Sludge Belcher",
+      "count": 1
+    },
+    {
+      "name": "The Curator",
+      "count": 1
+    },
+    {
+      "name": "Cairne Bloodhoof",
+      "count": 1
+    },
+    {
+      "name": "Reno Jackson",
+      "count": 1
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros the Firelord",
+      "count": 1
+    },
+    {
+      "name": "Ysera",
+      "count": 1
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_108",
+    "EX1_410",
+    "CS2_106",
+    "BRM_015",
+    "EX1_606",
+    "CFM_716",
+    "AT_065",
+    "FP1_021",
+    "CFM_756",
+    "EX1_407",
+    "EX1_407",
+    "UNG_957",
+    "CFM_790",
+    "NEW1_021",
+    "EX1_049",
+    "EX1_007",
+    "LOE_079",
+    "OG_272",
+    "UNG_851",
+    "BRM_028",
+    "EX1_558",
+    "AT_132",
+    "FP1_012",
+    "KAR_061",
+    "EX1_110",
+    "LOE_011",
+    "EX1_016",
+    "EX1_298",
+    "EX1_572",
+    "OG_133"
+  ]
+}

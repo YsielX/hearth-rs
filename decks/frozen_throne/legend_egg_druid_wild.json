@@ -1,0 +1,116 @@
+{
+  "name": "Ladder 2017-06: Legend Egg Druid | Wild",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "aggro",
+  "strategy": "aggro",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/legend-egg-druid-wild/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Legend Egg Druid | Wild",
+  "source_published": "2017-06-14",
+  "source_cards": [
+    {
+      "name": "Enchanted Raven",
+      "count": 1
+    },
+    {
+      "name": "Living Roots",
+      "count": 2
+    },
+    {
+      "name": "Mark of the Lotus",
+      "count": 2
+    },
+    {
+      "name": "Mark of the Wild",
+      "count": 2
+    },
+    {
+      "name": "Power of the Wild",
+      "count": 2
+    },
+    {
+      "name": "Savage Roar",
+      "count": 2
+    },
+    {
+      "name": "Soul of the Forest",
+      "count": 2
+    },
+    {
+      "name": "Swipe",
+      "count": 1
+    },
+    {
+      "name": "Argent Squire",
+      "count": 2
+    },
+    {
+      "name": "Bloodsail Corsair",
+      "count": 2
+    },
+    {
+      "name": "Dragon Egg",
+      "count": 2
+    },
+    {
+      "name": "Echoing Ooze",
+      "count": 2
+    },
+    {
+      "name": "Haunted Creeper",
+      "count": 2
+    },
+    {
+      "name": "Nerubian Egg",
+      "count": 2
+    },
+    {
+      "name": "Defender of Argus",
+      "count": 2
+    },
+    {
+      "name": "Jeeves",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "KAR_300",
+    "AT_037",
+    "AT_037",
+    "CFM_614",
+    "CFM_614",
+    "CS2_009",
+    "CS2_009",
+    "EX1_160",
+    "EX1_160",
+    "CS2_011",
+    "CS2_011",
+    "EX1_158",
+    "EX1_158",
+    "CS2_012",
+    "EX1_008",
+    "EX1_008",
+    "NEW1_025",
+    "NEW1_025",
+    "BRM_022",
+    "BRM_022",
+    "FP1_003",
+    "FP1_003",
+    "FP1_002",
+    "FP1_002",
+    "FP1_007",
+    "FP1_007",
+    "EX1_093",
+    "EX1_093",
+    "GVG_094",
+    "GVG_094"
+  ]
+}

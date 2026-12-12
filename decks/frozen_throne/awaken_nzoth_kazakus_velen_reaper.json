@@ -1,0 +1,172 @@
+{
+  "name": "Ladder 2017-08: LEGENDARY: Awaken, Nzoth, Kazakus, Velen, Reaper",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "highlander",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/awaken-nzoth-kazakus-velen-reaper/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "LEGENDARY: Awaken, Nzoth, Kazakus, Velen, Reaper",
+  "source_published": "2017-08-13",
+  "source_cards": [
+    {
+      "name": "Awaken the Makers",
+      "count": 1
+    },
+    {
+      "name": "Crystalline Oracle",
+      "count": 1
+    },
+    {
+      "name": "Northshire Cleric",
+      "count": 1
+    },
+    {
+      "name": "Potion of Madness",
+      "count": 1
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 1
+    },
+    {
+      "name": "Spirit Lash",
+      "count": 1
+    },
+    {
+      "name": "Holy Nova",
+      "count": 1
+    },
+    {
+      "name": "Tortollan Shellraiser",
+      "count": 1
+    },
+    {
+      "name": "Eternal Servitude",
+      "count": 1
+    },
+    {
+      "name": "Kazakus",
+      "count": 1
+    },
+    {
+      "name": "Dragonfire Potion",
+      "count": 1
+    },
+    {
+      "name": "Raza the Chained",
+      "count": 1
+    },
+    {
+      "name": "Prophet Velen",
+      "count": 1
+    },
+    {
+      "name": "Shadowreaper Anduin",
+      "count": 1
+    },
+    {
+      "name": "Obsidian Statue",
+      "count": 1
+    },
+    {
+      "name": "Mistress of Mixtures",
+      "count": 1
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 1
+    },
+    {
+      "name": "Loot Hoarder",
+      "count": 1
+    },
+    {
+      "name": "Youthful Brewmaster",
+      "count": 1
+    },
+    {
+      "name": "Shallow Gravedigger",
+      "count": 1
+    },
+    {
+      "name": "Stonehill Defender",
+      "count": 1
+    },
+    {
+      "name": "Arfus",
+      "count": 1
+    },
+    {
+      "name": "The Black Knight",
+      "count": 1
+    },
+    {
+      "name": "Bone Drake",
+      "count": 1
+    },
+    {
+      "name": "Cairne Bloodhoof",
+      "count": 1
+    },
+    {
+      "name": "The Lich King",
+      "count": 1
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "UNG_940",
+    "UNG_032",
+    "CS2_235",
+    "CFM_603",
+    "CS2_004",
+    "EX1_622",
+    "CS2_234",
+    "ICC_802",
+    "CS1_112",
+    "UNG_037",
+    "ICC_213",
+    "CFM_621",
+    "CFM_662",
+    "CFM_020",
+    "EX1_350",
+    "ICC_830",
+    "ICC_214",
+    "CFM_120",
+    "EX1_012",
+    "NEW1_021",
+    "EX1_096",
+    "EX1_049",
+    "ICC_702",
+    "UNG_072",
+    "ICC_854",
+    "EX1_002",
+    "ICC_027",
+    "EX1_110",
+    "ICC_314",
+    "OG_133"
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "name": "Ladder 2017-07: Control's Wild Midrange Hunter (July 2017, Season 40)",
+  "class": "hunter",
+  "hero_power": "HERO_05bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/controls-wild-midrange-hunter-july-2017-season-40/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Control's Wild Midrange Hunter (July 2017, Season 40)",
+  "source_published": "2017-07-12",
+  "source_cards": [
+    {
+      "name": "Jeweled Macaw",
+      "count": 2
+    },
+    {
+      "name": "Bear Trap",
+      "count": 1
+    },
+    {
+      "name": "Crackling Razormaw",
+      "count": 2
+    },
+    {
+      "name": "Freezing Trap",
+      "count": 1
+    },
+    {
+      "name": "Quick Shot",
+      "count": 1
+    },
+    {
+      "name": "Snake Trap",
+      "count": 1
+    },
+    {
+      "name": "Animal Companion",
+      "count": 2
+    },
+    {
+      "name": "Eaglehorn Bow",
+      "count": 2
+    },
+    {
+      "name": "Kill Command",
+      "count": 2
+    },
+    {
+      "name": "Unleash the Hounds",
+      "count": 1
+    },
+    {
+      "name": "Houndmaster",
+      "count": 2
+    },
+    {
+      "name": "Savannah Highmane",
+      "count": 2
+    },
+    {
+      "name": "Golakka Crawler",
+      "count": 2
+    },
+    {
+      "name": "Haunted Creeper",
+      "count": 2
+    },
+    {
+      "name": "Knife Juggler",
+      "count": 1
+    },
+    {
+      "name": "Mad Scientist",
+      "count": 2
+    },
+    {
+      "name": "Piloted Shredder",
+      "count": 1
+    },
+    {
+      "name": "Loatheb",
+      "count": 1
+    },
+    {
+      "name": "Sludge Belcher",
+      "count": 1
+    },
+    {
+      "name": "Dr. Boom",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "UNG_912",
+    "UNG_912",
+    "AT_060",
+    "UNG_915",
+    "UNG_915",
+    "EX1_611",
+    "BRM_013",
+    "EX1_554",
+    "NEW1_031",
+    "NEW1_031",
+    "EX1_536",
+    "EX1_536",
+    "EX1_539",
+    "EX1_539",
+    "EX1_538",
+    "DS1_070",
+    "DS1_070",
+    "EX1_534",
+    "EX1_534",
+    "UNG_807",
+    "UNG_807",
+    "FP1_002",
+    "FP1_002",
+    "NEW1_019",
+    "FP1_004",
+    "FP1_004",
+    "GVG_096",
+    "FP1_030",
+    "FP1_012",
+    "GVG_110"
+  ]
+}

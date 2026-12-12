@@ -1,0 +1,132 @@
+{
+  "name": "Ladder 2016-04: Thijs' WoTG Standard Y'Shaarj & C'Thun Astral Druid",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/thijs-wotg-standard-yshaarj-cthun-astral-druid/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Thijs' WoTG Standard Y'Shaarj & C'Thun Astral Druid",
+  "source_published": "2016-04-27",
+  "source_cards": [
+    {
+      "name": "Innervate",
+      "count": 2
+    },
+    {
+      "name": "Forbidden Ancient",
+      "count": 2
+    },
+    {
+      "name": "Raven Idol",
+      "count": 2
+    },
+    {
+      "name": "Wild Growth",
+      "count": 2
+    },
+    {
+      "name": "Wrath",
+      "count": 2
+    },
+    {
+      "name": "Astral Communion",
+      "count": 2
+    },
+    {
+      "name": "Fandral Staghelm",
+      "count": 1
+    },
+    {
+      "name": "Nourish",
+      "count": 2
+    },
+    {
+      "name": "Dark Arakkoa",
+      "count": 2
+    },
+    {
+      "name": "Ancient of War",
+      "count": 2
+    },
+    {
+      "name": "Cenarius",
+      "count": 1
+    },
+    {
+      "name": "Master Jouster",
+      "count": 2
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "Hogger, Doom of Elwynn",
+      "count": 1
+    },
+    {
+      "name": "C'Thun",
+      "count": 1
+    },
+    {
+      "name": "Naga Sea Witch",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros the Firelord",
+      "count": 1
+    },
+    {
+      "name": "Soggoth the Slitherer",
+      "count": 1
+    },
+    {
+      "name": "Deathwing",
+      "count": 1
+    },
+    {
+      "name": "Y'Shaarj, Rage Unbound",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_169",
+    "EX1_169",
+    "OG_051",
+    "OG_051",
+    "LOE_115",
+    "LOE_115",
+    "CS2_013",
+    "CS2_013",
+    "EX1_154",
+    "EX1_154",
+    "AT_043",
+    "AT_043",
+    "OG_044",
+    "EX1_164",
+    "EX1_164",
+    "OG_293",
+    "OG_293",
+    "EX1_178",
+    "EX1_178",
+    "EX1_573",
+    "AT_112",
+    "AT_112",
+    "EX1_016",
+    "OG_318",
+    "OG_280",
+    "LOE_038",
+    "EX1_298",
+    "OG_340",
+    "NEW1_030",
+    "OG_042"
+  ]
+}

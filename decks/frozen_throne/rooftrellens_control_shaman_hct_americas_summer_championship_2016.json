@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2016-09: Rooftrellen's Control Shaman - HCT Americas Summer Championship 2016",
+  "class": "shaman",
+  "hero_power": "HERO_02bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/rooftrellens-control-shaman-hct-americas-summer-championship-2016/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Rooftrellen's Control Shaman - HCT Americas Summer Championship 2016",
+  "source_published": "2016-09-14",
+  "source_cards": [
+    {
+      "name": "Ancestral Knowledge",
+      "count": 1
+    },
+    {
+      "name": "Ancestral Spirit",
+      "count": 2
+    },
+    {
+      "name": "Lava Shock",
+      "count": 2
+    },
+    {
+      "name": "Maelstrom Portal",
+      "count": 1
+    },
+    {
+      "name": "Elemental Destruction",
+      "count": 2
+    },
+    {
+      "name": "Far Sight",
+      "count": 2
+    },
+    {
+      "name": "Healing Wave",
+      "count": 2
+    },
+    {
+      "name": "Hex",
+      "count": 2
+    },
+    {
+      "name": "Lightning Storm",
+      "count": 2
+    },
+    {
+      "name": "Earth Elemental",
+      "count": 2
+    },
+    {
+      "name": "Hallazeal the Ascended",
+      "count": 1
+    },
+    {
+      "name": "Thing from Below",
+      "count": 2
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 1
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Faceless Manipulator",
+      "count": 2
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "Bog Creeper",
+      "count": 2
+    },
+    {
+      "name": "Ragnaros the Firelord",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "AT_053",
+    "CS2_038",
+    "CS2_038",
+    "BRM_011",
+    "BRM_011",
+    "KAR_073",
+    "AT_051",
+    "AT_051",
+    "CS2_053",
+    "CS2_053",
+    "AT_048",
+    "AT_048",
+    "EX1_246",
+    "EX1_246",
+    "EX1_259",
+    "EX1_259",
+    "EX1_250",
+    "EX1_250",
+    "OG_209",
+    "OG_028",
+    "OG_028",
+    "EX1_012",
+    "NEW1_021",
+    "BRM_028",
+    "EX1_564",
+    "EX1_564",
+    "EX1_016",
+    "OG_153",
+    "OG_153",
+    "EX1_298"
+  ]
+}

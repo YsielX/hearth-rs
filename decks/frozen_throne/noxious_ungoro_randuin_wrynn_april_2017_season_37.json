@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2017-04: Noxious' Un'Goro Randuin Wrynn (April 2017, Season 37)",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/noxious-ungoro-randuin-wrynn-april-2017-season-37/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Noxious' Un'Goro Randuin Wrynn (April 2017, Season 37)",
+  "source_published": "2017-04-06",
+  "source_cards": [
+    {
+      "name": "Awaken the Makers",
+      "count": 1
+    },
+    {
+      "name": "Crystalline Oracle",
+      "count": 2
+    },
+    {
+      "name": "Mind Vision",
+      "count": 2
+    },
+    {
+      "name": "Kabal Courier",
+      "count": 2
+    },
+    {
+      "name": "Radiant Elemental",
+      "count": 2
+    },
+    {
+      "name": "Shadow Visions",
+      "count": 2
+    },
+    {
+      "name": "Curious Glimmerroot",
+      "count": 2
+    },
+    {
+      "name": "Mirage Caller",
+      "count": 2
+    },
+    {
+      "name": "Tortollan Shellraiser",
+      "count": 2
+    },
+    {
+      "name": "Lyra the Sunshard",
+      "count": 1
+    },
+    {
+      "name": "Onyx Bishop",
+      "count": 1
+    },
+    {
+      "name": "Shifting Shade",
+      "count": 2
+    },
+    {
+      "name": "Free From Amber",
+      "count": 2
+    },
+    {
+      "name": "Lorewalker Cho",
+      "count": 1
+    },
+    {
+      "name": "Volatile Elemental",
+      "count": 2
+    },
+    {
+      "name": "Barnes",
+      "count": 1
+    },
+    {
+      "name": "Elise the Trailblazer",
+      "count": 1
+    },
+    {
+      "name": "Tortollan Primalist",
+      "count": 1
+    },
+    {
+      "name": "Yogg-Saron, Hope's End",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "UNG_940",
+    "UNG_032",
+    "UNG_032",
+    "CS2_003",
+    "CS2_003",
+    "CFM_649",
+    "CFM_649",
+    "UNG_034",
+    "UNG_034",
+    "UNG_029",
+    "UNG_029",
+    "UNG_035",
+    "UNG_035",
+    "UNG_022",
+    "UNG_022",
+    "UNG_037",
+    "UNG_037",
+    "UNG_963",
+    "KAR_204",
+    "OG_335",
+    "OG_335",
+    "UNG_854",
+    "UNG_854",
+    "EX1_100",
+    "UNG_818",
+    "UNG_818",
+    "KAR_114",
+    "UNG_851",
+    "UNG_088",
+    "OG_134"
+  ]
+}

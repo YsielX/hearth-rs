@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-07: Legend NA QUEEN MARCH",
+  "class": "hunter",
+  "hero_power": "HERO_05bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/legend-na-queen-march/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Legend NA QUEEN MARCH",
+  "source_published": "2017-07-10",
+  "source_cards": [
+    {
+      "name": "Alleycat",
+      "count": 2
+    },
+    {
+      "name": "Fiery Bat",
+      "count": 2
+    },
+    {
+      "name": "Jeweled Macaw",
+      "count": 2
+    },
+    {
+      "name": "The Marsh Queen",
+      "count": 1
+    },
+    {
+      "name": "Tracking",
+      "count": 2
+    },
+    {
+      "name": "Animal Companion",
+      "count": 2
+    },
+    {
+      "name": "Abusive Sergeant",
+      "count": 2
+    },
+    {
+      "name": "Argent Squire",
+      "count": 2
+    },
+    {
+      "name": "Bloodsail Corsair",
+      "count": 2
+    },
+    {
+      "name": "Fire Fly",
+      "count": 2
+    },
+    {
+      "name": "Glacial Shard",
+      "count": 2
+    },
+    {
+      "name": "Hungry Crab",
+      "count": 2
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Golakka Crawler",
+      "count": 2
+    },
+    {
+      "name": "Igneous Elemental",
+      "count": 2
+    },
+    {
+      "name": "Cult Master",
+      "count": 1
+    },
+    {
+      "name": "Genzo, the Shark",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CFM_315",
+    "CFM_315",
+    "OG_179",
+    "OG_179",
+    "UNG_912",
+    "UNG_912",
+    "UNG_920",
+    "DS1_184",
+    "DS1_184",
+    "NEW1_031",
+    "NEW1_031",
+    "CS2_188",
+    "CS2_188",
+    "EX1_008",
+    "EX1_008",
+    "NEW1_025",
+    "NEW1_025",
+    "UNG_809",
+    "UNG_809",
+    "UNG_205",
+    "UNG_205",
+    "NEW1_017",
+    "NEW1_017",
+    "CFM_637",
+    "UNG_807",
+    "UNG_807",
+    "UNG_845",
+    "UNG_845",
+    "EX1_595",
+    "CFM_808"
+  ]
+}

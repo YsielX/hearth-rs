@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-10: Zetalot's Midrange Priest (October 2017)",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "midrange",
+  "strategy": "midrange",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/zetalots-midrange-priest-october-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Zetalot's Midrange Priest (October 2017)",
+  "source_published": "2017-10-02",
+  "source_cards": [
+    {
+      "name": "Circle of Healing",
+      "count": 2
+    },
+    {
+      "name": "Northshire Cleric",
+      "count": 2
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 2
+    },
+    {
+      "name": "Shadow Visions",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 1
+    },
+    {
+      "name": "Auchenai Soulpriest",
+      "count": 2
+    },
+    {
+      "name": "Eternal Servitude",
+      "count": 2
+    },
+    {
+      "name": "Greater Healing Potion",
+      "count": 2
+    },
+    {
+      "name": "Dragonfire Potion",
+      "count": 2
+    },
+    {
+      "name": "Shadowreaper Anduin",
+      "count": 1
+    },
+    {
+      "name": "Obsidian Statue",
+      "count": 2
+    },
+    {
+      "name": "Dirty Rat",
+      "count": 2
+    },
+    {
+      "name": "Wild Pyromancer",
+      "count": 2
+    },
+    {
+      "name": "Injured Blademaster",
+      "count": 2
+    },
+    {
+      "name": "Skulking Geist",
+      "count": 1
+    },
+    {
+      "name": "Ysera",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_621",
+    "EX1_621",
+    "CS2_235",
+    "CS2_235",
+    "CS2_004",
+    "CS2_004",
+    "UNG_029",
+    "UNG_029",
+    "EX1_622",
+    "EX1_622",
+    "CS2_234",
+    "EX1_591",
+    "EX1_591",
+    "ICC_213",
+    "ICC_213",
+    "CFM_604",
+    "CFM_604",
+    "CFM_662",
+    "CFM_662",
+    "ICC_830",
+    "ICC_214",
+    "ICC_214",
+    "CFM_790",
+    "CFM_790",
+    "NEW1_020",
+    "NEW1_020",
+    "CS2_181",
+    "CS2_181",
+    "ICC_701",
+    "EX1_572"
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2016-10: Holyji's Menagerie (Zoo) Druid Deck List Guide",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "zoo",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/holyjis-menagerie-zoo-druid-deck-list-guide/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Holyji's Menagerie (Zoo) Druid Deck List Guide",
+  "source_published": "2016-10-29",
+  "source_cards": [
+    {
+      "name": "Innervate",
+      "count": 2
+    },
+    {
+      "name": "Living Roots",
+      "count": 2
+    },
+    {
+      "name": "Raven Idol",
+      "count": 2
+    },
+    {
+      "name": "Mark of Y'Shaarj",
+      "count": 2
+    },
+    {
+      "name": "Power of the Wild",
+      "count": 2
+    },
+    {
+      "name": "Mounted Raptor",
+      "count": 2
+    },
+    {
+      "name": "Savage Roar",
+      "count": 2
+    },
+    {
+      "name": "Swipe",
+      "count": 2
+    },
+    {
+      "name": "Fandral Staghelm",
+      "count": 1
+    },
+    {
+      "name": "Druid of the Claw",
+      "count": 2
+    },
+    {
+      "name": "Dragon Egg",
+      "count": 2
+    },
+    {
+      "name": "Sir Finley Mrrgglton",
+      "count": 1
+    },
+    {
+      "name": "Faerie Dragon",
+      "count": 2
+    },
+    {
+      "name": "Loot Hoarder",
+      "count": 2
+    },
+    {
+      "name": "Argent Horserider",
+      "count": 2
+    },
+    {
+      "name": "Barnes",
+      "count": 1
+    },
+    {
+      "name": "The Curator",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_169",
+    "EX1_169",
+    "AT_037",
+    "AT_037",
+    "LOE_115",
+    "LOE_115",
+    "OG_048",
+    "OG_048",
+    "EX1_160",
+    "EX1_160",
+    "LOE_050",
+    "LOE_050",
+    "CS2_011",
+    "CS2_011",
+    "CS2_012",
+    "CS2_012",
+    "OG_044",
+    "EX1_165",
+    "EX1_165",
+    "BRM_022",
+    "BRM_022",
+    "LOE_076",
+    "NEW1_023",
+    "NEW1_023",
+    "EX1_096",
+    "EX1_096",
+    "AT_087",
+    "AT_087",
+    "KAR_114",
+    "KAR_061"
+  ]
+}

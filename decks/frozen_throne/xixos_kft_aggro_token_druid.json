@@ -1,0 +1,116 @@
+{
+  "name": "Ladder 2017-08: Xixo's KFT Aggro Token Druid",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "token",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/xixos-kft-aggro-token-druid/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Xixo's KFT Aggro Token Druid",
+  "source_published": "2017-08-12",
+  "source_cards": [
+    {
+      "name": "Innervate",
+      "count": 2
+    },
+    {
+      "name": "Enchanted Raven",
+      "count": 2
+    },
+    {
+      "name": "Mark of the Lotus",
+      "count": 2
+    },
+    {
+      "name": "Druid of the Swarm",
+      "count": 2
+    },
+    {
+      "name": "Mark of Y'Shaarj",
+      "count": 2
+    },
+    {
+      "name": "Power of the Wild",
+      "count": 2
+    },
+    {
+      "name": "Crypt Lord",
+      "count": 2
+    },
+    {
+      "name": "Savage Roar",
+      "count": 2
+    },
+    {
+      "name": "Living Mana",
+      "count": 2
+    },
+    {
+      "name": "Acherus Veteran",
+      "count": 2
+    },
+    {
+      "name": "Bloodsail Corsair",
+      "count": 2
+    },
+    {
+      "name": "Fire Fly",
+      "count": 2
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Golakka Crawler",
+      "count": 2
+    },
+    {
+      "name": "Cult Master",
+      "count": 1
+    },
+    {
+      "name": "Bittertide Hydra",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_169",
+    "EX1_169",
+    "KAR_300",
+    "KAR_300",
+    "CFM_614",
+    "CFM_614",
+    "ICC_051",
+    "ICC_051",
+    "OG_048",
+    "OG_048",
+    "EX1_160",
+    "EX1_160",
+    "ICC_808",
+    "ICC_808",
+    "CS2_011",
+    "CS2_011",
+    "UNG_111",
+    "UNG_111",
+    "ICC_092",
+    "ICC_092",
+    "NEW1_025",
+    "NEW1_025",
+    "UNG_809",
+    "UNG_809",
+    "CFM_637",
+    "UNG_807",
+    "UNG_807",
+    "EX1_595",
+    "UNG_087",
+    "UNG_087"
+  ]
+}

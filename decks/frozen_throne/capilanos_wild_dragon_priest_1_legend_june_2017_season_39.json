@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-06: Capilano's Wild Dragon Priest - #1 Legend (June 2017, Season 39)",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/capilanos-wild-dragon-priest-1-legend-june-2017-season-39/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Capilano's Wild Dragon Priest - #1 Legend (June 2017, Season 39)",
+  "source_published": "2017-06-03",
+  "source_cards": [
+    {
+      "name": "Northshire Cleric",
+      "count": 2
+    },
+    {
+      "name": "Potion of Madness",
+      "count": 2
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 2
+    },
+    {
+      "name": "Twilight Whelp",
+      "count": 2
+    },
+    {
+      "name": "Radiant Elemental",
+      "count": 2
+    },
+    {
+      "name": "Shadow Visions",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 1
+    },
+    {
+      "name": "Wyrmrest Agent",
+      "count": 2
+    },
+    {
+      "name": "Curious Glimmerroot",
+      "count": 2
+    },
+    {
+      "name": "Holy Nova",
+      "count": 1
+    },
+    {
+      "name": "Drakonid Operative",
+      "count": 2
+    },
+    {
+      "name": "Netherspite Historian",
+      "count": 2
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    },
+    {
+      "name": "Twilight Guardian",
+      "count": 2
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    },
+    {
+      "name": "Blackwing Corruptor",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_235",
+    "CS2_235",
+    "CFM_603",
+    "CFM_603",
+    "CS2_004",
+    "CS2_004",
+    "BRM_004",
+    "BRM_004",
+    "UNG_034",
+    "UNG_034",
+    "UNG_029",
+    "UNG_029",
+    "EX1_622",
+    "CS2_234",
+    "AT_116",
+    "AT_116",
+    "UNG_035",
+    "UNG_035",
+    "CS1_112",
+    "CFM_605",
+    "CFM_605",
+    "KAR_062",
+    "KAR_062",
+    "LOE_077",
+    "AT_017",
+    "AT_017",
+    "EX1_284",
+    "EX1_284",
+    "BRM_034",
+    "BRM_034"
+  ]
+}

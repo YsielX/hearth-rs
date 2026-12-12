@@ -1,0 +1,132 @@
+{
+  "name": "Ladder 2016-10: Handsomeguy's Control Warrior - Hearthstone World Championship (BlizzCon 2016)",
+  "class": "warrior",
+  "hero_power": "HERO_01bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/handsomeguys-control-warrior-hearthstone-world-championship-blizzcon-2016/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Handsomeguy's Control Warrior - Hearthstone World Championship (BlizzCon 2016)",
+  "source_published": "2016-10-20",
+  "source_cards": [
+    {
+      "name": "Blood To Ichor",
+      "count": 1
+    },
+    {
+      "name": "Execute",
+      "count": 2
+    },
+    {
+      "name": "Shield Slam",
+      "count": 2
+    },
+    {
+      "name": "Slam",
+      "count": 2
+    },
+    {
+      "name": "Bash",
+      "count": 2
+    },
+    {
+      "name": "Fiery War Axe",
+      "count": 2
+    },
+    {
+      "name": "Revenge",
+      "count": 1
+    },
+    {
+      "name": "Shield Block",
+      "count": 2
+    },
+    {
+      "name": "Ravaging Ghoul",
+      "count": 2
+    },
+    {
+      "name": "Bloodhoof Brave",
+      "count": 1
+    },
+    {
+      "name": "Ironforge Portal",
+      "count": 2
+    },
+    {
+      "name": "Brawl",
+      "count": 2
+    },
+    {
+      "name": "Gorehowl",
+      "count": 1
+    },
+    {
+      "name": "Grommash Hellscream",
+      "count": 1
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 2
+    },
+    {
+      "name": "Elise Starseeker",
+      "count": 1
+    },
+    {
+      "name": "Harrison Jones",
+      "count": 1
+    },
+    {
+      "name": "Justicar Trueheart",
+      "count": 1
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros the Firelord",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_314",
+    "CS2_108",
+    "CS2_108",
+    "EX1_410",
+    "EX1_410",
+    "EX1_391",
+    "EX1_391",
+    "AT_064",
+    "AT_064",
+    "CS2_106",
+    "CS2_106",
+    "BRM_015",
+    "EX1_606",
+    "EX1_606",
+    "OG_149",
+    "OG_149",
+    "OG_218",
+    "KAR_091",
+    "KAR_091",
+    "EX1_407",
+    "EX1_407",
+    "EX1_411",
+    "EX1_414",
+    "EX1_007",
+    "EX1_007",
+    "LOE_079",
+    "EX1_558",
+    "AT_132",
+    "EX1_016",
+    "EX1_298"
+  ]
+}

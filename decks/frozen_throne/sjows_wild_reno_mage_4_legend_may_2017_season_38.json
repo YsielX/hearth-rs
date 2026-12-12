@@ -1,0 +1,172 @@
+{
+  "name": "Ladder 2017-05: Sjow's Wild Reno Mage - #4 Legend (May 2017, Season 38)",
+  "class": "mage",
+  "hero_power": "HERO_08bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/sjows-wild-reno-mage-4-legend-may-2017-season-38/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Sjow's Wild Reno Mage - #4 Legend (May 2017, Season 38)",
+  "source_published": "2017-05-25",
+  "source_cards": [
+    {
+      "name": "Arcanologist",
+      "count": 1
+    },
+    {
+      "name": "Flamecannon",
+      "count": 1
+    },
+    {
+      "name": "Frostbolt",
+      "count": 1
+    },
+    {
+      "name": "Primordial Glyph",
+      "count": 1
+    },
+    {
+      "name": "Pyros",
+      "count": 1
+    },
+    {
+      "name": "Counterspell",
+      "count": 1
+    },
+    {
+      "name": "Duplicate",
+      "count": 1
+    },
+    {
+      "name": "Ice Block",
+      "count": 1
+    },
+    {
+      "name": "Volcanic Potion",
+      "count": 1
+    },
+    {
+      "name": "Echo of Medivh",
+      "count": 1
+    },
+    {
+      "name": "Fireball",
+      "count": 1
+    },
+    {
+      "name": "Kazakus",
+      "count": 1
+    },
+    {
+      "name": "Polymorph",
+      "count": 1
+    },
+    {
+      "name": "Meteor",
+      "count": 1
+    },
+    {
+      "name": "Flamestrike",
+      "count": 1
+    },
+    {
+      "name": "Mistress of Mixtures",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 1
+    },
+    {
+      "name": "Golakka Crawler",
+      "count": 1
+    },
+    {
+      "name": "Mad Scientist",
+      "count": 1
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    },
+    {
+      "name": "Gluttonous Ooze",
+      "count": 1
+    },
+    {
+      "name": "Piloted Shredder",
+      "count": 1
+    },
+    {
+      "name": "Antique Healbot",
+      "count": 1
+    },
+    {
+      "name": "Azure Drake",
+      "count": 1
+    },
+    {
+      "name": "Sludge Belcher",
+      "count": 1
+    },
+    {
+      "name": "Reno Jackson",
+      "count": 1
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "Dr. Boom",
+      "count": 1
+    },
+    {
+      "name": "Alexstrasza",
+      "count": 1
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "UNG_020",
+    "GVG_001",
+    "CS2_024",
+    "UNG_941",
+    "UNG_027",
+    "EX1_287",
+    "FP1_018",
+    "EX1_295",
+    "CFM_065",
+    "GVG_005",
+    "CS2_029",
+    "CFM_621",
+    "CS2_022",
+    "UNG_955",
+    "CS2_032",
+    "CFM_120",
+    "NEW1_021",
+    "UNG_807",
+    "FP1_004",
+    "LOE_077",
+    "UNG_946",
+    "GVG_096",
+    "GVG_069",
+    "EX1_284",
+    "FP1_012",
+    "LOE_011",
+    "EX1_016",
+    "GVG_110",
+    "EX1_561",
+    "OG_133"
+  ]
+}

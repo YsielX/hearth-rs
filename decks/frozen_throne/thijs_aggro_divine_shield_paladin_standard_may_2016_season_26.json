@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2016-05: Thijs' Aggro Divine Shield Paladin (Standard, May 2016, Season 26)",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "aggro",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/thijs-aggro-divine-shield-paladin-standard-may-2016-season-26/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Thijs' Aggro Divine Shield Paladin (Standard, May 2016, Season 26)",
+  "source_published": "2016-05-08",
+  "source_cards": [
+    {
+      "name": "Divine Strength",
+      "count": 2
+    },
+    {
+      "name": "Selfless Hero",
+      "count": 2
+    },
+    {
+      "name": "Argent Protector",
+      "count": 2
+    },
+    {
+      "name": "Consecration",
+      "count": 1
+    },
+    {
+      "name": "Divine Favor",
+      "count": 2
+    },
+    {
+      "name": "Keeper of Uldaman",
+      "count": 2
+    },
+    {
+      "name": "Rallying Blade",
+      "count": 2
+    },
+    {
+      "name": "Steward of Darkshire",
+      "count": 2
+    },
+    {
+      "name": "Truesilver Champion",
+      "count": 2
+    },
+    {
+      "name": "Abusive Sergeant",
+      "count": 2
+    },
+    {
+      "name": "Argent Squire",
+      "count": 2
+    },
+    {
+      "name": "Bilefin Tidehunter",
+      "count": 2
+    },
+    {
+      "name": "Flame Juggler",
+      "count": 2
+    },
+    {
+      "name": "Argent Horserider",
+      "count": 2
+    },
+    {
+      "name": "Blood Knight",
+      "count": 1
+    },
+    {
+      "name": "Defender of Argus",
+      "count": 1
+    },
+    {
+      "name": "Leeroy Jenkins",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_223",
+    "OG_223",
+    "OG_221",
+    "OG_221",
+    "EX1_362",
+    "EX1_362",
+    "CS2_093",
+    "EX1_349",
+    "EX1_349",
+    "LOE_017",
+    "LOE_017",
+    "OG_222",
+    "OG_222",
+    "OG_310",
+    "OG_310",
+    "CS2_097",
+    "CS2_097",
+    "CS2_188",
+    "CS2_188",
+    "EX1_008",
+    "EX1_008",
+    "OG_156",
+    "OG_156",
+    "AT_094",
+    "AT_094",
+    "AT_087",
+    "AT_087",
+    "EX1_590",
+    "EX1_093",
+    "EX1_116"
+  ]
+}

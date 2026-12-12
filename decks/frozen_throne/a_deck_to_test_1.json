@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-04: A Deck To Test #1",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/a-deck-to-test-1/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "A Deck To Test #1",
+  "source_published": "2017-04-05",
+  "source_cards": [
+    {
+      "name": "Adaptation",
+      "count": 2
+    },
+    {
+      "name": "Blessing of Might",
+      "count": 2
+    },
+    {
+      "name": "Blessing of Wisdom",
+      "count": 2
+    },
+    {
+      "name": "Getaway Kodo",
+      "count": 2
+    },
+    {
+      "name": "The Last Kaleidosaur",
+      "count": 1
+    },
+    {
+      "name": "Primalfin Champion",
+      "count": 2
+    },
+    {
+      "name": "Blessing of Kings",
+      "count": 2
+    },
+    {
+      "name": "Ivory Knight",
+      "count": 2
+    },
+    {
+      "name": "Truesilver Champion",
+      "count": 2
+    },
+    {
+      "name": "Ragnaros, Lightlord",
+      "count": 1
+    },
+    {
+      "name": "Arcane Anomaly",
+      "count": 2
+    },
+    {
+      "name": "Ironbeak Owl",
+      "count": 1
+    },
+    {
+      "name": "Fire Plume Phoenix",
+      "count": 2
+    },
+    {
+      "name": "Spellbreaker",
+      "count": 1
+    },
+    {
+      "name": "Frozen Crusher",
+      "count": 2
+    },
+    {
+      "name": "Servant of Kalimos",
+      "count": 2
+    },
+    {
+      "name": "Blazecaller",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "UNG_961",
+    "UNG_961",
+    "CS2_087",
+    "CS2_087",
+    "EX1_363",
+    "EX1_363",
+    "CFM_800",
+    "CFM_800",
+    "UNG_954",
+    "UNG_953",
+    "UNG_953",
+    "CS2_092",
+    "CS2_092",
+    "KAR_057",
+    "KAR_057",
+    "CS2_097",
+    "CS2_097",
+    "OG_229",
+    "KAR_036",
+    "KAR_036",
+    "CS2_203",
+    "UNG_084",
+    "UNG_084",
+    "EX1_048",
+    "UNG_079",
+    "UNG_079",
+    "UNG_816",
+    "UNG_816",
+    "UNG_847",
+    "UNG_847"
+  ]
+}

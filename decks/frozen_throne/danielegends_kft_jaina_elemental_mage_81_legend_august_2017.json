@@ -1,0 +1,132 @@
+{
+  "name": "Ladder 2017-08: DanieLegend's KFT Jaina Elemental Mage - #81 Legend (August 2017)",
+  "class": "mage",
+  "hero_power": "HERO_08bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "elemental",
+  "strategy": "midrange",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/danielegends-kft-jaina-elemental-mage-81-legend-august-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "DanieLegend's KFT Jaina Elemental Mage - #81 Legend (August 2017)",
+  "source_published": "2017-08-18",
+  "source_cards": [
+    {
+      "name": "Mana Wyrm",
+      "count": 2
+    },
+    {
+      "name": "Arcanologist",
+      "count": 2
+    },
+    {
+      "name": "Frostbolt",
+      "count": 2
+    },
+    {
+      "name": "Primordial Glyph",
+      "count": 2
+    },
+    {
+      "name": "Pyros",
+      "count": 1
+    },
+    {
+      "name": "Arcane Intellect",
+      "count": 2
+    },
+    {
+      "name": "Counterspell",
+      "count": 1
+    },
+    {
+      "name": "Ice Barrier",
+      "count": 1
+    },
+    {
+      "name": "Ice Block",
+      "count": 1
+    },
+    {
+      "name": "Volcanic Potion",
+      "count": 1
+    },
+    {
+      "name": "Fireball",
+      "count": 2
+    },
+    {
+      "name": "Polymorph",
+      "count": 1
+    },
+    {
+      "name": "Steam Surger",
+      "count": 1
+    },
+    {
+      "name": "Water Elemental",
+      "count": 2
+    },
+    {
+      "name": "Meteor",
+      "count": 1
+    },
+    {
+      "name": "Firelands Portal",
+      "count": 2
+    },
+    {
+      "name": "Frost Lich Jaina",
+      "count": 1
+    },
+    {
+      "name": "Tar Creeper",
+      "count": 2
+    },
+    {
+      "name": "Servant of Kalimos",
+      "count": 2
+    },
+    {
+      "name": "Baron Geddon",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "NEW1_012",
+    "NEW1_012",
+    "UNG_020",
+    "UNG_020",
+    "CS2_024",
+    "CS2_024",
+    "UNG_941",
+    "UNG_941",
+    "UNG_027",
+    "CS2_023",
+    "CS2_023",
+    "EX1_287",
+    "EX1_289",
+    "EX1_295",
+    "CFM_065",
+    "CS2_029",
+    "CS2_029",
+    "CS2_022",
+    "UNG_021",
+    "CS2_033",
+    "CS2_033",
+    "UNG_955",
+    "KAR_076",
+    "KAR_076",
+    "ICC_833",
+    "UNG_928",
+    "UNG_928",
+    "UNG_816",
+    "UNG_816",
+    "EX1_249"
+  ]
+}

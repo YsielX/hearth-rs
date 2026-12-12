@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2017-07: Zetalot's N'Zoth Control Priest (July 2017, Season 40)",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "nzoth_deathrattle",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/zetalots-nzoth-control-priest-july-2017-season-40/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Zetalot's N'Zoth Control Priest (July 2017, Season 40)",
+  "source_published": "2017-07-07",
+  "source_cards": [
+    {
+      "name": "Circle of Healing",
+      "count": 2
+    },
+    {
+      "name": "Crystalline Oracle",
+      "count": 2
+    },
+    {
+      "name": "Northshire Cleric",
+      "count": 2
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 2
+    },
+    {
+      "name": "Shadow Visions",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 1
+    },
+    {
+      "name": "Mirage Caller",
+      "count": 2
+    },
+    {
+      "name": "Tortollan Shellraiser",
+      "count": 2
+    },
+    {
+      "name": "Auchenai Soulpriest",
+      "count": 2
+    },
+    {
+      "name": "Greater Healing Potion",
+      "count": 1
+    },
+    {
+      "name": "Dragonfire Potion",
+      "count": 2
+    },
+    {
+      "name": "Herald Volazj",
+      "count": 1
+    },
+    {
+      "name": "Wild Pyromancer",
+      "count": 1
+    },
+    {
+      "name": "Devilsaur Egg",
+      "count": 2
+    },
+    {
+      "name": "Twilight Summoner",
+      "count": 2
+    },
+    {
+      "name": "Elise the Trailblazer",
+      "count": 1
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_621",
+    "EX1_621",
+    "UNG_032",
+    "UNG_032",
+    "CS2_235",
+    "CS2_235",
+    "CS2_004",
+    "CS2_004",
+    "UNG_029",
+    "UNG_029",
+    "EX1_622",
+    "EX1_622",
+    "CS2_234",
+    "UNG_022",
+    "UNG_022",
+    "UNG_037",
+    "UNG_037",
+    "EX1_591",
+    "EX1_591",
+    "CFM_604",
+    "CFM_662",
+    "CFM_662",
+    "OG_316",
+    "NEW1_020",
+    "UNG_083",
+    "UNG_083",
+    "OG_272",
+    "OG_272",
+    "UNG_851",
+    "OG_133"
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "name": "Ladder 2017-04: Vlps' Un'Goro Aggro Murloc Paladin (April 2017, Season 37)",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "murloc",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/vlps-ungoro-aggro-murloc-paladin-april-2017-season-37/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Vlps' Un'Goro Aggro Murloc Paladin (April 2017, Season 37)",
+  "source_published": "2017-04-06",
+  "source_cards": [
+    {
+      "name": "Blessing of Might",
+      "count": 2
+    },
+    {
+      "name": "Grimscale Chum",
+      "count": 2
+    },
+    {
+      "name": "Vilefin Inquisitor",
+      "count": 2
+    },
+    {
+      "name": "Hydrologist",
+      "count": 2
+    },
+    {
+      "name": "Divine Favor",
+      "count": 2
+    },
+    {
+      "name": "Small-Time Recruits",
+      "count": 1
+    },
+    {
+      "name": "Blessing of Kings",
+      "count": 2
+    },
+    {
+      "name": "Truesilver Champion",
+      "count": 2
+    },
+    {
+      "name": "Murloc Tidecaller",
+      "count": 2
+    },
+    {
+      "name": "Bluegill Warrior",
+      "count": 2
+    },
+    {
+      "name": "Murloc Tidehunter",
+      "count": 2
+    },
+    {
+      "name": "Rockpool Hunter",
+      "count": 2
+    },
+    {
+      "name": "Coldlight Seer",
+      "count": 2
+    },
+    {
+      "name": "Murloc Warleader",
+      "count": 2
+    },
+    {
+      "name": "Gentle Megasaur",
+      "count": 2
+    },
+    {
+      "name": "Leeroy Jenkins",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_087",
+    "CS2_087",
+    "CFM_650",
+    "CFM_650",
+    "OG_006",
+    "OG_006",
+    "UNG_011",
+    "UNG_011",
+    "EX1_349",
+    "EX1_349",
+    "CFM_905",
+    "CS2_092",
+    "CS2_092",
+    "CS2_097",
+    "CS2_097",
+    "EX1_509",
+    "EX1_509",
+    "CS2_173",
+    "CS2_173",
+    "EX1_506",
+    "EX1_506",
+    "UNG_073",
+    "UNG_073",
+    "EX1_103",
+    "EX1_103",
+    "EX1_507",
+    "EX1_507",
+    "UNG_089",
+    "UNG_089",
+    "EX1_116"
+  ]
+}

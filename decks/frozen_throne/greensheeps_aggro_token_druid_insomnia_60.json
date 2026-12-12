@@ -1,0 +1,116 @@
+{
+  "name": "Ladder 2017-04: GreenSheep's Aggro Token Druid - Insomnia 60",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "token",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/greensheeps-aggro-token-druid-insomnia-60/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "GreenSheep's Aggro Token Druid - Insomnia 60",
+  "source_published": "2017-04-16",
+  "source_cards": [
+    {
+      "name": "Innervate",
+      "count": 2
+    },
+    {
+      "name": "Enchanted Raven",
+      "count": 2
+    },
+    {
+      "name": "Mark of the Lotus",
+      "count": 2
+    },
+    {
+      "name": "Power of the Wild",
+      "count": 2
+    },
+    {
+      "name": "Savage Roar",
+      "count": 2
+    },
+    {
+      "name": "Soul of the Forest",
+      "count": 1
+    },
+    {
+      "name": "Living Mana",
+      "count": 2
+    },
+    {
+      "name": "Argent Squire",
+      "count": 2
+    },
+    {
+      "name": "Bloodsail Corsair",
+      "count": 2
+    },
+    {
+      "name": "Fire Fly",
+      "count": 2
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Ravasaur Runt",
+      "count": 2
+    },
+    {
+      "name": "Eggnapper",
+      "count": 2
+    },
+    {
+      "name": "Defender of Argus",
+      "count": 2
+    },
+    {
+      "name": "Violet Teacher",
+      "count": 2
+    },
+    {
+      "name": "Bittertide Hydra",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_169",
+    "EX1_169",
+    "KAR_300",
+    "KAR_300",
+    "CFM_614",
+    "CFM_614",
+    "EX1_160",
+    "EX1_160",
+    "CS2_011",
+    "CS2_011",
+    "EX1_158",
+    "UNG_111",
+    "UNG_111",
+    "EX1_008",
+    "EX1_008",
+    "NEW1_025",
+    "NEW1_025",
+    "UNG_809",
+    "UNG_809",
+    "CFM_637",
+    "UNG_009",
+    "UNG_009",
+    "UNG_076",
+    "UNG_076",
+    "EX1_093",
+    "EX1_093",
+    "NEW1_026",
+    "NEW1_026",
+    "UNG_087",
+    "UNG_087"
+  ]
+}

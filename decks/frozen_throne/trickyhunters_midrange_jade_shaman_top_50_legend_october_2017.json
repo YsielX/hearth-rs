@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-10: TrickyHunter's Midrange Jade Shaman - Top 50 Legend (October 2017)",
+  "class": "shaman",
+  "hero_power": "HERO_02bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "jade",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/trickyhunters-midrange-jade-shaman-top-50-legend-october-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "TrickyHunter's Midrange Jade Shaman - Top 50 Legend (October 2017)",
+  "source_published": "2017-10-25",
+  "source_cards": [
+    {
+      "name": "Lightning Bolt",
+      "count": 2
+    },
+    {
+      "name": "Flametongue Totem",
+      "count": 2
+    },
+    {
+      "name": "Jade Claws",
+      "count": 2
+    },
+    {
+      "name": "Maelstrom Portal",
+      "count": 2
+    },
+    {
+      "name": "Primalfin Totem",
+      "count": 2
+    },
+    {
+      "name": "Jade Lightning",
+      "count": 2
+    },
+    {
+      "name": "Mana Tide Totem",
+      "count": 2
+    },
+    {
+      "name": "Aya Blackpaw",
+      "count": 1
+    },
+    {
+      "name": "Thing from Below",
+      "count": 2
+    },
+    {
+      "name": "Al'Akir the Windlord",
+      "count": 1
+    },
+    {
+      "name": "Argent Squire",
+      "count": 1
+    },
+    {
+      "name": "Bloodsail Corsair",
+      "count": 2
+    },
+    {
+      "name": "Fire Fly",
+      "count": 2
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Corpsetaker",
+      "count": 2
+    },
+    {
+      "name": "Cobalt Scalebane",
+      "count": 2
+    },
+    {
+      "name": "Bonemare",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_238",
+    "EX1_238",
+    "EX1_565",
+    "EX1_565",
+    "CFM_717",
+    "CFM_717",
+    "KAR_073",
+    "KAR_073",
+    "UNG_201",
+    "UNG_201",
+    "CFM_707",
+    "CFM_707",
+    "EX1_575",
+    "EX1_575",
+    "CFM_902",
+    "OG_028",
+    "OG_028",
+    "NEW1_010",
+    "EX1_008",
+    "NEW1_025",
+    "NEW1_025",
+    "UNG_809",
+    "UNG_809",
+    "CFM_637",
+    "ICC_912",
+    "ICC_912",
+    "ICC_029",
+    "ICC_029",
+    "ICC_705",
+    "ICC_705"
+  ]
+}

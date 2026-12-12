@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2016-04: Amaz's WoTG Standard C'Thun Druid",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/amazs-wotg-cthun-druid/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Amaz's WoTG Standard C'Thun Druid",
+  "source_published": "2016-04-26",
+  "source_cards": [
+    {
+      "name": "Innervate",
+      "count": 2
+    },
+    {
+      "name": "Living Roots",
+      "count": 1
+    },
+    {
+      "name": "Darnassus Aspirant",
+      "count": 1
+    },
+    {
+      "name": "Mark of the Wild",
+      "count": 1
+    },
+    {
+      "name": "Wild Growth",
+      "count": 2
+    },
+    {
+      "name": "Wrath",
+      "count": 2
+    },
+    {
+      "name": "Swipe",
+      "count": 2
+    },
+    {
+      "name": "Fandral Staghelm",
+      "count": 1
+    },
+    {
+      "name": "Klaxxi Amber-Weaver",
+      "count": 2
+    },
+    {
+      "name": "Mire Keeper",
+      "count": 2
+    },
+    {
+      "name": "Dark Arakkoa",
+      "count": 2
+    },
+    {
+      "name": "Druid of the Claw",
+      "count": 2
+    },
+    {
+      "name": "Beckoner of Evil",
+      "count": 2
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    },
+    {
+      "name": "Disciple of C'Thun",
+      "count": 2
+    },
+    {
+      "name": "The Black Knight",
+      "count": 1
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    },
+    {
+      "name": "Twin Emperor Vek'lor",
+      "count": 1
+    },
+    {
+      "name": "C'Thun",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_169",
+    "EX1_169",
+    "AT_037",
+    "AT_038",
+    "CS2_009",
+    "CS2_013",
+    "CS2_013",
+    "EX1_154",
+    "EX1_154",
+    "CS2_012",
+    "CS2_012",
+    "OG_044",
+    "OG_188",
+    "OG_188",
+    "OG_202",
+    "OG_202",
+    "OG_293",
+    "OG_293",
+    "EX1_165",
+    "EX1_165",
+    "OG_281",
+    "OG_281",
+    "LOE_077",
+    "OG_162",
+    "OG_162",
+    "EX1_002",
+    "EX1_284",
+    "EX1_284",
+    "OG_131",
+    "OG_280"
+  ]
+}

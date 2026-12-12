@@ -1,0 +1,116 @@
+{
+  "name": "Ladder 2017-04: Zorkthar's Un'Goro Face Hunter (April 2017, Season 37)",
+  "class": "hunter",
+  "hero_power": "HERO_05bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/zorkthars-ungoro-face-hunter-april-2017-season-37/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Zorkthar's Un'Goro Face Hunter (April 2017, Season 37)",
+  "source_published": "2017-04-08",
+  "source_cards": [
+    {
+      "name": "Alleycat",
+      "count": 2
+    },
+    {
+      "name": "Fiery Bat",
+      "count": 2
+    },
+    {
+      "name": "Hunter's Mark",
+      "count": 1
+    },
+    {
+      "name": "Raptor Hatchling",
+      "count": 1
+    },
+    {
+      "name": "Tracking",
+      "count": 2
+    },
+    {
+      "name": "Crackling Razormaw",
+      "count": 2
+    },
+    {
+      "name": "Kindly Grandmother",
+      "count": 2
+    },
+    {
+      "name": "Scavenging Hyena",
+      "count": 2
+    },
+    {
+      "name": "Animal Companion",
+      "count": 2
+    },
+    {
+      "name": "Kill Command",
+      "count": 2
+    },
+    {
+      "name": "Unleash the Hounds",
+      "count": 2
+    },
+    {
+      "name": "Houndmaster",
+      "count": 2
+    },
+    {
+      "name": "Infested Wolf",
+      "count": 2
+    },
+    {
+      "name": "Tol'vir Warden",
+      "count": 2
+    },
+    {
+      "name": "Knife Juggler",
+      "count": 2
+    },
+    {
+      "name": "Bittertide Hydra",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CFM_315",
+    "CFM_315",
+    "OG_179",
+    "OG_179",
+    "CS2_084",
+    "UNG_914",
+    "DS1_184",
+    "DS1_184",
+    "UNG_915",
+    "UNG_915",
+    "KAR_005",
+    "KAR_005",
+    "EX1_531",
+    "EX1_531",
+    "NEW1_031",
+    "NEW1_031",
+    "EX1_539",
+    "EX1_539",
+    "EX1_538",
+    "EX1_538",
+    "DS1_070",
+    "DS1_070",
+    "OG_216",
+    "OG_216",
+    "UNG_913",
+    "UNG_913",
+    "NEW1_019",
+    "NEW1_019",
+    "UNG_087",
+    "UNG_087"
+  ]
+}

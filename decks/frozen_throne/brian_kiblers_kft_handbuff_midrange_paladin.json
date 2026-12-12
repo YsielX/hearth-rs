@@ -1,0 +1,140 @@
+{
+  "name": "Ladder 2017-08: Brian Kibler's KFT Handbuff Midrange Paladin",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "midrange",
+  "strategy": "midrange",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/brian-kiblers-kft-handbuff-midrange-paladin/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Brian Kibler's KFT Handbuff Midrange Paladin",
+  "source_published": "2017-08-11",
+  "source_cards": [
+    {
+      "name": "Righteous Protector",
+      "count": 2
+    },
+    {
+      "name": "Smuggler's Run",
+      "count": 2
+    },
+    {
+      "name": "Grimestreet Smuggler",
+      "count": 1
+    },
+    {
+      "name": "Howling Commander",
+      "count": 1
+    },
+    {
+      "name": "Rallying Blade",
+      "count": 1
+    },
+    {
+      "name": "Wickerflame Burnbristle",
+      "count": 1
+    },
+    {
+      "name": "Chillblade Champion",
+      "count": 2
+    },
+    {
+      "name": "Grimestreet Enforcer",
+      "count": 2
+    },
+    {
+      "name": "Truesilver Champion",
+      "count": 1
+    },
+    {
+      "name": "Bolvar, Fireblood",
+      "count": 1
+    },
+    {
+      "name": "Spikeridged Steed",
+      "count": 2
+    },
+    {
+      "name": "Sunkeeper Tarim",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros, Lightlord",
+      "count": 1
+    },
+    {
+      "name": "Tirion Fordring",
+      "count": 1
+    },
+    {
+      "name": "Uther of the Ebon Blade",
+      "count": 1
+    },
+    {
+      "name": "Prince Keleseth",
+      "count": 1
+    },
+    {
+      "name": "Stonehill Defender",
+      "count": 2
+    },
+    {
+      "name": "Corpsetaker",
+      "count": 2
+    },
+    {
+      "name": "Saronite Chain Gang",
+      "count": 2
+    },
+    {
+      "name": "Argent Commander",
+      "count": 1
+    },
+    {
+      "name": "Fight Promoter",
+      "count": 1
+    },
+    {
+      "name": "The Lich King",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "ICC_038",
+    "ICC_038",
+    "CFM_305",
+    "CFM_305",
+    "CFM_853",
+    "ICC_801",
+    "OG_222",
+    "CFM_815",
+    "ICC_820",
+    "ICC_820",
+    "CFM_639",
+    "CFM_639",
+    "CS2_097",
+    "ICC_858",
+    "UNG_952",
+    "UNG_952",
+    "UNG_015",
+    "OG_229",
+    "EX1_383",
+    "ICC_829",
+    "ICC_851",
+    "UNG_072",
+    "UNG_072",
+    "ICC_912",
+    "ICC_912",
+    "ICC_466",
+    "ICC_466",
+    "EX1_067",
+    "CFM_328",
+    "ICC_314"
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "name": "Ladder 2017-10: OmegaZero's Tempo Rogue - HCT Summer Championship 2017",
+  "class": "rogue",
+  "hero_power": "HERO_03bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "tempo",
+  "strategy": "tempo",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/omegazeros-tempo-rogue-hct-summer-championship-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "OmegaZero's Tempo Rogue - HCT Summer Championship 2017",
+  "source_published": "2017-10-05",
+  "source_cards": [
+    {
+      "name": "Backstab",
+      "count": 2
+    },
+    {
+      "name": "Shadowstep",
+      "count": 1
+    },
+    {
+      "name": "Cold Blood",
+      "count": 2
+    },
+    {
+      "name": "Swashburglar",
+      "count": 2
+    },
+    {
+      "name": "Edwin VanCleef",
+      "count": 1
+    },
+    {
+      "name": "Shadowblade",
+      "count": 1
+    },
+    {
+      "name": "Shaku, the Collector",
+      "count": 1
+    },
+    {
+      "name": "SI:7 Agent",
+      "count": 2
+    },
+    {
+      "name": "Xaril, Poisoned Mind",
+      "count": 1
+    },
+    {
+      "name": "Vilespine Slayer",
+      "count": 2
+    },
+    {
+      "name": "Fire Fly",
+      "count": 2
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Southsea Deckhand",
+      "count": 2
+    },
+    {
+      "name": "Prince Keleseth",
+      "count": 1
+    },
+    {
+      "name": "Southsea Captain",
+      "count": 2
+    },
+    {
+      "name": "Tar Creeper",
+      "count": 1
+    },
+    {
+      "name": "Naga Corsair",
+      "count": 1
+    },
+    {
+      "name": "Cobalt Scalebane",
+      "count": 2
+    },
+    {
+      "name": "Leeroy Jenkins",
+      "count": 1
+    },
+    {
+      "name": "Bonemare",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_072",
+    "CS2_072",
+    "EX1_144",
+    "CS2_073",
+    "CS2_073",
+    "KAR_069",
+    "KAR_069",
+    "EX1_613",
+    "ICC_850",
+    "CFM_781",
+    "EX1_134",
+    "EX1_134",
+    "OG_080",
+    "UNG_064",
+    "UNG_064",
+    "UNG_809",
+    "UNG_809",
+    "CFM_637",
+    "CS2_146",
+    "CS2_146",
+    "ICC_851",
+    "NEW1_027",
+    "NEW1_027",
+    "UNG_928",
+    "CFM_651",
+    "ICC_029",
+    "ICC_029",
+    "EX1_116",
+    "ICC_705",
+    "ICC_705"
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2017-04: Open the magegate",
+  "class": "mage",
+  "hero_power": "HERO_08bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/open-the-magegate/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Open the magegate",
+  "source_published": "2017-04-01",
+  "source_cards": [
+    {
+      "name": "Babbling Book",
+      "count": 2
+    },
+    {
+      "name": "Open the Waygate",
+      "count": 1
+    },
+    {
+      "name": "Kabal Courier",
+      "count": 1
+    },
+    {
+      "name": "Primordial Glyph",
+      "count": 2
+    },
+    {
+      "name": "Shimmering Tempest",
+      "count": 2
+    },
+    {
+      "name": "Frost Nova",
+      "count": 2
+    },
+    {
+      "name": "Ice Block",
+      "count": 2
+    },
+    {
+      "name": "Cabalist's Tome",
+      "count": 1
+    },
+    {
+      "name": "Fireball",
+      "count": 2
+    },
+    {
+      "name": "Steam Surger",
+      "count": 2
+    },
+    {
+      "name": "Blizzard",
+      "count": 2
+    },
+    {
+      "name": "Glacial Shard",
+      "count": 2
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 2
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 2
+    },
+    {
+      "name": "Burgly Bully",
+      "count": 1
+    },
+    {
+      "name": "Alexstrasza",
+      "count": 1
+    },
+    {
+      "name": "Arcane Giant",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "KAR_009",
+    "KAR_009",
+    "UNG_028",
+    "CFM_649",
+    "UNG_941",
+    "UNG_941",
+    "UNG_846",
+    "UNG_846",
+    "CS2_026",
+    "CS2_026",
+    "EX1_295",
+    "EX1_295",
+    "OG_090",
+    "CS2_029",
+    "CS2_029",
+    "UNG_021",
+    "UNG_021",
+    "CS2_028",
+    "CS2_028",
+    "UNG_205",
+    "UNG_205",
+    "EX1_012",
+    "NEW1_021",
+    "NEW1_021",
+    "EX1_007",
+    "EX1_007",
+    "CFM_669",
+    "EX1_561",
+    "KAR_711",
+    "KAR_711"
+  ]
+}

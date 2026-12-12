@@ -1,0 +1,116 @@
+{
+  "name": "Ladder 2016-08: wiRer's Arcane Anomaly/Firelands Portal Tempo Mage (August 2016, Season 29)",
+  "class": "mage",
+  "hero_power": "HERO_08bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "tempo",
+  "strategy": "tempo",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/wirers-arcane-anomalyfirelands-portal-tempo-mage-august-2016-season-29/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "wiRer's Arcane Anomaly/Firelands Portal Tempo Mage (August 2016, Season 29)",
+  "source_published": "2016-08-12",
+  "source_cards": [
+    {
+      "name": "Arcane Blast",
+      "count": 2
+    },
+    {
+      "name": "Arcane Missiles",
+      "count": 2
+    },
+    {
+      "name": "Mana Wyrm",
+      "count": 2
+    },
+    {
+      "name": "Mirror Image",
+      "count": 2
+    },
+    {
+      "name": "Cult Sorcerer",
+      "count": 2
+    },
+    {
+      "name": "Frostbolt",
+      "count": 2
+    },
+    {
+      "name": "Sorcerer's Apprentice",
+      "count": 2
+    },
+    {
+      "name": "Arcane Intellect",
+      "count": 2
+    },
+    {
+      "name": "Flamewaker",
+      "count": 2
+    },
+    {
+      "name": "Cabalist's Tome",
+      "count": 2
+    },
+    {
+      "name": "Fireball",
+      "count": 2
+    },
+    {
+      "name": "Firelands Portal",
+      "count": 2
+    },
+    {
+      "name": "Arcane Anomaly",
+      "count": 2
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Yogg-Saron, Hope's End",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "AT_004",
+    "AT_004",
+    "EX1_277",
+    "EX1_277",
+    "NEW1_012",
+    "NEW1_012",
+    "CS2_027",
+    "CS2_027",
+    "OG_303",
+    "OG_303",
+    "CS2_024",
+    "CS2_024",
+    "EX1_608",
+    "EX1_608",
+    "CS2_023",
+    "CS2_023",
+    "BRM_002",
+    "BRM_002",
+    "OG_090",
+    "OG_090",
+    "CS2_029",
+    "CS2_029",
+    "KAR_076",
+    "KAR_076",
+    "KAR_036",
+    "KAR_036",
+    "EX1_284",
+    "EX1_284",
+    "BRM_028",
+    "OG_134"
+  ]
+}

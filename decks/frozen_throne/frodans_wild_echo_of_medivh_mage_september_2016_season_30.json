@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2016-09: Frodan's (Wild) Echo of Medivh Mage (September 2016, Season 30)",
+  "class": "mage",
+  "hero_power": "HERO_08bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/frodans-wild-echo-of-medivh-mage-september-2016-season-30/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Frodan's (Wild) Echo of Medivh Mage (September 2016, Season 30)",
+  "source_published": "2016-09-28",
+  "source_cards": [
+    {
+      "name": "Frostbolt",
+      "count": 2
+    },
+    {
+      "name": "Medivh's Valet",
+      "count": 2
+    },
+    {
+      "name": "Arcane Intellect",
+      "count": 2
+    },
+    {
+      "name": "Duplicate",
+      "count": 2
+    },
+    {
+      "name": "Frost Nova",
+      "count": 2
+    },
+    {
+      "name": "Ice Block",
+      "count": 2
+    },
+    {
+      "name": "Echo of Medivh",
+      "count": 2
+    },
+    {
+      "name": "Blizzard",
+      "count": 2
+    },
+    {
+      "name": "Doomsayer",
+      "count": 2
+    },
+    {
+      "name": "Mad Scientist",
+      "count": 2
+    },
+    {
+      "name": "Antique Healbot",
+      "count": 2
+    },
+    {
+      "name": "Loatheb",
+      "count": 1
+    },
+    {
+      "name": "Sludge Belcher",
+      "count": 2
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "Dr. Boom",
+      "count": 1
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    },
+    {
+      "name": "Arcane Giant",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_024",
+    "CS2_024",
+    "KAR_092",
+    "KAR_092",
+    "CS2_023",
+    "CS2_023",
+    "FP1_018",
+    "FP1_018",
+    "CS2_026",
+    "CS2_026",
+    "EX1_295",
+    "EX1_295",
+    "GVG_005",
+    "GVG_005",
+    "CS2_028",
+    "CS2_028",
+    "NEW1_021",
+    "NEW1_021",
+    "FP1_004",
+    "FP1_004",
+    "GVG_069",
+    "GVG_069",
+    "FP1_030",
+    "FP1_012",
+    "FP1_012",
+    "EX1_016",
+    "GVG_110",
+    "OG_133",
+    "KAR_711",
+    "KAR_711"
+  ]
+}

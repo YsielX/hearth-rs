@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-07: Alb787's Aggro Shaman - Hearthstone Wild Open Finals 2017",
+  "class": "shaman",
+  "hero_power": "HERO_02bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "aggro",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/alb787s-aggro-shaman-hearthstone-wild-open-finals-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Alb787's Aggro Shaman - Hearthstone Wild Open Finals 2017",
+  "source_published": "2017-07-01",
+  "source_cards": [
+    {
+      "name": "Lightning Bolt",
+      "count": 2
+    },
+    {
+      "name": "Tunnel Trogg",
+      "count": 2
+    },
+    {
+      "name": "Crackle",
+      "count": 2
+    },
+    {
+      "name": "Flametongue Totem",
+      "count": 2
+    },
+    {
+      "name": "Jade Claws",
+      "count": 2
+    },
+    {
+      "name": "Maelstrom Portal",
+      "count": 2
+    },
+    {
+      "name": "Totem Golem",
+      "count": 2
+    },
+    {
+      "name": "Feral Spirit",
+      "count": 2
+    },
+    {
+      "name": "Jade Lightning",
+      "count": 2
+    },
+    {
+      "name": "Lava Burst",
+      "count": 2
+    },
+    {
+      "name": "Flamewreathed Faceless",
+      "count": 2
+    },
+    {
+      "name": "Hammer of Twilight",
+      "count": 1
+    },
+    {
+      "name": "Aya Blackpaw",
+      "count": 1
+    },
+    {
+      "name": "Bloodsail Corsair",
+      "count": 2
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Sir Finley Mrrgglton",
+      "count": 1
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_238",
+    "EX1_238",
+    "LOE_018",
+    "LOE_018",
+    "GVG_038",
+    "GVG_038",
+    "EX1_565",
+    "EX1_565",
+    "CFM_717",
+    "CFM_717",
+    "KAR_073",
+    "KAR_073",
+    "AT_052",
+    "AT_052",
+    "EX1_248",
+    "EX1_248",
+    "CFM_707",
+    "CFM_707",
+    "EX1_241",
+    "EX1_241",
+    "OG_024",
+    "OG_024",
+    "OG_031",
+    "CFM_902",
+    "NEW1_025",
+    "NEW1_025",
+    "CFM_637",
+    "LOE_076",
+    "EX1_284",
+    "EX1_284"
+  ]
+}

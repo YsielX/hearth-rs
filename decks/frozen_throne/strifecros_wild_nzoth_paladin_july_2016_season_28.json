@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2016-07: StrifeCro's (Wild) N'Zoth Paladin (July 2016, Season 28)",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "nzoth_deathrattle",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/strifecros-wild-nzoth-paladin-july-2016-season-28/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "StrifeCro's (Wild) N'Zoth Paladin (July 2016, Season 28)",
+  "source_published": "2016-07-14",
+  "source_cards": [
+    {
+      "name": "Equality",
+      "count": 1
+    },
+    {
+      "name": "Shielded Minibot",
+      "count": 2
+    },
+    {
+      "name": "Aldor Peacekeeper",
+      "count": 2
+    },
+    {
+      "name": "Coghammer",
+      "count": 1
+    },
+    {
+      "name": "Consecration",
+      "count": 2
+    },
+    {
+      "name": "Muster for Battle",
+      "count": 2
+    },
+    {
+      "name": "Truesilver Champion",
+      "count": 2
+    },
+    {
+      "name": "Ragnaros, Lightlord",
+      "count": 1
+    },
+    {
+      "name": "Tirion Fordring",
+      "count": 1
+    },
+    {
+      "name": "Abusive Sergeant",
+      "count": 2
+    },
+    {
+      "name": "Zombie Chow",
+      "count": 2
+    },
+    {
+      "name": "Haunted Creeper",
+      "count": 2
+    },
+    {
+      "name": "Loot Hoarder",
+      "count": 2
+    },
+    {
+      "name": "Piloted Shredder",
+      "count": 2
+    },
+    {
+      "name": "Antique Healbot",
+      "count": 1
+    },
+    {
+      "name": "Sludge Belcher",
+      "count": 2
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "Dr. Boom",
+      "count": 1
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_619",
+    "GVG_058",
+    "GVG_058",
+    "EX1_382",
+    "EX1_382",
+    "GVG_059",
+    "CS2_093",
+    "CS2_093",
+    "GVG_061",
+    "GVG_061",
+    "CS2_097",
+    "CS2_097",
+    "OG_229",
+    "EX1_383",
+    "CS2_188",
+    "CS2_188",
+    "FP1_001",
+    "FP1_001",
+    "FP1_002",
+    "FP1_002",
+    "EX1_096",
+    "EX1_096",
+    "GVG_096",
+    "GVG_096",
+    "GVG_069",
+    "FP1_012",
+    "FP1_012",
+    "EX1_016",
+    "GVG_110",
+    "OG_133"
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "name": "Ladder 2017-09: Legend Divine Paladin",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "midrange",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/legend-divine-paladin/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Legend Divine Paladin",
+  "source_published": "2017-09-23",
+  "source_cards": [
+    {
+      "name": "Righteous Protector",
+      "count": 2
+    },
+    {
+      "name": "Argent Protector",
+      "count": 2
+    },
+    {
+      "name": "Hydrologist",
+      "count": 2
+    },
+    {
+      "name": "Aldor Peacekeeper",
+      "count": 1
+    },
+    {
+      "name": "Consecration",
+      "count": 1
+    },
+    {
+      "name": "Rallying Blade",
+      "count": 2
+    },
+    {
+      "name": "Wickerflame Burnbristle",
+      "count": 1
+    },
+    {
+      "name": "Blessing of Kings",
+      "count": 2
+    },
+    {
+      "name": "Bolvar, Fireblood",
+      "count": 1
+    },
+    {
+      "name": "Spikeridged Steed",
+      "count": 2
+    },
+    {
+      "name": "Sunkeeper Tarim",
+      "count": 1
+    },
+    {
+      "name": "Tirion Fordring",
+      "count": 1
+    },
+    {
+      "name": "Uther of the Ebon Blade",
+      "count": 1
+    },
+    {
+      "name": "Argent Squire",
+      "count": 2
+    },
+    {
+      "name": "Blood Knight",
+      "count": 1
+    },
+    {
+      "name": "Gluttonous Ooze",
+      "count": 1
+    },
+    {
+      "name": "Stonehill Defender",
+      "count": 2
+    },
+    {
+      "name": "Corpsetaker",
+      "count": 1
+    },
+    {
+      "name": "Spellbreaker",
+      "count": 1
+    },
+    {
+      "name": "Psych-o-Tron",
+      "count": 1
+    },
+    {
+      "name": "Bonemare",
+      "count": 1
+    },
+    {
+      "name": "The Lich King",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "ICC_038",
+    "ICC_038",
+    "EX1_362",
+    "EX1_362",
+    "UNG_011",
+    "UNG_011",
+    "EX1_382",
+    "CS2_093",
+    "OG_222",
+    "OG_222",
+    "CFM_815",
+    "CS2_092",
+    "CS2_092",
+    "ICC_858",
+    "UNG_952",
+    "UNG_952",
+    "UNG_015",
+    "EX1_383",
+    "ICC_829",
+    "EX1_008",
+    "EX1_008",
+    "EX1_590",
+    "UNG_946",
+    "UNG_072",
+    "UNG_072",
+    "ICC_912",
+    "EX1_048",
+    "OG_145",
+    "ICC_705",
+    "ICC_314"
+  ]
+}

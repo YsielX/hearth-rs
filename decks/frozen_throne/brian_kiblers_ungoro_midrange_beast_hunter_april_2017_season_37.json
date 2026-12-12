@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-04: Brian Kibler's Un'Goro Midrange Beast Hunter (April 2017, Season 37)",
+  "class": "hunter",
+  "hero_power": "HERO_05bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "midrange",
+  "strategy": "midrange",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/brian-kiblers-ungoro-midrange-beast-hunter-april-2017-season-37/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Brian Kibler's Un'Goro Midrange Beast Hunter (April 2017, Season 37)",
+  "source_published": "2017-04-06",
+  "source_cards": [
+    {
+      "name": "Alleycat",
+      "count": 2
+    },
+    {
+      "name": "Jeweled Macaw",
+      "count": 2
+    },
+    {
+      "name": "Raptor Hatchling",
+      "count": 2
+    },
+    {
+      "name": "Crackling Razormaw",
+      "count": 2
+    },
+    {
+      "name": "Dinomancy",
+      "count": 1
+    },
+    {
+      "name": "Grievous Bite",
+      "count": 2
+    },
+    {
+      "name": "Kindly Grandmother",
+      "count": 2
+    },
+    {
+      "name": "Terrorscale Stalker",
+      "count": 1
+    },
+    {
+      "name": "Animal Companion",
+      "count": 2
+    },
+    {
+      "name": "Kill Command",
+      "count": 2
+    },
+    {
+      "name": "Rat Pack",
+      "count": 2
+    },
+    {
+      "name": "Dispatch Kodo",
+      "count": 2
+    },
+    {
+      "name": "Houndmaster",
+      "count": 2
+    },
+    {
+      "name": "Savannah Highmane",
+      "count": 2
+    },
+    {
+      "name": "Swamp King Dred",
+      "count": 1
+    },
+    {
+      "name": "Stampede",
+      "count": 1
+    },
+    {
+      "name": "Nesting Roc",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CFM_315",
+    "CFM_315",
+    "UNG_912",
+    "UNG_912",
+    "UNG_914",
+    "UNG_914",
+    "UNG_915",
+    "UNG_915",
+    "UNG_917",
+    "UNG_910",
+    "UNG_910",
+    "KAR_005",
+    "KAR_005",
+    "UNG_800",
+    "NEW1_031",
+    "NEW1_031",
+    "EX1_539",
+    "EX1_539",
+    "CFM_316",
+    "CFM_316",
+    "CFM_335",
+    "CFM_335",
+    "DS1_070",
+    "DS1_070",
+    "EX1_534",
+    "EX1_534",
+    "UNG_919",
+    "UNG_916",
+    "UNG_801",
+    "UNG_801"
+  ]
+}

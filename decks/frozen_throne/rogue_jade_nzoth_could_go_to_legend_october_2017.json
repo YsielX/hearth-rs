@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2017-10: Rogue Jade N'zoth could go to legend (october 2017)",
+  "class": "rogue",
+  "hero_power": "HERO_03bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "nzoth_deathrattle",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/rogue-jade-nzoth-could-go-to-legend-october-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Rogue Jade N'zoth could go to legend (october 2017)",
+  "source_published": "2017-10-20",
+  "source_cards": [
+    {
+      "name": "Backstab",
+      "count": 2
+    },
+    {
+      "name": "Preparation",
+      "count": 2
+    },
+    {
+      "name": "Jade Swarmer",
+      "count": 2
+    },
+    {
+      "name": "Journey Below",
+      "count": 2
+    },
+    {
+      "name": "Eviscerate",
+      "count": 2
+    },
+    {
+      "name": "Fan of Knives",
+      "count": 2
+    },
+    {
+      "name": "Jade Shuriken",
+      "count": 2
+    },
+    {
+      "name": "Mimic Pod",
+      "count": 2
+    },
+    {
+      "name": "Undercity Huckster",
+      "count": 2
+    },
+    {
+      "name": "Edwin VanCleef",
+      "count": 1
+    },
+    {
+      "name": "Shaku, the Collector",
+      "count": 1
+    },
+    {
+      "name": "SI:7 Agent",
+      "count": 2
+    },
+    {
+      "name": "Jade Spirit",
+      "count": 2
+    },
+    {
+      "name": "Xaril, Poisoned Mind",
+      "count": 1
+    },
+    {
+      "name": "Vilespine Slayer",
+      "count": 2
+    },
+    {
+      "name": "Aya Blackpaw",
+      "count": 1
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_072",
+    "CS2_072",
+    "EX1_145",
+    "EX1_145",
+    "CFM_691",
+    "CFM_691",
+    "OG_072",
+    "OG_072",
+    "EX1_124",
+    "EX1_124",
+    "EX1_129",
+    "EX1_129",
+    "CFM_690",
+    "CFM_690",
+    "UNG_060",
+    "UNG_060",
+    "OG_330",
+    "OG_330",
+    "EX1_613",
+    "CFM_781",
+    "EX1_134",
+    "EX1_134",
+    "CFM_715",
+    "CFM_715",
+    "OG_080",
+    "UNG_064",
+    "UNG_064",
+    "CFM_902",
+    "EX1_012",
+    "OG_133"
+  ]
+}

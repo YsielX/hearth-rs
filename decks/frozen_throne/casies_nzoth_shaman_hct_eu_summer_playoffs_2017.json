@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-09: Casie's N'zoth Shaman - HCT EU Summer Playoffs 2017",
+  "class": "shaman",
+  "hero_power": "HERO_02bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "nzoth_deathrattle",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/casies-nzoth-shaman-hct-eu-summer-playoffs-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Casie's N'zoth Shaman - HCT EU Summer Playoffs 2017",
+  "source_published": "2017-09-03",
+  "source_cards": [
+    {
+      "name": "Devolve",
+      "count": 2
+    },
+    {
+      "name": "Jade Claws",
+      "count": 2
+    },
+    {
+      "name": "Maelstrom Portal",
+      "count": 2
+    },
+    {
+      "name": "Hex",
+      "count": 2
+    },
+    {
+      "name": "Hot Spring Guardian",
+      "count": 2
+    },
+    {
+      "name": "Jade Lightning",
+      "count": 2
+    },
+    {
+      "name": "Lightning Storm",
+      "count": 2
+    },
+    {
+      "name": "Jade Spirit",
+      "count": 2
+    },
+    {
+      "name": "Jinyu Waterspeaker",
+      "count": 2
+    },
+    {
+      "name": "Volcano",
+      "count": 2
+    },
+    {
+      "name": "Voodoo Hexxer",
+      "count": 2
+    },
+    {
+      "name": "White Eyes",
+      "count": 1
+    },
+    {
+      "name": "Aya Blackpaw",
+      "count": 1
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 2
+    },
+    {
+      "name": "Stonehill Defender",
+      "count": 2
+    },
+    {
+      "name": "Cairne Bloodhoof",
+      "count": 1
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CFM_696",
+    "CFM_696",
+    "CFM_717",
+    "CFM_717",
+    "KAR_073",
+    "KAR_073",
+    "EX1_246",
+    "EX1_246",
+    "UNG_938",
+    "UNG_938",
+    "CFM_707",
+    "CFM_707",
+    "EX1_259",
+    "EX1_259",
+    "CFM_715",
+    "CFM_715",
+    "CFM_061",
+    "CFM_061",
+    "UNG_025",
+    "UNG_025",
+    "ICC_088",
+    "ICC_088",
+    "CFM_324",
+    "CFM_902",
+    "EX1_007",
+    "EX1_007",
+    "UNG_072",
+    "UNG_072",
+    "EX1_110",
+    "OG_133"
+  ]
+}

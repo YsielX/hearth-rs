@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2017-08: Updated: Kolento's KFT Midrange Bonemare Plague Druid",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "midrange",
+  "strategy": "midrange",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/kolentos-kft-midrange-bonemare-plague-druid/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Updated: Kolento's KFT Midrange Bonemare Plague Druid",
+  "source_published": "2017-08-11",
+  "source_cards": [
+    {
+      "name": "Innervate",
+      "count": 2
+    },
+    {
+      "name": "Mark of the Lotus",
+      "count": 2
+    },
+    {
+      "name": "Druid of the Swarm",
+      "count": 2
+    },
+    {
+      "name": "Power of the Wild",
+      "count": 2
+    },
+    {
+      "name": "Wild Growth",
+      "count": 2
+    },
+    {
+      "name": "Wrath",
+      "count": 2
+    },
+    {
+      "name": "Crypt Lord",
+      "count": 1
+    },
+    {
+      "name": "Fandral Staghelm",
+      "count": 1
+    },
+    {
+      "name": "Mire Keeper",
+      "count": 2
+    },
+    {
+      "name": "Strongshell Scavenger",
+      "count": 2
+    },
+    {
+      "name": "Living Mana",
+      "count": 1
+    },
+    {
+      "name": "Nourish",
+      "count": 2
+    },
+    {
+      "name": "Spreading Plague",
+      "count": 2
+    },
+    {
+      "name": "Malfurion the Pestilent",
+      "count": 1
+    },
+    {
+      "name": "Ultimate Infestation",
+      "count": 2
+    },
+    {
+      "name": "Crazed Alchemist",
+      "count": 1
+    },
+    {
+      "name": "Tar Creeper",
+      "count": 1
+    },
+    {
+      "name": "Bonemare",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_169",
+    "EX1_169",
+    "CFM_614",
+    "CFM_614",
+    "ICC_051",
+    "ICC_051",
+    "EX1_160",
+    "EX1_160",
+    "CS2_013",
+    "CS2_013",
+    "EX1_154",
+    "EX1_154",
+    "ICC_808",
+    "OG_044",
+    "OG_202",
+    "OG_202",
+    "ICC_807",
+    "ICC_807",
+    "UNG_111",
+    "EX1_164",
+    "EX1_164",
+    "ICC_054",
+    "ICC_054",
+    "ICC_832",
+    "ICC_085",
+    "ICC_085",
+    "EX1_059",
+    "UNG_928",
+    "ICC_705",
+    "ICC_705"
+  ]
+}

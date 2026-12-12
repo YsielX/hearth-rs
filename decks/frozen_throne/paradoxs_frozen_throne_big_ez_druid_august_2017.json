@@ -1,0 +1,136 @@
+{
+  "name": "Ladder 2017-08: Paradox's Frozen Throne Big EZ Druid (August 2017)",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "ramp",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/paradoxs-frozen-throne-big-ez-druid-august-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Paradox's Frozen Throne Big EZ Druid (August 2017)",
+  "source_published": "2017-08-18",
+  "source_cards": [
+    {
+      "name": "Innervate",
+      "count": 2
+    },
+    {
+      "name": "Wild Growth",
+      "count": 2
+    },
+    {
+      "name": "Wrath",
+      "count": 2
+    },
+    {
+      "name": "Jade Blossom",
+      "count": 1
+    },
+    {
+      "name": "Swipe",
+      "count": 2
+    },
+    {
+      "name": "Mire Keeper",
+      "count": 2
+    },
+    {
+      "name": "Nourish",
+      "count": 2
+    },
+    {
+      "name": "Moonglade Portal",
+      "count": 2
+    },
+    {
+      "name": "Spreading Plague",
+      "count": 1
+    },
+    {
+      "name": "Malfurion the Pestilent",
+      "count": 1
+    },
+    {
+      "name": "Ultimate Infestation",
+      "count": 2
+    },
+    {
+      "name": "Gluttonous Ooze",
+      "count": 1
+    },
+    {
+      "name": "The Black Knight",
+      "count": 1
+    },
+    {
+      "name": "Barnes",
+      "count": 1
+    },
+    {
+      "name": "Medivh, the Guardian",
+      "count": 1
+    },
+    {
+      "name": "Primordial Drake",
+      "count": 2
+    },
+    {
+      "name": "The Lich King",
+      "count": 1
+    },
+    {
+      "name": "Ysera",
+      "count": 1
+    },
+    {
+      "name": "Deathwing",
+      "count": 1
+    },
+    {
+      "name": "Deathwing, Dragonlord",
+      "count": 1
+    },
+    {
+      "name": "Y'Shaarj, Rage Unbound",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_169",
+    "EX1_169",
+    "CS2_013",
+    "CS2_013",
+    "EX1_154",
+    "EX1_154",
+    "CFM_713",
+    "CS2_012",
+    "CS2_012",
+    "OG_202",
+    "OG_202",
+    "EX1_164",
+    "EX1_164",
+    "KAR_075",
+    "KAR_075",
+    "ICC_054",
+    "ICC_832",
+    "ICC_085",
+    "ICC_085",
+    "UNG_946",
+    "EX1_002",
+    "KAR_114",
+    "KAR_097",
+    "UNG_848",
+    "UNG_848",
+    "ICC_314",
+    "EX1_572",
+    "NEW1_030",
+    "OG_317",
+    "OG_042"
+  ]
+}

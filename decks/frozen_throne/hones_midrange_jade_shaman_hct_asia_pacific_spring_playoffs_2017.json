@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2017-06: Hone's Midrange Jade Shaman – HCT Asia-Pacific Spring Playoffs 2017",
+  "class": "shaman",
+  "hero_power": "HERO_02bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "jade",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/hones-midrange-jade-shaman-hct-asia-pacific-spring-playoffs-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Hone's Midrange Jade Shaman – HCT Asia-Pacific Spring Playoffs 2017",
+  "source_published": "2017-06-04",
+  "source_cards": [
+    {
+      "name": "Lightning Bolt",
+      "count": 1
+    },
+    {
+      "name": "Devolve",
+      "count": 2
+    },
+    {
+      "name": "Jade Claws",
+      "count": 2
+    },
+    {
+      "name": "Maelstrom Portal",
+      "count": 2
+    },
+    {
+      "name": "Spirit Echo",
+      "count": 2
+    },
+    {
+      "name": "Hex",
+      "count": 2
+    },
+    {
+      "name": "Hot Spring Guardian",
+      "count": 1
+    },
+    {
+      "name": "Jade Lightning",
+      "count": 2
+    },
+    {
+      "name": "Mana Tide Totem",
+      "count": 2
+    },
+    {
+      "name": "Jade Spirit",
+      "count": 2
+    },
+    {
+      "name": "Jinyu Waterspeaker",
+      "count": 2
+    },
+    {
+      "name": "Bloodlust",
+      "count": 1
+    },
+    {
+      "name": "Volcano",
+      "count": 2
+    },
+    {
+      "name": "Aya Blackpaw",
+      "count": 1
+    },
+    {
+      "name": "Jade Chieftain",
+      "count": 1
+    },
+    {
+      "name": "Thing from Below",
+      "count": 2
+    },
+    {
+      "name": "Stonehill Defender",
+      "count": 2
+    },
+    {
+      "name": "Harrison Jones",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_238",
+    "CFM_696",
+    "CFM_696",
+    "CFM_717",
+    "CFM_717",
+    "KAR_073",
+    "KAR_073",
+    "UNG_956",
+    "UNG_956",
+    "EX1_246",
+    "EX1_246",
+    "UNG_938",
+    "CFM_707",
+    "CFM_707",
+    "EX1_575",
+    "EX1_575",
+    "CFM_715",
+    "CFM_715",
+    "CFM_061",
+    "CFM_061",
+    "CS2_046",
+    "UNG_025",
+    "UNG_025",
+    "CFM_902",
+    "CFM_312",
+    "OG_028",
+    "OG_028",
+    "UNG_072",
+    "UNG_072",
+    "EX1_558"
+  ]
+}

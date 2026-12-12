@@ -1,0 +1,172 @@
+{
+  "name": "Ladder 2016-06: Shoop's ONOG 2016 Feature #3 Renolock",
+  "class": "warlock",
+  "hero_power": "HERO_07bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/shoops-onog-2016-feature-3-renolock/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Shoop's ONOG 2016 Feature #3 Renolock",
+  "source_published": "2016-06-06",
+  "source_cards": [
+    {
+      "name": "Mortal Coil",
+      "count": 1
+    },
+    {
+      "name": "Power Overwhelming",
+      "count": 1
+    },
+    {
+      "name": "Soulfire",
+      "count": 1
+    },
+    {
+      "name": "Dark Peddler",
+      "count": 1
+    },
+    {
+      "name": "Demonwrath",
+      "count": 1
+    },
+    {
+      "name": "Hellfire",
+      "count": 1
+    },
+    {
+      "name": "Imp Gang Boss",
+      "count": 1
+    },
+    {
+      "name": "Shadow Bolt",
+      "count": 1
+    },
+    {
+      "name": "Shadowflame",
+      "count": 1
+    },
+    {
+      "name": "Siphon Soul",
+      "count": 1
+    },
+    {
+      "name": "Twisting Nether",
+      "count": 1
+    },
+    {
+      "name": "Abusive Sergeant",
+      "count": 1
+    },
+    {
+      "name": "Acidic Swamp Ooze",
+      "count": 1
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    },
+    {
+      "name": "Earthen Ring Farseer",
+      "count": 1
+    },
+    {
+      "name": "Big Game Hunter",
+      "count": 1
+    },
+    {
+      "name": "Defender of Argus",
+      "count": 1
+    },
+    {
+      "name": "Refreshment Vendor",
+      "count": 1
+    },
+    {
+      "name": "Sen'jin Shieldmasta",
+      "count": 1
+    },
+    {
+      "name": "Spellbreaker",
+      "count": 1
+    },
+    {
+      "name": "Twilight Drake",
+      "count": 1
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Faceless Manipulator",
+      "count": 1
+    },
+    {
+      "name": "Leeroy Jenkins",
+      "count": 1
+    },
+    {
+      "name": "Stampeding Kodo",
+      "count": 1
+    },
+    {
+      "name": "Reno Jackson",
+      "count": 1
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros the Firelord",
+      "count": 1
+    },
+    {
+      "name": "Alexstrasza",
+      "count": 1
+    },
+    {
+      "name": "Mountain Giant",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_302",
+    "EX1_316",
+    "EX1_308",
+    "LOE_023",
+    "BRM_005",
+    "CS2_062",
+    "BRM_006",
+    "CS2_057",
+    "EX1_303",
+    "EX1_309",
+    "EX1_312",
+    "CS2_188",
+    "EX1_066",
+    "LOE_077",
+    "CS2_117",
+    "EX1_005",
+    "EX1_093",
+    "AT_111",
+    "CS2_179",
+    "EX1_048",
+    "EX1_043",
+    "BRM_028",
+    "EX1_564",
+    "EX1_116",
+    "NEW1_041",
+    "LOE_011",
+    "EX1_016",
+    "EX1_298",
+    "EX1_561",
+    "EX1_105"
+  ]
+}

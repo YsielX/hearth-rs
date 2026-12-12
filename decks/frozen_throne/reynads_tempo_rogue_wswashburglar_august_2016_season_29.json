@@ -1,0 +1,116 @@
+{
+  "name": "Ladder 2016-08: Reynad's Tempo Rogue w/Swashburglar (August 2016, Season 29)",
+  "class": "rogue",
+  "hero_power": "HERO_03bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "tempo",
+  "strategy": "tempo",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/reynads-tempo-rogue-wswashburglar-august-2016-season-29/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Reynad's Tempo Rogue w/Swashburglar (August 2016, Season 29)",
+  "source_published": "2016-08-31",
+  "source_cards": [
+    {
+      "name": "Backstab",
+      "count": 2
+    },
+    {
+      "name": "Bladed Cultist",
+      "count": 2
+    },
+    {
+      "name": "Buccaneer",
+      "count": 2
+    },
+    {
+      "name": "Cold Blood",
+      "count": 2
+    },
+    {
+      "name": "Swashburglar",
+      "count": 2
+    },
+    {
+      "name": "Defias Ringleader",
+      "count": 2
+    },
+    {
+      "name": "Eviscerate",
+      "count": 2
+    },
+    {
+      "name": "Undercity Huckster",
+      "count": 2
+    },
+    {
+      "name": "SI:7 Agent",
+      "count": 2
+    },
+    {
+      "name": "Xaril, Poisoned Mind",
+      "count": 1
+    },
+    {
+      "name": "Abusive Sergeant",
+      "count": 2
+    },
+    {
+      "name": "Argent Squire",
+      "count": 2
+    },
+    {
+      "name": "Southsea Deckhand",
+      "count": 2
+    },
+    {
+      "name": "Argent Horserider",
+      "count": 2
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    },
+    {
+      "name": "Leeroy Jenkins",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_072",
+    "CS2_072",
+    "OG_070",
+    "OG_070",
+    "AT_029",
+    "AT_029",
+    "CS2_073",
+    "CS2_073",
+    "KAR_069",
+    "KAR_069",
+    "EX1_131",
+    "EX1_131",
+    "EX1_124",
+    "EX1_124",
+    "OG_330",
+    "OG_330",
+    "EX1_134",
+    "EX1_134",
+    "OG_080",
+    "CS2_188",
+    "CS2_188",
+    "EX1_008",
+    "EX1_008",
+    "CS2_146",
+    "CS2_146",
+    "AT_087",
+    "AT_087",
+    "EX1_284",
+    "EX1_284",
+    "EX1_116"
+  ]
+}

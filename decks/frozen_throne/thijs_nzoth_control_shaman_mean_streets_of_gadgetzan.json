@@ -1,0 +1,136 @@
+{
+  "name": "Ladder 2016-12: Thijs' N'Zoth Control Shaman - Mean Streets of Gadgetzan",
+  "class": "shaman",
+  "hero_power": "HERO_02bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "nzoth_deathrattle",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/thijs-nzoth-control-shaman-mean-streets-of-gadgetzan/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Thijs' N'Zoth Control Shaman - Mean Streets of Gadgetzan",
+  "source_published": "2016-12-03",
+  "source_cards": [
+    {
+      "name": "Lightning Bolt",
+      "count": 2
+    },
+    {
+      "name": "Spirit Claws",
+      "count": 2
+    },
+    {
+      "name": "Ancestral Spirit",
+      "count": 2
+    },
+    {
+      "name": "Lava Shock",
+      "count": 2
+    },
+    {
+      "name": "Maelstrom Portal",
+      "count": 2
+    },
+    {
+      "name": "Elemental Destruction",
+      "count": 2
+    },
+    {
+      "name": "Healing Wave",
+      "count": 1
+    },
+    {
+      "name": "Hex",
+      "count": 2
+    },
+    {
+      "name": "Lightning Storm",
+      "count": 2
+    },
+    {
+      "name": "Mana Tide Totem",
+      "count": 2
+    },
+    {
+      "name": "Jinyu Waterspeaker",
+      "count": 1
+    },
+    {
+      "name": "Hallazeal the Ascended",
+      "count": 1
+    },
+    {
+      "name": "White Eyes",
+      "count": 1
+    },
+    {
+      "name": "Thing from Below",
+      "count": 1
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Infested Tauren",
+      "count": 1
+    },
+    {
+      "name": "Azure Drake",
+      "count": 1
+    },
+    {
+      "name": "Barnes",
+      "count": 1
+    },
+    {
+      "name": "Cairne Bloodhoof",
+      "count": 1
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_238",
+    "EX1_238",
+    "KAR_063",
+    "KAR_063",
+    "CS2_038",
+    "CS2_038",
+    "BRM_011",
+    "BRM_011",
+    "KAR_073",
+    "KAR_073",
+    "AT_051",
+    "AT_051",
+    "AT_048",
+    "EX1_246",
+    "EX1_246",
+    "EX1_259",
+    "EX1_259",
+    "EX1_575",
+    "EX1_575",
+    "CFM_061",
+    "OG_209",
+    "CFM_324",
+    "OG_028",
+    "EX1_012",
+    "OG_249",
+    "EX1_284",
+    "KAR_114",
+    "EX1_110",
+    "EX1_016",
+    "OG_133"
+  ]
+}

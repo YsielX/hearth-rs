@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2017-08: Frodan's KFT Meat Wagon Warlock",
+  "class": "warlock",
+  "hero_power": "HERO_07bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "midrange",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/frodans-kft-meat-wagon-warlock/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Frodan's KFT Meat Wagon Warlock",
+  "source_published": "2017-08-12",
+  "source_cards": [
+    {
+      "name": "Mortal Coil",
+      "count": 2
+    },
+    {
+      "name": "Voidwalker",
+      "count": 2
+    },
+    {
+      "name": "Defile",
+      "count": 2
+    },
+    {
+      "name": "Hellfire",
+      "count": 2
+    },
+    {
+      "name": "Bloodbloom",
+      "count": 2
+    },
+    {
+      "name": "Siphon Soul",
+      "count": 1
+    },
+    {
+      "name": "Despicable Dreadlord",
+      "count": 2
+    },
+    {
+      "name": "Tar Lurker",
+      "count": 2
+    },
+    {
+      "name": "Abyssal Enforcer",
+      "count": 2
+    },
+    {
+      "name": "Twisting Nether",
+      "count": 1
+    },
+    {
+      "name": "Bloodreaver Gul'dan",
+      "count": 1
+    },
+    {
+      "name": "DOOM!",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 2
+    },
+    {
+      "name": "Tainted Zealot",
+      "count": 1
+    },
+    {
+      "name": "Earthen Ring Farseer",
+      "count": 1
+    },
+    {
+      "name": "Street Trickster",
+      "count": 1
+    },
+    {
+      "name": "Meat Wagon",
+      "count": 2
+    },
+    {
+      "name": "Validated Doomsayer",
+      "count": 2
+    },
+    {
+      "name": "Medivh, the Guardian",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_302",
+    "EX1_302",
+    "CS2_065",
+    "CS2_065",
+    "ICC_041",
+    "ICC_041",
+    "CS2_062",
+    "CS2_062",
+    "UNG_832",
+    "UNG_832",
+    "EX1_309",
+    "ICC_075",
+    "ICC_075",
+    "UNG_049",
+    "UNG_049",
+    "CFM_751",
+    "CFM_751",
+    "EX1_312",
+    "ICC_831",
+    "OG_239",
+    "NEW1_021",
+    "NEW1_021",
+    "ICC_913",
+    "CS2_117",
+    "CFM_039",
+    "ICC_812",
+    "ICC_812",
+    "OG_200",
+    "OG_200",
+    "KAR_097"
+  ]
+}

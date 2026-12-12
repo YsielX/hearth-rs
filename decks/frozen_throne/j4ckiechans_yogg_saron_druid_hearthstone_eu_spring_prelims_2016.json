@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2016-05: J4CKIECHAN's Yogg-Saron Druid - Hearthstone EU Spring Prelims 2016",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "midrange",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/j4ckiechans-yogg-saron-druid-hearthstone-eu-spring-prelims-2016/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "J4CKIECHAN's Yogg-Saron Druid - Hearthstone EU Spring Prelims 2016",
+  "source_published": "2016-05-14",
+  "source_cards": [
+    {
+      "name": "Innervate",
+      "count": 2
+    },
+    {
+      "name": "Living Roots",
+      "count": 2
+    },
+    {
+      "name": "Raven Idol",
+      "count": 2
+    },
+    {
+      "name": "Power of the Wild",
+      "count": 2
+    },
+    {
+      "name": "Wild Growth",
+      "count": 2
+    },
+    {
+      "name": "Wrath",
+      "count": 2
+    },
+    {
+      "name": "Feral Rage",
+      "count": 2
+    },
+    {
+      "name": "Savage Roar",
+      "count": 2
+    },
+    {
+      "name": "Soul of the Forest",
+      "count": 1
+    },
+    {
+      "name": "Swipe",
+      "count": 2
+    },
+    {
+      "name": "Fandral Staghelm",
+      "count": 1
+    },
+    {
+      "name": "Mire Keeper",
+      "count": 2
+    },
+    {
+      "name": "Force of Nature",
+      "count": 2
+    },
+    {
+      "name": "Nourish",
+      "count": 2
+    },
+    {
+      "name": "Wisps of the Old Gods",
+      "count": 1
+    },
+    {
+      "name": "Violet Teacher",
+      "count": 2
+    },
+    {
+      "name": "Yogg-Saron, Hope's End",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_169",
+    "EX1_169",
+    "AT_037",
+    "AT_037",
+    "LOE_115",
+    "LOE_115",
+    "EX1_160",
+    "EX1_160",
+    "CS2_013",
+    "CS2_013",
+    "EX1_154",
+    "EX1_154",
+    "OG_047",
+    "OG_047",
+    "CS2_011",
+    "CS2_011",
+    "EX1_158",
+    "CS2_012",
+    "CS2_012",
+    "OG_044",
+    "OG_202",
+    "OG_202",
+    "EX1_571",
+    "EX1_571",
+    "EX1_164",
+    "EX1_164",
+    "OG_195",
+    "NEW1_026",
+    "NEW1_026",
+    "OG_134"
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "name": "Ladder 2017-08: 22-3 (88%) from rank 4 to Legend - Control Paladin",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/22-3-88-from-rank-4-to-legend-control-paladin/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "22-3 (88%) from rank 4 to Legend - Control Paladin",
+  "source_published": "2017-08-12",
+  "source_cards": [
+    {
+      "name": "Righteous Protector",
+      "count": 2
+    },
+    {
+      "name": "Equality",
+      "count": 2
+    },
+    {
+      "name": "Hydrologist",
+      "count": 2
+    },
+    {
+      "name": "Aldor Peacekeeper",
+      "count": 2
+    },
+    {
+      "name": "Consecration",
+      "count": 2
+    },
+    {
+      "name": "Wickerflame Burnbristle",
+      "count": 1
+    },
+    {
+      "name": "Ivory Knight",
+      "count": 1
+    },
+    {
+      "name": "Truesilver Champion",
+      "count": 2
+    },
+    {
+      "name": "Spikeridged Steed",
+      "count": 2
+    },
+    {
+      "name": "Lay on Hands",
+      "count": 1
+    },
+    {
+      "name": "Sunkeeper Tarim",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros, Lightlord",
+      "count": 1
+    },
+    {
+      "name": "Tirion Fordring",
+      "count": 1
+    },
+    {
+      "name": "Uther of the Ebon Blade",
+      "count": 1
+    },
+    {
+      "name": "Wild Pyromancer",
+      "count": 2
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 1
+    },
+    {
+      "name": "Stonehill Defender",
+      "count": 2
+    },
+    {
+      "name": "Arfus",
+      "count": 1
+    },
+    {
+      "name": "Bonemare",
+      "count": 1
+    },
+    {
+      "name": "The Lich King",
+      "count": 1
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "ICC_038",
+    "ICC_038",
+    "EX1_619",
+    "EX1_619",
+    "UNG_011",
+    "UNG_011",
+    "EX1_382",
+    "EX1_382",
+    "CS2_093",
+    "CS2_093",
+    "CFM_815",
+    "KAR_057",
+    "CS2_097",
+    "CS2_097",
+    "UNG_952",
+    "UNG_952",
+    "EX1_354",
+    "UNG_015",
+    "OG_229",
+    "EX1_383",
+    "ICC_829",
+    "NEW1_020",
+    "NEW1_020",
+    "EX1_007",
+    "UNG_072",
+    "UNG_072",
+    "ICC_854",
+    "ICC_705",
+    "ICC_314",
+    "OG_133"
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2016-05: Brian Kibler's N'Zoth Dragon Priest (May 2016, Season 26)",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "nzoth_deathrattle",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/brian-kiblers-dragon-priest-may-2016-season-26/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Brian Kibler's N'Zoth Dragon Priest (May 2016, Season 26)",
+  "source_published": "2016-05-20",
+  "source_cards": [
+    {
+      "name": "Power Word: Shield",
+      "count": 2
+    },
+    {
+      "name": "Twilight Whelp",
+      "count": 2
+    },
+    {
+      "name": "Museum Curator",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 2
+    },
+    {
+      "name": "Wyrmrest Agent",
+      "count": 2
+    },
+    {
+      "name": "Holy Nova",
+      "count": 2
+    },
+    {
+      "name": "Shifting Shade",
+      "count": 1
+    },
+    {
+      "name": "Entomb",
+      "count": 1
+    },
+    {
+      "name": "Blackwing Technician",
+      "count": 2
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    },
+    {
+      "name": "Twilight Guardian",
+      "count": 2
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    },
+    {
+      "name": "Blackwing Corruptor",
+      "count": 2
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "Chillmaw",
+      "count": 1
+    },
+    {
+      "name": "Ysera",
+      "count": 1
+    },
+    {
+      "name": "Deathwing, Dragonlord",
+      "count": 1
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_004",
+    "CS2_004",
+    "BRM_004",
+    "BRM_004",
+    "LOE_006",
+    "LOE_006",
+    "EX1_622",
+    "EX1_622",
+    "CS2_234",
+    "CS2_234",
+    "AT_116",
+    "AT_116",
+    "CS1_112",
+    "CS1_112",
+    "OG_335",
+    "LOE_104",
+    "BRM_033",
+    "BRM_033",
+    "LOE_077",
+    "AT_017",
+    "AT_017",
+    "EX1_284",
+    "EX1_284",
+    "BRM_034",
+    "BRM_034",
+    "EX1_016",
+    "AT_123",
+    "EX1_572",
+    "OG_317",
+    "OG_133"
+  ]
+}

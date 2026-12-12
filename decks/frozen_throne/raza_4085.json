@@ -1,0 +1,172 @@
+{
+  "name": "Ladder 2017-08: Raza #4085",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/raza-4085/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Raza #4085",
+  "source_published": "2017-08-22",
+  "source_cards": [
+    {
+      "name": "Northshire Cleric",
+      "count": 1
+    },
+    {
+      "name": "Potion of Madness",
+      "count": 1
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 1
+    },
+    {
+      "name": "Radiant Elemental",
+      "count": 1
+    },
+    {
+      "name": "Shadow Visions",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 1
+    },
+    {
+      "name": "Curious Glimmerroot",
+      "count": 1
+    },
+    {
+      "name": "Holy Nova",
+      "count": 1
+    },
+    {
+      "name": "Kabal Talonpriest",
+      "count": 1
+    },
+    {
+      "name": "Tortollan Shellraiser",
+      "count": 1
+    },
+    {
+      "name": "Kazakus",
+      "count": 1
+    },
+    {
+      "name": "Lyra the Sunshard",
+      "count": 1
+    },
+    {
+      "name": "Onyx Bishop",
+      "count": 1
+    },
+    {
+      "name": "Priest of the Feast",
+      "count": 1
+    },
+    {
+      "name": "Shifting Shade",
+      "count": 1
+    },
+    {
+      "name": "Dragonfire Potion",
+      "count": 1
+    },
+    {
+      "name": "Kabal Songstealer",
+      "count": 1
+    },
+    {
+      "name": "Raza the Chained",
+      "count": 1
+    },
+    {
+      "name": "Cabal Shadow Priest",
+      "count": 1
+    },
+    {
+      "name": "Free From Amber",
+      "count": 1
+    },
+    {
+      "name": "Shadowreaper Anduin",
+      "count": 1
+    },
+    {
+      "name": "Mind Control",
+      "count": 1
+    },
+    {
+      "name": "Obsidian Statue",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 1
+    },
+    {
+      "name": "Happy Ghoul",
+      "count": 1
+    },
+    {
+      "name": "Tar Creeper",
+      "count": 1
+    },
+    {
+      "name": "Arfus",
+      "count": 1
+    },
+    {
+      "name": "Medivh, the Guardian",
+      "count": 1
+    },
+    {
+      "name": "The Lich King",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_235",
+    "CFM_603",
+    "CS2_004",
+    "UNG_034",
+    "UNG_029",
+    "EX1_622",
+    "CS2_234",
+    "UNG_035",
+    "CS1_112",
+    "CFM_626",
+    "UNG_037",
+    "CFM_621",
+    "UNG_963",
+    "KAR_204",
+    "KAR_035",
+    "OG_335",
+    "CFM_662",
+    "CFM_657",
+    "CFM_020",
+    "EX1_091",
+    "UNG_854",
+    "ICC_830",
+    "CS1_113",
+    "ICC_214",
+    "NEW1_021",
+    "ICC_700",
+    "UNG_928",
+    "ICC_854",
+    "KAR_097",
+    "ICC_314"
+  ]
+}

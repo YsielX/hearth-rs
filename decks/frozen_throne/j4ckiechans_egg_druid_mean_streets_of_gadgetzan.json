@@ -1,0 +1,116 @@
+{
+  "name": "Ladder 2017-01: J4CKIECHAN's Egg Druid (January 2017, Season 34)",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/j4ckiechans-egg-druid-mean-streets-of-gadgetzan/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "J4CKIECHAN's Egg Druid (January 2017, Season 34)",
+  "source_published": "2017-01-31",
+  "source_cards": [
+    {
+      "name": "Enchanted Raven",
+      "count": 2
+    },
+    {
+      "name": "Living Roots",
+      "count": 2
+    },
+    {
+      "name": "Mark of the Lotus",
+      "count": 2
+    },
+    {
+      "name": "Mark of the Wild",
+      "count": 2
+    },
+    {
+      "name": "Mark of Y'Shaarj",
+      "count": 2
+    },
+    {
+      "name": "Power of the Wild",
+      "count": 2
+    },
+    {
+      "name": "Savage Roar",
+      "count": 2
+    },
+    {
+      "name": "Soul of the Forest",
+      "count": 2
+    },
+    {
+      "name": "Argent Squire",
+      "count": 2
+    },
+    {
+      "name": "Bloodsail Corsair",
+      "count": 2
+    },
+    {
+      "name": "Dragon Egg",
+      "count": 2
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Runic Egg",
+      "count": 2
+    },
+    {
+      "name": "Sir Finley Mrrgglton",
+      "count": 1
+    },
+    {
+      "name": "Lance Carrier",
+      "count": 2
+    },
+    {
+      "name": "Defender of Argus",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "KAR_300",
+    "KAR_300",
+    "AT_037",
+    "AT_037",
+    "CFM_614",
+    "CFM_614",
+    "CS2_009",
+    "CS2_009",
+    "OG_048",
+    "OG_048",
+    "EX1_160",
+    "EX1_160",
+    "CS2_011",
+    "CS2_011",
+    "EX1_158",
+    "EX1_158",
+    "EX1_008",
+    "EX1_008",
+    "NEW1_025",
+    "NEW1_025",
+    "BRM_022",
+    "BRM_022",
+    "CFM_637",
+    "KAR_029",
+    "KAR_029",
+    "LOE_076",
+    "AT_084",
+    "AT_084",
+    "EX1_093",
+    "EX1_093"
+  ]
+}

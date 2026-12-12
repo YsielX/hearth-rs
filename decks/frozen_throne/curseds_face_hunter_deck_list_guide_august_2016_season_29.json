@@ -1,0 +1,116 @@
+{
+  "name": "Ladder 2016-08: Cursed's Face Hunter Deck List Guide (August 2016, Season 29)",
+  "class": "hunter",
+  "hero_power": "HERO_05bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/curseds-face-hunter-deck-list-guide-august-2016-season-29/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Cursed's Face Hunter Deck List Guide (August 2016, Season 29)",
+  "source_published": "2016-08-24",
+  "source_cards": [
+    {
+      "name": "Fiery Bat",
+      "count": 2
+    },
+    {
+      "name": "Explosive Trap",
+      "count": 2
+    },
+    {
+      "name": "Kindly Grandmother",
+      "count": 2
+    },
+    {
+      "name": "Quick Shot",
+      "count": 2
+    },
+    {
+      "name": "Animal Companion",
+      "count": 2
+    },
+    {
+      "name": "Eaglehorn Bow",
+      "count": 2
+    },
+    {
+      "name": "Kill Command",
+      "count": 2
+    },
+    {
+      "name": "Unleash the Hounds",
+      "count": 1
+    },
+    {
+      "name": "Abusive Sergeant",
+      "count": 2
+    },
+    {
+      "name": "Argent Squire",
+      "count": 2
+    },
+    {
+      "name": "Worgen Infiltrator",
+      "count": 2
+    },
+    {
+      "name": "Dire Wolf Alpha",
+      "count": 2
+    },
+    {
+      "name": "Knife Juggler",
+      "count": 2
+    },
+    {
+      "name": "Argent Horserider",
+      "count": 2
+    },
+    {
+      "name": "Wolfrider",
+      "count": 2
+    },
+    {
+      "name": "Leeroy Jenkins",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_179",
+    "OG_179",
+    "EX1_610",
+    "EX1_610",
+    "KAR_005",
+    "KAR_005",
+    "BRM_013",
+    "BRM_013",
+    "NEW1_031",
+    "NEW1_031",
+    "EX1_536",
+    "EX1_536",
+    "EX1_539",
+    "EX1_539",
+    "EX1_538",
+    "CS2_188",
+    "CS2_188",
+    "EX1_008",
+    "EX1_008",
+    "EX1_010",
+    "EX1_010",
+    "EX1_162",
+    "EX1_162",
+    "NEW1_019",
+    "NEW1_019",
+    "AT_087",
+    "AT_087",
+    "CS2_124",
+    "CS2_124",
+    "EX1_116"
+  ]
+}

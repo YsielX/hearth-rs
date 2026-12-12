@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2016-08: Kripp's Storming Stormwind (1 Billion Damage) Priest",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/kripps-storming-stormwind-1-billion-damage-priest/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Kripp's Storming Stormwind (1 Billion Damage) Priest",
+  "source_published": "2016-08-04",
+  "source_cards": [
+    {
+      "name": "Silence",
+      "count": 2
+    },
+    {
+      "name": "Inner Fire",
+      "count": 2
+    },
+    {
+      "name": "Power Word: Glory",
+      "count": 2
+    },
+    {
+      "name": "Divine Spirit",
+      "count": 2
+    },
+    {
+      "name": "Mass Dispel",
+      "count": 2
+    },
+    {
+      "name": "Entomb",
+      "count": 2
+    },
+    {
+      "name": "Bloodsail Corsair",
+      "count": 2
+    },
+    {
+      "name": "Lorewalker Cho",
+      "count": 1
+    },
+    {
+      "name": "Youthful Brewmaster",
+      "count": 2
+    },
+    {
+      "name": "Coldlight Oracle",
+      "count": 2
+    },
+    {
+      "name": "Deathlord",
+      "count": 2
+    },
+    {
+      "name": "Ironbeak Owl",
+      "count": 2
+    },
+    {
+      "name": "Spellbreaker",
+      "count": 2
+    },
+    {
+      "name": "Faceless Manipulator",
+      "count": 2
+    },
+    {
+      "name": "Fel Reaver",
+      "count": 1
+    },
+    {
+      "name": "Bolf Ramshield",
+      "count": 1
+    },
+    {
+      "name": "Kel'Thuzad",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_332",
+    "EX1_332",
+    "CS1_129",
+    "CS1_129",
+    "AT_013",
+    "AT_013",
+    "CS2_236",
+    "CS2_236",
+    "EX1_626",
+    "EX1_626",
+    "LOE_104",
+    "LOE_104",
+    "NEW1_025",
+    "NEW1_025",
+    "EX1_100",
+    "EX1_049",
+    "EX1_049",
+    "EX1_050",
+    "EX1_050",
+    "FP1_009",
+    "FP1_009",
+    "CS2_203",
+    "CS2_203",
+    "EX1_048",
+    "EX1_048",
+    "EX1_564",
+    "EX1_564",
+    "GVG_016",
+    "AT_124",
+    "FP1_013"
+  ]
+}

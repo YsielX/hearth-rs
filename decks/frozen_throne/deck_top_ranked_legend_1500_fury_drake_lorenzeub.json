@@ -1,0 +1,148 @@
+{
+  "name": "Ladder 2017-08: Deck top ranked Legend 1500 Fury drake Lorenzeub",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/deck-top-ranked-legend-1500-fury-drake-lorenzeub/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Deck top ranked Legend 1500 Fury drake Lorenzeub",
+  "source_published": "2017-08-23",
+  "source_cards": [
+    {
+      "name": "Circle of Healing",
+      "count": 2
+    },
+    {
+      "name": "Northshire Cleric",
+      "count": 2
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 2
+    },
+    {
+      "name": "Shadow Visions",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 1
+    },
+    {
+      "name": "Holy Nova",
+      "count": 1
+    },
+    {
+      "name": "Auchenai Soulpriest",
+      "count": 2
+    },
+    {
+      "name": "Drakonid Operative",
+      "count": 2
+    },
+    {
+      "name": "Greater Healing Potion",
+      "count": 1
+    },
+    {
+      "name": "Lyra the Sunshard",
+      "count": 1
+    },
+    {
+      "name": "Priest of the Feast",
+      "count": 1
+    },
+    {
+      "name": "Dragonfire Potion",
+      "count": 2
+    },
+    {
+      "name": "Free From Amber",
+      "count": 1
+    },
+    {
+      "name": "Shadowreaper Anduin",
+      "count": 1
+    },
+    {
+      "name": "Obsidian Statue",
+      "count": 1
+    },
+    {
+      "name": "Wild Pyromancer",
+      "count": 1
+    },
+    {
+      "name": "Gluttonous Ooze",
+      "count": 1
+    },
+    {
+      "name": "Midnight Drake",
+      "count": 1
+    },
+    {
+      "name": "Cobalt Scalebane",
+      "count": 1
+    },
+    {
+      "name": "Elise the Trailblazer",
+      "count": 1
+    },
+    {
+      "name": "Bone Drake",
+      "count": 1
+    },
+    {
+      "name": "Book Wyrm",
+      "count": 1
+    },
+    {
+      "name": "Primordial Drake",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_621",
+    "EX1_621",
+    "CS2_235",
+    "CS2_235",
+    "CS2_004",
+    "CS2_004",
+    "UNG_029",
+    "EX1_622",
+    "CS2_234",
+    "CS1_112",
+    "EX1_591",
+    "EX1_591",
+    "CFM_605",
+    "CFM_605",
+    "CFM_604",
+    "UNG_963",
+    "KAR_035",
+    "CFM_662",
+    "CFM_662",
+    "UNG_854",
+    "ICC_830",
+    "ICC_214",
+    "NEW1_020",
+    "UNG_946",
+    "OG_320",
+    "ICC_029",
+    "UNG_851",
+    "ICC_027",
+    "KAR_033",
+    "UNG_848"
+  ]
+}

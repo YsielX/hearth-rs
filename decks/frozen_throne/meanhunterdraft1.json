@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2016-12: MeanHunterDraft#1",
+  "class": "hunter",
+  "hero_power": "HERO_05bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "aggro",
+  "strategy": "aggro",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/meanhunterdraft1/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "MeanHunterDraft#1",
+  "source_published": "2016-12-04",
+  "source_cards": [
+    {
+      "name": "Smuggler's Crate",
+      "count": 2
+    },
+    {
+      "name": "Alleycat",
+      "count": 2
+    },
+    {
+      "name": "Grimestreet Informant",
+      "count": 2
+    },
+    {
+      "name": "Kindly Grandmother",
+      "count": 2
+    },
+    {
+      "name": "Quick Shot",
+      "count": 2
+    },
+    {
+      "name": "Trogg Beastrager",
+      "count": 2
+    },
+    {
+      "name": "Animal Companion",
+      "count": 2
+    },
+    {
+      "name": "Grimestreet Smuggler",
+      "count": 2
+    },
+    {
+      "name": "Kill Command",
+      "count": 2
+    },
+    {
+      "name": "Rat Pack",
+      "count": 2
+    },
+    {
+      "name": "Shaky Zipgunner",
+      "count": 2
+    },
+    {
+      "name": "Dispatch Kodo",
+      "count": 2
+    },
+    {
+      "name": "Houndmaster",
+      "count": 2
+    },
+    {
+      "name": "Knuckles",
+      "count": 1
+    },
+    {
+      "name": "Savannah Highmane",
+      "count": 1
+    },
+    {
+      "name": "Call of the Wild",
+      "count": 1
+    },
+    {
+      "name": "Doppelgangster",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CFM_334",
+    "CFM_334",
+    "CFM_315",
+    "CFM_315",
+    "CFM_321",
+    "CFM_321",
+    "KAR_005",
+    "KAR_005",
+    "BRM_013",
+    "BRM_013",
+    "CFM_338",
+    "CFM_338",
+    "NEW1_031",
+    "NEW1_031",
+    "CFM_853",
+    "CFM_853",
+    "EX1_539",
+    "EX1_539",
+    "CFM_316",
+    "CFM_316",
+    "CFM_336",
+    "CFM_336",
+    "CFM_335",
+    "CFM_335",
+    "DS1_070",
+    "DS1_070",
+    "CFM_333",
+    "EX1_534",
+    "OG_211",
+    "CFM_668"
+  ]
+}

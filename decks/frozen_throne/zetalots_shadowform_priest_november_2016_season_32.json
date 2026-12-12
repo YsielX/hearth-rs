@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2016-11: Zetalot's Shadowform Priest (November 2016, Season 32)",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/zetalots-shadowform-priest-november-2016-season-32/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Zetalot's Shadowform Priest (November 2016, Season 32)",
+  "source_published": "2016-11-10",
+  "source_cards": [
+    {
+      "name": "Mind Vision",
+      "count": 2
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 2
+    },
+    {
+      "name": "Resurrect",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 1
+    },
+    {
+      "name": "Shadowform",
+      "count": 2
+    },
+    {
+      "name": "Thoughtsteal",
+      "count": 2
+    },
+    {
+      "name": "Holy Nova",
+      "count": 1
+    },
+    {
+      "name": "Priest of the Feast",
+      "count": 2
+    },
+    {
+      "name": "Excavated Evil",
+      "count": 2
+    },
+    {
+      "name": "Entomb",
+      "count": 2
+    },
+    {
+      "name": "Holy Fire",
+      "count": 2
+    },
+    {
+      "name": "Doomsayer",
+      "count": 2
+    },
+    {
+      "name": "Wild Pyromancer",
+      "count": 2
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Medivh, the Guardian",
+      "count": 1
+    },
+    {
+      "name": "Arcane Giant",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_003",
+    "CS2_003",
+    "CS2_004",
+    "CS2_004",
+    "BRM_017",
+    "BRM_017",
+    "EX1_622",
+    "EX1_622",
+    "CS2_234",
+    "EX1_625",
+    "EX1_625",
+    "EX1_339",
+    "EX1_339",
+    "CS1_112",
+    "KAR_035",
+    "KAR_035",
+    "LOE_111",
+    "LOE_111",
+    "LOE_104",
+    "LOE_104",
+    "EX1_624",
+    "EX1_624",
+    "NEW1_021",
+    "NEW1_021",
+    "NEW1_020",
+    "NEW1_020",
+    "BRM_028",
+    "KAR_097",
+    "KAR_711",
+    "KAR_711"
+  ]
+}

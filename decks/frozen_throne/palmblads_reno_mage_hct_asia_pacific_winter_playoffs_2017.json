@@ -1,0 +1,172 @@
+{
+  "name": "Ladder 2017-02: Palmblad's Reno Mage - HCT Asia-Pacific Winter Playoffs 2017",
+  "class": "mage",
+  "hero_power": "HERO_08bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/palmblads-reno-mage-hct-asia-pacific-winter-playoffs-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Palmblad's Reno Mage - HCT Asia-Pacific Winter Playoffs 2017",
+  "source_published": "2017-02-25",
+  "source_cards": [
+    {
+      "name": "Arcane Blast",
+      "count": 1
+    },
+    {
+      "name": "Babbling Book",
+      "count": 1
+    },
+    {
+      "name": "Ice Lance",
+      "count": 1
+    },
+    {
+      "name": "Frostbolt",
+      "count": 1
+    },
+    {
+      "name": "Kabal Courier",
+      "count": 1
+    },
+    {
+      "name": "Arcane Intellect",
+      "count": 1
+    },
+    {
+      "name": "Forgotten Torch",
+      "count": 1
+    },
+    {
+      "name": "Ice Barrier",
+      "count": 1
+    },
+    {
+      "name": "Ice Block",
+      "count": 1
+    },
+    {
+      "name": "Manic Soulcaster",
+      "count": 1
+    },
+    {
+      "name": "Volcanic Potion",
+      "count": 1
+    },
+    {
+      "name": "Fireball",
+      "count": 1
+    },
+    {
+      "name": "Kazakus",
+      "count": 1
+    },
+    {
+      "name": "Polymorph",
+      "count": 1
+    },
+    {
+      "name": "Water Elemental",
+      "count": 1
+    },
+    {
+      "name": "Blizzard",
+      "count": 1
+    },
+    {
+      "name": "Archmage Antonidas",
+      "count": 1
+    },
+    {
+      "name": "Firelands Portal",
+      "count": 1
+    },
+    {
+      "name": "Flamestrike",
+      "count": 1
+    },
+    {
+      "name": "Acidic Swamp Ooze",
+      "count": 1
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Dirty Rat",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 1
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    },
+    {
+      "name": "Refreshment Vendor",
+      "count": 1
+    },
+    {
+      "name": "Azure Drake",
+      "count": 1
+    },
+    {
+      "name": "Burgly Bully",
+      "count": 1
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Reno Jackson",
+      "count": 1
+    },
+    {
+      "name": "Alexstrasza",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "AT_004",
+    "KAR_009",
+    "CS2_031",
+    "CS2_024",
+    "CFM_649",
+    "CS2_023",
+    "LOE_002",
+    "EX1_289",
+    "EX1_295",
+    "CFM_660",
+    "CFM_065",
+    "CS2_029",
+    "CFM_621",
+    "CS2_022",
+    "CS2_033",
+    "CS2_028",
+    "EX1_559",
+    "KAR_076",
+    "CS2_032",
+    "EX1_066",
+    "EX1_012",
+    "CFM_790",
+    "NEW1_021",
+    "LOE_077",
+    "AT_111",
+    "EX1_284",
+    "CFM_669",
+    "BRM_028",
+    "LOE_011",
+    "EX1_561"
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "name": "Ladder 2016-09: StrifeCro's Reno Dragon Warlock (September 2016, Season 30)",
+  "class": "warlock",
+  "hero_power": "HERO_07bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/strifecros-reno-dragon-warlock-september-2016-season-30/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "StrifeCro's Reno Dragon Warlock (September 2016, Season 30)",
+  "source_published": "2016-09-14",
+  "source_cards": [
+    {
+      "name": "Mortal Coil",
+      "count": 1
+    },
+    {
+      "name": "Power Overwhelming",
+      "count": 1
+    },
+    {
+      "name": "Dark Peddler",
+      "count": 1
+    },
+    {
+      "name": "Demonwrath",
+      "count": 1
+    },
+    {
+      "name": "Hellfire",
+      "count": 1
+    },
+    {
+      "name": "Imp Gang Boss",
+      "count": 1
+    },
+    {
+      "name": "Shadow Bolt",
+      "count": 1
+    },
+    {
+      "name": "Shadowflame",
+      "count": 1
+    },
+    {
+      "name": "Siphon Soul",
+      "count": 1
+    },
+    {
+      "name": "Twisting Nether",
+      "count": 1
+    },
+    {
+      "name": "Acidic Swamp Ooze",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 1
+    },
+    {
+      "name": "Sunfury Protector",
+      "count": 1
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    },
+    {
+      "name": "Earthen Ring Farseer",
+      "count": 1
+    },
+    {
+      "name": "Cult Apothecary",
+      "count": 1
+    },
+    {
+      "name": "Defender of Argus",
+      "count": 1
+    },
+    {
+      "name": "Refreshment Vendor",
+      "count": 1
+    },
+    {
+      "name": "Twilight Drake",
+      "count": 1
+    },
+    {
+      "name": "Twilight Guardian",
+      "count": 1
+    },
+    {
+      "name": "Azure Drake",
+      "count": 1
+    },
+    {
+      "name": "Blackwing Corruptor",
+      "count": 1
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Faceless Manipulator",
+      "count": 1
+    },
+    {
+      "name": "Leeroy Jenkins",
+      "count": 1
+    },
+    {
+      "name": "Book Wyrm",
+      "count": 1
+    },
+    {
+      "name": "Reno Jackson",
+      "count": 1
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "Chillmaw",
+      "count": 1
+    },
+    {
+      "name": "Alexstrasza",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_302",
+    "EX1_316",
+    "LOE_023",
+    "BRM_005",
+    "CS2_062",
+    "BRM_006",
+    "CS2_057",
+    "EX1_303",
+    "EX1_309",
+    "EX1_312",
+    "EX1_066",
+    "NEW1_021",
+    "EX1_058",
+    "LOE_077",
+    "CS2_117",
+    "OG_295",
+    "EX1_093",
+    "AT_111",
+    "EX1_043",
+    "AT_017",
+    "EX1_284",
+    "BRM_034",
+    "BRM_028",
+    "EX1_564",
+    "EX1_116",
+    "KAR_033",
+    "LOE_011",
+    "EX1_016",
+    "AT_123",
+    "EX1_561"
+  ]
+}

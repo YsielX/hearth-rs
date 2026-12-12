@@ -1,0 +1,116 @@
+{
+  "name": "Ladder 2016-09: Tom's Legend Medivh's Valet Aggro Freeze Mage Deck List Guide (September 2016, Season 30)",
+  "class": "mage",
+  "hero_power": "HERO_08bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "freeze",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/toms-legend-medivhs-valet-aggro-freeze-mage-deck-list-guide-september-2016-season-30/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Tom's Legend Medivh's Valet Aggro Freeze Mage Deck List Guide (September 2016, Season 30)",
+  "source_published": "2016-09-23",
+  "source_cards": [
+    {
+      "name": "Ice Lance",
+      "count": 2
+    },
+    {
+      "name": "Mana Wyrm",
+      "count": 2
+    },
+    {
+      "name": "Mirror Image",
+      "count": 2
+    },
+    {
+      "name": "Frostbolt",
+      "count": 2
+    },
+    {
+      "name": "Medivh's Valet",
+      "count": 2
+    },
+    {
+      "name": "Sorcerer's Apprentice",
+      "count": 2
+    },
+    {
+      "name": "Arcane Intellect",
+      "count": 2
+    },
+    {
+      "name": "Forgotten Torch",
+      "count": 2
+    },
+    {
+      "name": "Frost Nova",
+      "count": 2
+    },
+    {
+      "name": "Ice Block",
+      "count": 2
+    },
+    {
+      "name": "Fireball",
+      "count": 2
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 1
+    },
+    {
+      "name": "Loot Hoarder",
+      "count": 2
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 2
+    },
+    {
+      "name": "Coldlight Oracle",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_031",
+    "CS2_031",
+    "NEW1_012",
+    "NEW1_012",
+    "CS2_027",
+    "CS2_027",
+    "CS2_024",
+    "CS2_024",
+    "KAR_092",
+    "KAR_092",
+    "EX1_608",
+    "EX1_608",
+    "CS2_023",
+    "CS2_023",
+    "LOE_002",
+    "LOE_002",
+    "CS2_026",
+    "CS2_026",
+    "EX1_295",
+    "EX1_295",
+    "CS2_029",
+    "CS2_029",
+    "EX1_012",
+    "NEW1_021",
+    "EX1_096",
+    "EX1_096",
+    "EX1_007",
+    "EX1_007",
+    "EX1_050",
+    "EX1_050"
+  ]
+}

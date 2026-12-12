@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2016-04: Darkwonyx's WotOG (Standard) Healadin Paladin",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/darkwonyxs-wotog-standard-healadin-paladin/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Darkwonyx's WotOG (Standard) Healadin Paladin",
+  "source_published": "2016-04-30",
+  "source_cards": [
+    {
+      "name": "Forbidden Healing",
+      "count": 1
+    },
+    {
+      "name": "Equality",
+      "count": 2
+    },
+    {
+      "name": "Aldor Peacekeeper",
+      "count": 2
+    },
+    {
+      "name": "Consecration",
+      "count": 2
+    },
+    {
+      "name": "Keeper of Uldaman",
+      "count": 2
+    },
+    {
+      "name": "Truesilver Champion",
+      "count": 2
+    },
+    {
+      "name": "Tuskarr Jouster",
+      "count": 2
+    },
+    {
+      "name": "Lay on Hands",
+      "count": 1
+    },
+    {
+      "name": "Guardian of Kings",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros, Lightlord",
+      "count": 1
+    },
+    {
+      "name": "Tirion Fordring",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 2
+    },
+    {
+      "name": "Wild Pyromancer",
+      "count": 2
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 2
+    },
+    {
+      "name": "Cult Apothecary",
+      "count": 2
+    },
+    {
+      "name": "Refreshment Vendor",
+      "count": 2
+    },
+    {
+      "name": "Justicar Trueheart",
+      "count": 1
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros the Firelord",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_198",
+    "EX1_619",
+    "EX1_619",
+    "EX1_382",
+    "EX1_382",
+    "CS2_093",
+    "CS2_093",
+    "LOE_017",
+    "LOE_017",
+    "CS2_097",
+    "CS2_097",
+    "AT_104",
+    "AT_104",
+    "EX1_354",
+    "CS2_088",
+    "OG_229",
+    "EX1_383",
+    "NEW1_021",
+    "NEW1_021",
+    "NEW1_020",
+    "NEW1_020",
+    "EX1_007",
+    "EX1_007",
+    "OG_295",
+    "OG_295",
+    "AT_111",
+    "AT_111",
+    "AT_132",
+    "EX1_016",
+    "EX1_298"
+  ]
+}

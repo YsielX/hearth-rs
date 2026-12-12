@@ -1,0 +1,132 @@
+{
+  "name": "Ladder 2016-05: XXXX's Dragon Druid - Hearthstone Americas Spring Prelims 2016",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "ramp",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/xxxxs-dragon-druid-hearthstone-americas-spring-prelims-2016/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "XXXX's Dragon Druid - Hearthstone Americas Spring Prelims 2016",
+  "source_published": "2016-05-20",
+  "source_cards": [
+    {
+      "name": "Innervate",
+      "count": 2
+    },
+    {
+      "name": "Living Roots",
+      "count": 2
+    },
+    {
+      "name": "Wild Growth",
+      "count": 2
+    },
+    {
+      "name": "Wrath",
+      "count": 2
+    },
+    {
+      "name": "Mulch",
+      "count": 1
+    },
+    {
+      "name": "Swipe",
+      "count": 2
+    },
+    {
+      "name": "Nourish",
+      "count": 1
+    },
+    {
+      "name": "Druid of the Claw",
+      "count": 2
+    },
+    {
+      "name": "Ancient of War",
+      "count": 2
+    },
+    {
+      "name": "Big Game Hunter",
+      "count": 1
+    },
+    {
+      "name": "Twilight Drake",
+      "count": 2
+    },
+    {
+      "name": "Twilight Guardian",
+      "count": 2
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    },
+    {
+      "name": "Blackwing Corruptor",
+      "count": 1
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Harrison Jones",
+      "count": 1
+    },
+    {
+      "name": "Chromaggus",
+      "count": 1
+    },
+    {
+      "name": "Malygos",
+      "count": 1
+    },
+    {
+      "name": "Ysera",
+      "count": 1
+    },
+    {
+      "name": "Deathwing, Dragonlord",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_169",
+    "EX1_169",
+    "AT_037",
+    "AT_037",
+    "CS2_013",
+    "CS2_013",
+    "EX1_154",
+    "EX1_154",
+    "AT_044",
+    "CS2_012",
+    "CS2_012",
+    "EX1_164",
+    "EX1_165",
+    "EX1_165",
+    "EX1_178",
+    "EX1_178",
+    "EX1_005",
+    "EX1_043",
+    "EX1_043",
+    "AT_017",
+    "AT_017",
+    "EX1_284",
+    "EX1_284",
+    "BRM_034",
+    "BRM_028",
+    "EX1_558",
+    "BRM_031",
+    "EX1_563",
+    "EX1_572",
+    "OG_317"
+  ]
+}

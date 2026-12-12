@@ -1,0 +1,172 @@
+{
+  "name": "Ladder 2016-05: Sjow's Top 10 Legend Push",
+  "class": "warlock",
+  "hero_power": "HERO_07bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/sjows-top-10-legend-push/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Sjow's Top 10 Legend Push",
+  "source_published": "2016-05-06",
+  "source_cards": [
+    {
+      "name": "Mortal Coil",
+      "count": 1
+    },
+    {
+      "name": "Dark Peddler",
+      "count": 1
+    },
+    {
+      "name": "Demonwrath",
+      "count": 1
+    },
+    {
+      "name": "Hellfire",
+      "count": 1
+    },
+    {
+      "name": "Imp Gang Boss",
+      "count": 1
+    },
+    {
+      "name": "Shadow Bolt",
+      "count": 1
+    },
+    {
+      "name": "Shadowflame",
+      "count": 1
+    },
+    {
+      "name": "Siphon Soul",
+      "count": 1
+    },
+    {
+      "name": "Usher of Souls",
+      "count": 1
+    },
+    {
+      "name": "Twisting Nether",
+      "count": 1
+    },
+    {
+      "name": "Lowly Squire",
+      "count": 1
+    },
+    {
+      "name": "Acidic Swamp Ooze",
+      "count": 1
+    },
+    {
+      "name": "Beckoner of Evil",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 1
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    },
+    {
+      "name": "Disciple of C'Thun",
+      "count": 1
+    },
+    {
+      "name": "Earthen Ring Farseer",
+      "count": 1
+    },
+    {
+      "name": "C'Thun's Chosen",
+      "count": 1
+    },
+    {
+      "name": "Crazed Worshipper",
+      "count": 1
+    },
+    {
+      "name": "Cult Apothecary",
+      "count": 1
+    },
+    {
+      "name": "Defender of Argus",
+      "count": 1
+    },
+    {
+      "name": "Refreshment Vendor",
+      "count": 1
+    },
+    {
+      "name": "Twilight Drake",
+      "count": 1
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Reno Jackson",
+      "count": 1
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "Twin Emperor Vek'lor",
+      "count": 1
+    },
+    {
+      "name": "C'Thun",
+      "count": 1
+    },
+    {
+      "name": "Doomcaller",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros the Firelord",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_302",
+    "LOE_023",
+    "BRM_005",
+    "CS2_062",
+    "BRM_006",
+    "CS2_057",
+    "EX1_303",
+    "EX1_309",
+    "OG_302",
+    "EX1_312",
+    "AT_082",
+    "EX1_066",
+    "OG_281",
+    "NEW1_021",
+    "LOE_077",
+    "OG_162",
+    "CS2_117",
+    "OG_283",
+    "OG_321",
+    "OG_295",
+    "EX1_093",
+    "AT_111",
+    "EX1_043",
+    "BRM_028",
+    "LOE_011",
+    "EX1_016",
+    "OG_131",
+    "OG_280",
+    "OG_255",
+    "EX1_298"
+  ]
+}

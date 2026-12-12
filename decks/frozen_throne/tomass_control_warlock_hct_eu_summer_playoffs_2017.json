@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2017-09: Tomas's Control Warlock - HCT EU Summer Playoffs 2017",
+  "class": "warlock",
+  "hero_power": "HERO_07bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/tomass-control-warlock-hct-eu-summer-playoffs-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Tomas's Control Warlock - HCT EU Summer Playoffs 2017",
+  "source_published": "2017-09-03",
+  "source_cards": [
+    {
+      "name": "Mortal Coil",
+      "count": 2
+    },
+    {
+      "name": "Voidwalker",
+      "count": 2
+    },
+    {
+      "name": "Defile",
+      "count": 2
+    },
+    {
+      "name": "Drain Soul",
+      "count": 2
+    },
+    {
+      "name": "Shadow Bolt",
+      "count": 2
+    },
+    {
+      "name": "Siphon Soul",
+      "count": 2
+    },
+    {
+      "name": "Despicable Dreadlord",
+      "count": 2
+    },
+    {
+      "name": "Abyssal Enforcer",
+      "count": 2
+    },
+    {
+      "name": "Twisting Nether",
+      "count": 1
+    },
+    {
+      "name": "Bloodreaver Gul'dan",
+      "count": 1
+    },
+    {
+      "name": "Mistress of Mixtures",
+      "count": 2
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 2
+    },
+    {
+      "name": "Tainted Zealot",
+      "count": 2
+    },
+    {
+      "name": "Earthen Ring Farseer",
+      "count": 1
+    },
+    {
+      "name": "Gluttonous Ooze",
+      "count": 1
+    },
+    {
+      "name": "Prince Valanar",
+      "count": 1
+    },
+    {
+      "name": "The Lich King",
+      "count": 1
+    },
+    {
+      "name": "Alexstrasza",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_302",
+    "EX1_302",
+    "CS2_065",
+    "CS2_065",
+    "ICC_041",
+    "ICC_041",
+    "ICC_055",
+    "ICC_055",
+    "CS2_057",
+    "CS2_057",
+    "EX1_309",
+    "EX1_309",
+    "ICC_075",
+    "ICC_075",
+    "CFM_751",
+    "CFM_751",
+    "EX1_312",
+    "ICC_831",
+    "CFM_120",
+    "CFM_120",
+    "EX1_012",
+    "NEW1_021",
+    "NEW1_021",
+    "ICC_913",
+    "ICC_913",
+    "CS2_117",
+    "UNG_946",
+    "ICC_853",
+    "ICC_314",
+    "EX1_561"
+  ]
+}

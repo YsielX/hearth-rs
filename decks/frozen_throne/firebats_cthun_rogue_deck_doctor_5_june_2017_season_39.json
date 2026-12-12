@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2017-06: Firebat's C'Thun Rogue - Deck Doctor #5 (June 2017, Season 39)",
+  "class": "rogue",
+  "hero_power": "HERO_03bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/firebats-cthun-rogue-deck-doctor-5-june-2017-season-39/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Firebat's C'Thun Rogue - Deck Doctor #5 (June 2017, Season 39)",
+  "source_published": "2017-06-08",
+  "source_cards": [
+    {
+      "name": "Backstab",
+      "count": 2
+    },
+    {
+      "name": "Shadowstep",
+      "count": 2
+    },
+    {
+      "name": "Spore Hallucination",
+      "count": 2
+    },
+    {
+      "name": "Swashburglar",
+      "count": 2
+    },
+    {
+      "name": "Eviscerate",
+      "count": 2
+    },
+    {
+      "name": "Fan of Knives",
+      "count": 2
+    },
+    {
+      "name": "Mimic Pod",
+      "count": 2
+    },
+    {
+      "name": "Sap",
+      "count": 1
+    },
+    {
+      "name": "SI:7 Agent",
+      "count": 1
+    },
+    {
+      "name": "Vilespine Slayer",
+      "count": 2
+    },
+    {
+      "name": "Blade of C'Thun",
+      "count": 1
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Beckoner of Evil",
+      "count": 2
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Disciple of C'Thun",
+      "count": 2
+    },
+    {
+      "name": "Gluttonous Ooze",
+      "count": 1
+    },
+    {
+      "name": "C'Thun's Chosen",
+      "count": 2
+    },
+    {
+      "name": "Twin Emperor Vek'lor",
+      "count": 1
+    },
+    {
+      "name": "C'Thun",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_072",
+    "CS2_072",
+    "EX1_144",
+    "EX1_144",
+    "UNG_856",
+    "UNG_856",
+    "KAR_069",
+    "KAR_069",
+    "EX1_124",
+    "EX1_124",
+    "EX1_129",
+    "EX1_129",
+    "UNG_060",
+    "UNG_060",
+    "EX1_581",
+    "EX1_134",
+    "UNG_064",
+    "UNG_064",
+    "OG_282",
+    "CFM_637",
+    "OG_281",
+    "OG_281",
+    "EX1_012",
+    "OG_162",
+    "OG_162",
+    "UNG_946",
+    "OG_283",
+    "OG_283",
+    "OG_131",
+    "OG_280"
+  ]
+}

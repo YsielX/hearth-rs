@@ -1,0 +1,168 @@
+{
+  "name": "Ladder 2017-06: Squirrel's Toshley toast. Fun new legendary deck Reno Nzoth priest. Top 100 wild legend.",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "nzoth_deathrattle",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/squirrels-toshley-toast-fun-new-legendary-deck-reno-nzoth-priest-top-100-wild-legend/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Squirrel's Toshley toast. Fun new legendary deck Reno Nzoth priest. Top 100 wild legend.",
+  "source_published": "2017-06-02",
+  "source_cards": [
+    {
+      "name": "Crystalline Oracle",
+      "count": 1
+    },
+    {
+      "name": "Potion of Madness",
+      "count": 1
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 1
+    },
+    {
+      "name": "Museum Curator",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 1
+    },
+    {
+      "name": "Dark Cultist",
+      "count": 1
+    },
+    {
+      "name": "Holy Nova",
+      "count": 1
+    },
+    {
+      "name": "Kabal Talonpriest",
+      "count": 1
+    },
+    {
+      "name": "Velen's Chosen",
+      "count": 1
+    },
+    {
+      "name": "Kazakus",
+      "count": 1
+    },
+    {
+      "name": "Lyra the Sunshard",
+      "count": 1
+    },
+    {
+      "name": "Dragonfire Potion",
+      "count": 1
+    },
+    {
+      "name": "Excavated Evil",
+      "count": 1
+    },
+    {
+      "name": "Entomb",
+      "count": 1
+    },
+    {
+      "name": "Lightbomb",
+      "count": 1
+    },
+    {
+      "name": "Clockwork Gnome",
+      "count": 1
+    },
+    {
+      "name": "Dirty Rat",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 1
+    },
+    {
+      "name": "Wild Pyromancer",
+      "count": 1
+    },
+    {
+      "name": "Deathlord",
+      "count": 1
+    },
+    {
+      "name": "Piloted Shredder",
+      "count": 1
+    },
+    {
+      "name": "Elise the Trailblazer",
+      "count": 1
+    },
+    {
+      "name": "Mind Control Tech",
+      "count": 1
+    },
+    {
+      "name": "Sludge Belcher",
+      "count": 2
+    },
+    {
+      "name": "Reno Jackson",
+      "count": 1
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "Toshley",
+      "count": 1
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "UNG_032",
+    "CFM_603",
+    "CS2_004",
+    "LOE_006",
+    "EX1_622",
+    "CS2_234",
+    "FP1_023",
+    "CS1_112",
+    "CFM_626",
+    "GVG_010",
+    "CFM_621",
+    "UNG_963",
+    "CFM_662",
+    "LOE_111",
+    "LOE_104",
+    "GVG_008",
+    "GVG_082",
+    "CFM_790",
+    "NEW1_021",
+    "NEW1_020",
+    "FP1_009",
+    "GVG_096",
+    "UNG_851",
+    "EX1_085",
+    "FP1_012",
+    "FP1_012",
+    "LOE_011",
+    "EX1_016",
+    "GVG_115",
+    "OG_133"
+  ]
+}

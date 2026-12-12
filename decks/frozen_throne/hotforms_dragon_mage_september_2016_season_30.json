@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2016-09: Hotform's Dragon Mage (September 2016, Season 30)",
+  "class": "mage",
+  "hero_power": "HERO_08bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/hotforms-dragon-mage-september-2016-season-30/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Hotform's Dragon Mage (September 2016, Season 30)",
+  "source_published": "2016-09-23",
+  "source_cards": [
+    {
+      "name": "Mana Wyrm",
+      "count": 2
+    },
+    {
+      "name": "Frostbolt",
+      "count": 2
+    },
+    {
+      "name": "Arcane Intellect",
+      "count": 2
+    },
+    {
+      "name": "Ice Block",
+      "count": 1
+    },
+    {
+      "name": "Fireball",
+      "count": 2
+    },
+    {
+      "name": "Polymorph",
+      "count": 2
+    },
+    {
+      "name": "Flamestrike",
+      "count": 2
+    },
+    {
+      "name": "Faerie Dragon",
+      "count": 2
+    },
+    {
+      "name": "Netherspite Historian",
+      "count": 2
+    },
+    {
+      "name": "Blackwing Technician",
+      "count": 2
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    },
+    {
+      "name": "Twilight Guardian",
+      "count": 2
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    },
+    {
+      "name": "Blackwing Corruptor",
+      "count": 2
+    },
+    {
+      "name": "Book Wyrm",
+      "count": 2
+    },
+    {
+      "name": "Chillmaw",
+      "count": 1
+    },
+    {
+      "name": "Alexstrasza",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "NEW1_012",
+    "NEW1_012",
+    "CS2_024",
+    "CS2_024",
+    "CS2_023",
+    "CS2_023",
+    "EX1_295",
+    "CS2_029",
+    "CS2_029",
+    "CS2_022",
+    "CS2_022",
+    "CS2_032",
+    "CS2_032",
+    "NEW1_023",
+    "NEW1_023",
+    "KAR_062",
+    "KAR_062",
+    "BRM_033",
+    "BRM_033",
+    "LOE_077",
+    "AT_017",
+    "AT_017",
+    "EX1_284",
+    "EX1_284",
+    "BRM_034",
+    "BRM_034",
+    "KAR_033",
+    "KAR_033",
+    "AT_123",
+    "EX1_561"
+  ]
+}

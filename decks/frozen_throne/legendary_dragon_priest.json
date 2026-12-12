@@ -1,0 +1,136 @@
+{
+  "name": "Ladder 2016-10: Legendary Dragon Priest",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/legendary-dragon-priest/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Legendary Dragon Priest",
+  "source_published": "2016-10-11",
+  "source_cards": [
+    {
+      "name": "Circle of Healing",
+      "count": 2
+    },
+    {
+      "name": "Inner Fire",
+      "count": 1
+    },
+    {
+      "name": "Northshire Cleric",
+      "count": 2
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 2
+    },
+    {
+      "name": "Twilight Whelp",
+      "count": 2
+    },
+    {
+      "name": "Divine Spirit",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 2
+    },
+    {
+      "name": "Wyrmrest Agent",
+      "count": 2
+    },
+    {
+      "name": "Excavated Evil",
+      "count": 1
+    },
+    {
+      "name": "Cabal Shadow Priest",
+      "count": 2
+    },
+    {
+      "name": "Entomb",
+      "count": 2
+    },
+    {
+      "name": "Netherspite Historian",
+      "count": 2
+    },
+    {
+      "name": "Barnes",
+      "count": 1
+    },
+    {
+      "name": "Blackwing Corruptor",
+      "count": 1
+    },
+    {
+      "name": "Chillmaw",
+      "count": 1
+    },
+    {
+      "name": "Malygos",
+      "count": 1
+    },
+    {
+      "name": "Nefarian",
+      "count": 1
+    },
+    {
+      "name": "Onyxia",
+      "count": 1
+    },
+    {
+      "name": "Ysera",
+      "count": 1
+    },
+    {
+      "name": "Deathwing, Dragonlord",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_621",
+    "EX1_621",
+    "CS1_129",
+    "CS2_235",
+    "CS2_235",
+    "CS2_004",
+    "CS2_004",
+    "BRM_004",
+    "BRM_004",
+    "CS2_236",
+    "EX1_622",
+    "CS2_234",
+    "CS2_234",
+    "AT_116",
+    "AT_116",
+    "LOE_111",
+    "EX1_091",
+    "EX1_091",
+    "LOE_104",
+    "LOE_104",
+    "KAR_062",
+    "KAR_062",
+    "KAR_114",
+    "BRM_034",
+    "AT_123",
+    "EX1_563",
+    "BRM_030",
+    "EX1_562",
+    "EX1_572",
+    "OG_317"
+  ]
+}

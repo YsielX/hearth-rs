@@ -1,0 +1,136 @@
+{
+  "name": "Ladder 2017-09: Evangelion's Legend Frost Lich Control Mage (September 2017)",
+  "class": "mage",
+  "hero_power": "HERO_08bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/evangelions-legend-frost-lich-control-mage-september-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Evangelion's Legend Frost Lich Control Mage (September 2017)",
+  "source_published": "2017-09-14",
+  "source_cards": [
+    {
+      "name": "Arcanologist",
+      "count": 2
+    },
+    {
+      "name": "Frostbolt",
+      "count": 2
+    },
+    {
+      "name": "Medivh's Valet",
+      "count": 2
+    },
+    {
+      "name": "Primordial Glyph",
+      "count": 2
+    },
+    {
+      "name": "Pyros",
+      "count": 1
+    },
+    {
+      "name": "Arcane Intellect",
+      "count": 2
+    },
+    {
+      "name": "Counterspell",
+      "count": 1
+    },
+    {
+      "name": "Frost Nova",
+      "count": 2
+    },
+    {
+      "name": "Ice Block",
+      "count": 1
+    },
+    {
+      "name": "Mana Bind",
+      "count": 1
+    },
+    {
+      "name": "Volcanic Potion",
+      "count": 1
+    },
+    {
+      "name": "Polymorph",
+      "count": 2
+    },
+    {
+      "name": "Blizzard",
+      "count": 1
+    },
+    {
+      "name": "Meteor",
+      "count": 1
+    },
+    {
+      "name": "Firelands Portal",
+      "count": 2
+    },
+    {
+      "name": "Flamestrike",
+      "count": 1
+    },
+    {
+      "name": "Frost Lich Jaina",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 2
+    },
+    {
+      "name": "Skulking Geist",
+      "count": 1
+    },
+    {
+      "name": "Medivh, the Guardian",
+      "count": 1
+    },
+    {
+      "name": "The Lich King",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "UNG_020",
+    "UNG_020",
+    "CS2_024",
+    "CS2_024",
+    "KAR_092",
+    "KAR_092",
+    "UNG_941",
+    "UNG_941",
+    "UNG_027",
+    "CS2_023",
+    "CS2_023",
+    "EX1_287",
+    "CS2_026",
+    "CS2_026",
+    "EX1_295",
+    "UNG_024",
+    "CFM_065",
+    "CS2_022",
+    "CS2_022",
+    "CS2_028",
+    "UNG_955",
+    "KAR_076",
+    "KAR_076",
+    "CS2_032",
+    "ICC_833",
+    "NEW1_021",
+    "NEW1_021",
+    "ICC_701",
+    "KAR_097",
+    "ICC_314"
+  ]
+}

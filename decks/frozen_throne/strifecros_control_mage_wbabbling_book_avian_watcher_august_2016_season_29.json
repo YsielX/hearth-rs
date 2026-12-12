@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2016-09: StrifeCro's Control Mage w/Medivh's Valet & Medivh (September 2016, Season 30)",
+  "class": "mage",
+  "hero_power": "HERO_08bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/strifecros-control-mage-wbabbling-book-avian-watcher-august-2016-season-29/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "StrifeCro's Control Mage w/Medivh's Valet & Medivh (September 2016, Season 30)",
+  "source_published": "2016-09-02",
+  "source_cards": [
+    {
+      "name": "Arcane Blast",
+      "count": 2
+    },
+    {
+      "name": "Babbling Book",
+      "count": 2
+    },
+    {
+      "name": "Frostbolt",
+      "count": 2
+    },
+    {
+      "name": "Medivh's Valet",
+      "count": 2
+    },
+    {
+      "name": "Arcane Intellect",
+      "count": 2
+    },
+    {
+      "name": "Forgotten Torch",
+      "count": 2
+    },
+    {
+      "name": "Frost Nova",
+      "count": 2
+    },
+    {
+      "name": "Ice Block",
+      "count": 2
+    },
+    {
+      "name": "Cabalist's Tome",
+      "count": 2
+    },
+    {
+      "name": "Fireball",
+      "count": 1
+    },
+    {
+      "name": "Flamestrike",
+      "count": 2
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 2
+    },
+    {
+      "name": "Loot Hoarder",
+      "count": 1
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Medivh, the Guardian",
+      "count": 1
+    },
+    {
+      "name": "Alexstrasza",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "AT_004",
+    "AT_004",
+    "KAR_009",
+    "KAR_009",
+    "CS2_024",
+    "CS2_024",
+    "KAR_092",
+    "KAR_092",
+    "CS2_023",
+    "CS2_023",
+    "LOE_002",
+    "LOE_002",
+    "CS2_026",
+    "CS2_026",
+    "EX1_295",
+    "EX1_295",
+    "OG_090",
+    "OG_090",
+    "CS2_029",
+    "CS2_032",
+    "CS2_032",
+    "EX1_012",
+    "NEW1_021",
+    "NEW1_021",
+    "EX1_096",
+    "EX1_284",
+    "EX1_284",
+    "BRM_028",
+    "KAR_097",
+    "EX1_561"
+  ]
+}

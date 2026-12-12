@@ -1,0 +1,172 @@
+{
+  "name": "Ladder 2017-04: Open the Kazakus",
+  "class": "mage",
+  "hero_power": "HERO_08bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "highlander",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/open-the-kazakus-2/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Open the Kazakus",
+  "source_published": "2017-04-03",
+  "source_cards": [
+    {
+      "name": "Arcane Missiles",
+      "count": 1
+    },
+    {
+      "name": "Babbling Book",
+      "count": 1
+    },
+    {
+      "name": "Kabal Lackey",
+      "count": 1
+    },
+    {
+      "name": "Open the Waygate",
+      "count": 1
+    },
+    {
+      "name": "Arcanologist",
+      "count": 1
+    },
+    {
+      "name": "Frostbolt",
+      "count": 1
+    },
+    {
+      "name": "Kabal Courier",
+      "count": 1
+    },
+    {
+      "name": "Medivh's Valet",
+      "count": 1
+    },
+    {
+      "name": "Primordial Glyph",
+      "count": 1
+    },
+    {
+      "name": "Shimmering Tempest",
+      "count": 1
+    },
+    {
+      "name": "Sorcerer's Apprentice",
+      "count": 1
+    },
+    {
+      "name": "Arcane Intellect",
+      "count": 1
+    },
+    {
+      "name": "Counterspell",
+      "count": 1
+    },
+    {
+      "name": "Frost Nova",
+      "count": 1
+    },
+    {
+      "name": "Ice Barrier",
+      "count": 1
+    },
+    {
+      "name": "Ice Block",
+      "count": 1
+    },
+    {
+      "name": "Kirin Tor Mage",
+      "count": 1
+    },
+    {
+      "name": "Mana Bind",
+      "count": 1
+    },
+    {
+      "name": "Mirror Entity",
+      "count": 1
+    },
+    {
+      "name": "Potion of Polymorph",
+      "count": 1
+    },
+    {
+      "name": "Cabalist's Tome",
+      "count": 1
+    },
+    {
+      "name": "Ethereal Arcanist",
+      "count": 1
+    },
+    {
+      "name": "Kabal Chemist",
+      "count": 1
+    },
+    {
+      "name": "Kazakus",
+      "count": 1
+    },
+    {
+      "name": "Polymorph",
+      "count": 1
+    },
+    {
+      "name": "Blizzard",
+      "count": 1
+    },
+    {
+      "name": "Archmage Antonidas",
+      "count": 1
+    },
+    {
+      "name": "Firelands Portal",
+      "count": 1
+    },
+    {
+      "name": "Flamestrike",
+      "count": 1
+    },
+    {
+      "name": "Questing Adventurer",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_277",
+    "KAR_009",
+    "CFM_066",
+    "UNG_028",
+    "UNG_020",
+    "CS2_024",
+    "CFM_649",
+    "KAR_092",
+    "UNG_941",
+    "UNG_846",
+    "EX1_608",
+    "CS2_023",
+    "EX1_287",
+    "CS2_026",
+    "EX1_289",
+    "EX1_295",
+    "EX1_612",
+    "UNG_024",
+    "EX1_294",
+    "CFM_620",
+    "OG_090",
+    "EX1_274",
+    "CFM_619",
+    "CFM_621",
+    "CS2_022",
+    "CS2_028",
+    "EX1_559",
+    "KAR_076",
+    "CS2_032",
+    "EX1_044"
+  ]
+}

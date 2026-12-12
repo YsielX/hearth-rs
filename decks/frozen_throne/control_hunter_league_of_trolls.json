@@ -1,0 +1,172 @@
+{
+  "name": "Ladder 2017-09: Control Hunter League of Trolls",
+  "class": "hunter",
+  "hero_power": "HERO_05bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/control-hunter-league-of-trolls/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Control Hunter League of Trolls",
+  "source_published": "2017-09-21",
+  "source_cards": [
+    {
+      "name": "Hunter's Mark",
+      "count": 1
+    },
+    {
+      "name": "Tracking",
+      "count": 1
+    },
+    {
+      "name": "Explosive Trap",
+      "count": 1
+    },
+    {
+      "name": "Freezing Trap",
+      "count": 1
+    },
+    {
+      "name": "Snipe",
+      "count": 1
+    },
+    {
+      "name": "Deadly Shot",
+      "count": 1
+    },
+    {
+      "name": "Eaglehorn Bow",
+      "count": 1
+    },
+    {
+      "name": "Powershot",
+      "count": 1
+    },
+    {
+      "name": "Unleash the Hounds",
+      "count": 1
+    },
+    {
+      "name": "Deathstalker Rexxar",
+      "count": 1
+    },
+    {
+      "name": "Savannah Highmane",
+      "count": 1
+    },
+    {
+      "name": "Sir Finley Mrrgglton",
+      "count": 1
+    },
+    {
+      "name": "Acidic Swamp Ooze",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 1
+    },
+    {
+      "name": "Deathlord",
+      "count": 1
+    },
+    {
+      "name": "Arfus",
+      "count": 1
+    },
+    {
+      "name": "Elise Starseeker",
+      "count": 1
+    },
+    {
+      "name": "Piloted Shredder",
+      "count": 1
+    },
+    {
+      "name": "The Black Knight",
+      "count": 1
+    },
+    {
+      "name": "Barnes",
+      "count": 1
+    },
+    {
+      "name": "Elise the Trailblazer",
+      "count": 1
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Sludge Belcher",
+      "count": 1
+    },
+    {
+      "name": "The Curator",
+      "count": 1
+    },
+    {
+      "name": "Cairne Bloodhoof",
+      "count": 1
+    },
+    {
+      "name": "Reno Jackson",
+      "count": 1
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "The Lich King",
+      "count": 1
+    },
+    {
+      "name": "Ysera",
+      "count": 1
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_084",
+    "DS1_184",
+    "EX1_610",
+    "EX1_611",
+    "EX1_609",
+    "EX1_617",
+    "EX1_536",
+    "AT_056",
+    "EX1_538",
+    "ICC_828",
+    "EX1_534",
+    "LOE_076",
+    "EX1_066",
+    "NEW1_021",
+    "FP1_009",
+    "ICC_854",
+    "LOE_079",
+    "GVG_096",
+    "EX1_002",
+    "KAR_114",
+    "UNG_851",
+    "BRM_028",
+    "FP1_012",
+    "KAR_061",
+    "EX1_110",
+    "LOE_011",
+    "EX1_016",
+    "ICC_314",
+    "EX1_572",
+    "OG_133"
+  ]
+}

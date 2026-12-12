@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2016-08: Legendary  deck",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/legendary-deck/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Legendary  deck",
+  "source_published": "2016-08-30",
+  "source_cards": [
+    {
+      "name": "Holy Smite",
+      "count": 2
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 2
+    },
+    {
+      "name": "Resurrect",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 2
+    },
+    {
+      "name": "Thoughtsteal",
+      "count": 1
+    },
+    {
+      "name": "Holy Nova",
+      "count": 2
+    },
+    {
+      "name": "Onyx Bishop",
+      "count": 2
+    },
+    {
+      "name": "Priest of the Feast",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Horror",
+      "count": 1
+    },
+    {
+      "name": "Excavated Evil",
+      "count": 2
+    },
+    {
+      "name": "Entomb",
+      "count": 2
+    },
+    {
+      "name": "Injured Blademaster",
+      "count": 2
+    },
+    {
+      "name": "Barnes",
+      "count": 1
+    },
+    {
+      "name": "Sunwalker",
+      "count": 2
+    },
+    {
+      "name": "Bog Creeper",
+      "count": 2
+    },
+    {
+      "name": "Soggoth the Slitherer",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS1_130",
+    "CS1_130",
+    "CS2_004",
+    "CS2_004",
+    "BRM_017",
+    "BRM_017",
+    "EX1_622",
+    "EX1_622",
+    "CS2_234",
+    "CS2_234",
+    "EX1_339",
+    "CS1_112",
+    "CS1_112",
+    "KAR_204",
+    "KAR_204",
+    "KAR_035",
+    "KAR_035",
+    "OG_100",
+    "LOE_111",
+    "LOE_111",
+    "LOE_104",
+    "LOE_104",
+    "CS2_181",
+    "CS2_181",
+    "KAR_114",
+    "EX1_032",
+    "EX1_032",
+    "OG_153",
+    "OG_153",
+    "OG_340"
+  ]
+}

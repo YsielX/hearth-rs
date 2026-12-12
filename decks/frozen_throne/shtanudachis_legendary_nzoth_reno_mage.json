@@ -1,0 +1,172 @@
+{
+  "name": "Ladder 2016-05: ShtanUdachi's Legendary N'Zoth Reno Mage",
+  "class": "mage",
+  "hero_power": "HERO_08bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "nzoth_deathrattle",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/shtanudachis-legendary-nzoth-reno-mage/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "ShtanUdachi's Legendary N'Zoth Reno Mage",
+  "source_published": "2016-05-23",
+  "source_cards": [
+    {
+      "name": "Forbidden Flame",
+      "count": 1
+    },
+    {
+      "name": "Arcane Blast",
+      "count": 1
+    },
+    {
+      "name": "Frostbolt",
+      "count": 1
+    },
+    {
+      "name": "Arcane Intellect",
+      "count": 1
+    },
+    {
+      "name": "Flamewaker",
+      "count": 1
+    },
+    {
+      "name": "Forgotten Torch",
+      "count": 1
+    },
+    {
+      "name": "Frost Nova",
+      "count": 1
+    },
+    {
+      "name": "Ice Block",
+      "count": 1
+    },
+    {
+      "name": "Cabalist's Tome",
+      "count": 1
+    },
+    {
+      "name": "Fireball",
+      "count": 1
+    },
+    {
+      "name": "Polymorph",
+      "count": 1
+    },
+    {
+      "name": "Water Elemental",
+      "count": 1
+    },
+    {
+      "name": "Ethereal Conjurer",
+      "count": 1
+    },
+    {
+      "name": "Blizzard",
+      "count": 1
+    },
+    {
+      "name": "Archmage Antonidas",
+      "count": 1
+    },
+    {
+      "name": "Flamestrike",
+      "count": 1
+    },
+    {
+      "name": "Rhonin",
+      "count": 1
+    },
+    {
+      "name": "Acidic Swamp Ooze",
+      "count": 1
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 1
+    },
+    {
+      "name": "Jeweled Scarab",
+      "count": 1
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 1
+    },
+    {
+      "name": "Infested Tauren",
+      "count": 1
+    },
+    {
+      "name": "Azure Drake",
+      "count": 1
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Stampeding Kodo",
+      "count": 1
+    },
+    {
+      "name": "Cairne Bloodhoof",
+      "count": 1
+    },
+    {
+      "name": "Reno Jackson",
+      "count": 1
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_086",
+    "AT_004",
+    "CS2_024",
+    "CS2_023",
+    "BRM_002",
+    "LOE_002",
+    "CS2_026",
+    "EX1_295",
+    "OG_090",
+    "CS2_029",
+    "CS2_022",
+    "CS2_033",
+    "LOE_003",
+    "CS2_028",
+    "EX1_559",
+    "CS2_032",
+    "AT_009",
+    "EX1_066",
+    "EX1_012",
+    "NEW1_021",
+    "LOE_029",
+    "EX1_007",
+    "OG_249",
+    "EX1_284",
+    "BRM_028",
+    "NEW1_041",
+    "EX1_110",
+    "LOE_011",
+    "EX1_016",
+    "OG_133"
+  ]
+}

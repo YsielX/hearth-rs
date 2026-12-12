@@ -1,0 +1,172 @@
+{
+  "name": "Ladder 2017-08: TheRobe's LEGEND Razakus N'zoth Highlander (KFT)",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "highlander",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/therobes-legend-razakus-nzoth-highlander/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "TheRobe's LEGEND Razakus N'zoth Highlander (KFT)",
+  "source_published": "2017-08-22",
+  "source_cards": [
+    {
+      "name": "Crystalline Oracle",
+      "count": 1
+    },
+    {
+      "name": "Northshire Cleric",
+      "count": 1
+    },
+    {
+      "name": "Potion of Madness",
+      "count": 1
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 1
+    },
+    {
+      "name": "Shadow Visions",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 1
+    },
+    {
+      "name": "Spirit Lash",
+      "count": 1
+    },
+    {
+      "name": "Curious Glimmerroot",
+      "count": 1
+    },
+    {
+      "name": "Holy Nova",
+      "count": 1
+    },
+    {
+      "name": "Tortollan Shellraiser",
+      "count": 1
+    },
+    {
+      "name": "Kazakus",
+      "count": 1
+    },
+    {
+      "name": "Priest of the Feast",
+      "count": 1
+    },
+    {
+      "name": "Shifting Shade",
+      "count": 1
+    },
+    {
+      "name": "Dragonfire Potion",
+      "count": 1
+    },
+    {
+      "name": "Raza the Chained",
+      "count": 1
+    },
+    {
+      "name": "Shadowreaper Anduin",
+      "count": 1
+    },
+    {
+      "name": "Obsidian Statue",
+      "count": 1
+    },
+    {
+      "name": "Mistress of Mixtures",
+      "count": 1
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 1
+    },
+    {
+      "name": "Loot Hoarder",
+      "count": 1
+    },
+    {
+      "name": "Tar Creeper",
+      "count": 1
+    },
+    {
+      "name": "Arfus",
+      "count": 1
+    },
+    {
+      "name": "Barnes",
+      "count": 1
+    },
+    {
+      "name": "Second-Rate Bruiser",
+      "count": 1
+    },
+    {
+      "name": "Cairne Bloodhoof",
+      "count": 1
+    },
+    {
+      "name": "Skulking Geist",
+      "count": 1
+    },
+    {
+      "name": "The Lich King",
+      "count": 1
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "UNG_032",
+    "CS2_235",
+    "CFM_603",
+    "CS2_004",
+    "UNG_029",
+    "EX1_622",
+    "CS2_234",
+    "ICC_802",
+    "UNG_035",
+    "CS1_112",
+    "UNG_037",
+    "CFM_621",
+    "KAR_035",
+    "OG_335",
+    "CFM_662",
+    "CFM_020",
+    "ICC_830",
+    "ICC_214",
+    "CFM_120",
+    "EX1_012",
+    "NEW1_021",
+    "EX1_096",
+    "UNG_928",
+    "ICC_854",
+    "KAR_114",
+    "CFM_652",
+    "EX1_110",
+    "ICC_701",
+    "ICC_314",
+    "OG_133"
+  ]
+}

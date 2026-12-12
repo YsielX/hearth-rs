@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2017-10: Surrender's Midrange Murloc Paladin - HCT Summer Championship 2017",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "murloc",
+  "strategy": "midrange",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/surrenders-midrange-murloc-paladin-hct-summer-championship-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Surrender's Midrange Murloc Paladin - HCT Summer Championship 2017",
+  "source_published": "2017-10-05",
+  "source_cards": [
+    {
+      "name": "Grimscale Chum",
+      "count": 2
+    },
+    {
+      "name": "Vilefin Inquisitor",
+      "count": 2
+    },
+    {
+      "name": "Hydrologist",
+      "count": 2
+    },
+    {
+      "name": "Rallying Blade",
+      "count": 2
+    },
+    {
+      "name": "Blessing of Kings",
+      "count": 2
+    },
+    {
+      "name": "Spikeridged Steed",
+      "count": 1
+    },
+    {
+      "name": "Sunkeeper Tarim",
+      "count": 1
+    },
+    {
+      "name": "Tirion Fordring",
+      "count": 1
+    },
+    {
+      "name": "Murloc Tidecaller",
+      "count": 2
+    },
+    {
+      "name": "Rockpool Hunter",
+      "count": 2
+    },
+    {
+      "name": "Coldlight Seer",
+      "count": 2
+    },
+    {
+      "name": "Murloc Warleader",
+      "count": 2
+    },
+    {
+      "name": "Gentle Megasaur",
+      "count": 2
+    },
+    {
+      "name": "Spellbreaker",
+      "count": 1
+    },
+    {
+      "name": "Cobalt Scalebane",
+      "count": 2
+    },
+    {
+      "name": "Finja, the Flying Star",
+      "count": 1
+    },
+    {
+      "name": "The Curator",
+      "count": 1
+    },
+    {
+      "name": "Bonemare",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CFM_650",
+    "CFM_650",
+    "OG_006",
+    "OG_006",
+    "UNG_011",
+    "UNG_011",
+    "OG_222",
+    "OG_222",
+    "CS2_092",
+    "CS2_092",
+    "UNG_952",
+    "UNG_015",
+    "EX1_383",
+    "EX1_509",
+    "EX1_509",
+    "UNG_073",
+    "UNG_073",
+    "EX1_103",
+    "EX1_103",
+    "EX1_507",
+    "EX1_507",
+    "UNG_089",
+    "UNG_089",
+    "EX1_048",
+    "ICC_029",
+    "ICC_029",
+    "CFM_344",
+    "KAR_061",
+    "ICC_705",
+    "ICC_705"
+  ]
+}

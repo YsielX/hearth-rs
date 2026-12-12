@@ -1,0 +1,172 @@
+{
+  "name": "Ladder 2016-05: Update: StrifeCro's Season 26 (Standard) Reno Jackson Control Mage",
+  "class": "mage",
+  "hero_power": "HERO_08bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/strifecros-season-26-standard-reno-jackson-control-mage/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Update: StrifeCro's Season 26 (Standard) Reno Jackson Control Mage",
+  "source_published": "2016-05-07",
+  "source_cards": [
+    {
+      "name": "Forbidden Flame",
+      "count": 1
+    },
+    {
+      "name": "Mirror Image",
+      "count": 1
+    },
+    {
+      "name": "Frostbolt",
+      "count": 1
+    },
+    {
+      "name": "Arcane Intellect",
+      "count": 1
+    },
+    {
+      "name": "Forgotten Torch",
+      "count": 1
+    },
+    {
+      "name": "Ice Block",
+      "count": 1
+    },
+    {
+      "name": "Twilight Flamecaller",
+      "count": 1
+    },
+    {
+      "name": "Cabalist's Tome",
+      "count": 1
+    },
+    {
+      "name": "Fireball",
+      "count": 1
+    },
+    {
+      "name": "Polymorph",
+      "count": 1
+    },
+    {
+      "name": "Water Elemental",
+      "count": 1
+    },
+    {
+      "name": "Ethereal Conjurer",
+      "count": 1
+    },
+    {
+      "name": "Blizzard",
+      "count": 1
+    },
+    {
+      "name": "Faceless Summoner",
+      "count": 1
+    },
+    {
+      "name": "Archmage Antonidas",
+      "count": 1
+    },
+    {
+      "name": "Flamestrike",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 1
+    },
+    {
+      "name": "Jeweled Scarab",
+      "count": 1
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    },
+    {
+      "name": "Earthen Ring Farseer",
+      "count": 1
+    },
+    {
+      "name": "Big Game Hunter",
+      "count": 1
+    },
+    {
+      "name": "Elise Starseeker",
+      "count": 1
+    },
+    {
+      "name": "Refreshment Vendor",
+      "count": 1
+    },
+    {
+      "name": "Violet Teacher",
+      "count": 1
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Harrison Jones",
+      "count": 1
+    },
+    {
+      "name": "Reno Jackson",
+      "count": 1
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros the Firelord",
+      "count": 1
+    },
+    {
+      "name": "Arch-Thief Rafaam",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_086",
+    "CS2_027",
+    "CS2_024",
+    "CS2_023",
+    "LOE_002",
+    "EX1_295",
+    "OG_083",
+    "OG_090",
+    "CS2_029",
+    "CS2_022",
+    "CS2_033",
+    "LOE_003",
+    "CS2_028",
+    "OG_207",
+    "EX1_559",
+    "CS2_032",
+    "NEW1_021",
+    "LOE_029",
+    "LOE_077",
+    "CS2_117",
+    "EX1_005",
+    "LOE_079",
+    "AT_111",
+    "NEW1_026",
+    "BRM_028",
+    "EX1_558",
+    "LOE_011",
+    "EX1_016",
+    "EX1_298",
+    "LOE_092"
+  ]
+}

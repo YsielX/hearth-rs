@@ -1,0 +1,172 @@
+{
+  "name": "Ladder 2017-10: Updated: Satellite's Dragon Razakus Highlander Priest (October 2017)",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "highlander",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/satellites-1-legend-dragon-razakus-highlander-priest-october-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Updated: Satellite's Dragon Razakus Highlander Priest (October 2017)",
+  "source_published": "2017-10-17",
+  "source_cards": [
+    {
+      "name": "Circle of Healing",
+      "count": 1
+    },
+    {
+      "name": "Silence",
+      "count": 1
+    },
+    {
+      "name": "Binding Heal",
+      "count": 1
+    },
+    {
+      "name": "Northshire Cleric",
+      "count": 1
+    },
+    {
+      "name": "Pint-Size Potion",
+      "count": 1
+    },
+    {
+      "name": "Potion of Madness",
+      "count": 1
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 1
+    },
+    {
+      "name": "Radiant Elemental",
+      "count": 1
+    },
+    {
+      "name": "Shadow Visions",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 1
+    },
+    {
+      "name": "Spirit Lash",
+      "count": 1
+    },
+    {
+      "name": "Curious Glimmerroot",
+      "count": 1
+    },
+    {
+      "name": "Auchenai Soulpriest",
+      "count": 1
+    },
+    {
+      "name": "Drakonid Operative",
+      "count": 1
+    },
+    {
+      "name": "Kazakus",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Horror",
+      "count": 1
+    },
+    {
+      "name": "Dragonfire Potion",
+      "count": 1
+    },
+    {
+      "name": "Raza the Chained",
+      "count": 1
+    },
+    {
+      "name": "Cabal Shadow Priest",
+      "count": 1
+    },
+    {
+      "name": "Prophet Velen",
+      "count": 1
+    },
+    {
+      "name": "Shadowreaper Anduin",
+      "count": 1
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Netherspite Historian",
+      "count": 1
+    },
+    {
+      "name": "Wild Pyromancer",
+      "count": 1
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 1
+    },
+    {
+      "name": "Twilight Drake",
+      "count": 1
+    },
+    {
+      "name": "Book Wyrm",
+      "count": 1
+    },
+    {
+      "name": "Gadgetzan Auctioneer",
+      "count": 1
+    },
+    {
+      "name": "Alexstrasza",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_621",
+    "EX1_332",
+    "UNG_030",
+    "CS2_235",
+    "CFM_661",
+    "CFM_603",
+    "CS2_004",
+    "UNG_034",
+    "UNG_029",
+    "EX1_622",
+    "CS2_234",
+    "ICC_802",
+    "UNG_035",
+    "EX1_591",
+    "CFM_605",
+    "CFM_621",
+    "OG_100",
+    "CFM_662",
+    "CFM_020",
+    "EX1_091",
+    "EX1_350",
+    "ICC_830",
+    "EX1_012",
+    "KAR_062",
+    "NEW1_020",
+    "EX1_007",
+    "EX1_043",
+    "KAR_033",
+    "EX1_095",
+    "EX1_561"
+  ]
+}

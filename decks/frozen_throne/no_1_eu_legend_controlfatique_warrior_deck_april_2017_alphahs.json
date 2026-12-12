@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2017-04: No 1 EU legend Control warrior deck / April - 2017 - AlphaHS",
+  "class": "warrior",
+  "hero_power": "HERO_01bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/no-1-eu-legend-controlfatique-warrior-deck-april-2017-alphahs/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "No 1 EU legend Control warrior deck / April - 2017 - AlphaHS",
+  "source_published": "2017-04-24",
+  "source_cards": [
+    {
+      "name": "Execute",
+      "count": 2
+    },
+    {
+      "name": "Shield Slam",
+      "count": 2
+    },
+    {
+      "name": "Slam",
+      "count": 2
+    },
+    {
+      "name": "Fiery War Axe",
+      "count": 2
+    },
+    {
+      "name": "Frothing Berserker",
+      "count": 2
+    },
+    {
+      "name": "Ravaging Ghoul",
+      "count": 2
+    },
+    {
+      "name": "Kor'kron Elite",
+      "count": 2
+    },
+    {
+      "name": "Brawl",
+      "count": 2
+    },
+    {
+      "name": "Malkorok",
+      "count": 1
+    },
+    {
+      "name": "Grommash Hellscream",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 2
+    },
+    {
+      "name": "Stonehill Defender",
+      "count": 2
+    },
+    {
+      "name": "Gnomish Inventor",
+      "count": 2
+    },
+    {
+      "name": "The Black Knight",
+      "count": 1
+    },
+    {
+      "name": "Cairne Bloodhoof",
+      "count": 1
+    },
+    {
+      "name": "Primordial Drake",
+      "count": 1
+    },
+    {
+      "name": "Soggoth the Slitherer",
+      "count": 1
+    },
+    {
+      "name": "Ysera",
+      "count": 1
+    },
+    {
+      "name": "Deathwing",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_108",
+    "CS2_108",
+    "EX1_410",
+    "EX1_410",
+    "EX1_391",
+    "EX1_391",
+    "CS2_106",
+    "CS2_106",
+    "EX1_604",
+    "EX1_604",
+    "OG_149",
+    "OG_149",
+    "NEW1_011",
+    "NEW1_011",
+    "EX1_407",
+    "EX1_407",
+    "OG_220",
+    "EX1_414",
+    "NEW1_021",
+    "NEW1_021",
+    "UNG_072",
+    "UNG_072",
+    "CS2_147",
+    "CS2_147",
+    "EX1_002",
+    "EX1_110",
+    "UNG_848",
+    "OG_340",
+    "EX1_572",
+    "NEW1_030"
+  ]
+}

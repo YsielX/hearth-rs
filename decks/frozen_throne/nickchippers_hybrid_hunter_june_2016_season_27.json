@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2016-06: NickChipper's Hybrid Hunter (June 2016, Season 27)",
+  "class": "hunter",
+  "hero_power": "HERO_05bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/nickchippers-hybrid-hunter-june-2016-season-27/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "NickChipper's Hybrid Hunter (June 2016, Season 27)",
+  "source_published": "2016-06-10",
+  "source_cards": [
+    {
+      "name": "Fiery Bat",
+      "count": 2
+    },
+    {
+      "name": "Tracking",
+      "count": 1
+    },
+    {
+      "name": "Freezing Trap",
+      "count": 1
+    },
+    {
+      "name": "Quick Shot",
+      "count": 2
+    },
+    {
+      "name": "Snake Trap",
+      "count": 1
+    },
+    {
+      "name": "Animal Companion",
+      "count": 2
+    },
+    {
+      "name": "Eaglehorn Bow",
+      "count": 2
+    },
+    {
+      "name": "Kill Command",
+      "count": 2
+    },
+    {
+      "name": "Unleash the Hounds",
+      "count": 2
+    },
+    {
+      "name": "Infested Wolf",
+      "count": 2
+    },
+    {
+      "name": "Call of the Wild",
+      "count": 2
+    },
+    {
+      "name": "Abusive Sergeant",
+      "count": 2
+    },
+    {
+      "name": "Flame Juggler",
+      "count": 1
+    },
+    {
+      "name": "Huge Toad",
+      "count": 2
+    },
+    {
+      "name": "Knife Juggler",
+      "count": 2
+    },
+    {
+      "name": "Argent Horserider",
+      "count": 2
+    },
+    {
+      "name": "Leeroy Jenkins",
+      "count": 1
+    },
+    {
+      "name": "Stranglethorn Tiger",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_179",
+    "OG_179",
+    "DS1_184",
+    "EX1_611",
+    "BRM_013",
+    "BRM_013",
+    "EX1_554",
+    "NEW1_031",
+    "NEW1_031",
+    "EX1_536",
+    "EX1_536",
+    "EX1_539",
+    "EX1_539",
+    "EX1_538",
+    "EX1_538",
+    "OG_216",
+    "OG_216",
+    "OG_211",
+    "OG_211",
+    "CS2_188",
+    "CS2_188",
+    "AT_094",
+    "LOE_046",
+    "LOE_046",
+    "NEW1_019",
+    "NEW1_019",
+    "AT_087",
+    "AT_087",
+    "EX1_116",
+    "EX1_028"
+  ]
+}

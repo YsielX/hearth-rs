@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2016-12: Thijs' Jade Golem Shaman Ft. Jinyu Waterspeaker, White Eyes",
+  "class": "shaman",
+  "hero_power": "HERO_02bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "jade",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/thijs-jade-golem-shaman-ft-jinyu-waterspeaker-white-eyes/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Thijs' Jade Golem Shaman Ft. Jinyu Waterspeaker, White Eyes",
+  "source_published": "2016-12-02",
+  "source_cards": [
+    {
+      "name": "Spirit Claws",
+      "count": 1
+    },
+    {
+      "name": "Tunnel Trogg",
+      "count": 2
+    },
+    {
+      "name": "Ancestral Knowledge",
+      "count": 2
+    },
+    {
+      "name": "Jade Claws",
+      "count": 2
+    },
+    {
+      "name": "Lava Shock",
+      "count": 2
+    },
+    {
+      "name": "Maelstrom Portal",
+      "count": 2
+    },
+    {
+      "name": "Totem Golem",
+      "count": 2
+    },
+    {
+      "name": "Elemental Destruction",
+      "count": 1
+    },
+    {
+      "name": "Hex",
+      "count": 2
+    },
+    {
+      "name": "Jade Lightning",
+      "count": 2
+    },
+    {
+      "name": "Lightning Storm",
+      "count": 2
+    },
+    {
+      "name": "Jade Spirit",
+      "count": 1
+    },
+    {
+      "name": "Jinyu Waterspeaker",
+      "count": 2
+    },
+    {
+      "name": "White Eyes",
+      "count": 1
+    },
+    {
+      "name": "Aya Blackpaw",
+      "count": 1
+    },
+    {
+      "name": "Jade Chieftain",
+      "count": 1
+    },
+    {
+      "name": "Thing from Below",
+      "count": 2
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "KAR_063",
+    "LOE_018",
+    "LOE_018",
+    "AT_053",
+    "AT_053",
+    "CFM_717",
+    "CFM_717",
+    "BRM_011",
+    "BRM_011",
+    "KAR_073",
+    "KAR_073",
+    "AT_052",
+    "AT_052",
+    "AT_051",
+    "EX1_246",
+    "EX1_246",
+    "CFM_707",
+    "CFM_707",
+    "EX1_259",
+    "EX1_259",
+    "CFM_715",
+    "CFM_061",
+    "CFM_061",
+    "CFM_324",
+    "CFM_902",
+    "CFM_312",
+    "OG_028",
+    "OG_028",
+    "EX1_012",
+    "LOE_077"
+  ]
+}

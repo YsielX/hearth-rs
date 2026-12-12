@@ -1,0 +1,116 @@
+{
+  "name": "Ladder 2016-08: Reynad's Maelstrom Portal Aggro Shaman (August 2016, Season 29)",
+  "class": "shaman",
+  "hero_power": "HERO_02bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "aggro",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/reynads-maelstrom-portal-aggro-shaman-august-2016-season-29/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Reynad's Maelstrom Portal Aggro Shaman (August 2016, Season 29)",
+  "source_published": "2016-08-15",
+  "source_cards": [
+    {
+      "name": "Lightning Bolt",
+      "count": 2
+    },
+    {
+      "name": "Tunnel Trogg",
+      "count": 2
+    },
+    {
+      "name": "Flametongue Totem",
+      "count": 2
+    },
+    {
+      "name": "Maelstrom Portal",
+      "count": 2
+    },
+    {
+      "name": "Rockbiter Weapon",
+      "count": 2
+    },
+    {
+      "name": "Totem Golem",
+      "count": 2
+    },
+    {
+      "name": "Feral Spirit",
+      "count": 2
+    },
+    {
+      "name": "Lava Burst",
+      "count": 2
+    },
+    {
+      "name": "Lightning Storm",
+      "count": 2
+    },
+    {
+      "name": "Unbound Elemental",
+      "count": 2
+    },
+    {
+      "name": "Flamewreathed Faceless",
+      "count": 2
+    },
+    {
+      "name": "Doomhammer",
+      "count": 2
+    },
+    {
+      "name": "Argent Squire",
+      "count": 2
+    },
+    {
+      "name": "Sir Finley Mrrgglton",
+      "count": 1
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_238",
+    "EX1_238",
+    "LOE_018",
+    "LOE_018",
+    "EX1_565",
+    "EX1_565",
+    "KAR_073",
+    "KAR_073",
+    "CS2_045",
+    "CS2_045",
+    "AT_052",
+    "AT_052",
+    "EX1_248",
+    "EX1_248",
+    "EX1_241",
+    "EX1_241",
+    "EX1_259",
+    "EX1_259",
+    "EX1_258",
+    "EX1_258",
+    "OG_024",
+    "OG_024",
+    "EX1_567",
+    "EX1_567",
+    "EX1_008",
+    "EX1_008",
+    "LOE_076",
+    "EX1_012",
+    "EX1_284",
+    "EX1_284"
+  ]
+}

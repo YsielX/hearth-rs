@@ -1,0 +1,112 @@
+{
+  "name": "Ladder 2016-09: BoarControl's Discard Warlock Zoo w/Malchezaar's Imp (September 2016, Season 30)",
+  "class": "warlock",
+  "hero_power": "HERO_07bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "discard",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/boarcontrols-discard-warlock-zoo-wmalchezaars-imp-september-2016-season-30/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "BoarControl's Discard Warlock Zoo w/Malchezaar's Imp (September 2016, Season 30)",
+  "source_published": "2016-09-02",
+  "source_cards": [
+    {
+      "name": "Flame Imp",
+      "count": 2
+    },
+    {
+      "name": "Possessed Villager",
+      "count": 2
+    },
+    {
+      "name": "Soulfire",
+      "count": 2
+    },
+    {
+      "name": "Dark Peddler",
+      "count": 2
+    },
+    {
+      "name": "Darkshire Librarian",
+      "count": 2
+    },
+    {
+      "name": "Malchezaar's Imp",
+      "count": 2
+    },
+    {
+      "name": "Tiny Knight of Evil",
+      "count": 2
+    },
+    {
+      "name": "Wrathguard",
+      "count": 2
+    },
+    {
+      "name": "Darkshire Councilman",
+      "count": 2
+    },
+    {
+      "name": "Imp Gang Boss",
+      "count": 2
+    },
+    {
+      "name": "Silverware Golem",
+      "count": 2
+    },
+    {
+      "name": "Fist of Jaraxxus",
+      "count": 2
+    },
+    {
+      "name": "Doomguard",
+      "count": 2
+    },
+    {
+      "name": "Abusive Sergeant",
+      "count": 2
+    },
+    {
+      "name": "Defender of Argus",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_319",
+    "EX1_319",
+    "OG_241",
+    "OG_241",
+    "EX1_308",
+    "EX1_308",
+    "LOE_023",
+    "LOE_023",
+    "OG_109",
+    "OG_109",
+    "KAR_089",
+    "KAR_089",
+    "AT_021",
+    "AT_021",
+    "AT_026",
+    "AT_026",
+    "OG_113",
+    "OG_113",
+    "BRM_006",
+    "BRM_006",
+    "KAR_205",
+    "KAR_205",
+    "AT_022",
+    "AT_022",
+    "EX1_310",
+    "EX1_310",
+    "CS2_188",
+    "CS2_188",
+    "EX1_093",
+    "EX1_093"
+  ]
+}

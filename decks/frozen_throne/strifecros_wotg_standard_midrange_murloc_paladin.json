@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2016-04: StrifeCro's WoTG Standard Midrange Murloc Paladin",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "murloc",
+  "strategy": "midrange",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/strifecros-wotg-standard-midrange-murloc-paladin/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "StrifeCro's WoTG Standard Midrange Murloc Paladin",
+  "source_published": "2016-04-26",
+  "source_cards": [
+    {
+      "name": "Forbidden Healing",
+      "count": 2
+    },
+    {
+      "name": "Divine Strength",
+      "count": 2
+    },
+    {
+      "name": "Vilefin Inquisitor",
+      "count": 2
+    },
+    {
+      "name": "Equality",
+      "count": 2
+    },
+    {
+      "name": "Aldor Peacekeeper",
+      "count": 2
+    },
+    {
+      "name": "Consecration",
+      "count": 2
+    },
+    {
+      "name": "Murloc Knight",
+      "count": 2
+    },
+    {
+      "name": "Truesilver Champion",
+      "count": 2
+    },
+    {
+      "name": "Solemn Vigil",
+      "count": 2
+    },
+    {
+      "name": "Lay on Hands",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros, Lightlord",
+      "count": 1
+    },
+    {
+      "name": "Tirion Fordring",
+      "count": 1
+    },
+    {
+      "name": "Bilefin Tidehunter",
+      "count": 2
+    },
+    {
+      "name": "Wild Pyromancer",
+      "count": 2
+    },
+    {
+      "name": "Murloc Warleader",
+      "count": 2
+    },
+    {
+      "name": "The Black Knight",
+      "count": 1
+    },
+    {
+      "name": "Psych-o-Tron",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_198",
+    "OG_198",
+    "OG_223",
+    "OG_223",
+    "OG_006",
+    "OG_006",
+    "EX1_619",
+    "EX1_619",
+    "EX1_382",
+    "EX1_382",
+    "CS2_093",
+    "CS2_093",
+    "AT_076",
+    "AT_076",
+    "CS2_097",
+    "CS2_097",
+    "BRM_001",
+    "BRM_001",
+    "EX1_354",
+    "OG_229",
+    "EX1_383",
+    "OG_156",
+    "OG_156",
+    "NEW1_020",
+    "NEW1_020",
+    "EX1_507",
+    "EX1_507",
+    "EX1_002",
+    "OG_145",
+    "OG_145"
+  ]
+}

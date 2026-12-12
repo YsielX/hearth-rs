@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2017-08: Abar's KFT Bloodreaver Demon Handlock",
+  "class": "warlock",
+  "hero_power": "HERO_07bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "handlock",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/abars-kft-bloodreaver-demon-handlock/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Abar's KFT Bloodreaver Demon Handlock",
+  "source_published": "2017-08-12",
+  "source_cards": [
+    {
+      "name": "Mortal Coil",
+      "count": 2
+    },
+    {
+      "name": "Voidwalker",
+      "count": 2
+    },
+    {
+      "name": "Corrupting Mist",
+      "count": 1
+    },
+    {
+      "name": "Defile",
+      "count": 2
+    },
+    {
+      "name": "Hellfire",
+      "count": 2
+    },
+    {
+      "name": "Blastcrystal Potion",
+      "count": 1
+    },
+    {
+      "name": "Siphon Soul",
+      "count": 2
+    },
+    {
+      "name": "Despicable Dreadlord",
+      "count": 2
+    },
+    {
+      "name": "Abyssal Enforcer",
+      "count": 2
+    },
+    {
+      "name": "Twisting Nether",
+      "count": 1
+    },
+    {
+      "name": "Bloodreaver Gul'dan",
+      "count": 1
+    },
+    {
+      "name": "Mistress of Mixtures",
+      "count": 2
+    },
+    {
+      "name": "Earthen Ring Farseer",
+      "count": 2
+    },
+    {
+      "name": "Gluttonous Ooze",
+      "count": 1
+    },
+    {
+      "name": "Faceless Shambler",
+      "count": 1
+    },
+    {
+      "name": "Twilight Drake",
+      "count": 2
+    },
+    {
+      "name": "The Lich King",
+      "count": 1
+    },
+    {
+      "name": "Alexstrasza",
+      "count": 1
+    },
+    {
+      "name": "Mountain Giant",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_302",
+    "EX1_302",
+    "CS2_065",
+    "CS2_065",
+    "UNG_831",
+    "ICC_041",
+    "ICC_041",
+    "CS2_062",
+    "CS2_062",
+    "CFM_608",
+    "EX1_309",
+    "EX1_309",
+    "ICC_075",
+    "ICC_075",
+    "CFM_751",
+    "CFM_751",
+    "EX1_312",
+    "ICC_831",
+    "CFM_120",
+    "CFM_120",
+    "CS2_117",
+    "CS2_117",
+    "UNG_946",
+    "OG_174",
+    "EX1_043",
+    "EX1_043",
+    "ICC_314",
+    "EX1_561",
+    "EX1_105",
+    "EX1_105"
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2016-08: Brian Kibler's Yogg Priest of the Feast Priest (August 2016, Season 29)",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/brian-kiblers-yogg-priest-of-the-feast-priest-august-2016-season-29/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Brian Kibler's Yogg Priest of the Feast Priest (August 2016, Season 29)",
+  "source_published": "2016-08-15",
+  "source_cards": [
+    {
+      "name": "Forbidden Shaping",
+      "count": 2
+    },
+    {
+      "name": "Holy Smite",
+      "count": 2
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 2
+    },
+    {
+      "name": "Resurrect",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 2
+    },
+    {
+      "name": "Thoughtsteal",
+      "count": 2
+    },
+    {
+      "name": "Shadow Madness",
+      "count": 1
+    },
+    {
+      "name": "Priest of the Feast",
+      "count": 2
+    },
+    {
+      "name": "Excavated Evil",
+      "count": 2
+    },
+    {
+      "name": "Entomb",
+      "count": 2
+    },
+    {
+      "name": "Holy Fire",
+      "count": 1
+    },
+    {
+      "name": "Loot Hoarder",
+      "count": 2
+    },
+    {
+      "name": "Wild Pyromancer",
+      "count": 2
+    },
+    {
+      "name": "Elise Starseeker",
+      "count": 1
+    },
+    {
+      "name": "Harrison Jones",
+      "count": 1
+    },
+    {
+      "name": "Justicar Trueheart",
+      "count": 1
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "Yogg-Saron, Hope's End",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_101",
+    "OG_101",
+    "CS1_130",
+    "CS1_130",
+    "CS2_004",
+    "CS2_004",
+    "BRM_017",
+    "BRM_017",
+    "EX1_622",
+    "CS2_234",
+    "CS2_234",
+    "EX1_339",
+    "EX1_339",
+    "EX1_334",
+    "KAR_035",
+    "KAR_035",
+    "LOE_111",
+    "LOE_111",
+    "LOE_104",
+    "LOE_104",
+    "EX1_624",
+    "EX1_096",
+    "EX1_096",
+    "NEW1_020",
+    "NEW1_020",
+    "LOE_079",
+    "EX1_558",
+    "AT_132",
+    "EX1_016",
+    "OG_134"
+  ]
+}

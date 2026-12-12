@@ -1,0 +1,116 @@
+{
+  "name": "Ladder 2016-11: DrHippi's Discard Warlock Zoo - Hearthstone World Championship Top-8 (BlizzCon 2016)",
+  "class": "warlock",
+  "hero_power": "HERO_07bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "discard",
+  "strategy": "aggro",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/drhippis-discard-warlock-zoo-hearthstone-world-championship-top-8-blizzcon-2016/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "DrHippi's Discard Warlock Zoo - Hearthstone World Championship Top-8 (BlizzCon 2016)",
+  "source_published": "2016-11-02",
+  "source_cards": [
+    {
+      "name": "Flame Imp",
+      "count": 2
+    },
+    {
+      "name": "Possessed Villager",
+      "count": 2
+    },
+    {
+      "name": "Soulfire",
+      "count": 2
+    },
+    {
+      "name": "Voidwalker",
+      "count": 2
+    },
+    {
+      "name": "Dark Peddler",
+      "count": 2
+    },
+    {
+      "name": "Darkshire Librarian",
+      "count": 2
+    },
+    {
+      "name": "Malchezaar's Imp",
+      "count": 2
+    },
+    {
+      "name": "Darkshire Councilman",
+      "count": 2
+    },
+    {
+      "name": "Imp Gang Boss",
+      "count": 2
+    },
+    {
+      "name": "Silverware Golem",
+      "count": 2
+    },
+    {
+      "name": "Doomguard",
+      "count": 2
+    },
+    {
+      "name": "Abusive Sergeant",
+      "count": 2
+    },
+    {
+      "name": "Crazed Alchemist",
+      "count": 1
+    },
+    {
+      "name": "Dire Wolf Alpha",
+      "count": 1
+    },
+    {
+      "name": "Knife Juggler",
+      "count": 2
+    },
+    {
+      "name": "Defender of Argus",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_319",
+    "EX1_319",
+    "OG_241",
+    "OG_241",
+    "EX1_308",
+    "EX1_308",
+    "CS2_065",
+    "CS2_065",
+    "LOE_023",
+    "LOE_023",
+    "OG_109",
+    "OG_109",
+    "KAR_089",
+    "KAR_089",
+    "OG_113",
+    "OG_113",
+    "BRM_006",
+    "BRM_006",
+    "KAR_205",
+    "KAR_205",
+    "EX1_310",
+    "EX1_310",
+    "CS2_188",
+    "CS2_188",
+    "EX1_059",
+    "EX1_162",
+    "NEW1_019",
+    "NEW1_019",
+    "EX1_093",
+    "EX1_093"
+  ]
+}

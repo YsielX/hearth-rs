@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2016-08: Brian Kibler's Dragon Paladin Zoo (August 2016, Season 29)",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "zoo",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/brian-kiblers-dragon-paladin-zoo-august-2016-season-29/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Brian Kibler's Dragon Paladin Zoo (August 2016, Season 29)",
+  "source_published": "2016-08-27",
+  "source_cards": [
+    {
+      "name": "Vilefin Inquisitor",
+      "count": 2
+    },
+    {
+      "name": "Aldor Peacekeeper",
+      "count": 2
+    },
+    {
+      "name": "Consecration",
+      "count": 2
+    },
+    {
+      "name": "Keeper of Uldaman",
+      "count": 2
+    },
+    {
+      "name": "Nightbane Templar",
+      "count": 2
+    },
+    {
+      "name": "Truesilver Champion",
+      "count": 2
+    },
+    {
+      "name": "Dragon Consort",
+      "count": 2
+    },
+    {
+      "name": "Tirion Fordring",
+      "count": 1
+    },
+    {
+      "name": "Faerie Dragon",
+      "count": 2
+    },
+    {
+      "name": "Huge Toad",
+      "count": 2
+    },
+    {
+      "name": "Blackwing Technician",
+      "count": 1
+    },
+    {
+      "name": "Murloc Warleader",
+      "count": 1
+    },
+    {
+      "name": "Zoobot",
+      "count": 2
+    },
+    {
+      "name": "Twilight Guardian",
+      "count": 2
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    },
+    {
+      "name": "Menagerie Magician",
+      "count": 2
+    },
+    {
+      "name": "The Curator",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_006",
+    "OG_006",
+    "EX1_382",
+    "EX1_382",
+    "CS2_093",
+    "CS2_093",
+    "LOE_017",
+    "LOE_017",
+    "KAR_010",
+    "KAR_010",
+    "CS2_097",
+    "CS2_097",
+    "BRM_018",
+    "BRM_018",
+    "EX1_383",
+    "NEW1_023",
+    "NEW1_023",
+    "LOE_046",
+    "LOE_046",
+    "BRM_033",
+    "EX1_507",
+    "KAR_095",
+    "KAR_095",
+    "AT_017",
+    "AT_017",
+    "EX1_284",
+    "EX1_284",
+    "KAR_702",
+    "KAR_702",
+    "KAR_061"
+  ]
+}

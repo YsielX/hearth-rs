@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2017-09: Sjoesie's Top 200 Legend Dragon Priest (September 2017, Season 42)",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/sjoesies-top-200-legend-dragon-priest-september-2017-season-42/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Sjoesie's Top 200 Legend Dragon Priest (September 2017, Season 42)",
+  "source_published": "2017-09-14",
+  "source_cards": [
+    {
+      "name": "Inner Fire",
+      "count": 1
+    },
+    {
+      "name": "Northshire Cleric",
+      "count": 2
+    },
+    {
+      "name": "Potion of Madness",
+      "count": 1
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 2
+    },
+    {
+      "name": "Divine Spirit",
+      "count": 2
+    },
+    {
+      "name": "Radiant Elemental",
+      "count": 2
+    },
+    {
+      "name": "Shadow Visions",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 2
+    },
+    {
+      "name": "Kabal Talonpriest",
+      "count": 2
+    },
+    {
+      "name": "Drakonid Operative",
+      "count": 2
+    },
+    {
+      "name": "Lyra the Sunshard",
+      "count": 1
+    },
+    {
+      "name": "Priest of the Feast",
+      "count": 1
+    },
+    {
+      "name": "Dragonfire Potion",
+      "count": 2
+    },
+    {
+      "name": "Netherspite Historian",
+      "count": 2
+    },
+    {
+      "name": "Twilight Drake",
+      "count": 1
+    },
+    {
+      "name": "Bonemare",
+      "count": 1
+    },
+    {
+      "name": "Primordial Drake",
+      "count": 1
+    },
+    {
+      "name": "Ysera",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS1_129",
+    "CS2_235",
+    "CS2_235",
+    "CFM_603",
+    "CS2_004",
+    "CS2_004",
+    "CS2_236",
+    "CS2_236",
+    "UNG_034",
+    "UNG_034",
+    "UNG_029",
+    "UNG_029",
+    "EX1_622",
+    "EX1_622",
+    "CS2_234",
+    "CS2_234",
+    "CFM_626",
+    "CFM_626",
+    "CFM_605",
+    "CFM_605",
+    "UNG_963",
+    "KAR_035",
+    "CFM_662",
+    "CFM_662",
+    "KAR_062",
+    "KAR_062",
+    "EX1_043",
+    "ICC_705",
+    "UNG_848",
+    "EX1_572"
+  ]
+}

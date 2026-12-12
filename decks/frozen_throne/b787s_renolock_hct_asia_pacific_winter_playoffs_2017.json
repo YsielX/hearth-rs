@@ -1,0 +1,172 @@
+{
+  "name": "Ladder 2017-02: b787's Renolock - HCT Asia-Pacific Winter Playoffs 2017",
+  "class": "warlock",
+  "hero_power": "HERO_07bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/b787s-renolock-hct-asia-pacific-winter-playoffs-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "b787's Renolock - HCT Asia-Pacific Winter Playoffs 2017",
+  "source_published": "2017-02-25",
+  "source_cards": [
+    {
+      "name": "Corruption",
+      "count": 1
+    },
+    {
+      "name": "Mortal Coil",
+      "count": 1
+    },
+    {
+      "name": "Voidwalker",
+      "count": 1
+    },
+    {
+      "name": "Dark Peddler",
+      "count": 1
+    },
+    {
+      "name": "Demonwrath",
+      "count": 1
+    },
+    {
+      "name": "Hellfire",
+      "count": 1
+    },
+    {
+      "name": "Imp Gang Boss",
+      "count": 1
+    },
+    {
+      "name": "Shadow Bolt",
+      "count": 1
+    },
+    {
+      "name": "Blastcrystal Potion",
+      "count": 1
+    },
+    {
+      "name": "Kazakus",
+      "count": 1
+    },
+    {
+      "name": "Siphon Soul",
+      "count": 1
+    },
+    {
+      "name": "Abyssal Enforcer",
+      "count": 1
+    },
+    {
+      "name": "Lord Jaraxxus",
+      "count": 1
+    },
+    {
+      "name": "Twisting Nether",
+      "count": 1
+    },
+    {
+      "name": "Mistress of Mixtures",
+      "count": 1
+    },
+    {
+      "name": "Acidic Swamp Ooze",
+      "count": 1
+    },
+    {
+      "name": "Dirty Rat",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 1
+    },
+    {
+      "name": "Sunfury Protector",
+      "count": 1
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    },
+    {
+      "name": "Earthen Ring Farseer",
+      "count": 1
+    },
+    {
+      "name": "Defender of Argus",
+      "count": 1
+    },
+    {
+      "name": "Refreshment Vendor",
+      "count": 1
+    },
+    {
+      "name": "Sen'jin Shieldmasta",
+      "count": 1
+    },
+    {
+      "name": "Spellbreaker",
+      "count": 1
+    },
+    {
+      "name": "Twilight Drake",
+      "count": 1
+    },
+    {
+      "name": "Harrison Jones",
+      "count": 1
+    },
+    {
+      "name": "Mind Control Tech",
+      "count": 1
+    },
+    {
+      "name": "Second-Rate Bruiser",
+      "count": 1
+    },
+    {
+      "name": "Reno Jackson",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_063",
+    "EX1_302",
+    "CS2_065",
+    "LOE_023",
+    "BRM_005",
+    "CS2_062",
+    "BRM_006",
+    "CS2_057",
+    "CFM_608",
+    "CFM_621",
+    "EX1_309",
+    "CFM_751",
+    "EX1_323",
+    "EX1_312",
+    "CFM_120",
+    "EX1_066",
+    "CFM_790",
+    "NEW1_021",
+    "EX1_058",
+    "LOE_077",
+    "CS2_117",
+    "EX1_093",
+    "AT_111",
+    "CS2_179",
+    "EX1_048",
+    "EX1_043",
+    "EX1_558",
+    "EX1_085",
+    "CFM_652",
+    "LOE_011"
+  ]
+}

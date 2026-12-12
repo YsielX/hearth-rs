@@ -1,0 +1,140 @@
+{
+  "name": "Ladder 2017-06: Mage's N'Zoth Control Paladin - HCT Spring Championship 2017 (Shanghai)",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "nzoth_deathrattle",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/mages-nzoth-control-paladin-hct-spring-championship-2017-shanghai/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Mage's N'Zoth Control Paladin - HCT Spring Championship 2017 (Shanghai)",
+  "source_published": "2017-06-29",
+  "source_cards": [
+    {
+      "name": "Forbidden Healing",
+      "count": 1
+    },
+    {
+      "name": "Equality",
+      "count": 2
+    },
+    {
+      "name": "Hydrologist",
+      "count": 2
+    },
+    {
+      "name": "Aldor Peacekeeper",
+      "count": 2
+    },
+    {
+      "name": "Consecration",
+      "count": 2
+    },
+    {
+      "name": "Rallying Blade",
+      "count": 1
+    },
+    {
+      "name": "Truesilver Champion",
+      "count": 1
+    },
+    {
+      "name": "Spikeridged Steed",
+      "count": 2
+    },
+    {
+      "name": "Sunkeeper Tarim",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros, Lightlord",
+      "count": 1
+    },
+    {
+      "name": "Tirion Fordring",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 2
+    },
+    {
+      "name": "Loot Hoarder",
+      "count": 1
+    },
+    {
+      "name": "Wild Pyromancer",
+      "count": 2
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 1
+    },
+    {
+      "name": "Stonehill Defender",
+      "count": 2
+    },
+    {
+      "name": "Harrison Jones",
+      "count": 1
+    },
+    {
+      "name": "Stampeding Kodo",
+      "count": 1
+    },
+    {
+      "name": "The Curator",
+      "count": 1
+    },
+    {
+      "name": "Cairne Bloodhoof",
+      "count": 1
+    },
+    {
+      "name": "Primordial Drake",
+      "count": 1
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_198",
+    "EX1_619",
+    "EX1_619",
+    "UNG_011",
+    "UNG_011",
+    "EX1_382",
+    "EX1_382",
+    "CS2_093",
+    "CS2_093",
+    "OG_222",
+    "CS2_097",
+    "UNG_952",
+    "UNG_952",
+    "UNG_015",
+    "OG_229",
+    "EX1_383",
+    "NEW1_021",
+    "NEW1_021",
+    "EX1_096",
+    "NEW1_020",
+    "NEW1_020",
+    "EX1_007",
+    "UNG_072",
+    "UNG_072",
+    "EX1_558",
+    "NEW1_041",
+    "KAR_061",
+    "EX1_110",
+    "UNG_848",
+    "OG_133"
+  ]
+}

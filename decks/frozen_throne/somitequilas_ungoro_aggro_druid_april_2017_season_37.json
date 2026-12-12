@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2017-04: SomiTequila's Un'Goro Aggro Druid (April 2017, Season 37)",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "aggro",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/somitequilas-ungoro-aggro-druid-april-2017-season-37/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "SomiTequila's Un'Goro Aggro Druid (April 2017, Season 37)",
+  "source_published": "2017-04-08",
+  "source_cards": [
+    {
+      "name": "Innervate",
+      "count": 2
+    },
+    {
+      "name": "Enchanted Raven",
+      "count": 2
+    },
+    {
+      "name": "Mark of Y'Shaarj",
+      "count": 2
+    },
+    {
+      "name": "Savage Roar",
+      "count": 2
+    },
+    {
+      "name": "Swipe",
+      "count": 2
+    },
+    {
+      "name": "Druid of the Claw",
+      "count": 1
+    },
+    {
+      "name": "Bloodsail Corsair",
+      "count": 2
+    },
+    {
+      "name": "Glacial Shard",
+      "count": 2
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Bluegill Warrior",
+      "count": 2
+    },
+    {
+      "name": "Faerie Dragon",
+      "count": 1
+    },
+    {
+      "name": "Golakka Crawler",
+      "count": 2
+    },
+    {
+      "name": "Harvest Golem",
+      "count": 2
+    },
+    {
+      "name": "Murloc Warleader",
+      "count": 2
+    },
+    {
+      "name": "Genzo, the Shark",
+      "count": 1
+    },
+    {
+      "name": "Bittertide Hydra",
+      "count": 2
+    },
+    {
+      "name": "Finja, the Flying Star",
+      "count": 1
+    },
+    {
+      "name": "Leeroy Jenkins",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_169",
+    "EX1_169",
+    "KAR_300",
+    "KAR_300",
+    "OG_048",
+    "OG_048",
+    "CS2_011",
+    "CS2_011",
+    "CS2_012",
+    "CS2_012",
+    "EX1_165",
+    "NEW1_025",
+    "NEW1_025",
+    "UNG_205",
+    "UNG_205",
+    "CFM_637",
+    "CS2_173",
+    "CS2_173",
+    "NEW1_023",
+    "UNG_807",
+    "UNG_807",
+    "EX1_556",
+    "EX1_556",
+    "EX1_507",
+    "EX1_507",
+    "CFM_808",
+    "UNG_087",
+    "UNG_087",
+    "CFM_344",
+    "EX1_116"
+  ]
+}

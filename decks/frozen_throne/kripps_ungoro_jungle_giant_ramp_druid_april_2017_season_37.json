@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2017-04: Kripp's Un'Goro Jungle Giant Ramp Druid (April 2017, Season 37)",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "ramp",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/kripps-ungoro-jungle-giant-ramp-druid-april-2017-season-37/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Kripp's Un'Goro Jungle Giant Ramp Druid (April 2017, Season 37)",
+  "source_published": "2017-04-07",
+  "source_cards": [
+    {
+      "name": "Innervate",
+      "count": 2
+    },
+    {
+      "name": "Jungle Giants",
+      "count": 1
+    },
+    {
+      "name": "Tortollan Forager",
+      "count": 2
+    },
+    {
+      "name": "Wild Growth",
+      "count": 2
+    },
+    {
+      "name": "Wrath",
+      "count": 2
+    },
+    {
+      "name": "Celestial Dreamer",
+      "count": 2
+    },
+    {
+      "name": "Elder Longneck",
+      "count": 2
+    },
+    {
+      "name": "Swipe",
+      "count": 2
+    },
+    {
+      "name": "Shellshifter",
+      "count": 2
+    },
+    {
+      "name": "Nourish",
+      "count": 2
+    },
+    {
+      "name": "Dark Arakkoa",
+      "count": 2
+    },
+    {
+      "name": "Ancient of War",
+      "count": 2
+    },
+    {
+      "name": "Cenarius",
+      "count": 1
+    },
+    {
+      "name": "Kun the Forgotten King",
+      "count": 1
+    },
+    {
+      "name": "Genzo, the Shark",
+      "count": 1
+    },
+    {
+      "name": "Elise the Trailblazer",
+      "count": 1
+    },
+    {
+      "name": "The Curator",
+      "count": 1
+    },
+    {
+      "name": "Alexstrasza",
+      "count": 1
+    },
+    {
+      "name": "Deathwing",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_169",
+    "EX1_169",
+    "UNG_116",
+    "UNG_078",
+    "UNG_078",
+    "CS2_013",
+    "CS2_013",
+    "EX1_154",
+    "EX1_154",
+    "CFM_617",
+    "CFM_617",
+    "UNG_109",
+    "UNG_109",
+    "CS2_012",
+    "CS2_012",
+    "UNG_101",
+    "UNG_101",
+    "EX1_164",
+    "EX1_164",
+    "OG_293",
+    "OG_293",
+    "EX1_178",
+    "EX1_178",
+    "EX1_573",
+    "CFM_308",
+    "CFM_808",
+    "UNG_851",
+    "KAR_061",
+    "EX1_561",
+    "NEW1_030"
+  ]
+}

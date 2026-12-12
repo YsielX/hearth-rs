@@ -1,0 +1,172 @@
+{
+  "name": "Ladder 2017-06: Reno Legend Mage",
+  "class": "mage",
+  "hero_power": "HERO_08bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/reno-legend-mage/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Reno Legend Mage",
+  "source_published": "2017-06-21",
+  "source_cards": [
+    {
+      "name": "Arcane Missiles",
+      "count": 1
+    },
+    {
+      "name": "Mana Wyrm",
+      "count": 1
+    },
+    {
+      "name": "Fallen Hero",
+      "count": 1
+    },
+    {
+      "name": "Flamecannon",
+      "count": 1
+    },
+    {
+      "name": "Frostbolt",
+      "count": 1
+    },
+    {
+      "name": "Primordial Glyph",
+      "count": 1
+    },
+    {
+      "name": "Shimmering Tempest",
+      "count": 1
+    },
+    {
+      "name": "Sorcerer's Apprentice",
+      "count": 1
+    },
+    {
+      "name": "Unstable Portal",
+      "count": 1
+    },
+    {
+      "name": "Arcane Intellect",
+      "count": 1
+    },
+    {
+      "name": "Counterspell",
+      "count": 1
+    },
+    {
+      "name": "Effigy",
+      "count": 1
+    },
+    {
+      "name": "Flamewaker",
+      "count": 1
+    },
+    {
+      "name": "Forgotten Torch",
+      "count": 1
+    },
+    {
+      "name": "Mana Bind",
+      "count": 1
+    },
+    {
+      "name": "Fireball",
+      "count": 1
+    },
+    {
+      "name": "Kazakus",
+      "count": 1
+    },
+    {
+      "name": "Polymorph",
+      "count": 1
+    },
+    {
+      "name": "Ethereal Conjurer",
+      "count": 1
+    },
+    {
+      "name": "Flamestrike",
+      "count": 1
+    },
+    {
+      "name": "Azure Drake",
+      "count": 1
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Summoning Stone",
+      "count": 1
+    },
+    {
+      "name": "Reno Jackson",
+      "count": 1
+    },
+    {
+      "name": "Dr. Boom",
+      "count": 1
+    },
+    {
+      "name": "Chromaggus",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros the Firelord",
+      "count": 1
+    },
+    {
+      "name": "Alexstrasza",
+      "count": 1
+    },
+    {
+      "name": "Malygos",
+      "count": 1
+    },
+    {
+      "name": "Arcane Giant",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_277",
+    "NEW1_012",
+    "AT_003",
+    "GVG_001",
+    "CS2_024",
+    "UNG_941",
+    "UNG_846",
+    "EX1_608",
+    "GVG_003",
+    "CS2_023",
+    "EX1_287",
+    "AT_002",
+    "BRM_002",
+    "LOE_002",
+    "UNG_024",
+    "CS2_029",
+    "CFM_621",
+    "CS2_022",
+    "LOE_003",
+    "CS2_032",
+    "EX1_284",
+    "BRM_028",
+    "LOE_086",
+    "LOE_011",
+    "GVG_110",
+    "BRM_031",
+    "EX1_298",
+    "EX1_561",
+    "EX1_563",
+    "KAR_711"
+  ]
+}

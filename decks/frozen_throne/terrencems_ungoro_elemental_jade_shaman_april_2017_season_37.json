@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-04: TerrenceM's Un'Goro Elemental Jade Shaman (April 2017, Season 37)",
+  "class": "shaman",
+  "hero_power": "HERO_02bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "jade",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/terrencems-ungoro-elemental-jade-shaman-april-2017-season-37/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "TerrenceM's Un'Goro Elemental Jade Shaman (April 2017, Season 37)",
+  "source_published": "2017-04-06",
+  "source_cards": [
+    {
+      "name": "Lightning Bolt",
+      "count": 1
+    },
+    {
+      "name": "Fire Plume Harbinger",
+      "count": 2
+    },
+    {
+      "name": "Jade Claws",
+      "count": 2
+    },
+    {
+      "name": "Maelstrom Portal",
+      "count": 2
+    },
+    {
+      "name": "Hex",
+      "count": 2
+    },
+    {
+      "name": "Jade Lightning",
+      "count": 2
+    },
+    {
+      "name": "Lightning Storm",
+      "count": 2
+    },
+    {
+      "name": "Aya Blackpaw",
+      "count": 1
+    },
+    {
+      "name": "Fire Elemental",
+      "count": 2
+    },
+    {
+      "name": "Kalimos, Primal Lord",
+      "count": 1
+    },
+    {
+      "name": "Fire Fly",
+      "count": 2
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Igneous Elemental",
+      "count": 2
+    },
+    {
+      "name": "Tar Creeper",
+      "count": 2
+    },
+    {
+      "name": "Tol'vir Stoneshaper",
+      "count": 2
+    },
+    {
+      "name": "Servant of Kalimos",
+      "count": 2
+    },
+    {
+      "name": "Blazecaller",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_238",
+    "UNG_202",
+    "UNG_202",
+    "CFM_717",
+    "CFM_717",
+    "KAR_073",
+    "KAR_073",
+    "EX1_246",
+    "EX1_246",
+    "CFM_707",
+    "CFM_707",
+    "EX1_259",
+    "EX1_259",
+    "CFM_902",
+    "CS2_042",
+    "CS2_042",
+    "UNG_211",
+    "UNG_809",
+    "UNG_809",
+    "EX1_012",
+    "UNG_845",
+    "UNG_845",
+    "UNG_928",
+    "UNG_928",
+    "UNG_070",
+    "UNG_070",
+    "UNG_816",
+    "UNG_816",
+    "UNG_847",
+    "UNG_847"
+  ]
+}

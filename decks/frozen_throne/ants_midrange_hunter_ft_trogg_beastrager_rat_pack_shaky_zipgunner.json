@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2016-12: Ant's Midrange Hunter Ft. Trogg Beastrager, Rat Pack, Shaky Zipgunner",
+  "class": "hunter",
+  "hero_power": "HERO_05bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "midrange",
+  "strategy": "midrange",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/ants-midrange-hunter-ft-trogg-beastrager-rat-pack-shaky-zipgunner/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Ant's Midrange Hunter Ft. Trogg Beastrager, Rat Pack, Shaky Zipgunner",
+  "source_published": "2016-12-02",
+  "source_cards": [
+    {
+      "name": "Fiery Bat",
+      "count": 2
+    },
+    {
+      "name": "Tracking",
+      "count": 1
+    },
+    {
+      "name": "Kindly Grandmother",
+      "count": 2
+    },
+    {
+      "name": "Trogg Beastrager",
+      "count": 2
+    },
+    {
+      "name": "Animal Companion",
+      "count": 2
+    },
+    {
+      "name": "Kill Command",
+      "count": 2
+    },
+    {
+      "name": "Rat Pack",
+      "count": 2
+    },
+    {
+      "name": "Shaky Zipgunner",
+      "count": 2
+    },
+    {
+      "name": "Unleash the Hounds",
+      "count": 2
+    },
+    {
+      "name": "Dispatch Kodo",
+      "count": 2
+    },
+    {
+      "name": "Houndmaster",
+      "count": 2
+    },
+    {
+      "name": "Tundra Rhino",
+      "count": 1
+    },
+    {
+      "name": "Savannah Highmane",
+      "count": 2
+    },
+    {
+      "name": "Abusive Sergeant",
+      "count": 2
+    },
+    {
+      "name": "Dire Wolf Alpha",
+      "count": 2
+    },
+    {
+      "name": "Barnes",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros the Firelord",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_179",
+    "OG_179",
+    "DS1_184",
+    "KAR_005",
+    "KAR_005",
+    "CFM_338",
+    "CFM_338",
+    "NEW1_031",
+    "NEW1_031",
+    "EX1_539",
+    "EX1_539",
+    "CFM_316",
+    "CFM_316",
+    "CFM_336",
+    "CFM_336",
+    "EX1_538",
+    "EX1_538",
+    "CFM_335",
+    "CFM_335",
+    "DS1_070",
+    "DS1_070",
+    "DS1_178",
+    "EX1_534",
+    "EX1_534",
+    "CS2_188",
+    "CS2_188",
+    "EX1_162",
+    "EX1_162",
+    "KAR_114",
+    "EX1_298"
+  ]
+}

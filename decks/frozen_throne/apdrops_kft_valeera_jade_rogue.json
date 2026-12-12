@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2017-08: apDrop's KFT Valeera Jade Rogue",
+  "class": "rogue",
+  "hero_power": "HERO_03bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "jade",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/apdrops-kft-valeera-jade-rogue/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "apDrop's KFT Valeera Jade Rogue",
+  "source_published": "2017-08-12",
+  "source_cards": [
+    {
+      "name": "Backstab",
+      "count": 2
+    },
+    {
+      "name": "Jade Swarmer",
+      "count": 2
+    },
+    {
+      "name": "Journey Below",
+      "count": 2
+    },
+    {
+      "name": "Swashburglar",
+      "count": 2
+    },
+    {
+      "name": "Eviscerate",
+      "count": 2
+    },
+    {
+      "name": "Jade Shuriken",
+      "count": 2
+    },
+    {
+      "name": "Plague Scientist",
+      "count": 2
+    },
+    {
+      "name": "Shadowblade",
+      "count": 1
+    },
+    {
+      "name": "Shaku, the Collector",
+      "count": 1
+    },
+    {
+      "name": "SI:7 Agent",
+      "count": 2
+    },
+    {
+      "name": "Jade Spirit",
+      "count": 2
+    },
+    {
+      "name": "Shadowcaster",
+      "count": 1
+    },
+    {
+      "name": "Vilespine Slayer",
+      "count": 2
+    },
+    {
+      "name": "Aya Blackpaw",
+      "count": 1
+    },
+    {
+      "name": "Valeera the Hollow",
+      "count": 1
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Defender of Argus",
+      "count": 2
+    },
+    {
+      "name": "Bonemare",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_072",
+    "CS2_072",
+    "CFM_691",
+    "CFM_691",
+    "OG_072",
+    "OG_072",
+    "KAR_069",
+    "KAR_069",
+    "EX1_124",
+    "EX1_124",
+    "CFM_690",
+    "CFM_690",
+    "ICC_809",
+    "ICC_809",
+    "ICC_850",
+    "CFM_781",
+    "EX1_134",
+    "EX1_134",
+    "CFM_715",
+    "CFM_715",
+    "OG_291",
+    "UNG_064",
+    "UNG_064",
+    "CFM_902",
+    "ICC_827",
+    "CFM_637",
+    "EX1_093",
+    "EX1_093",
+    "ICC_705",
+    "ICC_705"
+  ]
+}

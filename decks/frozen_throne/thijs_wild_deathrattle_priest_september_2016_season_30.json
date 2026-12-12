@@ -1,0 +1,132 @@
+{
+  "name": "Ladder 2016-09: Thijs' (Wild) Deathrattle Priest (September 2016, Season 30)",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/thijs-wild-deathrattle-priest-september-2016-season-30/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Thijs' (Wild) Deathrattle Priest (September 2016, Season 30)",
+  "source_published": "2016-09-28",
+  "source_cards": [
+    {
+      "name": "Flash Heal",
+      "count": 1
+    },
+    {
+      "name": "Northshire Cleric",
+      "count": 2
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 2
+    },
+    {
+      "name": "Dark Cultist",
+      "count": 2
+    },
+    {
+      "name": "Holy Nova",
+      "count": 1
+    },
+    {
+      "name": "Velen's Chosen",
+      "count": 2
+    },
+    {
+      "name": "Shifting Shade",
+      "count": 2
+    },
+    {
+      "name": "Entomb",
+      "count": 1
+    },
+    {
+      "name": "Lightbomb",
+      "count": 1
+    },
+    {
+      "name": "Zombie Chow",
+      "count": 2
+    },
+    {
+      "name": "Wild Pyromancer",
+      "count": 1
+    },
+    {
+      "name": "Deathlord",
+      "count": 2
+    },
+    {
+      "name": "Piloted Shredder",
+      "count": 2
+    },
+    {
+      "name": "Barnes",
+      "count": 1
+    },
+    {
+      "name": "Loatheb",
+      "count": 1
+    },
+    {
+      "name": "Sludge Belcher",
+      "count": 2
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "Dr. Boom",
+      "count": 1
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "AT_055",
+    "CS2_235",
+    "CS2_235",
+    "CS2_004",
+    "CS2_004",
+    "EX1_622",
+    "EX1_622",
+    "FP1_023",
+    "FP1_023",
+    "CS1_112",
+    "GVG_010",
+    "GVG_010",
+    "OG_335",
+    "OG_335",
+    "LOE_104",
+    "GVG_008",
+    "FP1_001",
+    "FP1_001",
+    "NEW1_020",
+    "FP1_009",
+    "FP1_009",
+    "GVG_096",
+    "GVG_096",
+    "KAR_114",
+    "FP1_030",
+    "FP1_012",
+    "FP1_012",
+    "EX1_016",
+    "GVG_110",
+    "OG_133"
+  ]
+}

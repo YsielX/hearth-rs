@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2016-08: Kranich's Wicked Witchdoctor Totem Shaman (August 2016, Season 29)",
+  "class": "shaman",
+  "hero_power": "HERO_02bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/kranichs-wicked-witchdoctor-totem-shaman-august-2016-season-29/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Kranich's Wicked Witchdoctor Totem Shaman (August 2016, Season 29)",
+  "source_published": "2016-08-20",
+  "source_cards": [
+    {
+      "name": "Totemic Might",
+      "count": 2
+    },
+    {
+      "name": "Lightning Bolt",
+      "count": 1
+    },
+    {
+      "name": "Primal Fusion",
+      "count": 2
+    },
+    {
+      "name": "Flametongue Totem",
+      "count": 2
+    },
+    {
+      "name": "Rockbiter Weapon",
+      "count": 2
+    },
+    {
+      "name": "Totem Golem",
+      "count": 2
+    },
+    {
+      "name": "Tuskarr Totemic",
+      "count": 2
+    },
+    {
+      "name": "Hex",
+      "count": 2
+    },
+    {
+      "name": "Lightning Storm",
+      "count": 2
+    },
+    {
+      "name": "Mana Tide Totem",
+      "count": 2
+    },
+    {
+      "name": "Wicked Witchdoctor",
+      "count": 2
+    },
+    {
+      "name": "Bloodlust",
+      "count": 1
+    },
+    {
+      "name": "Thunder Bluff Valiant",
+      "count": 2
+    },
+    {
+      "name": "Thing from Below",
+      "count": 2
+    },
+    {
+      "name": "Argent Squire",
+      "count": 2
+    },
+    {
+      "name": "Azure Drake",
+      "count": 1
+    },
+    {
+      "name": "Hogger",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_244",
+    "EX1_244",
+    "EX1_238",
+    "OG_023",
+    "OG_023",
+    "EX1_565",
+    "EX1_565",
+    "CS2_045",
+    "CS2_045",
+    "AT_052",
+    "AT_052",
+    "AT_046",
+    "AT_046",
+    "EX1_246",
+    "EX1_246",
+    "EX1_259",
+    "EX1_259",
+    "EX1_575",
+    "EX1_575",
+    "KAR_021",
+    "KAR_021",
+    "CS2_046",
+    "AT_049",
+    "AT_049",
+    "OG_028",
+    "OG_028",
+    "EX1_008",
+    "EX1_008",
+    "EX1_284",
+    "NEW1_040"
+  ]
+}

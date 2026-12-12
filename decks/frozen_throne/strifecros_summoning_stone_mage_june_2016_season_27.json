@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2016-06: StrifeCro's Summoning Stone Mage (June 2016, Season 27)",
+  "class": "mage",
+  "hero_power": "HERO_08bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "midrange",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/strifecros-summoning-stone-mage-june-2016-season-27/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "StrifeCro's Summoning Stone Mage (June 2016, Season 27)",
+  "source_published": "2016-06-08",
+  "source_cards": [
+    {
+      "name": "Frostbolt",
+      "count": 2
+    },
+    {
+      "name": "Sorcerer's Apprentice",
+      "count": 2
+    },
+    {
+      "name": "Arcane Intellect",
+      "count": 2
+    },
+    {
+      "name": "Forgotten Torch",
+      "count": 2
+    },
+    {
+      "name": "Frost Nova",
+      "count": 2
+    },
+    {
+      "name": "Ice Barrier",
+      "count": 2
+    },
+    {
+      "name": "Ice Block",
+      "count": 1
+    },
+    {
+      "name": "Cabalist's Tome",
+      "count": 2
+    },
+    {
+      "name": "Fireball",
+      "count": 2
+    },
+    {
+      "name": "Polymorph",
+      "count": 2
+    },
+    {
+      "name": "Blizzard",
+      "count": 1
+    },
+    {
+      "name": "Faceless Summoner",
+      "count": 2
+    },
+    {
+      "name": "Flamestrike",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 2
+    },
+    {
+      "name": "Azure Drake",
+      "count": 1
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Summoning Stone",
+      "count": 2
+    },
+    {
+      "name": "Yogg-Saron, Hope's End",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_024",
+    "CS2_024",
+    "EX1_608",
+    "EX1_608",
+    "CS2_023",
+    "CS2_023",
+    "LOE_002",
+    "LOE_002",
+    "CS2_026",
+    "CS2_026",
+    "EX1_289",
+    "EX1_289",
+    "EX1_295",
+    "OG_090",
+    "OG_090",
+    "CS2_029",
+    "CS2_029",
+    "CS2_022",
+    "CS2_022",
+    "CS2_028",
+    "OG_207",
+    "OG_207",
+    "CS2_032",
+    "NEW1_021",
+    "NEW1_021",
+    "EX1_284",
+    "BRM_028",
+    "LOE_086",
+    "LOE_086",
+    "OG_134"
+  ]
+}

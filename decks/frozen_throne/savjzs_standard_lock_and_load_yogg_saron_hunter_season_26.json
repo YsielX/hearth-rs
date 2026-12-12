@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2016-05: Savjz's (Standard) Lock and Load Yogg-Saron Hunter - Season 26",
+  "class": "hunter",
+  "hero_power": "HERO_05bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "midrange",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/savjzs-standard-lock-and-load-yogg-saron-hunter-season-26/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Savjz's (Standard) Lock and Load Yogg-Saron Hunter - Season 26",
+  "source_published": "2016-05-04",
+  "source_cards": [
+    {
+      "name": "Lock and Load",
+      "count": 2
+    },
+    {
+      "name": "Hunter's Mark",
+      "count": 2
+    },
+    {
+      "name": "On the Hunt",
+      "count": 2
+    },
+    {
+      "name": "Tracking",
+      "count": 2
+    },
+    {
+      "name": "Bear Trap",
+      "count": 2
+    },
+    {
+      "name": "Explosive Trap",
+      "count": 2
+    },
+    {
+      "name": "King's Elekk",
+      "count": 1
+    },
+    {
+      "name": "Quick Shot",
+      "count": 2
+    },
+    {
+      "name": "Snake Trap",
+      "count": 1
+    },
+    {
+      "name": "Animal Companion",
+      "count": 2
+    },
+    {
+      "name": "Deadly Shot",
+      "count": 2
+    },
+    {
+      "name": "Eaglehorn Bow",
+      "count": 2
+    },
+    {
+      "name": "Powershot",
+      "count": 2
+    },
+    {
+      "name": "Unleash the Hounds",
+      "count": 2
+    },
+    {
+      "name": "Call of the Wild",
+      "count": 2
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Yogg-Saron, Hope's End",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "AT_061",
+    "AT_061",
+    "CS2_084",
+    "CS2_084",
+    "OG_061",
+    "OG_061",
+    "DS1_184",
+    "DS1_184",
+    "AT_060",
+    "AT_060",
+    "EX1_610",
+    "EX1_610",
+    "AT_058",
+    "BRM_013",
+    "BRM_013",
+    "EX1_554",
+    "NEW1_031",
+    "NEW1_031",
+    "EX1_617",
+    "EX1_617",
+    "EX1_536",
+    "EX1_536",
+    "AT_056",
+    "AT_056",
+    "EX1_538",
+    "EX1_538",
+    "OG_211",
+    "OG_211",
+    "BRM_028",
+    "OG_134"
+  ]
+}

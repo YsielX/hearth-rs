@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2016-12: Feno's Token Druid - Rank 1 Legend Ft. Mark of the Lotus",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "token",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/fenos-token-druid-rank-1-legend-ft-mark-of-the-lotus/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Feno's Token Druid - Rank 1 Legend Ft. Mark of the Lotus",
+  "source_published": "2016-12-03",
+  "source_cards": [
+    {
+      "name": "Innervate",
+      "count": 2
+    },
+    {
+      "name": "Living Roots",
+      "count": 2
+    },
+    {
+      "name": "Mark of the Lotus",
+      "count": 2
+    },
+    {
+      "name": "Raven Idol",
+      "count": 2
+    },
+    {
+      "name": "Darnassus Aspirant",
+      "count": 1
+    },
+    {
+      "name": "Wild Growth",
+      "count": 2
+    },
+    {
+      "name": "Wrath",
+      "count": 2
+    },
+    {
+      "name": "Feral Rage",
+      "count": 2
+    },
+    {
+      "name": "Savage Roar",
+      "count": 1
+    },
+    {
+      "name": "Swipe",
+      "count": 2
+    },
+    {
+      "name": "Fandral Staghelm",
+      "count": 1
+    },
+    {
+      "name": "Nourish",
+      "count": 2
+    },
+    {
+      "name": "Druid of the Claw",
+      "count": 2
+    },
+    {
+      "name": "Ancient of War",
+      "count": 2
+    },
+    {
+      "name": "Violet Teacher",
+      "count": 2
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    },
+    {
+      "name": "Harrison Jones",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_169",
+    "EX1_169",
+    "AT_037",
+    "AT_037",
+    "CFM_614",
+    "CFM_614",
+    "LOE_115",
+    "LOE_115",
+    "AT_038",
+    "CS2_013",
+    "CS2_013",
+    "EX1_154",
+    "EX1_154",
+    "OG_047",
+    "OG_047",
+    "CS2_011",
+    "CS2_012",
+    "CS2_012",
+    "OG_044",
+    "EX1_164",
+    "EX1_164",
+    "EX1_165",
+    "EX1_165",
+    "EX1_178",
+    "EX1_178",
+    "NEW1_026",
+    "NEW1_026",
+    "EX1_284",
+    "EX1_284",
+    "EX1_558"
+  ]
+}

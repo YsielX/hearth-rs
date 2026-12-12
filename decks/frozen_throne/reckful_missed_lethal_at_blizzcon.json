@@ -1,0 +1,112 @@
+{
+  "name": "Ladder 2017-09: Reckful Missed lethal at blizzcon",
+  "class": "shaman",
+  "hero_power": "HERO_02bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/reckful-missed-lethal-at-blizzcon/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Reckful Missed lethal at blizzcon",
+  "source_published": "2017-09-05",
+  "source_cards": [
+    {
+      "name": "Call in the Finishers",
+      "count": 2
+    },
+    {
+      "name": "Charged Hammer",
+      "count": 2
+    },
+    {
+      "name": "Jade Lightning",
+      "count": 2
+    },
+    {
+      "name": "Tidal Surge",
+      "count": 2
+    },
+    {
+      "name": "Ancestor's Call",
+      "count": 2
+    },
+    {
+      "name": "Avalanche",
+      "count": 2
+    },
+    {
+      "name": "Draenei Totemcarver",
+      "count": 2
+    },
+    {
+      "name": "Dunemaul Shaman",
+      "count": 2
+    },
+    {
+      "name": "Fireguard Destroyer",
+      "count": 2
+    },
+    {
+      "name": "Flamewreathed Faceless",
+      "count": 2
+    },
+    {
+      "name": "Jade Spirit",
+      "count": 2
+    },
+    {
+      "name": "Jinyu Waterspeaker",
+      "count": 2
+    },
+    {
+      "name": "Master of Evolution",
+      "count": 2
+    },
+    {
+      "name": "Rumbling Elemental",
+      "count": 2
+    },
+    {
+      "name": "Snowfury Giant",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CFM_310",
+    "CFM_310",
+    "AT_050",
+    "AT_050",
+    "CFM_707",
+    "CFM_707",
+    "UNG_817",
+    "UNG_817",
+    "GVG_029",
+    "GVG_029",
+    "ICC_078",
+    "ICC_078",
+    "AT_047",
+    "AT_047",
+    "GVG_066",
+    "GVG_066",
+    "BRM_012",
+    "BRM_012",
+    "OG_024",
+    "OG_024",
+    "CFM_715",
+    "CFM_715",
+    "CFM_061",
+    "CFM_061",
+    "OG_328",
+    "OG_328",
+    "LOE_016",
+    "LOE_016",
+    "ICC_090",
+    "ICC_090"
+  ]
+}

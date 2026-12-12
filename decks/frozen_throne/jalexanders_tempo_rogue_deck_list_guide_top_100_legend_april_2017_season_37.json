@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2017-04: Jalexander's Tempo Rogue Deck List Guide - Top 100 Legend (April 2017, Season 37)",
+  "class": "rogue",
+  "hero_power": "HERO_03bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "tempo",
+  "strategy": "tempo",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/jalexanders-tempo-rogue-deck-list-guide-top-100-legend-april-2017-season-37/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Jalexander's Tempo Rogue Deck List Guide - Top 100 Legend (April 2017, Season 37)",
+  "source_published": "2017-04-21",
+  "source_cards": [
+    {
+      "name": "Backstab",
+      "count": 2
+    },
+    {
+      "name": "Cold Blood",
+      "count": 2
+    },
+    {
+      "name": "Spore Hallucination",
+      "count": 1
+    },
+    {
+      "name": "Swashburglar",
+      "count": 2
+    },
+    {
+      "name": "Eviscerate",
+      "count": 2
+    },
+    {
+      "name": "Razorpetal Lasher",
+      "count": 2
+    },
+    {
+      "name": "Undercity Huckster",
+      "count": 2
+    },
+    {
+      "name": "Edwin VanCleef",
+      "count": 1
+    },
+    {
+      "name": "Shaku, the Collector",
+      "count": 1
+    },
+    {
+      "name": "SI:7 Agent",
+      "count": 2
+    },
+    {
+      "name": "Vilespine Slayer",
+      "count": 2
+    },
+    {
+      "name": "Argent Squire",
+      "count": 2
+    },
+    {
+      "name": "Fire Fly",
+      "count": 2
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Defender of Argus",
+      "count": 2
+    },
+    {
+      "name": "Naga Corsair",
+      "count": 2
+    },
+    {
+      "name": "Leeroy Jenkins",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_072",
+    "CS2_072",
+    "CS2_073",
+    "CS2_073",
+    "UNG_856",
+    "KAR_069",
+    "KAR_069",
+    "EX1_124",
+    "EX1_124",
+    "UNG_058",
+    "UNG_058",
+    "OG_330",
+    "OG_330",
+    "EX1_613",
+    "CFM_781",
+    "EX1_134",
+    "EX1_134",
+    "UNG_064",
+    "UNG_064",
+    "EX1_008",
+    "EX1_008",
+    "UNG_809",
+    "UNG_809",
+    "CFM_637",
+    "EX1_012",
+    "EX1_093",
+    "EX1_093",
+    "CFM_651",
+    "CFM_651",
+    "EX1_116"
+  ]
+}

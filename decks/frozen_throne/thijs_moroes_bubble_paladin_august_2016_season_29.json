@@ -1,0 +1,116 @@
+{
+  "name": "Ladder 2016-08: Thijs' Moroes Bubble Paladin (August 2016, Season 29)",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "aggro",
+  "strategy": "aggro",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/thijs-moroes-bubble-paladin-august-2016-season-29/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Thijs' Moroes Bubble Paladin (August 2016, Season 29)",
+  "source_published": "2016-08-12",
+  "source_cards": [
+    {
+      "name": "Blessing of Might",
+      "count": 1
+    },
+    {
+      "name": "Divine Strength",
+      "count": 2
+    },
+    {
+      "name": "Noble Sacrifice",
+      "count": 2
+    },
+    {
+      "name": "Redemption",
+      "count": 2
+    },
+    {
+      "name": "Selfless Hero",
+      "count": 2
+    },
+    {
+      "name": "Argent Protector",
+      "count": 2
+    },
+    {
+      "name": "Divine Favor",
+      "count": 2
+    },
+    {
+      "name": "Keeper of Uldaman",
+      "count": 2
+    },
+    {
+      "name": "Rallying Blade",
+      "count": 2
+    },
+    {
+      "name": "Steward of Darkshire",
+      "count": 2
+    },
+    {
+      "name": "Blessing of Kings",
+      "count": 2
+    },
+    {
+      "name": "Abusive Sergeant",
+      "count": 2
+    },
+    {
+      "name": "Arcane Anomaly",
+      "count": 2
+    },
+    {
+      "name": "Argent Squire",
+      "count": 2
+    },
+    {
+      "name": "Bilefin Tidehunter",
+      "count": 2
+    },
+    {
+      "name": "Moroes",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_087",
+    "OG_223",
+    "OG_223",
+    "EX1_130",
+    "EX1_130",
+    "EX1_136",
+    "EX1_136",
+    "OG_221",
+    "OG_221",
+    "EX1_362",
+    "EX1_362",
+    "EX1_349",
+    "EX1_349",
+    "LOE_017",
+    "LOE_017",
+    "OG_222",
+    "OG_222",
+    "OG_310",
+    "OG_310",
+    "CS2_092",
+    "CS2_092",
+    "CS2_188",
+    "CS2_188",
+    "KAR_036",
+    "KAR_036",
+    "EX1_008",
+    "EX1_008",
+    "OG_156",
+    "OG_156",
+    "KAR_044"
+  ]
+}

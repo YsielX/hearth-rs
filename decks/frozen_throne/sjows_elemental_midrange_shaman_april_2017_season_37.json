@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-04: Sjow's Elemental Midrange Shaman (April 2017, Season 37)",
+  "class": "shaman",
+  "hero_power": "HERO_02bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "elemental",
+  "strategy": "midrange",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/sjows-elemental-midrange-shaman-april-2017-season-37/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Sjow's Elemental Midrange Shaman (April 2017, Season 37)",
+  "source_published": "2017-04-07",
+  "source_cards": [
+    {
+      "name": "Fire Plume Harbinger",
+      "count": 2
+    },
+    {
+      "name": "Flametongue Totem",
+      "count": 2
+    },
+    {
+      "name": "Maelstrom Portal",
+      "count": 2
+    },
+    {
+      "name": "Hex",
+      "count": 2
+    },
+    {
+      "name": "Hot Spring Guardian",
+      "count": 2
+    },
+    {
+      "name": "Lightning Storm",
+      "count": 2
+    },
+    {
+      "name": "Jinyu Waterspeaker",
+      "count": 2
+    },
+    {
+      "name": "Bloodlust",
+      "count": 1
+    },
+    {
+      "name": "Fire Elemental",
+      "count": 2
+    },
+    {
+      "name": "Kalimos, Primal Lord",
+      "count": 1
+    },
+    {
+      "name": "Al'Akir the Windlord",
+      "count": 1
+    },
+    {
+      "name": "Fire Fly",
+      "count": 2
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Igneous Elemental",
+      "count": 2
+    },
+    {
+      "name": "Tol'vir Stoneshaper",
+      "count": 2
+    },
+    {
+      "name": "Servant of Kalimos",
+      "count": 2
+    },
+    {
+      "name": "Blazecaller",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "UNG_202",
+    "UNG_202",
+    "EX1_565",
+    "EX1_565",
+    "KAR_073",
+    "KAR_073",
+    "EX1_246",
+    "EX1_246",
+    "UNG_938",
+    "UNG_938",
+    "EX1_259",
+    "EX1_259",
+    "CFM_061",
+    "CFM_061",
+    "CS2_046",
+    "CS2_042",
+    "CS2_042",
+    "UNG_211",
+    "NEW1_010",
+    "UNG_809",
+    "UNG_809",
+    "EX1_012",
+    "UNG_845",
+    "UNG_845",
+    "UNG_070",
+    "UNG_070",
+    "UNG_816",
+    "UNG_816",
+    "UNG_847",
+    "UNG_847"
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "name": "Ladder 2016-05: No Legendary Pirates Pirate Rogue (Standard)",
+  "class": "rogue",
+  "hero_power": "HERO_03bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "pirate",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/no-legendary-pirates-pirate-rogue-standard/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "No Legendary Pirates Pirate Rogue (Standard)",
+  "source_published": "2016-05-10",
+  "source_cards": [
+    {
+      "name": "Buccaneer",
+      "count": 1
+    },
+    {
+      "name": "Cold Blood",
+      "count": 1
+    },
+    {
+      "name": "Deadly Poison",
+      "count": 1
+    },
+    {
+      "name": "Journey Below",
+      "count": 1
+    },
+    {
+      "name": "Betrayal",
+      "count": 1
+    },
+    {
+      "name": "Blade Flurry",
+      "count": 1
+    },
+    {
+      "name": "Eviscerate",
+      "count": 2
+    },
+    {
+      "name": "Sap",
+      "count": 2
+    },
+    {
+      "name": "Shiv",
+      "count": 1
+    },
+    {
+      "name": "Undercity Huckster",
+      "count": 1
+    },
+    {
+      "name": "Burgle",
+      "count": 1
+    },
+    {
+      "name": "SI:7 Agent",
+      "count": 1
+    },
+    {
+      "name": "Assassin's Blade",
+      "count": 2
+    },
+    {
+      "name": "Southsea Squidface",
+      "count": 2
+    },
+    {
+      "name": "Bloodsail Corsair",
+      "count": 1
+    },
+    {
+      "name": "Bloodsail Raider",
+      "count": 2
+    },
+    {
+      "name": "Southsea Captain",
+      "count": 2
+    },
+    {
+      "name": "Big Game Hunter",
+      "count": 1
+    },
+    {
+      "name": "Blackwater Pirate",
+      "count": 1
+    },
+    {
+      "name": "Defender of Argus",
+      "count": 1
+    },
+    {
+      "name": "Dread Corsair",
+      "count": 2
+    },
+    {
+      "name": "Bog Creeper",
+      "count": 1
+    },
+    {
+      "name": "Soggoth the Slitherer",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "AT_029",
+    "CS2_073",
+    "CS2_074",
+    "OG_072",
+    "EX1_126",
+    "CS2_233",
+    "EX1_124",
+    "EX1_124",
+    "EX1_581",
+    "EX1_581",
+    "EX1_278",
+    "OG_330",
+    "AT_033",
+    "EX1_134",
+    "CS2_080",
+    "CS2_080",
+    "OG_267",
+    "OG_267",
+    "NEW1_025",
+    "NEW1_018",
+    "NEW1_018",
+    "NEW1_027",
+    "NEW1_027",
+    "EX1_005",
+    "OG_322",
+    "EX1_093",
+    "NEW1_022",
+    "NEW1_022",
+    "OG_153",
+    "OG_340"
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2016-08: Brian Kibler's Storming Stormwind Sideshow Spelleater Priest",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/brian-kiblers-storming-stormwind-sideshow-spelleater-priest/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Brian Kibler's Storming Stormwind Sideshow Spelleater Priest",
+  "source_published": "2016-08-03",
+  "source_cards": [
+    {
+      "name": "Silence",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 2
+    },
+    {
+      "name": "Convert",
+      "count": 2
+    },
+    {
+      "name": "Mass Dispel",
+      "count": 2
+    },
+    {
+      "name": "Vol'jin",
+      "count": 1
+    },
+    {
+      "name": "Cabal Shadow Priest",
+      "count": 1
+    },
+    {
+      "name": "Entomb",
+      "count": 2
+    },
+    {
+      "name": "Lightbomb",
+      "count": 1
+    },
+    {
+      "name": "Mind Control",
+      "count": 2
+    },
+    {
+      "name": "Acidic Swamp Ooze",
+      "count": 2
+    },
+    {
+      "name": "Annoy-o-Tron",
+      "count": 2
+    },
+    {
+      "name": "Garrison Commander",
+      "count": 1
+    },
+    {
+      "name": "Emperor Cobra",
+      "count": 2
+    },
+    {
+      "name": "Sludge Belcher",
+      "count": 2
+    },
+    {
+      "name": "Scaled Nightmare",
+      "count": 2
+    },
+    {
+      "name": "Sideshow Spelleater",
+      "count": 2
+    },
+    {
+      "name": "Chromaggus",
+      "count": 1
+    },
+    {
+      "name": "Kel'Thuzad",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_332",
+    "EX1_332",
+    "EX1_622",
+    "EX1_622",
+    "AT_015",
+    "AT_015",
+    "EX1_626",
+    "EX1_626",
+    "GVG_014",
+    "EX1_091",
+    "LOE_104",
+    "LOE_104",
+    "GVG_008",
+    "CS1_113",
+    "CS1_113",
+    "EX1_066",
+    "EX1_066",
+    "GVG_085",
+    "GVG_085",
+    "AT_080",
+    "EX1_170",
+    "EX1_170",
+    "FP1_012",
+    "FP1_012",
+    "OG_271",
+    "OG_271",
+    "AT_098",
+    "AT_098",
+    "BRM_031",
+    "FP1_013"
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "name": "Ladder 2016-05: Nostam's Beast Druid - Hearthstone Americas Spring Prelims 2016",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "beast",
+  "strategy": "midrange",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/nostams-beast-druid-hearthstone-americas-spring-prelims-2016/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Nostam's Beast Druid - Hearthstone Americas Spring Prelims 2016",
+  "source_published": "2016-05-21",
+  "source_cards": [
+    {
+      "name": "Innervate",
+      "count": 2
+    },
+    {
+      "name": "Living Roots",
+      "count": 2
+    },
+    {
+      "name": "Raven Idol",
+      "count": 2
+    },
+    {
+      "name": "Druid of the Saber",
+      "count": 2
+    },
+    {
+      "name": "Mark of Y'Shaarj",
+      "count": 2
+    },
+    {
+      "name": "Power of the Wild",
+      "count": 2
+    },
+    {
+      "name": "Wrath",
+      "count": 2
+    },
+    {
+      "name": "Druid of the Flame",
+      "count": 2
+    },
+    {
+      "name": "Mounted Raptor",
+      "count": 2
+    },
+    {
+      "name": "Savage Roar",
+      "count": 2
+    },
+    {
+      "name": "Swipe",
+      "count": 2
+    },
+    {
+      "name": "Fandral Staghelm",
+      "count": 1
+    },
+    {
+      "name": "Druid of the Claw",
+      "count": 2
+    },
+    {
+      "name": "Violet Teacher",
+      "count": 2
+    },
+    {
+      "name": "Stranglethorn Tiger",
+      "count": 2
+    },
+    {
+      "name": "Ragnaros the Firelord",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_169",
+    "EX1_169",
+    "AT_037",
+    "AT_037",
+    "LOE_115",
+    "LOE_115",
+    "AT_042",
+    "AT_042",
+    "OG_048",
+    "OG_048",
+    "EX1_160",
+    "EX1_160",
+    "EX1_154",
+    "EX1_154",
+    "BRM_010",
+    "BRM_010",
+    "LOE_050",
+    "LOE_050",
+    "CS2_011",
+    "CS2_011",
+    "CS2_012",
+    "CS2_012",
+    "OG_044",
+    "EX1_165",
+    "EX1_165",
+    "NEW1_026",
+    "NEW1_026",
+    "EX1_028",
+    "EX1_028",
+    "EX1_298"
+  ]
+}

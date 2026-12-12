@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2016-05: LBYS' Aggro Paladin - Hearthstone Americas Spring Prelims 2016",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "aggro",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/lbys-aggro-paladin-hearthstone-americas-spring-prelims-2016/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "LBYS' Aggro Paladin - Hearthstone Americas Spring Prelims 2016",
+  "source_published": "2016-05-21",
+  "source_cards": [
+    {
+      "name": "Blessing of Might",
+      "count": 1
+    },
+    {
+      "name": "Selfless Hero",
+      "count": 2
+    },
+    {
+      "name": "Argent Protector",
+      "count": 2
+    },
+    {
+      "name": "Consecration",
+      "count": 1
+    },
+    {
+      "name": "Divine Favor",
+      "count": 2
+    },
+    {
+      "name": "Keeper of Uldaman",
+      "count": 2
+    },
+    {
+      "name": "Rallying Blade",
+      "count": 2
+    },
+    {
+      "name": "Steward of Darkshire",
+      "count": 1
+    },
+    {
+      "name": "Blessing of Kings",
+      "count": 1
+    },
+    {
+      "name": "Truesilver Champion",
+      "count": 2
+    },
+    {
+      "name": "Abusive Sergeant",
+      "count": 2
+    },
+    {
+      "name": "Argent Squire",
+      "count": 2
+    },
+    {
+      "name": "Sir Finley Mrrgglton",
+      "count": 1
+    },
+    {
+      "name": "Southsea Deckhand",
+      "count": 1
+    },
+    {
+      "name": "Worgen Infiltrator",
+      "count": 1
+    },
+    {
+      "name": "Bilefin Tidehunter",
+      "count": 2
+    },
+    {
+      "name": "Flame Juggler",
+      "count": 2
+    },
+    {
+      "name": "Argent Horserider",
+      "count": 2
+    },
+    {
+      "name": "Leeroy Jenkins",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_087",
+    "OG_221",
+    "OG_221",
+    "EX1_362",
+    "EX1_362",
+    "CS2_093",
+    "EX1_349",
+    "EX1_349",
+    "LOE_017",
+    "LOE_017",
+    "OG_222",
+    "OG_222",
+    "OG_310",
+    "CS2_092",
+    "CS2_097",
+    "CS2_097",
+    "CS2_188",
+    "CS2_188",
+    "EX1_008",
+    "EX1_008",
+    "LOE_076",
+    "CS2_146",
+    "EX1_010",
+    "OG_156",
+    "OG_156",
+    "AT_094",
+    "AT_094",
+    "AT_087",
+    "AT_087",
+    "EX1_116"
+  ]
+}

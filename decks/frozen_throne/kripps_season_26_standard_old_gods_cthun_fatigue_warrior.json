@@ -1,0 +1,136 @@
+{
+  "name": "Ladder 2016-05: Kripp's (Standard, Old Gods) C'Thun Fatigue Warrior - Season 26, May 2016",
+  "class": "warrior",
+  "hero_power": "HERO_01bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/kripps-season-26-standard-old-gods-cthun-fatigue-warrior/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Kripp's (Standard, Old Gods) C'Thun Fatigue Warrior - Season 26, May 2016",
+  "source_published": "2016-05-03",
+  "source_cards": [
+    {
+      "name": "Execute",
+      "count": 2
+    },
+    {
+      "name": "Shield Slam",
+      "count": 2
+    },
+    {
+      "name": "Armorsmith",
+      "count": 1
+    },
+    {
+      "name": "Fiery War Axe",
+      "count": 2
+    },
+    {
+      "name": "Revenge",
+      "count": 1
+    },
+    {
+      "name": "Shield Block",
+      "count": 2
+    },
+    {
+      "name": "Ravaging Ghoul",
+      "count": 2
+    },
+    {
+      "name": "Brawl",
+      "count": 2
+    },
+    {
+      "name": "Ancient Shieldbearer",
+      "count": 2
+    },
+    {
+      "name": "Gorehowl",
+      "count": 1
+    },
+    {
+      "name": "Twilight Geomancer",
+      "count": 1
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    },
+    {
+      "name": "Coldlight Oracle",
+      "count": 2
+    },
+    {
+      "name": "Disciple of C'Thun",
+      "count": 2
+    },
+    {
+      "name": "C'Thun's Chosen",
+      "count": 1
+    },
+    {
+      "name": "Crazed Worshipper",
+      "count": 1
+    },
+    {
+      "name": "Justicar Trueheart",
+      "count": 1
+    },
+    {
+      "name": "Baron Geddon",
+      "count": 1
+    },
+    {
+      "name": "Twin Emperor Vek'lor",
+      "count": 1
+    },
+    {
+      "name": "C'Thun",
+      "count": 1
+    },
+    {
+      "name": "Doomcaller",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_108",
+    "CS2_108",
+    "EX1_410",
+    "EX1_410",
+    "EX1_402",
+    "CS2_106",
+    "CS2_106",
+    "BRM_015",
+    "EX1_606",
+    "EX1_606",
+    "OG_149",
+    "OG_149",
+    "EX1_407",
+    "EX1_407",
+    "OG_301",
+    "OG_301",
+    "EX1_411",
+    "OG_284",
+    "LOE_077",
+    "EX1_050",
+    "EX1_050",
+    "OG_162",
+    "OG_162",
+    "OG_283",
+    "OG_321",
+    "AT_132",
+    "EX1_249",
+    "OG_131",
+    "OG_280",
+    "OG_255"
+  ]
+}

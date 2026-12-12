@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-10: Billbocq's Corpsetaker Kelesth Zoolock LEGEND, (October 2017)",
+  "class": "warlock",
+  "hero_power": "HERO_07bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "zoo",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/billbocqs-corpsetaker-kelesth-zoolock-legend-october-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Billbocq's Corpsetaker Kelesth Zoolock LEGEND, (October 2017)",
+  "source_published": "2017-10-18",
+  "source_cards": [
+    {
+      "name": "Flame Imp",
+      "count": 2
+    },
+    {
+      "name": "Soulfire",
+      "count": 2
+    },
+    {
+      "name": "Voidwalker",
+      "count": 2
+    },
+    {
+      "name": "Malchezaar's Imp",
+      "count": 2
+    },
+    {
+      "name": "Darkshire Councilman",
+      "count": 2
+    },
+    {
+      "name": "Despicable Dreadlord",
+      "count": 2
+    },
+    {
+      "name": "Doomguard",
+      "count": 2
+    },
+    {
+      "name": "Bloodreaver Gul'dan",
+      "count": 1
+    },
+    {
+      "name": "Acherus Veteran",
+      "count": 2
+    },
+    {
+      "name": "Fire Fly",
+      "count": 2
+    },
+    {
+      "name": "Prince Keleseth",
+      "count": 1
+    },
+    {
+      "name": "Vicious Fledgling",
+      "count": 2
+    },
+    {
+      "name": "Corpsetaker",
+      "count": 2
+    },
+    {
+      "name": "Saronite Chain Gang",
+      "count": 1
+    },
+    {
+      "name": "Argent Commander",
+      "count": 2
+    },
+    {
+      "name": "Bonemare",
+      "count": 2
+    },
+    {
+      "name": "Stormwatcher",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_319",
+    "EX1_319",
+    "EX1_308",
+    "EX1_308",
+    "CS2_065",
+    "CS2_065",
+    "KAR_089",
+    "KAR_089",
+    "OG_113",
+    "OG_113",
+    "ICC_075",
+    "ICC_075",
+    "EX1_310",
+    "EX1_310",
+    "ICC_831",
+    "ICC_092",
+    "ICC_092",
+    "UNG_809",
+    "UNG_809",
+    "ICC_851",
+    "UNG_075",
+    "UNG_075",
+    "ICC_912",
+    "ICC_912",
+    "ICC_466",
+    "EX1_067",
+    "EX1_067",
+    "ICC_705",
+    "ICC_705",
+    "UNG_813"
+  ]
+}

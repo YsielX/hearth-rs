@@ -1,0 +1,136 @@
+{
+  "name": "Ladder 2017-01: Savjz's N'Zoth Devolve Shaman (January 2017, Season 34)",
+  "class": "shaman",
+  "hero_power": "HERO_02bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "evolve",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/savjzs-nzoth-devolve-shaman-january-2017-season-34/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Savjz's N'Zoth Devolve Shaman (January 2017, Season 34)",
+  "source_published": "2017-01-05",
+  "source_cards": [
+    {
+      "name": "Devolve",
+      "count": 2
+    },
+    {
+      "name": "Jade Claws",
+      "count": 2
+    },
+    {
+      "name": "Lava Shock",
+      "count": 2
+    },
+    {
+      "name": "Elemental Destruction",
+      "count": 2
+    },
+    {
+      "name": "Healing Wave",
+      "count": 1
+    },
+    {
+      "name": "Hex",
+      "count": 2
+    },
+    {
+      "name": "Jade Lightning",
+      "count": 2
+    },
+    {
+      "name": "Lightning Storm",
+      "count": 2
+    },
+    {
+      "name": "Mana Tide Totem",
+      "count": 1
+    },
+    {
+      "name": "Jade Spirit",
+      "count": 1
+    },
+    {
+      "name": "Jinyu Waterspeaker",
+      "count": 2
+    },
+    {
+      "name": "Hallazeal the Ascended",
+      "count": 1
+    },
+    {
+      "name": "White Eyes",
+      "count": 1
+    },
+    {
+      "name": "Aya Blackpaw",
+      "count": 1
+    },
+    {
+      "name": "Thing from Below",
+      "count": 2
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Dirty Rat",
+      "count": 1
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    },
+    {
+      "name": "Azure Drake",
+      "count": 1
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CFM_696",
+    "CFM_696",
+    "CFM_717",
+    "CFM_717",
+    "BRM_011",
+    "BRM_011",
+    "AT_051",
+    "AT_051",
+    "AT_048",
+    "EX1_246",
+    "EX1_246",
+    "CFM_707",
+    "CFM_707",
+    "EX1_259",
+    "EX1_259",
+    "EX1_575",
+    "CFM_715",
+    "CFM_061",
+    "CFM_061",
+    "OG_209",
+    "CFM_324",
+    "CFM_902",
+    "OG_028",
+    "OG_028",
+    "EX1_012",
+    "CFM_790",
+    "LOE_077",
+    "EX1_284",
+    "EX1_016",
+    "OG_133"
+  ]
+}

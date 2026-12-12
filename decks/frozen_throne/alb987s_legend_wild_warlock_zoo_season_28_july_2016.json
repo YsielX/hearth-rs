@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2016-07: Alb987's Legend Wild Warlock Zoo (Season 28, July 2016)",
+  "class": "warlock",
+  "hero_power": "HERO_07bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "zoo",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/alb987s-legend-wild-warlock-zoo-season-28-july-2016/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Alb987's Legend Wild Warlock Zoo (Season 28, July 2016)",
+  "source_published": "2016-07-05",
+  "source_cards": [
+    {
+      "name": "Flame Imp",
+      "count": 2
+    },
+    {
+      "name": "Possessed Villager",
+      "count": 1
+    },
+    {
+      "name": "Power Overwhelming",
+      "count": 2
+    },
+    {
+      "name": "Voidwalker",
+      "count": 2
+    },
+    {
+      "name": "Dark Peddler",
+      "count": 2
+    },
+    {
+      "name": "Darkshire Councilman",
+      "count": 2
+    },
+    {
+      "name": "Imp Gang Boss",
+      "count": 2
+    },
+    {
+      "name": "Imp-losion",
+      "count": 2
+    },
+    {
+      "name": "Abusive Sergeant",
+      "count": 2
+    },
+    {
+      "name": "Dire Wolf Alpha",
+      "count": 1
+    },
+    {
+      "name": "Haunted Creeper",
+      "count": 2
+    },
+    {
+      "name": "Knife Juggler",
+      "count": 2
+    },
+    {
+      "name": "Nerubian Egg",
+      "count": 2
+    },
+    {
+      "name": "Defender of Argus",
+      "count": 2
+    },
+    {
+      "name": "Leeroy Jenkins",
+      "count": 1
+    },
+    {
+      "name": "Loatheb",
+      "count": 1
+    },
+    {
+      "name": "Dr. Boom",
+      "count": 1
+    },
+    {
+      "name": "Sea Giant",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_319",
+    "EX1_319",
+    "OG_241",
+    "EX1_316",
+    "EX1_316",
+    "CS2_065",
+    "CS2_065",
+    "LOE_023",
+    "LOE_023",
+    "OG_113",
+    "OG_113",
+    "BRM_006",
+    "BRM_006",
+    "GVG_045",
+    "GVG_045",
+    "CS2_188",
+    "CS2_188",
+    "EX1_162",
+    "FP1_002",
+    "FP1_002",
+    "NEW1_019",
+    "NEW1_019",
+    "FP1_007",
+    "FP1_007",
+    "EX1_093",
+    "EX1_093",
+    "EX1_116",
+    "FP1_030",
+    "GVG_110",
+    "EX1_586"
+  ]
+}

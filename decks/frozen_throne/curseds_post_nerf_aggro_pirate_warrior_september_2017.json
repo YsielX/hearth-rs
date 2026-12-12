@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-09: Cursed's Post Nerf Aggro Pirate Warrior (September 2017)",
+  "class": "warrior",
+  "hero_power": "HERO_01bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "pirate",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/curseds-post-nerf-aggro-pirate-warrior-september-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Cursed's Post Nerf Aggro Pirate Warrior (September 2017)",
+  "source_published": "2017-09-19",
+  "source_cards": [
+    {
+      "name": "N'Zoth's First Mate",
+      "count": 2
+    },
+    {
+      "name": "Upgrade!",
+      "count": 2
+    },
+    {
+      "name": "Bloodsail Cultist",
+      "count": 2
+    },
+    {
+      "name": "Frothing Berserker",
+      "count": 2
+    },
+    {
+      "name": "Arathi Weaponsmith",
+      "count": 2
+    },
+    {
+      "name": "Kor'kron Elite",
+      "count": 2
+    },
+    {
+      "name": "Mortal Strike",
+      "count": 2
+    },
+    {
+      "name": "Arcanite Reaper",
+      "count": 2
+    },
+    {
+      "name": "Fire Fly",
+      "count": 2
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Southsea Deckhand",
+      "count": 1
+    },
+    {
+      "name": "Prince Keleseth",
+      "count": 1
+    },
+    {
+      "name": "Southsea Captain",
+      "count": 2
+    },
+    {
+      "name": "Dread Corsair",
+      "count": 2
+    },
+    {
+      "name": "Spellbreaker",
+      "count": 2
+    },
+    {
+      "name": "Bittertide Hydra",
+      "count": 2
+    },
+    {
+      "name": "Leeroy Jenkins",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_312",
+    "OG_312",
+    "EX1_409",
+    "EX1_409",
+    "OG_315",
+    "OG_315",
+    "EX1_604",
+    "EX1_604",
+    "EX1_398",
+    "EX1_398",
+    "NEW1_011",
+    "NEW1_011",
+    "EX1_408",
+    "EX1_408",
+    "CS2_112",
+    "CS2_112",
+    "UNG_809",
+    "UNG_809",
+    "CFM_637",
+    "CS2_146",
+    "ICC_851",
+    "NEW1_027",
+    "NEW1_027",
+    "NEW1_022",
+    "NEW1_022",
+    "EX1_048",
+    "EX1_048",
+    "UNG_087",
+    "UNG_087",
+    "EX1_116"
+  ]
+}

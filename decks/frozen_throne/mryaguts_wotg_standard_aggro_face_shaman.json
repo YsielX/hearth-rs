@@ -1,0 +1,116 @@
+{
+  "name": "Ladder 2016-04: MrYagut's WoTG Standard Aggro Face Shaman",
+  "class": "shaman",
+  "hero_power": "HERO_02bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "aggro",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/mryaguts-wotg-standard-aggro-face-shaman/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "MrYagut's WoTG Standard Aggro Face Shaman",
+  "source_published": "2016-04-27",
+  "source_cards": [
+    {
+      "name": "Lightning Bolt",
+      "count": 2
+    },
+    {
+      "name": "Tunnel Trogg",
+      "count": 2
+    },
+    {
+      "name": "Ancestral Knowledge",
+      "count": 2
+    },
+    {
+      "name": "Eternal Sentinel",
+      "count": 2
+    },
+    {
+      "name": "Rockbiter Weapon",
+      "count": 2
+    },
+    {
+      "name": "Totem Golem",
+      "count": 2
+    },
+    {
+      "name": "Feral Spirit",
+      "count": 2
+    },
+    {
+      "name": "Lava Burst",
+      "count": 2
+    },
+    {
+      "name": "Flamewreathed Faceless",
+      "count": 2
+    },
+    {
+      "name": "Master of Evolution",
+      "count": 1
+    },
+    {
+      "name": "Doomhammer",
+      "count": 2
+    },
+    {
+      "name": "Abusive Sergeant",
+      "count": 2
+    },
+    {
+      "name": "Sir Finley Mrrgglton",
+      "count": 1
+    },
+    {
+      "name": "Worgen Infiltrator",
+      "count": 2
+    },
+    {
+      "name": "Flame Juggler",
+      "count": 2
+    },
+    {
+      "name": "Argent Horserider",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_238",
+    "EX1_238",
+    "LOE_018",
+    "LOE_018",
+    "AT_053",
+    "AT_053",
+    "OG_026",
+    "OG_026",
+    "CS2_045",
+    "CS2_045",
+    "AT_052",
+    "AT_052",
+    "EX1_248",
+    "EX1_248",
+    "EX1_241",
+    "EX1_241",
+    "OG_024",
+    "OG_024",
+    "OG_328",
+    "EX1_567",
+    "EX1_567",
+    "CS2_188",
+    "CS2_188",
+    "LOE_076",
+    "EX1_010",
+    "EX1_010",
+    "AT_094",
+    "AT_094",
+    "AT_087",
+    "AT_087"
+  ]
+}

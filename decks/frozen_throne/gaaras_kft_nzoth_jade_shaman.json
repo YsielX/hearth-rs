@@ -1,0 +1,132 @@
+{
+  "name": "Ladder 2017-08: Gaara's KFT N'Zoth Jade Shaman",
+  "class": "shaman",
+  "hero_power": "HERO_02bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "nzoth_deathrattle",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/gaaras-kft-nzoth-jade-shaman/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Gaara's KFT N'Zoth Jade Shaman",
+  "source_published": "2017-08-13",
+  "source_cards": [
+    {
+      "name": "Lightning Bolt",
+      "count": 1
+    },
+    {
+      "name": "Devolve",
+      "count": 2
+    },
+    {
+      "name": "Jade Claws",
+      "count": 2
+    },
+    {
+      "name": "Maelstrom Portal",
+      "count": 2
+    },
+    {
+      "name": "Hex",
+      "count": 2
+    },
+    {
+      "name": "Jade Lightning",
+      "count": 2
+    },
+    {
+      "name": "Mana Tide Totem",
+      "count": 2
+    },
+    {
+      "name": "Jade Spirit",
+      "count": 2
+    },
+    {
+      "name": "Thrall, Deathseer",
+      "count": 1
+    },
+    {
+      "name": "Volcano",
+      "count": 2
+    },
+    {
+      "name": "White Eyes",
+      "count": 1
+    },
+    {
+      "name": "Aya Blackpaw",
+      "count": 1
+    },
+    {
+      "name": "Jade Chieftain",
+      "count": 1
+    },
+    {
+      "name": "Mistress of Mixtures",
+      "count": 2
+    },
+    {
+      "name": "Doomsayer",
+      "count": 1
+    },
+    {
+      "name": "Infested Tauren",
+      "count": 2
+    },
+    {
+      "name": "Cairne Bloodhoof",
+      "count": 1
+    },
+    {
+      "name": "Skulking Geist",
+      "count": 1
+    },
+    {
+      "name": "The Lich King",
+      "count": 1
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_238",
+    "CFM_696",
+    "CFM_696",
+    "CFM_717",
+    "CFM_717",
+    "KAR_073",
+    "KAR_073",
+    "EX1_246",
+    "EX1_246",
+    "CFM_707",
+    "CFM_707",
+    "EX1_575",
+    "EX1_575",
+    "CFM_715",
+    "CFM_715",
+    "ICC_481",
+    "UNG_025",
+    "UNG_025",
+    "CFM_324",
+    "CFM_902",
+    "CFM_312",
+    "CFM_120",
+    "CFM_120",
+    "NEW1_021",
+    "OG_249",
+    "OG_249",
+    "EX1_110",
+    "ICC_701",
+    "ICC_314",
+    "OG_133"
+  ]
+}

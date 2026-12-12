@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2017-10: C0ntrolBoy's #6 Legend Elemental Tempo Rogue (October 2017)",
+  "class": "rogue",
+  "hero_power": "HERO_03bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "elemental",
+  "strategy": "tempo",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/c0ntrolboys-6-legend-elemental-tempo-rogue-october-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "C0ntrolBoy's #6 Legend Elemental Tempo Rogue (October 2017)",
+  "source_published": "2017-10-10",
+  "source_cards": [
+    {
+      "name": "Backstab",
+      "count": 2
+    },
+    {
+      "name": "Shadowstep",
+      "count": 2
+    },
+    {
+      "name": "Cold Blood",
+      "count": 2
+    },
+    {
+      "name": "Swashburglar",
+      "count": 2
+    },
+    {
+      "name": "Edwin VanCleef",
+      "count": 1
+    },
+    {
+      "name": "Shaku, the Collector",
+      "count": 1
+    },
+    {
+      "name": "SI:7 Agent",
+      "count": 2
+    },
+    {
+      "name": "Vilespine Slayer",
+      "count": 2
+    },
+    {
+      "name": "Fire Fly",
+      "count": 2
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Prince Keleseth",
+      "count": 1
+    },
+    {
+      "name": "Southsea Captain",
+      "count": 2
+    },
+    {
+      "name": "Tar Creeper",
+      "count": 2
+    },
+    {
+      "name": "Fire Plume Phoenix",
+      "count": 2
+    },
+    {
+      "name": "Tol'vir Stoneshaper",
+      "count": 2
+    },
+    {
+      "name": "Leeroy Jenkins",
+      "count": 1
+    },
+    {
+      "name": "Blazecaller",
+      "count": 2
+    },
+    {
+      "name": "Bonemare",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_072",
+    "CS2_072",
+    "EX1_144",
+    "EX1_144",
+    "CS2_073",
+    "CS2_073",
+    "KAR_069",
+    "KAR_069",
+    "EX1_613",
+    "CFM_781",
+    "EX1_134",
+    "EX1_134",
+    "UNG_064",
+    "UNG_064",
+    "UNG_809",
+    "UNG_809",
+    "CFM_637",
+    "ICC_851",
+    "NEW1_027",
+    "NEW1_027",
+    "UNG_928",
+    "UNG_928",
+    "UNG_084",
+    "UNG_084",
+    "UNG_070",
+    "UNG_070",
+    "EX1_116",
+    "UNG_847",
+    "UNG_847",
+    "ICC_705"
+  ]
+}

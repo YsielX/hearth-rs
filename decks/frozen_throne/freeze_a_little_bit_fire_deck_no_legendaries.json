@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2017-08: Freeze a little bit fire deck no legendaries",
+  "class": "mage",
+  "hero_power": "HERO_08bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "freeze",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/freeze-a-little-bit-fire-deck-no-legendaries/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Freeze a little bit fire deck no legendaries",
+  "source_published": "2017-08-27",
+  "source_cards": [
+    {
+      "name": "Breath of Sindragosa",
+      "count": 2
+    },
+    {
+      "name": "Mana Wyrm",
+      "count": 2
+    },
+    {
+      "name": "Frostbolt",
+      "count": 2
+    },
+    {
+      "name": "Shatter",
+      "count": 2
+    },
+    {
+      "name": "Sorcerer's Apprentice",
+      "count": 2
+    },
+    {
+      "name": "Arcane Intellect",
+      "count": 2
+    },
+    {
+      "name": "Coldwraith",
+      "count": 2
+    },
+    {
+      "name": "Frost Nova",
+      "count": 2
+    },
+    {
+      "name": "Ice Block",
+      "count": 2
+    },
+    {
+      "name": "Twilight Flamecaller",
+      "count": 1
+    },
+    {
+      "name": "Fireball",
+      "count": 1
+    },
+    {
+      "name": "Polymorph",
+      "count": 1
+    },
+    {
+      "name": "Water Elemental",
+      "count": 2
+    },
+    {
+      "name": "Cryomancer",
+      "count": 2
+    },
+    {
+      "name": "Pyroblast",
+      "count": 1
+    },
+    {
+      "name": "Arcane Anomaly",
+      "count": 1
+    },
+    {
+      "name": "Glacial Shard",
+      "count": 1
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "ICC_836",
+    "ICC_836",
+    "NEW1_012",
+    "NEW1_012",
+    "CS2_024",
+    "CS2_024",
+    "OG_081",
+    "OG_081",
+    "EX1_608",
+    "EX1_608",
+    "CS2_023",
+    "CS2_023",
+    "ICC_252",
+    "ICC_252",
+    "CS2_026",
+    "CS2_026",
+    "EX1_295",
+    "EX1_295",
+    "OG_083",
+    "CS2_029",
+    "CS2_022",
+    "CS2_033",
+    "CS2_033",
+    "CFM_671",
+    "CFM_671",
+    "EX1_279",
+    "KAR_036",
+    "UNG_205",
+    "EX1_007",
+    "EX1_007"
+  ]
+}

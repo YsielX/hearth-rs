@@ -1,0 +1,136 @@
+{
+  "name": "Ladder 2016-10: Che0nsu's N'Zoth Control Warrior - HCT Asia Pacific Last Call 2016",
+  "class": "warrior",
+  "hero_power": "HERO_01bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "nzoth_deathrattle",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/che0nsus-nzoth-control-warrior-hct-asia-pacific-last-call-2016/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Che0nsu's N'Zoth Control Warrior - HCT Asia Pacific Last Call 2016",
+  "source_published": "2016-10-09",
+  "source_cards": [
+    {
+      "name": "Execute",
+      "count": 2
+    },
+    {
+      "name": "Shield Slam",
+      "count": 2
+    },
+    {
+      "name": "Slam",
+      "count": 2
+    },
+    {
+      "name": "Bash",
+      "count": 2
+    },
+    {
+      "name": "Fiery War Axe",
+      "count": 2
+    },
+    {
+      "name": "Revenge",
+      "count": 1
+    },
+    {
+      "name": "Shield Block",
+      "count": 2
+    },
+    {
+      "name": "Ravaging Ghoul",
+      "count": 2
+    },
+    {
+      "name": "Arcanite Reaper",
+      "count": 1
+    },
+    {
+      "name": "Brawl",
+      "count": 2
+    },
+    {
+      "name": "Grommash Hellscream",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 1
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 1
+    },
+    {
+      "name": "Tinkmaster Overspark",
+      "count": 1
+    },
+    {
+      "name": "Elise Starseeker",
+      "count": 1
+    },
+    {
+      "name": "Infested Tauren",
+      "count": 2
+    },
+    {
+      "name": "Harrison Jones",
+      "count": 1
+    },
+    {
+      "name": "Justicar Trueheart",
+      "count": 1
+    },
+    {
+      "name": "Cairne Bloodhoof",
+      "count": 1
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_108",
+    "CS2_108",
+    "EX1_410",
+    "EX1_410",
+    "EX1_391",
+    "EX1_391",
+    "AT_064",
+    "AT_064",
+    "CS2_106",
+    "CS2_106",
+    "BRM_015",
+    "EX1_606",
+    "EX1_606",
+    "OG_149",
+    "OG_149",
+    "CS2_112",
+    "EX1_407",
+    "EX1_407",
+    "EX1_414",
+    "NEW1_021",
+    "EX1_007",
+    "EX1_083",
+    "LOE_079",
+    "OG_249",
+    "OG_249",
+    "EX1_558",
+    "AT_132",
+    "EX1_110",
+    "EX1_016",
+    "OG_133"
+  ]
+}

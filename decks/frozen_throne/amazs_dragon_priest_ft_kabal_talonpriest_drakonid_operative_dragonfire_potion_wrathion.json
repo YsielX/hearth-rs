@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2016-12: Amaz's Dragon Priest Ft. Kabal Talonpriest, Drakonid Operative, Dragonfire Potion, Wrathion",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/amazs-dragon-priest-ft-kabal-talonpriest-drakonid-operative-dragonfire-potion-wrathion/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Amaz's Dragon Priest Ft. Kabal Talonpriest, Drakonid Operative, Dragonfire Potion, Wrathion",
+  "source_published": "2016-12-01",
+  "source_cards": [
+    {
+      "name": "Potion of Madness",
+      "count": 1
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 2
+    },
+    {
+      "name": "Twilight Whelp",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 2
+    },
+    {
+      "name": "Wyrmrest Agent",
+      "count": 2
+    },
+    {
+      "name": "Kabal Talonpriest",
+      "count": 2
+    },
+    {
+      "name": "Drakonid Operative",
+      "count": 2
+    },
+    {
+      "name": "Dragonfire Potion",
+      "count": 2
+    },
+    {
+      "name": "Entomb",
+      "count": 2
+    },
+    {
+      "name": "Netherspite Historian",
+      "count": 2
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    },
+    {
+      "name": "Twilight Guardian",
+      "count": 2
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    },
+    {
+      "name": "Blackwing Corruptor",
+      "count": 2
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Wrathion",
+      "count": 1
+    },
+    {
+      "name": "Chillmaw",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros the Firelord",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CFM_603",
+    "CS2_004",
+    "CS2_004",
+    "BRM_004",
+    "BRM_004",
+    "CS2_234",
+    "CS2_234",
+    "AT_116",
+    "AT_116",
+    "CFM_626",
+    "CFM_626",
+    "CFM_605",
+    "CFM_605",
+    "CFM_662",
+    "CFM_662",
+    "LOE_104",
+    "LOE_104",
+    "KAR_062",
+    "KAR_062",
+    "LOE_077",
+    "AT_017",
+    "AT_017",
+    "EX1_284",
+    "EX1_284",
+    "BRM_034",
+    "BRM_034",
+    "BRM_028",
+    "CFM_806",
+    "AT_123",
+    "EX1_298"
+  ]
+}

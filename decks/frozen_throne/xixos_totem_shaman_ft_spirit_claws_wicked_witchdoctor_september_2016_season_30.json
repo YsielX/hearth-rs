@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2016-09: Xixo's Totem Shaman Ft. Spirit Claws, Wicked Witchdoctor (September 2016, Season 30)",
+  "class": "shaman",
+  "hero_power": "HERO_02bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "midrange",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/xixos-totem-shaman-ft-spirit-claws-wicked-witchdoctor-september-2016-season-30/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Xixo's Totem Shaman Ft. Spirit Claws, Wicked Witchdoctor (September 2016, Season 30)",
+  "source_published": "2016-09-13",
+  "source_cards": [
+    {
+      "name": "Totemic Might",
+      "count": 2
+    },
+    {
+      "name": "Primal Fusion",
+      "count": 2
+    },
+    {
+      "name": "Spirit Claws",
+      "count": 2
+    },
+    {
+      "name": "Flametongue Totem",
+      "count": 2
+    },
+    {
+      "name": "Maelstrom Portal",
+      "count": 2
+    },
+    {
+      "name": "Rockbiter Weapon",
+      "count": 2
+    },
+    {
+      "name": "Totem Golem",
+      "count": 2
+    },
+    {
+      "name": "Tuskarr Totemic",
+      "count": 2
+    },
+    {
+      "name": "Hex",
+      "count": 2
+    },
+    {
+      "name": "Mana Tide Totem",
+      "count": 2
+    },
+    {
+      "name": "Wicked Witchdoctor",
+      "count": 1
+    },
+    {
+      "name": "Bloodlust",
+      "count": 1
+    },
+    {
+      "name": "Thunder Bluff Valiant",
+      "count": 2
+    },
+    {
+      "name": "Thing from Below",
+      "count": 2
+    },
+    {
+      "name": "Argent Squire",
+      "count": 1
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_244",
+    "EX1_244",
+    "OG_023",
+    "OG_023",
+    "KAR_063",
+    "KAR_063",
+    "EX1_565",
+    "EX1_565",
+    "KAR_073",
+    "KAR_073",
+    "CS2_045",
+    "CS2_045",
+    "AT_052",
+    "AT_052",
+    "AT_046",
+    "AT_046",
+    "EX1_246",
+    "EX1_246",
+    "EX1_575",
+    "EX1_575",
+    "KAR_021",
+    "CS2_046",
+    "AT_049",
+    "AT_049",
+    "OG_028",
+    "OG_028",
+    "EX1_008",
+    "EX1_012",
+    "EX1_284",
+    "EX1_284"
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2017-10: Uya's Warlock Zoo - HCT Summer Championship 2017",
+  "class": "warlock",
+  "hero_power": "HERO_07bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "zoo",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/uyas-warlock-zoo-hct-summer-championship-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Uya's Warlock Zoo - HCT Summer Championship 2017",
+  "source_published": "2017-10-05",
+  "source_cards": [
+    {
+      "name": "Blood Imp",
+      "count": 2
+    },
+    {
+      "name": "Flame Imp",
+      "count": 2
+    },
+    {
+      "name": "Mortal Coil",
+      "count": 2
+    },
+    {
+      "name": "Soulfire",
+      "count": 2
+    },
+    {
+      "name": "Voidwalker",
+      "count": 2
+    },
+    {
+      "name": "Malchezaar's Imp",
+      "count": 2
+    },
+    {
+      "name": "Bloodfury Potion",
+      "count": 2
+    },
+    {
+      "name": "Crystalweaver",
+      "count": 2
+    },
+    {
+      "name": "Despicable Dreadlord",
+      "count": 2
+    },
+    {
+      "name": "Doomguard",
+      "count": 2
+    },
+    {
+      "name": "Bloodreaver Gul'dan",
+      "count": 1
+    },
+    {
+      "name": "Prince Keleseth",
+      "count": 1
+    },
+    {
+      "name": "Mindbreaker",
+      "count": 1
+    },
+    {
+      "name": "Tar Creeper",
+      "count": 2
+    },
+    {
+      "name": "Vicious Fledgling",
+      "count": 2
+    },
+    {
+      "name": "Cairne Bloodhoof",
+      "count": 1
+    },
+    {
+      "name": "Bonemare",
+      "count": 1
+    },
+    {
+      "name": "The Lich King",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_059",
+    "CS2_059",
+    "EX1_319",
+    "EX1_319",
+    "EX1_302",
+    "EX1_302",
+    "EX1_308",
+    "EX1_308",
+    "CS2_065",
+    "CS2_065",
+    "KAR_089",
+    "KAR_089",
+    "CFM_611",
+    "CFM_611",
+    "CFM_610",
+    "CFM_610",
+    "ICC_075",
+    "ICC_075",
+    "EX1_310",
+    "EX1_310",
+    "ICC_831",
+    "ICC_851",
+    "ICC_902",
+    "UNG_928",
+    "UNG_928",
+    "UNG_075",
+    "UNG_075",
+    "EX1_110",
+    "ICC_705",
+    "ICC_314"
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2017-08: Titan's Frozen Throne Dragon Warrior (August 2017)",
+  "class": "warrior",
+  "hero_power": "HERO_01bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/titans-frozen-throne-dragon-warrior-august-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Titan's Frozen Throne Dragon Warrior (August 2017)",
+  "source_published": "2017-08-23",
+  "source_cards": [
+    {
+      "name": "Execute",
+      "count": 2
+    },
+    {
+      "name": "Shield Slam",
+      "count": 2
+    },
+    {
+      "name": "Bring It On!",
+      "count": 1
+    },
+    {
+      "name": "Fiery War Axe",
+      "count": 2
+    },
+    {
+      "name": "Shield Block",
+      "count": 2
+    },
+    {
+      "name": "Sleep with the Fishes",
+      "count": 1
+    },
+    {
+      "name": "Ravaging Ghoul",
+      "count": 1
+    },
+    {
+      "name": "Blood Razor",
+      "count": 1
+    },
+    {
+      "name": "Alley Armorsmith",
+      "count": 2
+    },
+    {
+      "name": "Brawl",
+      "count": 2
+    },
+    {
+      "name": "Dirty Rat",
+      "count": 2
+    },
+    {
+      "name": "Netherspite Historian",
+      "count": 2
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 2
+    },
+    {
+      "name": "Stonehill Defender",
+      "count": 1
+    },
+    {
+      "name": "Twilight Drake",
+      "count": 2
+    },
+    {
+      "name": "Book Wyrm",
+      "count": 1
+    },
+    {
+      "name": "Skulking Geist",
+      "count": 1
+    },
+    {
+      "name": "Primordial Drake",
+      "count": 2
+    },
+    {
+      "name": "Ysera",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_108",
+    "CS2_108",
+    "EX1_410",
+    "EX1_410",
+    "ICC_837",
+    "CS2_106",
+    "CS2_106",
+    "EX1_606",
+    "EX1_606",
+    "CFM_716",
+    "OG_149",
+    "ICC_064",
+    "CFM_756",
+    "CFM_756",
+    "EX1_407",
+    "EX1_407",
+    "CFM_790",
+    "CFM_790",
+    "KAR_062",
+    "KAR_062",
+    "EX1_007",
+    "EX1_007",
+    "UNG_072",
+    "EX1_043",
+    "EX1_043",
+    "KAR_033",
+    "ICC_701",
+    "UNG_848",
+    "UNG_848",
+    "EX1_572"
+  ]
+}

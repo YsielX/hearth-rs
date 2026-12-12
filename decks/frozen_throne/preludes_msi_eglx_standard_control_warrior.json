@@ -1,0 +1,136 @@
+{
+  "name": "Ladder 2016-05: Prelude's MSI EGLX (Standard) Control Warrior",
+  "class": "warrior",
+  "hero_power": "HERO_01bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/preludes-msi-eglx-standard-control-warrior/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Prelude's MSI EGLX (Standard) Control Warrior",
+  "source_published": "2016-05-03",
+  "source_cards": [
+    {
+      "name": "Execute",
+      "count": 2
+    },
+    {
+      "name": "Shield Slam",
+      "count": 2
+    },
+    {
+      "name": "Slam",
+      "count": 1
+    },
+    {
+      "name": "Armorsmith",
+      "count": 2
+    },
+    {
+      "name": "Bash",
+      "count": 2
+    },
+    {
+      "name": "Cruel Taskmaster",
+      "count": 1
+    },
+    {
+      "name": "Fiery War Axe",
+      "count": 2
+    },
+    {
+      "name": "Revenge",
+      "count": 1
+    },
+    {
+      "name": "Shield Block",
+      "count": 2
+    },
+    {
+      "name": "Bloodhoof Brave",
+      "count": 2
+    },
+    {
+      "name": "Brawl",
+      "count": 2
+    },
+    {
+      "name": "Gorehowl",
+      "count": 1
+    },
+    {
+      "name": "Grommash Hellscream",
+      "count": 1
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 2
+    },
+    {
+      "name": "The Black Knight",
+      "count": 1
+    },
+    {
+      "name": "Harrison Jones",
+      "count": 1
+    },
+    {
+      "name": "Justicar Trueheart",
+      "count": 1
+    },
+    {
+      "name": "Cairne Bloodhoof",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros the Firelord",
+      "count": 1
+    },
+    {
+      "name": "Alexstrasza",
+      "count": 1
+    },
+    {
+      "name": "Deathwing",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_108",
+    "CS2_108",
+    "EX1_410",
+    "EX1_410",
+    "EX1_391",
+    "EX1_402",
+    "EX1_402",
+    "AT_064",
+    "AT_064",
+    "EX1_603",
+    "CS2_106",
+    "CS2_106",
+    "BRM_015",
+    "EX1_606",
+    "EX1_606",
+    "OG_218",
+    "OG_218",
+    "EX1_407",
+    "EX1_407",
+    "EX1_411",
+    "EX1_414",
+    "EX1_007",
+    "EX1_007",
+    "EX1_002",
+    "EX1_558",
+    "AT_132",
+    "EX1_110",
+    "EX1_298",
+    "EX1_561",
+    "NEW1_030"
+  ]
+}

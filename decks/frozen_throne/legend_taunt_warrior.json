@@ -1,0 +1,132 @@
+{
+  "name": "Ladder 2017-08: Legend Un'goro Fire Plume Control Warrior (July 2017, Season 40)",
+  "class": "warrior",
+  "hero_power": "HERO_01bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/legend-taunt-warrior/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Legend Un'goro Fire Plume Control Warrior (July 2017, Season 40)",
+  "source_published": "2017-08-05",
+  "source_cards": [
+    {
+      "name": "Execute",
+      "count": 2
+    },
+    {
+      "name": "Fire Plume's Heart",
+      "count": 1
+    },
+    {
+      "name": "Shield Slam",
+      "count": 1
+    },
+    {
+      "name": "Slam",
+      "count": 1
+    },
+    {
+      "name": "Whirlwind",
+      "count": 1
+    },
+    {
+      "name": "Fiery War Axe",
+      "count": 2
+    },
+    {
+      "name": "Shield Block",
+      "count": 2
+    },
+    {
+      "name": "Sleep with the Fishes",
+      "count": 2
+    },
+    {
+      "name": "Ravaging Ghoul",
+      "count": 2
+    },
+    {
+      "name": "Bloodhoof Brave",
+      "count": 2
+    },
+    {
+      "name": "Alley Armorsmith",
+      "count": 2
+    },
+    {
+      "name": "Brawl",
+      "count": 2
+    },
+    {
+      "name": "Direhorn Hatchling",
+      "count": 1
+    },
+    {
+      "name": "Dirty Rat",
+      "count": 2
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 1
+    },
+    {
+      "name": "Stonehill Defender",
+      "count": 2
+    },
+    {
+      "name": "Tar Creeper",
+      "count": 1
+    },
+    {
+      "name": "The Curator",
+      "count": 1
+    },
+    {
+      "name": "Primordial Drake",
+      "count": 1
+    },
+    {
+      "name": "Deathwing",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_108",
+    "CS2_108",
+    "UNG_934",
+    "EX1_410",
+    "EX1_391",
+    "EX1_400",
+    "CS2_106",
+    "CS2_106",
+    "EX1_606",
+    "EX1_606",
+    "CFM_716",
+    "CFM_716",
+    "OG_149",
+    "OG_149",
+    "OG_218",
+    "OG_218",
+    "CFM_756",
+    "CFM_756",
+    "EX1_407",
+    "EX1_407",
+    "UNG_957",
+    "CFM_790",
+    "CFM_790",
+    "EX1_007",
+    "UNG_072",
+    "UNG_072",
+    "UNG_928",
+    "KAR_061",
+    "UNG_848",
+    "NEW1_030"
+  ]
+}

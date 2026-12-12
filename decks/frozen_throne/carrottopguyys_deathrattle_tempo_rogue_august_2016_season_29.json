@@ -1,0 +1,116 @@
+{
+  "name": "Ladder 2016-08: Carrottopguyy's Deathrattle Tempo Rogue (August 2016, Season 29)",
+  "class": "rogue",
+  "hero_power": "HERO_03bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "tempo",
+  "strategy": "tempo",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/carrottopguyys-deathrattle-tempo-rogue-august-2016-season-29/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Carrottopguyy's Deathrattle Tempo Rogue (August 2016, Season 29)",
+  "source_published": "2016-08-28",
+  "source_cards": [
+    {
+      "name": "Backstab",
+      "count": 2
+    },
+    {
+      "name": "Cold Blood",
+      "count": 2
+    },
+    {
+      "name": "Swashburglar",
+      "count": 2
+    },
+    {
+      "name": "Eviscerate",
+      "count": 2
+    },
+    {
+      "name": "Sap",
+      "count": 1
+    },
+    {
+      "name": "Undercity Huckster",
+      "count": 2
+    },
+    {
+      "name": "Edwin VanCleef",
+      "count": 1
+    },
+    {
+      "name": "SI:7 Agent",
+      "count": 2
+    },
+    {
+      "name": "Unearthed Raptor",
+      "count": 2
+    },
+    {
+      "name": "Shadowcaster",
+      "count": 2
+    },
+    {
+      "name": "Abusive Sergeant",
+      "count": 2
+    },
+    {
+      "name": "Argent Squire",
+      "count": 2
+    },
+    {
+      "name": "Runic Egg",
+      "count": 2
+    },
+    {
+      "name": "Defender of Argus",
+      "count": 2
+    },
+    {
+      "name": "Twilight Summoner",
+      "count": 2
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_072",
+    "CS2_072",
+    "CS2_073",
+    "CS2_073",
+    "KAR_069",
+    "KAR_069",
+    "EX1_124",
+    "EX1_124",
+    "EX1_581",
+    "OG_330",
+    "OG_330",
+    "EX1_613",
+    "EX1_134",
+    "EX1_134",
+    "LOE_019",
+    "LOE_019",
+    "OG_291",
+    "OG_291",
+    "CS2_188",
+    "CS2_188",
+    "EX1_008",
+    "EX1_008",
+    "KAR_029",
+    "KAR_029",
+    "EX1_093",
+    "EX1_093",
+    "OG_272",
+    "OG_272",
+    "EX1_284",
+    "EX1_284"
+  ]
+}

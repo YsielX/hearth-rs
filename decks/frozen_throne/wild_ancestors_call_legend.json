@@ -1,0 +1,132 @@
+{
+  "name": "Ladder 2017-03: WILD- Ancestor's Call (LEGEND)",
+  "class": "shaman",
+  "hero_power": "HERO_02bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/wild-ancestors-call-legend/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "WILD- Ancestor's Call (LEGEND)",
+  "source_published": "2017-03-19",
+  "source_cards": [
+    {
+      "name": "Lightning Bolt",
+      "count": 2
+    },
+    {
+      "name": "Ancestral Knowledge",
+      "count": 2
+    },
+    {
+      "name": "Crackle",
+      "count": 2
+    },
+    {
+      "name": "Lava Shock",
+      "count": 2
+    },
+    {
+      "name": "Maelstrom Portal",
+      "count": 1
+    },
+    {
+      "name": "Elemental Destruction",
+      "count": 2
+    },
+    {
+      "name": "Far Sight",
+      "count": 2
+    },
+    {
+      "name": "Healing Wave",
+      "count": 2
+    },
+    {
+      "name": "Hex",
+      "count": 2
+    },
+    {
+      "name": "Lava Burst",
+      "count": 1
+    },
+    {
+      "name": "Lightning Storm",
+      "count": 2
+    },
+    {
+      "name": "Ancestor's Call",
+      "count": 2
+    },
+    {
+      "name": "Hallazeal the Ascended",
+      "count": 1
+    },
+    {
+      "name": "White Eyes",
+      "count": 1
+    },
+    {
+      "name": "Barnes",
+      "count": 1
+    },
+    {
+      "name": "Emperor Thaurissan",
+      "count": 1
+    },
+    {
+      "name": "Ragnaros the Firelord",
+      "count": 1
+    },
+    {
+      "name": "Malygos",
+      "count": 1
+    },
+    {
+      "name": "Soggoth the Slitherer",
+      "count": 1
+    },
+    {
+      "name": "Y'Shaarj, Rage Unbound",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_238",
+    "EX1_238",
+    "AT_053",
+    "AT_053",
+    "GVG_038",
+    "GVG_038",
+    "BRM_011",
+    "BRM_011",
+    "KAR_073",
+    "AT_051",
+    "AT_051",
+    "CS2_053",
+    "CS2_053",
+    "AT_048",
+    "AT_048",
+    "EX1_246",
+    "EX1_246",
+    "EX1_241",
+    "EX1_259",
+    "EX1_259",
+    "GVG_029",
+    "GVG_029",
+    "OG_209",
+    "CFM_324",
+    "KAR_114",
+    "BRM_028",
+    "EX1_298",
+    "EX1_563",
+    "OG_340",
+    "OG_042"
+  ]
+}

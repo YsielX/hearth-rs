@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-02: Lojom's Anti-aggro Paladin Asia-Pacific Playoffs",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "aggro",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/lojoms-anti-aggro-paladin-asia-pacific-playoffs/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Lojom's Anti-aggro Paladin Asia-Pacific Playoffs",
+  "source_published": "2017-02-25",
+  "source_cards": [
+    {
+      "name": "Forbidden Healing",
+      "count": 2
+    },
+    {
+      "name": "Humility",
+      "count": 2
+    },
+    {
+      "name": "Equality",
+      "count": 2
+    },
+    {
+      "name": "Aldor Peacekeeper",
+      "count": 2
+    },
+    {
+      "name": "Consecration",
+      "count": 2
+    },
+    {
+      "name": "Wickerflame Burnbristle",
+      "count": 1
+    },
+    {
+      "name": "Truesilver Champion",
+      "count": 2
+    },
+    {
+      "name": "Solemn Vigil",
+      "count": 2
+    },
+    {
+      "name": "Ragnaros, Lightlord",
+      "count": 1
+    },
+    {
+      "name": "Acidic Swamp Ooze",
+      "count": 1
+    },
+    {
+      "name": "Dirty Rat",
+      "count": 2
+    },
+    {
+      "name": "Doomsayer",
+      "count": 2
+    },
+    {
+      "name": "Wild Pyromancer",
+      "count": 2
+    },
+    {
+      "name": "Earthen Ring Farseer",
+      "count": 2
+    },
+    {
+      "name": "Sen'jin Shieldmasta",
+      "count": 2
+    },
+    {
+      "name": "Harrison Jones",
+      "count": 1
+    },
+    {
+      "name": "Second-Rate Bruiser",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_198",
+    "OG_198",
+    "EX1_360",
+    "EX1_360",
+    "EX1_619",
+    "EX1_619",
+    "EX1_382",
+    "EX1_382",
+    "CS2_093",
+    "CS2_093",
+    "CFM_815",
+    "CS2_097",
+    "CS2_097",
+    "BRM_001",
+    "BRM_001",
+    "OG_229",
+    "EX1_066",
+    "CFM_790",
+    "CFM_790",
+    "NEW1_021",
+    "NEW1_021",
+    "NEW1_020",
+    "NEW1_020",
+    "CS2_117",
+    "CS2_117",
+    "CS2_179",
+    "CS2_179",
+    "EX1_558",
+    "CFM_652",
+    "CFM_652"
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "name": "Ladder 2016-04: Reno Jackson C'Thun Hunter #26",
+  "class": "hunter",
+  "hero_power": "HERO_05bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/reno-jackson-cthun-hunter-26/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Reno Jackson C'Thun Hunter #26",
+  "source_published": "2016-04-27",
+  "source_cards": [
+    {
+      "name": "Hunter's Mark",
+      "count": 1
+    },
+    {
+      "name": "Webspinner",
+      "count": 1
+    },
+    {
+      "name": "Freezing Trap",
+      "count": 1
+    },
+    {
+      "name": "Glaivezooka",
+      "count": 1
+    },
+    {
+      "name": "King's Elekk",
+      "count": 1
+    },
+    {
+      "name": "Quick Shot",
+      "count": 1
+    },
+    {
+      "name": "Steamwheedle Sniper",
+      "count": 1
+    },
+    {
+      "name": "Animal Companion",
+      "count": 1
+    },
+    {
+      "name": "Deadly Shot",
+      "count": 1
+    },
+    {
+      "name": "Desert Camel",
+      "count": 1
+    },
+    {
+      "name": "Kill Command",
+      "count": 1
+    },
+    {
+      "name": "Powershot",
+      "count": 1
+    },
+    {
+      "name": "Stablemaster",
+      "count": 1
+    },
+    {
+      "name": "Houndmaster",
+      "count": 1
+    },
+    {
+      "name": "Infested Wolf",
+      "count": 1
+    },
+    {
+      "name": "Explosive Shot",
+      "count": 1
+    },
+    {
+      "name": "Ram Wrangler",
+      "count": 1
+    },
+    {
+      "name": "Savannah Highmane",
+      "count": 1
+    },
+    {
+      "name": "Call of the Wild",
+      "count": 2
+    },
+    {
+      "name": "Beckoner of Evil",
+      "count": 1
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    },
+    {
+      "name": "Disciple of C'Thun",
+      "count": 1
+    },
+    {
+      "name": "Twilight Elder",
+      "count": 1
+    },
+    {
+      "name": "Big Game Hunter",
+      "count": 1
+    },
+    {
+      "name": "C'Thun's Chosen",
+      "count": 1
+    },
+    {
+      "name": "The Black Knight",
+      "count": 1
+    },
+    {
+      "name": "Reno Jackson",
+      "count": 1
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    },
+    {
+      "name": "C'Thun",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_084",
+    "FP1_011",
+    "EX1_611",
+    "GVG_043",
+    "AT_058",
+    "BRM_013",
+    "GVG_087",
+    "NEW1_031",
+    "EX1_617",
+    "LOE_020",
+    "EX1_539",
+    "AT_056",
+    "AT_057",
+    "DS1_070",
+    "OG_216",
+    "EX1_537",
+    "AT_010",
+    "EX1_534",
+    "OG_211",
+    "OG_211",
+    "OG_281",
+    "LOE_077",
+    "OG_162",
+    "OG_286",
+    "EX1_005",
+    "OG_283",
+    "EX1_002",
+    "LOE_011",
+    "EX1_016",
+    "OG_280"
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "name": "Ladder 2017-04: Barney tryhard season #37 standard",
+  "class": "druid",
+  "hero_power": "HERO_06bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/barney-tryhard/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Barney tryhard season #37 standard",
+  "source_published": "2017-04-14",
+  "source_cards": [
+    {
+      "name": "Innervate",
+      "count": 2
+    },
+    {
+      "name": "Forbidden Ancient",
+      "count": 1
+    },
+    {
+      "name": "Jungle Giants",
+      "count": 1
+    },
+    {
+      "name": "Earthen Scales",
+      "count": 1
+    },
+    {
+      "name": "Tortollan Forager",
+      "count": 1
+    },
+    {
+      "name": "Wild Growth",
+      "count": 2
+    },
+    {
+      "name": "Wrath",
+      "count": 2
+    },
+    {
+      "name": "Druid of the Flame",
+      "count": 1
+    },
+    {
+      "name": "Elder Longneck",
+      "count": 2
+    },
+    {
+      "name": "Evolving Spores",
+      "count": 1
+    },
+    {
+      "name": "Swipe",
+      "count": 1
+    },
+    {
+      "name": "Shellshifter",
+      "count": 2
+    },
+    {
+      "name": "Lunar Visions",
+      "count": 1
+    },
+    {
+      "name": "Nourish",
+      "count": 1
+    },
+    {
+      "name": "Verdant Longneck",
+      "count": 2
+    },
+    {
+      "name": "Starfire",
+      "count": 1
+    },
+    {
+      "name": "Ancient of War",
+      "count": 1
+    },
+    {
+      "name": "Cenarius",
+      "count": 1
+    },
+    {
+      "name": "Tyrantus",
+      "count": 1
+    },
+    {
+      "name": "King Mukla",
+      "count": 1
+    },
+    {
+      "name": "Genzo, the Shark",
+      "count": 1
+    },
+    {
+      "name": "Faceless Manipulator",
+      "count": 1
+    },
+    {
+      "name": "Alexstrasza",
+      "count": 1
+    },
+    {
+      "name": "Y'Shaarj, Rage Unbound",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_169",
+    "EX1_169",
+    "OG_051",
+    "UNG_116",
+    "UNG_108",
+    "UNG_078",
+    "CS2_013",
+    "CS2_013",
+    "EX1_154",
+    "EX1_154",
+    "BRM_010",
+    "UNG_109",
+    "UNG_109",
+    "UNG_103",
+    "CS2_012",
+    "UNG_101",
+    "UNG_101",
+    "CFM_811",
+    "EX1_164",
+    "UNG_100",
+    "UNG_100",
+    "EX1_173",
+    "EX1_178",
+    "EX1_573",
+    "UNG_852",
+    "EX1_014",
+    "CFM_808",
+    "EX1_564",
+    "EX1_561",
+    "OG_042"
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2016-06: Frenzo's Wild Legendary Midrange Hunter",
+  "class": "hunter",
+  "hero_power": "HERO_05bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "midrange",
+  "strategy": "midrange",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/frenzos-first-to-legend-wild-midrange-hunter/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Frenzo's Wild Legendary Midrange Hunter",
+  "source_published": "2016-06-03",
+  "source_cards": [
+    {
+      "name": "Bear Trap",
+      "count": 1
+    },
+    {
+      "name": "Freezing Trap",
+      "count": 2
+    },
+    {
+      "name": "King's Elekk",
+      "count": 2
+    },
+    {
+      "name": "Quick Shot",
+      "count": 1
+    },
+    {
+      "name": "Animal Companion",
+      "count": 2
+    },
+    {
+      "name": "Deadly Shot",
+      "count": 1
+    },
+    {
+      "name": "Eaglehorn Bow",
+      "count": 2
+    },
+    {
+      "name": "Kill Command",
+      "count": 2
+    },
+    {
+      "name": "Unleash the Hounds",
+      "count": 2
+    },
+    {
+      "name": "Savannah Highmane",
+      "count": 2
+    },
+    {
+      "name": "Call of the Wild",
+      "count": 2
+    },
+    {
+      "name": "Knife Juggler",
+      "count": 2
+    },
+    {
+      "name": "Mad Scientist",
+      "count": 2
+    },
+    {
+      "name": "Kezan Mystic",
+      "count": 1
+    },
+    {
+      "name": "Piloted Shredder",
+      "count": 2
+    },
+    {
+      "name": "Harrison Jones",
+      "count": 1
+    },
+    {
+      "name": "Sludge Belcher",
+      "count": 2
+    },
+    {
+      "name": "Dr. Boom",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "AT_060",
+    "EX1_611",
+    "EX1_611",
+    "AT_058",
+    "AT_058",
+    "BRM_013",
+    "NEW1_031",
+    "NEW1_031",
+    "EX1_617",
+    "EX1_536",
+    "EX1_536",
+    "EX1_539",
+    "EX1_539",
+    "EX1_538",
+    "EX1_538",
+    "EX1_534",
+    "EX1_534",
+    "OG_211",
+    "OG_211",
+    "NEW1_019",
+    "NEW1_019",
+    "FP1_004",
+    "FP1_004",
+    "GVG_074",
+    "GVG_096",
+    "GVG_096",
+    "EX1_558",
+    "FP1_012",
+    "FP1_012",
+    "GVG_110"
+  ]
+}

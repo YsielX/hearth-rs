@@ -1,0 +1,116 @@
+{
+  "name": "Ladder 2017-08: Czech Republic's HGG 1st Place Face Hunter - Season 1",
+  "class": "hunter",
+  "hero_power": "HERO_05bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/czech-republics-hgg-1st-place-face-hunter-season-1/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Czech Republic's HGG 1st Place Face Hunter - Season 1",
+  "source_published": "2017-08-26",
+  "source_cards": [
+    {
+      "name": "Alleycat",
+      "count": 2
+    },
+    {
+      "name": "Jeweled Macaw",
+      "count": 2
+    },
+    {
+      "name": "Tracking",
+      "count": 2
+    },
+    {
+      "name": "Crackling Razormaw",
+      "count": 2
+    },
+    {
+      "name": "Kindly Grandmother",
+      "count": 2
+    },
+    {
+      "name": "Scavenging Hyena",
+      "count": 2
+    },
+    {
+      "name": "Animal Companion",
+      "count": 2
+    },
+    {
+      "name": "Deadly Shot",
+      "count": 1
+    },
+    {
+      "name": "Eaglehorn Bow",
+      "count": 2
+    },
+    {
+      "name": "Kill Command",
+      "count": 2
+    },
+    {
+      "name": "Stitched Tracker",
+      "count": 2
+    },
+    {
+      "name": "Tundra Rhino",
+      "count": 1
+    },
+    {
+      "name": "Savannah Highmane",
+      "count": 2
+    },
+    {
+      "name": "Hungry Crab",
+      "count": 2
+    },
+    {
+      "name": "Eater of Secrets",
+      "count": 2
+    },
+    {
+      "name": "Spellbreaker",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CFM_315",
+    "CFM_315",
+    "UNG_912",
+    "UNG_912",
+    "DS1_184",
+    "DS1_184",
+    "UNG_915",
+    "UNG_915",
+    "KAR_005",
+    "KAR_005",
+    "EX1_531",
+    "EX1_531",
+    "NEW1_031",
+    "NEW1_031",
+    "EX1_617",
+    "EX1_536",
+    "EX1_536",
+    "EX1_539",
+    "EX1_539",
+    "ICC_415",
+    "ICC_415",
+    "DS1_178",
+    "EX1_534",
+    "EX1_534",
+    "NEW1_017",
+    "NEW1_017",
+    "OG_254",
+    "OG_254",
+    "EX1_048",
+    "EX1_048"
+  ]
+}

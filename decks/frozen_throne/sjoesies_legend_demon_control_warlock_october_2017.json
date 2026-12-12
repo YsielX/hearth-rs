@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-10: Sjoesie's Legend Demon Control Warlock (October 2017)",
+  "class": "warlock",
+  "hero_power": "HERO_07bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/sjoesies-legend-demon-control-warlock-october-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Sjoesie's Legend Demon Control Warlock (October 2017)",
+  "source_published": "2017-10-10",
+  "source_cards": [
+    {
+      "name": "Voidwalker",
+      "count": 2
+    },
+    {
+      "name": "Defile",
+      "count": 2
+    },
+    {
+      "name": "Drain Soul",
+      "count": 2
+    },
+    {
+      "name": "Shadow Bolt",
+      "count": 2
+    },
+    {
+      "name": "Siphon Soul",
+      "count": 2
+    },
+    {
+      "name": "Despicable Dreadlord",
+      "count": 2
+    },
+    {
+      "name": "Abyssal Enforcer",
+      "count": 2
+    },
+    {
+      "name": "Twisting Nether",
+      "count": 2
+    },
+    {
+      "name": "Bloodreaver Gul'dan",
+      "count": 1
+    },
+    {
+      "name": "Mistress of Mixtures",
+      "count": 2
+    },
+    {
+      "name": "Dirty Rat",
+      "count": 2
+    },
+    {
+      "name": "Doomsayer",
+      "count": 2
+    },
+    {
+      "name": "Golakka Crawler",
+      "count": 2
+    },
+    {
+      "name": "Stonehill Defender",
+      "count": 2
+    },
+    {
+      "name": "Prince Valanar",
+      "count": 1
+    },
+    {
+      "name": "Skulking Geist",
+      "count": 1
+    },
+    {
+      "name": "Alexstrasza",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_065",
+    "CS2_065",
+    "ICC_041",
+    "ICC_041",
+    "ICC_055",
+    "ICC_055",
+    "CS2_057",
+    "CS2_057",
+    "EX1_309",
+    "EX1_309",
+    "ICC_075",
+    "ICC_075",
+    "CFM_751",
+    "CFM_751",
+    "EX1_312",
+    "EX1_312",
+    "ICC_831",
+    "CFM_120",
+    "CFM_120",
+    "CFM_790",
+    "CFM_790",
+    "NEW1_021",
+    "NEW1_021",
+    "UNG_807",
+    "UNG_807",
+    "UNG_072",
+    "UNG_072",
+    "ICC_853",
+    "ICC_701",
+    "EX1_561"
+  ]
+}

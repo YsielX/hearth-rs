@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2016-10: Rosty's Midrange Shaman - Top 10 Legend (October 2016, Season 31)",
+  "class": "shaman",
+  "hero_power": "HERO_02bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "midrange",
+  "strategy": "midrange",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/rostys-midrange-shaman-top-10-legend-october-2016-season-31/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Rosty's Midrange Shaman - Top 10 Legend (October 2016, Season 31)",
+  "source_published": "2016-10-24",
+  "source_cards": [
+    {
+      "name": "Lightning Bolt",
+      "count": 2
+    },
+    {
+      "name": "Spirit Claws",
+      "count": 2
+    },
+    {
+      "name": "Tunnel Trogg",
+      "count": 2
+    },
+    {
+      "name": "Flametongue Totem",
+      "count": 2
+    },
+    {
+      "name": "Maelstrom Portal",
+      "count": 2
+    },
+    {
+      "name": "Totem Golem",
+      "count": 2
+    },
+    {
+      "name": "Feral Spirit",
+      "count": 2
+    },
+    {
+      "name": "Hex",
+      "count": 2
+    },
+    {
+      "name": "Lightning Storm",
+      "count": 1
+    },
+    {
+      "name": "Flamewreathed Faceless",
+      "count": 2
+    },
+    {
+      "name": "Bloodlust",
+      "count": 1
+    },
+    {
+      "name": "Thunder Bluff Valiant",
+      "count": 2
+    },
+    {
+      "name": "Thing from Below",
+      "count": 2
+    },
+    {
+      "name": "Acidic Swamp Ooze",
+      "count": 1
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Argent Horserider",
+      "count": 2
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_238",
+    "EX1_238",
+    "KAR_063",
+    "KAR_063",
+    "LOE_018",
+    "LOE_018",
+    "EX1_565",
+    "EX1_565",
+    "KAR_073",
+    "KAR_073",
+    "AT_052",
+    "AT_052",
+    "EX1_248",
+    "EX1_248",
+    "EX1_246",
+    "EX1_246",
+    "EX1_259",
+    "OG_024",
+    "OG_024",
+    "CS2_046",
+    "AT_049",
+    "AT_049",
+    "OG_028",
+    "OG_028",
+    "EX1_066",
+    "EX1_012",
+    "AT_087",
+    "AT_087",
+    "EX1_284",
+    "EX1_284"
+  ]
+}

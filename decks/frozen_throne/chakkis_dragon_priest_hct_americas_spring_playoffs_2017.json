@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-05: Chakki's Dragon Priest - HCT Americas Spring Playoffs 2017",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/chakkis-dragon-priest-hct-americas-spring-playoffs-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Chakki's Dragon Priest - HCT Americas Spring Playoffs 2017",
+  "source_published": "2017-05-24",
+  "source_cards": [
+    {
+      "name": "Northshire Cleric",
+      "count": 2
+    },
+    {
+      "name": "Potion of Madness",
+      "count": 2
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 2
+    },
+    {
+      "name": "Shadow Visions",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 2
+    },
+    {
+      "name": "Curious Glimmerroot",
+      "count": 2
+    },
+    {
+      "name": "Drakonid Operative",
+      "count": 2
+    },
+    {
+      "name": "Priest of the Feast",
+      "count": 2
+    },
+    {
+      "name": "Dragonfire Potion",
+      "count": 2
+    },
+    {
+      "name": "Kabal Songstealer",
+      "count": 1
+    },
+    {
+      "name": "Netherspite Historian",
+      "count": 2
+    },
+    {
+      "name": "Gluttonous Ooze",
+      "count": 1
+    },
+    {
+      "name": "Twilight Drake",
+      "count": 2
+    },
+    {
+      "name": "Elise the Trailblazer",
+      "count": 1
+    },
+    {
+      "name": "Book Wyrm",
+      "count": 2
+    },
+    {
+      "name": "Primordial Drake",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_235",
+    "CS2_235",
+    "CFM_603",
+    "CFM_603",
+    "CS2_004",
+    "CS2_004",
+    "UNG_029",
+    "UNG_029",
+    "EX1_622",
+    "CS2_234",
+    "CS2_234",
+    "UNG_035",
+    "UNG_035",
+    "CFM_605",
+    "CFM_605",
+    "KAR_035",
+    "KAR_035",
+    "CFM_662",
+    "CFM_662",
+    "CFM_657",
+    "KAR_062",
+    "KAR_062",
+    "UNG_946",
+    "EX1_043",
+    "EX1_043",
+    "UNG_851",
+    "KAR_033",
+    "KAR_033",
+    "UNG_848",
+    "UNG_848"
+  ]
+}

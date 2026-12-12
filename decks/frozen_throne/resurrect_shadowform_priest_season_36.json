@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2017-04: Resurrect Shadowform Priest (Season #36)",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/resurrect-shadowform-priest-season-36/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Resurrect Shadowform Priest (Season #36)",
+  "source_published": "2017-04-01",
+  "source_cards": [
+    {
+      "name": "Holy Smite",
+      "count": 2
+    },
+    {
+      "name": "Power Word: Glory",
+      "count": 1
+    },
+    {
+      "name": "Power Word: Shield",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 2
+    },
+    {
+      "name": "Shadowform",
+      "count": 2
+    },
+    {
+      "name": "Holy Nova",
+      "count": 2
+    },
+    {
+      "name": "Onyx Bishop",
+      "count": 2
+    },
+    {
+      "name": "Priest of the Feast",
+      "count": 2
+    },
+    {
+      "name": "Excavated Evil",
+      "count": 1
+    },
+    {
+      "name": "Entomb",
+      "count": 2
+    },
+    {
+      "name": "Confessor Paletress",
+      "count": 1
+    },
+    {
+      "name": "Acidic Swamp Ooze",
+      "count": 1
+    },
+    {
+      "name": "Wild Pyromancer",
+      "count": 2
+    },
+    {
+      "name": "Injured Blademaster",
+      "count": 2
+    },
+    {
+      "name": "Harrison Jones",
+      "count": 1
+    },
+    {
+      "name": "Nexus-Champion Saraad",
+      "count": 1
+    },
+    {
+      "name": "Kodorider",
+      "count": 1
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS1_130",
+    "CS1_130",
+    "AT_013",
+    "CS2_004",
+    "CS2_004",
+    "EX1_622",
+    "EX1_622",
+    "CS2_234",
+    "CS2_234",
+    "EX1_625",
+    "EX1_625",
+    "CS1_112",
+    "CS1_112",
+    "KAR_204",
+    "KAR_204",
+    "KAR_035",
+    "KAR_035",
+    "LOE_111",
+    "LOE_104",
+    "LOE_104",
+    "AT_018",
+    "EX1_066",
+    "NEW1_020",
+    "NEW1_020",
+    "CS2_181",
+    "CS2_181",
+    "EX1_558",
+    "AT_127",
+    "AT_099",
+    "EX1_016"
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2017-08: Tars' KFT Big Control Priest (Phantom of the Opera Priest)",
+  "class": "priest",
+  "hero_power": "HERO_09bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/tars-kft-big-control-priest-phantom-opera-priest/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Tars' KFT Big Control Priest (Phantom of the Opera Priest)",
+  "source_published": "2017-08-12",
+  "source_cards": [
+    {
+      "name": "Forbidden Shaping",
+      "count": 2
+    },
+    {
+      "name": "Pint-Size Potion",
+      "count": 2
+    },
+    {
+      "name": "Potion of Madness",
+      "count": 2
+    },
+    {
+      "name": "Shadow Visions",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Death",
+      "count": 2
+    },
+    {
+      "name": "Shadow Word: Pain",
+      "count": 2
+    },
+    {
+      "name": "Spirit Lash",
+      "count": 1
+    },
+    {
+      "name": "Eternal Servitude",
+      "count": 2
+    },
+    {
+      "name": "Greater Healing Potion",
+      "count": 1
+    },
+    {
+      "name": "Shadow Word: Horror",
+      "count": 2
+    },
+    {
+      "name": "Dragonfire Potion",
+      "count": 2
+    },
+    {
+      "name": "Free From Amber",
+      "count": 1
+    },
+    {
+      "name": "Shadow Essence",
+      "count": 2
+    },
+    {
+      "name": "Obsidian Statue",
+      "count": 2
+    },
+    {
+      "name": "Arfus",
+      "count": 1
+    },
+    {
+      "name": "Barnes",
+      "count": 1
+    },
+    {
+      "name": "The Lich King",
+      "count": 1
+    },
+    {
+      "name": "Ysera",
+      "count": 1
+    },
+    {
+      "name": "Y'Shaarj, Rage Unbound",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_101",
+    "OG_101",
+    "CFM_661",
+    "CFM_661",
+    "CFM_603",
+    "CFM_603",
+    "UNG_029",
+    "UNG_029",
+    "EX1_622",
+    "EX1_622",
+    "CS2_234",
+    "CS2_234",
+    "ICC_802",
+    "ICC_213",
+    "ICC_213",
+    "CFM_604",
+    "OG_100",
+    "OG_100",
+    "CFM_662",
+    "CFM_662",
+    "UNG_854",
+    "ICC_235",
+    "ICC_235",
+    "ICC_214",
+    "ICC_214",
+    "ICC_854",
+    "KAR_114",
+    "ICC_314",
+    "EX1_572",
+    "OG_042"
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2017-01: Kolento's Midrange Buff Paladin (January 2017, Season 34)",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "midrange",
+  "strategy": "midrange",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/kolentos-midrange-buff-paladin-january-2017-season-34/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Kolento's Midrange Buff Paladin (January 2017, Season 34)",
+  "source_published": "2017-01-08",
+  "source_cards": [
+    {
+      "name": "Smuggler's Run",
+      "count": 2
+    },
+    {
+      "name": "Argent Lance",
+      "count": 1
+    },
+    {
+      "name": "Grimestreet Outfitter",
+      "count": 2
+    },
+    {
+      "name": "Aldor Peacekeeper",
+      "count": 2
+    },
+    {
+      "name": "Wickerflame Burnbristle",
+      "count": 1
+    },
+    {
+      "name": "Grimestreet Enforcer",
+      "count": 2
+    },
+    {
+      "name": "Truesilver Champion",
+      "count": 2
+    },
+    {
+      "name": "Don Han'Cho",
+      "count": 1
+    },
+    {
+      "name": "Tirion Fordring",
+      "count": 1
+    },
+    {
+      "name": "Sir Finley Mrrgglton",
+      "count": 1
+    },
+    {
+      "name": "Worgen Infiltrator",
+      "count": 2
+    },
+    {
+      "name": "Flame Juggler",
+      "count": 2
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 2
+    },
+    {
+      "name": "Argent Horserider",
+      "count": 2
+    },
+    {
+      "name": "Sen'jin Shieldmasta",
+      "count": 2
+    },
+    {
+      "name": "Psych-o-Tron",
+      "count": 1
+    },
+    {
+      "name": "Second-Rate Bruiser",
+      "count": 2
+    },
+    {
+      "name": "Argent Commander",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CFM_305",
+    "CFM_305",
+    "AT_077",
+    "CFM_753",
+    "CFM_753",
+    "EX1_382",
+    "EX1_382",
+    "CFM_815",
+    "CFM_639",
+    "CFM_639",
+    "CS2_097",
+    "CS2_097",
+    "CFM_685",
+    "EX1_383",
+    "LOE_076",
+    "EX1_010",
+    "EX1_010",
+    "AT_094",
+    "AT_094",
+    "EX1_007",
+    "EX1_007",
+    "AT_087",
+    "AT_087",
+    "CS2_179",
+    "CS2_179",
+    "OG_145",
+    "CFM_652",
+    "CFM_652",
+    "EX1_067",
+    "EX1_067"
+  ]
+}

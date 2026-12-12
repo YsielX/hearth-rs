@@ -1,0 +1,116 @@
+{
+  "name": "Ladder 2017-08: Fr0zen/Purple's KFT Dead Man's Fatigue Warrior",
+  "class": "warrior",
+  "hero_power": "HERO_01bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/fr0zenpurples-kft-dead-mans-fatigue-warrior/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Fr0zen/Purple's KFT Dead Man's Fatigue Warrior",
+  "source_published": "2017-08-12",
+  "source_cards": [
+    {
+      "name": "Blood To Ichor",
+      "count": 2
+    },
+    {
+      "name": "Execute",
+      "count": 2
+    },
+    {
+      "name": "Battle Rage",
+      "count": 2
+    },
+    {
+      "name": "Bring It On!",
+      "count": 2
+    },
+    {
+      "name": "Commanding Shout",
+      "count": 2
+    },
+    {
+      "name": "Dead Man's Hand",
+      "count": 2
+    },
+    {
+      "name": "Fiery War Axe",
+      "count": 1
+    },
+    {
+      "name": "Shield Block",
+      "count": 2
+    },
+    {
+      "name": "Sleep with the Fishes",
+      "count": 2
+    },
+    {
+      "name": "Ravaging Ghoul",
+      "count": 2
+    },
+    {
+      "name": "Blood Razor",
+      "count": 2
+    },
+    {
+      "name": "Brawl",
+      "count": 2
+    },
+    {
+      "name": "Wild Pyromancer",
+      "count": 2
+    },
+    {
+      "name": "Acolyte of Pain",
+      "count": 2
+    },
+    {
+      "name": "Coldlight Oracle",
+      "count": 2
+    },
+    {
+      "name": "Skulking Geist",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "OG_314",
+    "OG_314",
+    "CS2_108",
+    "CS2_108",
+    "EX1_392",
+    "EX1_392",
+    "ICC_837",
+    "ICC_837",
+    "NEW1_036",
+    "NEW1_036",
+    "ICC_091",
+    "ICC_091",
+    "CS2_106",
+    "EX1_606",
+    "EX1_606",
+    "CFM_716",
+    "CFM_716",
+    "OG_149",
+    "OG_149",
+    "ICC_064",
+    "ICC_064",
+    "EX1_407",
+    "EX1_407",
+    "NEW1_020",
+    "NEW1_020",
+    "EX1_007",
+    "EX1_007",
+    "EX1_050",
+    "EX1_050",
+    "ICC_701"
+  ]
+}

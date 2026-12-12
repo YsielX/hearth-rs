@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2016-12: Thijs' N'Zoth Jade Rogue (December 2016, Season 33)",
+  "class": "rogue",
+  "hero_power": "HERO_03bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "nzoth_deathrattle",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/thijs-nzoth-jade-rogue-december-2016-season-33/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Thijs' N'Zoth Jade Rogue (December 2016, Season 33)",
+  "source_published": "2016-12-05",
+  "source_cards": [
+    {
+      "name": "Backstab",
+      "count": 2
+    },
+    {
+      "name": "Preparation",
+      "count": 2
+    },
+    {
+      "name": "Jade Swarmer",
+      "count": 2
+    },
+    {
+      "name": "Eviscerate",
+      "count": 2
+    },
+    {
+      "name": "Fan of Knives",
+      "count": 2
+    },
+    {
+      "name": "Jade Shuriken",
+      "count": 2
+    },
+    {
+      "name": "Sap",
+      "count": 2
+    },
+    {
+      "name": "Undercity Huckster",
+      "count": 1
+    },
+    {
+      "name": "Edwin VanCleef",
+      "count": 1
+    },
+    {
+      "name": "Unearthed Raptor",
+      "count": 2
+    },
+    {
+      "name": "Jade Spirit",
+      "count": 1
+    },
+    {
+      "name": "Tomb Pillager",
+      "count": 2
+    },
+    {
+      "name": "Aya Blackpaw",
+      "count": 1
+    },
+    {
+      "name": "Mistress of Mixtures",
+      "count": 1
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    },
+    {
+      "name": "Gadgetzan Auctioneer",
+      "count": 2
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_072",
+    "CS2_072",
+    "EX1_145",
+    "EX1_145",
+    "CFM_691",
+    "CFM_691",
+    "EX1_124",
+    "EX1_124",
+    "EX1_129",
+    "EX1_129",
+    "CFM_690",
+    "CFM_690",
+    "EX1_581",
+    "EX1_581",
+    "OG_330",
+    "EX1_613",
+    "LOE_019",
+    "LOE_019",
+    "CFM_715",
+    "LOE_012",
+    "LOE_012",
+    "CFM_902",
+    "CFM_120",
+    "EX1_012",
+    "LOE_077",
+    "EX1_284",
+    "EX1_284",
+    "EX1_095",
+    "EX1_095",
+    "OG_133"
+  ]
+}

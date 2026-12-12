@@ -1,0 +1,128 @@
+{
+  "name": "Ladder 2017-10: Ike's Uther Midrange Handbuff Paladin - Top 200 Legend (October 2017)",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "midrange",
+  "strategy": "midrange",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/ikes-uther-midrange-handbuff-paladin-top-200-legend-october-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Ike's Uther Midrange Handbuff Paladin - Top 200 Legend (October 2017)",
+  "source_published": "2017-10-27",
+  "source_cards": [
+    {
+      "name": "Righteous Protector",
+      "count": 2
+    },
+    {
+      "name": "Smuggler's Run",
+      "count": 2
+    },
+    {
+      "name": "Grimestreet Outfitter",
+      "count": 2
+    },
+    {
+      "name": "Aldor Peacekeeper",
+      "count": 2
+    },
+    {
+      "name": "Rallying Blade",
+      "count": 2
+    },
+    {
+      "name": "Wickerflame Burnbristle",
+      "count": 1
+    },
+    {
+      "name": "Chillblade Champion",
+      "count": 2
+    },
+    {
+      "name": "Grimestreet Enforcer",
+      "count": 1
+    },
+    {
+      "name": "Bolvar, Fireblood",
+      "count": 1
+    },
+    {
+      "name": "Spikeridged Steed",
+      "count": 2
+    },
+    {
+      "name": "Blackguard",
+      "count": 1
+    },
+    {
+      "name": "Sunkeeper Tarim",
+      "count": 1
+    },
+    {
+      "name": "Tirion Fordring",
+      "count": 1
+    },
+    {
+      "name": "Uther of the Ebon Blade",
+      "count": 1
+    },
+    {
+      "name": "Stonehill Defender",
+      "count": 2
+    },
+    {
+      "name": "Corpsetaker",
+      "count": 2
+    },
+    {
+      "name": "Deathaxe Punisher",
+      "count": 2
+    },
+    {
+      "name": "Doppelgangster",
+      "count": 2
+    },
+    {
+      "name": "The Lich King",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "ICC_038",
+    "ICC_038",
+    "CFM_305",
+    "CFM_305",
+    "CFM_753",
+    "CFM_753",
+    "EX1_382",
+    "EX1_382",
+    "OG_222",
+    "OG_222",
+    "CFM_815",
+    "ICC_820",
+    "ICC_820",
+    "CFM_639",
+    "ICC_858",
+    "UNG_952",
+    "UNG_952",
+    "ICC_245",
+    "UNG_015",
+    "EX1_383",
+    "ICC_829",
+    "UNG_072",
+    "UNG_072",
+    "ICC_912",
+    "ICC_912",
+    "ICC_810",
+    "ICC_810",
+    "CFM_668",
+    "CFM_668",
+    "ICC_314"
+  ]
+}

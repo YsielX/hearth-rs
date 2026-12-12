@@ -1,0 +1,120 @@
+{
+  "name": "Ladder 2017-07: Bertik's Midrange Token Paladin - Hearthstone Wild Open Finals 2017",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "wild",
+  "era_cutoff": "ICECROWN",
+  "archetype": "token",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/bertiks-midrange-token-paladin-hearthstone-wild-open-finals-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Bertik's Midrange Token Paladin - Hearthstone Wild Open Finals 2017",
+  "source_published": "2017-07-01",
+  "source_cards": [
+    {
+      "name": "Lost in the Jungle",
+      "count": 2
+    },
+    {
+      "name": "Equality",
+      "count": 2
+    },
+    {
+      "name": "Shielded Minibot",
+      "count": 2
+    },
+    {
+      "name": "Consecration",
+      "count": 2
+    },
+    {
+      "name": "Keeper of Uldaman",
+      "count": 2
+    },
+    {
+      "name": "Lightfused Stegodon",
+      "count": 2
+    },
+    {
+      "name": "Muster for Battle",
+      "count": 2
+    },
+    {
+      "name": "Steward of Darkshire",
+      "count": 2
+    },
+    {
+      "name": "Stand Against Darkness",
+      "count": 1
+    },
+    {
+      "name": "Quartermaster",
+      "count": 2
+    },
+    {
+      "name": "Spikeridged Steed",
+      "count": 2
+    },
+    {
+      "name": "Sunkeeper Tarim",
+      "count": 1
+    },
+    {
+      "name": "Vinecleaver",
+      "count": 1
+    },
+    {
+      "name": "Zombie Chow",
+      "count": 2
+    },
+    {
+      "name": "Golakka Crawler",
+      "count": 1
+    },
+    {
+      "name": "Deathlord",
+      "count": 2
+    },
+    {
+      "name": "Stonehill Defender",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "UNG_960",
+    "UNG_960",
+    "EX1_619",
+    "EX1_619",
+    "GVG_058",
+    "GVG_058",
+    "CS2_093",
+    "CS2_093",
+    "LOE_017",
+    "LOE_017",
+    "UNG_962",
+    "UNG_962",
+    "GVG_061",
+    "GVG_061",
+    "OG_310",
+    "OG_310",
+    "OG_273",
+    "GVG_060",
+    "GVG_060",
+    "UNG_952",
+    "UNG_952",
+    "UNG_015",
+    "UNG_950",
+    "FP1_001",
+    "FP1_001",
+    "UNG_807",
+    "FP1_009",
+    "FP1_009",
+    "UNG_072",
+    "UNG_072"
+  ]
+}

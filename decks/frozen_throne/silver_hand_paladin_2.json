@@ -1,0 +1,116 @@
+{
+  "name": "Ladder 2017-04: Silver Hand Paladin No legendary",
+  "class": "paladin",
+  "hero_power": "HERO_04bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/silver-hand-paladin-2/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Silver Hand Paladin No legendary",
+  "source_published": "2017-04-15",
+  "source_cards": [
+    {
+      "name": "Lost in the Jungle",
+      "count": 2
+    },
+    {
+      "name": "Smuggler's Run",
+      "count": 2
+    },
+    {
+      "name": "Equality",
+      "count": 1
+    },
+    {
+      "name": "Aldor Peacekeeper",
+      "count": 2
+    },
+    {
+      "name": "Lightfused Stegodon",
+      "count": 2
+    },
+    {
+      "name": "Ivory Knight",
+      "count": 2
+    },
+    {
+      "name": "Stand Against Darkness",
+      "count": 2
+    },
+    {
+      "name": "Truesilver Champion",
+      "count": 2
+    },
+    {
+      "name": "Spikeridged Steed",
+      "count": 2
+    },
+    {
+      "name": "Vinecleaver",
+      "count": 2
+    },
+    {
+      "name": "Fire Fly",
+      "count": 2
+    },
+    {
+      "name": "Knife Juggler",
+      "count": 2
+    },
+    {
+      "name": "Wild Pyromancer",
+      "count": 1
+    },
+    {
+      "name": "Igneous Elemental",
+      "count": 2
+    },
+    {
+      "name": "Stonehill Defender",
+      "count": 2
+    },
+    {
+      "name": "Frostwolf Warlord",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "UNG_960",
+    "UNG_960",
+    "CFM_305",
+    "CFM_305",
+    "EX1_619",
+    "EX1_382",
+    "EX1_382",
+    "UNG_962",
+    "UNG_962",
+    "KAR_057",
+    "KAR_057",
+    "OG_273",
+    "OG_273",
+    "CS2_097",
+    "CS2_097",
+    "UNG_952",
+    "UNG_952",
+    "UNG_950",
+    "UNG_950",
+    "UNG_809",
+    "UNG_809",
+    "NEW1_019",
+    "NEW1_019",
+    "NEW1_020",
+    "UNG_845",
+    "UNG_845",
+    "UNG_072",
+    "UNG_072",
+    "CS2_226",
+    "CS2_226"
+  ]
+}

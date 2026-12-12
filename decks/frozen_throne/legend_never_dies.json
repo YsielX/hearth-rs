@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2017-10: Legend_never_dies",
+  "class": "hunter",
+  "hero_power": "HERO_05bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "other",
+  "strategy": "midrange",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/legend_never_dies/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Legend_never_dies",
+  "source_published": "2017-10-30",
+  "source_cards": [
+    {
+      "name": "Alleycat",
+      "count": 2
+    },
+    {
+      "name": "Jeweled Macaw",
+      "count": 2
+    },
+    {
+      "name": "The Marsh Queen",
+      "count": 1
+    },
+    {
+      "name": "Tracking",
+      "count": 2
+    },
+    {
+      "name": "Stitched Tracker",
+      "count": 2
+    },
+    {
+      "name": "Tol'vir Warden",
+      "count": 2
+    },
+    {
+      "name": "Tundra Rhino",
+      "count": 2
+    },
+    {
+      "name": "Deathstalker Rexxar",
+      "count": 1
+    },
+    {
+      "name": "Call of the Wild",
+      "count": 2
+    },
+    {
+      "name": "Bloodsail Corsair",
+      "count": 2
+    },
+    {
+      "name": "Fire Fly",
+      "count": 2
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Prince Keleseth",
+      "count": 1
+    },
+    {
+      "name": "Cult Master",
+      "count": 2
+    },
+    {
+      "name": "Spellbreaker",
+      "count": 2
+    },
+    {
+      "name": "Hemet, Jungle Hunter",
+      "count": 1
+    },
+    {
+      "name": "Bonemare",
+      "count": 2
+    },
+    {
+      "name": "Y'Shaarj, Rage Unbound",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CFM_315",
+    "CFM_315",
+    "UNG_912",
+    "UNG_912",
+    "UNG_920",
+    "DS1_184",
+    "DS1_184",
+    "ICC_415",
+    "ICC_415",
+    "UNG_913",
+    "UNG_913",
+    "DS1_178",
+    "DS1_178",
+    "ICC_828",
+    "OG_211",
+    "OG_211",
+    "NEW1_025",
+    "NEW1_025",
+    "UNG_809",
+    "UNG_809",
+    "CFM_637",
+    "ICC_851",
+    "EX1_595",
+    "EX1_595",
+    "EX1_048",
+    "EX1_048",
+    "UNG_840",
+    "ICC_705",
+    "ICC_705",
+    "OG_042"
+  ]
+}

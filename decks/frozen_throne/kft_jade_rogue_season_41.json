@@ -1,0 +1,132 @@
+{
+  "name": "Ladder 2017-08: KFT Jade Rogue (Season #41)",
+  "class": "rogue",
+  "hero_power": "HERO_03bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "jade",
+  "strategy": "tempo",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/kft-jade-rogue-season-41/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "KFT Jade Rogue (Season #41)",
+  "source_published": "2017-08-12",
+  "source_cards": [
+    {
+      "name": "Backstab",
+      "count": 2
+    },
+    {
+      "name": "Jade Swarmer",
+      "count": 2
+    },
+    {
+      "name": "Spore Hallucination",
+      "count": 2
+    },
+    {
+      "name": "Swashburglar",
+      "count": 2
+    },
+    {
+      "name": "Eviscerate",
+      "count": 2
+    },
+    {
+      "name": "Fan of Knives",
+      "count": 1
+    },
+    {
+      "name": "Jade Shuriken",
+      "count": 2
+    },
+    {
+      "name": "Mimic Pod",
+      "count": 1
+    },
+    {
+      "name": "Sap",
+      "count": 1
+    },
+    {
+      "name": "Undercity Huckster",
+      "count": 2
+    },
+    {
+      "name": "Shadowblade",
+      "count": 2
+    },
+    {
+      "name": "SI:7 Agent",
+      "count": 1
+    },
+    {
+      "name": "Jade Spirit",
+      "count": 2
+    },
+    {
+      "name": "Shadowcaster",
+      "count": 1
+    },
+    {
+      "name": "Vilespine Slayer",
+      "count": 2
+    },
+    {
+      "name": "Aya Blackpaw",
+      "count": 1
+    },
+    {
+      "name": "Valeera the Hollow",
+      "count": 1
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "N'Zoth, the Corruptor",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_072",
+    "CS2_072",
+    "CFM_691",
+    "CFM_691",
+    "UNG_856",
+    "UNG_856",
+    "KAR_069",
+    "KAR_069",
+    "EX1_124",
+    "EX1_124",
+    "EX1_129",
+    "CFM_690",
+    "CFM_690",
+    "UNG_060",
+    "EX1_581",
+    "OG_330",
+    "OG_330",
+    "ICC_850",
+    "ICC_850",
+    "EX1_134",
+    "CFM_715",
+    "CFM_715",
+    "OG_291",
+    "UNG_064",
+    "UNG_064",
+    "CFM_902",
+    "ICC_827",
+    "CFM_637",
+    "EX1_012",
+    "OG_133"
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "name": "Ladder 2017-08: Updated: Savjz's KFT Demon Kazakus Highlander Warlock",
+  "class": "warlock",
+  "hero_power": "HERO_07bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_mammoth_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "highlander",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/savjzs-kft-demon-kazakus-highlander-warlock/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "Updated: Savjz's KFT Demon Kazakus Highlander Warlock",
+  "source_published": "2017-08-11",
+  "source_cards": [
+    {
+      "name": "Mortal Coil",
+      "count": 1
+    },
+    {
+      "name": "Possessed Villager",
+      "count": 1
+    },
+    {
+      "name": "Voidwalker",
+      "count": 1
+    },
+    {
+      "name": "Defile",
+      "count": 1
+    },
+    {
+      "name": "Hellfire",
+      "count": 1
+    },
+    {
+      "name": "Blastcrystal Potion",
+      "count": 1
+    },
+    {
+      "name": "Kazakus",
+      "count": 1
+    },
+    {
+      "name": "Shadowflame",
+      "count": 1
+    },
+    {
+      "name": "Siphon Soul",
+      "count": 1
+    },
+    {
+      "name": "Despicable Dreadlord",
+      "count": 1
+    },
+    {
+      "name": "Doomguard",
+      "count": 1
+    },
+    {
+      "name": "Abyssal Enforcer",
+      "count": 1
+    },
+    {
+      "name": "Lord Jaraxxus",
+      "count": 1
+    },
+    {
+      "name": "Krul the Unshackled",
+      "count": 1
+    },
+    {
+      "name": "Bloodreaver Gul'dan",
+      "count": 1
+    },
+    {
+      "name": "Mistress of Mixtures",
+      "count": 1
+    },
+    {
+      "name": "Dirty Rat",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 1
+    },
+    {
+      "name": "Golakka Crawler",
+      "count": 1
+    },
+    {
+      "name": "Youthful Brewmaster",
+      "count": 1
+    },
+    {
+      "name": "Earthen Ring Farseer",
+      "count": 1
+    },
+    {
+      "name": "Gluttonous Ooze",
+      "count": 1
+    },
+    {
+      "name": "Tar Creeper",
+      "count": 1
+    },
+    {
+      "name": "Defender of Argus",
+      "count": 1
+    },
+    {
+      "name": "Twilight Drake",
+      "count": 1
+    },
+    {
+      "name": "Barnes",
+      "count": 1
+    },
+    {
+      "name": "Mind Control Tech",
+      "count": 1
+    },
+    {
+      "name": "Skulking Geist",
+      "count": 1
+    },
+    {
+      "name": "Bonemare",
+      "count": 1
+    },
+    {
+      "name": "The Lich King",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_302",
+    "OG_241",
+    "CS2_065",
+    "ICC_041",
+    "CS2_062",
+    "CFM_608",
+    "CFM_621",
+    "EX1_303",
+    "EX1_309",
+    "ICC_075",
+    "EX1_310",
+    "CFM_751",
+    "EX1_323",
+    "CFM_750",
+    "ICC_831",
+    "CFM_120",
+    "CFM_790",
+    "NEW1_021",
+    "UNG_807",
+    "EX1_049",
+    "CS2_117",
+    "UNG_946",
+    "UNG_928",
+    "EX1_093",
+    "EX1_043",
+    "KAR_114",
+    "EX1_085",
+    "ICC_701",
+    "ICC_705",
+    "ICC_314"
+  ]
+}

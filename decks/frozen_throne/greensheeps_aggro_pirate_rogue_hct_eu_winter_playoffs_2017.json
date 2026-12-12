@@ -1,0 +1,124 @@
+{
+  "name": "Ladder 2017-02: GreenSheep's Aggro Pirate Rogue - HCT EU Winter Playoffs 2017",
+  "class": "rogue",
+  "hero_power": "HERO_03bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "pirate",
+  "strategy": "aggro",
+  "bc_eligible": true,
+  "source": "https://www.hearthstonetopdecks.com/decks/greensheeps-aggro-pirate-rogue-hct-eu-winter-playoffs-2017/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "GreenSheep's Aggro Pirate Rogue - HCT EU Winter Playoffs 2017",
+  "source_published": "2017-02-07",
+  "source_cards": [
+    {
+      "name": "Backstab",
+      "count": 2
+    },
+    {
+      "name": "Shadowstep",
+      "count": 2
+    },
+    {
+      "name": "Buccaneer",
+      "count": 1
+    },
+    {
+      "name": "Cold Blood",
+      "count": 2
+    },
+    {
+      "name": "Swashburglar",
+      "count": 2
+    },
+    {
+      "name": "Eviscerate",
+      "count": 2
+    },
+    {
+      "name": "Edwin VanCleef",
+      "count": 1
+    },
+    {
+      "name": "Shaku, the Collector",
+      "count": 1
+    },
+    {
+      "name": "SI:7 Agent",
+      "count": 2
+    },
+    {
+      "name": "Tomb Pillager",
+      "count": 2
+    },
+    {
+      "name": "Argent Squire",
+      "count": 1
+    },
+    {
+      "name": "Patches the Pirate",
+      "count": 1
+    },
+    {
+      "name": "Small-Time Buccaneer",
+      "count": 2
+    },
+    {
+      "name": "Southsea Deckhand",
+      "count": 2
+    },
+    {
+      "name": "Argent Horserider",
+      "count": 2
+    },
+    {
+      "name": "Southsea Captain",
+      "count": 2
+    },
+    {
+      "name": "Azure Drake",
+      "count": 2
+    },
+    {
+      "name": "Leeroy Jenkins",
+      "count": 1
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "CS2_072",
+    "CS2_072",
+    "EX1_144",
+    "EX1_144",
+    "AT_029",
+    "CS2_073",
+    "CS2_073",
+    "KAR_069",
+    "KAR_069",
+    "EX1_124",
+    "EX1_124",
+    "EX1_613",
+    "CFM_781",
+    "EX1_134",
+    "EX1_134",
+    "LOE_012",
+    "LOE_012",
+    "EX1_008",
+    "CFM_637",
+    "CFM_325",
+    "CFM_325",
+    "CS2_146",
+    "CS2_146",
+    "AT_087",
+    "AT_087",
+    "NEW1_027",
+    "NEW1_027",
+    "EX1_284",
+    "EX1_284",
+    "EX1_116"
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "name": "Ladder 2016-09: wiRer's Legend Brann Burn Mage (September 2016, Season 30)",
+  "class": "mage",
+  "hero_power": "HERO_08bp",
+  "format": "wild_through_icecrown",
+  "source_format": "year_of_the_kraken_standard",
+  "era_cutoff": "ICECROWN",
+  "archetype": "control",
+  "strategy": "control",
+  "bc_eligible": false,
+  "source": "https://www.hearthstonetopdecks.com/decks/wirers-legend-brann-burn-mage-september-2016-season-30/",
+  "source_collection": "topdecks_ladder_2016_2017",
+  "source_name": "wiRer's Legend Brann Burn Mage (September 2016, Season 30)",
+  "source_published": "2016-09-10",
+  "source_cards": [
+    {
+      "name": "Arcane Missiles",
+      "count": 2
+    },
+    {
+      "name": "Babbling Book",
+      "count": 2
+    },
+    {
+      "name": "Ice Lance",
+      "count": 2
+    },
+    {
+      "name": "Mana Wyrm",
+      "count": 2
+    },
+    {
+      "name": "Frostbolt",
+      "count": 2
+    },
+    {
+      "name": "Medivh's Valet",
+      "count": 2
+    },
+    {
+      "name": "Arcane Intellect",
+      "count": 2
+    },
+    {
+      "name": "Forgotten Torch",
+      "count": 2
+    },
+    {
+      "name": "Frost Nova",
+      "count": 2
+    },
+    {
+      "name": "Ice Block",
+      "count": 2
+    },
+    {
+      "name": "Fireball",
+      "count": 2
+    },
+    {
+      "name": "Bloodmage Thalnos",
+      "count": 1
+    },
+    {
+      "name": "Doomsayer",
+      "count": 2
+    },
+    {
+      "name": "Novice Engineer",
+      "count": 2
+    },
+    {
+      "name": "Brann Bronzebeard",
+      "count": 1
+    },
+    {
+      "name": "Coldlight Oracle",
+      "count": 2
+    }
+  ],
+  "adapted": false,
+  "adaptation_ratio": 0.0,
+  "substitutions": [],
+  "cards": [
+    "EX1_277",
+    "EX1_277",
+    "KAR_009",
+    "KAR_009",
+    "CS2_031",
+    "CS2_031",
+    "NEW1_012",
+    "NEW1_012",
+    "CS2_024",
+    "CS2_024",
+    "KAR_092",
+    "KAR_092",
+    "CS2_023",
+    "CS2_023",
+    "LOE_002",
+    "LOE_002",
+    "CS2_026",
+    "CS2_026",
+    "EX1_295",
+    "EX1_295",
+    "CS2_029",
+    "CS2_029",
+    "EX1_012",
+    "NEW1_021",
+    "NEW1_021",
+    "EX1_015",
+    "EX1_015",
+    "LOE_077",
+    "EX1_050",
+    "EX1_050"
+  ]
+}
