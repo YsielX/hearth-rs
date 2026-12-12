@@ -251,27 +251,40 @@ class HearthQNetwork(SemanticEncoder, nn.Module):
         return logits, value
 
     def evaluate(
-        self, batch: dict[str, torch.Tensor], actions: torch.Tensor | None = None
+        self,
+        batch: dict[str, torch.Tensor],
+        actions: torch.Tensor | None = None,
+        faces: bool = False,
     ) -> tuple[torch.Tensor, torch.Tensor, dict[str, torch.Tensor] | None]:
-        """Policy logits, state value and, for ``actions``, the predicted next state.
+        """Policy logits, state value and, when asked, auxiliary predictions.
 
-        One pass through the state encoder serves all three, so the next-state
-        prediction can be trained alongside the policy at little extra cost.
+        One pass through the state encoder serves all of them, so they can be
+        trained alongside the policy at little extra cost. For ``actions`` the
+        third value is the predicted next state. With ``faces`` it is, or also
+        holds under ``"faces"``, the guess for each face-down card (hidden.py).
         """
         action, context, entity = self._action_features(batch)
-        prediction = None
+        face_logits = None
+        if self.config.architecture_version >= 3:
+            face_logits, self._forward_faces = self._forward_faces, None
+        if faces and face_logits is None:
+            raise ValueError("this model does not guess face-down cards")
+        prediction = {"faces": face_logits} if faces else None
         if actions is not None:
             if not self.config.transition_head:
                 raise ValueError("this model has no transition head")
             rows = torch.arange(action.shape[0], device=action.device)
-            prediction = self.transition_head(
-                entity,
-                batch["entity_mask"],
-                context,
-                action[rows, actions],
-                batch["action_sources"][rows, actions],
-                batch["action_targets"][rows, actions],
-            )
+            prediction = {
+                **(prediction or {}),
+                **self.transition_head(
+                    entity,
+                    batch["entity_mask"],
+                    context,
+                    action[rows, actions],
+                    batch["action_sources"][rows, actions],
+                    batch["action_targets"][rows, actions],
+                ),
+            }
         logits = self.action_scorer(action).squeeze(-1)
         if self.config.structured_semantics:
             logits = self._mulligan_logits(batch, entity, context, logits)

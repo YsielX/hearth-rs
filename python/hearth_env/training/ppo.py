@@ -3,6 +3,7 @@ from __future__ import annotations
 import math
 import hashlib
 import random
+from collections.abc import Sequence
 from dataclasses import asdict, dataclass, field
 from pathlib import Path
 import json
@@ -26,6 +27,7 @@ from .model import HearthQNetwork
 from .policies import HeuristicPolicy, ModelPolicy
 from .rollout import ParallelCollector, RolloutJob, play_episode
 from .tensorize import Tensorizer, collate, move_batch, tensor_schema_version
+from .hidden import face_loss, face_targets
 from .transition import (
     SKIPPED_KINDS,
     collate_targets,
@@ -59,6 +61,8 @@ class PPOExperience:
     transition: dict[str, torch.Tensor] | None = field(
         default=None, repr=False, compare=False
     )
+    # The true face of each face-down card, as columns of the face head.
+    faces: torch.Tensor | None = field(default=None, repr=False, compare=False)
 
 
 @dataclass
@@ -75,6 +79,12 @@ class PPOMetrics:
     auxiliary_bc_samples: int = 0
     transition_loss: float = 0.0
     transition_samples: int = 0
+    # Guessing face-down cards: mean loss, places asked, share guessed right
+    # and share whose card is not on the opponent's list.
+    hidden_loss: float = 0.0
+    hidden_places: int = 0
+    hidden_accuracy: float = 0.0
+    hidden_unlisted: float = 0.0
     collected_experiences: int = 0
     update_experiences: int = 0
     optimizer_samples: int = 0
@@ -158,6 +168,9 @@ def build_ppo_experiences(
     predict = config.transition_coefficient > 0
     if predict and not model.config.transition_head:
         raise ValueError("transition_coefficient needs a model with a transition head")
+    guess = config.hidden_coefficient > 0
+    if guess and not model.config.hidden_cards:
+        raise ValueError("hidden_coefficient needs a model with hidden_cards")
     keys: list[tuple[int, int]] = []
     for episode_index, (episode, controlled_seats) in enumerate(episodes):
         if (
@@ -282,9 +295,138 @@ def build_ppo_experiences(
                             encoded_by_step[(episode_index, step_index)],
                         ),
                         transition=transition,
+                        faces=face_targets(
+                            tensorizer.config, step["decision"], step["hidden_faces"]
+                        )
+                        if guess and "hidden_faces" in step
+                        else None,
                     )
                 )
     return experiences
+
+
+@dataclass
+class PPOTerms:
+    """The parts of the PPO loss for one set of experiences, each unweighted.
+
+    ``policy``, ``value`` and ``entropy`` are means over the experiences,
+    ``predicted`` a mean over the ``rows`` that have a next state, ``hidden`` a
+    mean over the ``guessed["places"]`` face-down cards that were asked.
+    """
+
+    policy: torch.Tensor
+    value: torch.Tensor
+    entropy: torch.Tensor
+    predicted: torch.Tensor
+    rows: int
+    hidden: torch.Tensor
+    guessed: dict[str, int]
+    log_all: torch.Tensor
+    log_probability: torch.Tensor
+    old_log: torch.Tensor
+    ratio: torch.Tensor
+
+
+def ppo_terms(
+    model: HearthQNetwork,
+    selected: Sequence[PPOExperience],
+    batch: dict[str, torch.Tensor],
+    advantages: Sequence[float],
+    config: TrainConfig,
+    *,
+    device: str,
+) -> PPOTerms:
+    """One forward pass over ``selected`` and every loss term it gives.
+
+    ``advantages`` are the normalised advantages of ``selected``. How the
+    terms are weighted into one loss is the caller's: a learner that holds
+    only part of a minibatch weights them by its share.
+    """
+
+    predict = config.transition_coefficient > 0
+    guess = config.hidden_coefficient > 0
+    actions = torch.tensor([item.action_index for item in selected], device=device)
+    old_log = torch.tensor(
+        [item.old_log_probability for item in selected],
+        device=device,
+        dtype=torch.float32,
+    )
+    old_value = torch.tensor(
+        [item.old_value for item in selected],
+        device=device,
+        dtype=torch.float32,
+    )
+    returns = torch.tensor(
+        [item.return_value for item in selected],
+        device=device,
+        dtype=torch.float32,
+    )
+    batch_advantages = torch.tensor(list(advantages), device=device)
+
+    logits, values, prediction = model.evaluate(
+        batch, actions if predict else None, faces=guess
+    )
+    logits = policy_logits(logits, batch, temperature=config.ppo_temperature)
+    log_all = torch.log_softmax(logits, dim=1)
+    log_probability = log_all.gather(1, actions[:, None]).squeeze(1)
+    probability = torch.softmax(logits, dim=1)
+    entropy = -(probability * log_all).sum(dim=1).mean()
+    ratio = torch.exp(log_probability - old_log)
+    unclipped = ratio * batch_advantages
+    clipped = (
+        ratio.clamp(1.0 - config.ppo_clip, 1.0 + config.ppo_clip) * batch_advantages
+    )
+    policy_loss = -torch.minimum(unclipped, clipped).mean()
+
+    value_delta = (values - old_value).clamp(-config.value_clip, config.value_clip)
+    clipped_values = old_value + value_delta
+    value_loss = (
+        0.5
+        * torch.maximum(
+            F.mse_loss(values, returns, reduction="none"),
+            F.mse_loss(clipped_values, returns, reduction="none"),
+        ).mean()
+    )
+    predicted = torch.zeros((), device=device)
+    rows = [i for i, item in enumerate(selected) if item.transition is not None]
+    if predict and rows:
+        # The same forward pass that scored the actions; only in-turn
+        # actions have a next state of the same player.
+        chosen = torch.tensor(rows, device=device)
+        targets = move_batch(
+            collate_targets(
+                [selected[i].transition for i in rows],
+                batch["entity_mask"].shape[1],
+            ),
+            device,
+        )
+        predicted, _ = transition_loss(
+            {key: value[chosen] for key, value in prediction.items() if key != "faces"},
+            targets,
+            batch["entity_mask"][chosen],
+        )
+    hidden = torch.zeros((), device=device)
+    guessed = {"places": 0, "correct": 0, "other": 0}
+    if guess:
+        face_logits = prediction["faces"]
+        wanted = torch.full(face_logits.shape[:2], -1, dtype=torch.long, device=device)
+        for row, item in enumerate(selected):
+            if item.faces is not None:
+                wanted[row] = item.faces[: wanted.shape[1]].to(device)
+        hidden, guessed = face_loss(face_logits, wanted)
+    return PPOTerms(
+        policy=policy_loss,
+        value=value_loss,
+        entropy=entropy,
+        predicted=predicted,
+        rows=len(rows) if predict else 0,
+        hidden=hidden,
+        guessed=guessed,
+        log_all=log_all,
+        log_probability=log_probability,
+        old_log=old_log,
+        ratio=ratio,
+    )
 
 
 def train_ppo_epochs(
@@ -332,9 +474,11 @@ def train_ppo_epochs(
         "reference_kl": 0.0,
         "auxiliary_bc": 0.0,
         "transition": 0.0,
+        "hidden": 0.0,
     }
-    predict = config.transition_coefficient > 0
     transition_count = 0
+    guess = config.hidden_coefficient > 0
+    guessed = {"places": 0, "correct": 0, "other": 0}
     updates = 0
     auxiliary_count = 0
     optimizer_samples = 0
@@ -362,55 +506,21 @@ def train_ppo_epochs(
                 collate([encoded[index] for index in selected_indices]),
                 device,
             )
-            actions = torch.tensor(
-                [item.action_index for item in selected], device=device
-            )
-            old_log = torch.tensor(
-                [item.old_log_probability for item in selected],
+            terms = ppo_terms(
+                model,
+                selected,
+                batch,
+                [normalized[index] for index in selected_indices],
+                config,
                 device=device,
-                dtype=torch.float32,
             )
-            old_value = torch.tensor(
-                [item.old_value for item in selected],
-                device=device,
-                dtype=torch.float32,
+            log_all, log_probability, old_log = (
+                terms.log_all,
+                terms.log_probability,
+                terms.old_log,
             )
-            returns = torch.tensor(
-                [item.return_value for item in selected],
-                device=device,
-                dtype=torch.float32,
-            )
-            batch_advantages = torch.tensor(
-                [normalized[index] for index in selected_indices], device=device
-            )
-
-            logits, values, prediction = model.evaluate(
-                batch, actions if predict else None
-            )
-            logits = policy_logits(logits, batch, temperature=config.ppo_temperature)
-            log_all = torch.log_softmax(logits, dim=1)
-            log_probability = log_all.gather(1, actions[:, None]).squeeze(1)
-            probability = torch.softmax(logits, dim=1)
-            entropy = -(probability * log_all).sum(dim=1).mean()
-            ratio = torch.exp(log_probability - old_log)
-            unclipped = ratio * batch_advantages
-            clipped = (
-                ratio.clamp(1.0 - config.ppo_clip, 1.0 + config.ppo_clip)
-                * batch_advantages
-            )
-            policy_loss = -torch.minimum(unclipped, clipped).mean()
-
-            value_delta = (values - old_value).clamp(
-                -config.value_clip, config.value_clip
-            )
-            clipped_values = old_value + value_delta
-            value_loss = (
-                0.5
-                * torch.maximum(
-                    F.mse_loss(values, returns, reduction="none"),
-                    F.mse_loss(clipped_values, returns, reduction="none"),
-                ).mean()
-            )
+            ratio = terms.ratio
+            policy_loss, value_loss, entropy = terms.policy, terms.value, terms.entropy
             reference_kl = torch.zeros((), device=device)
             if reference_model is not None and config.reference_kl_coefficient > 0:
                 with torch.no_grad():
@@ -432,28 +542,17 @@ def train_ppo_epochs(
                 - config.entropy_coefficient * entropy
                 + config.reference_kl_coefficient * reference_kl
             )
-            predicted = torch.zeros((), device=device)
-            rows = [i for i, item in enumerate(selected) if item.transition is not None]
-            if predict and rows:
-                # The same forward pass that scored the actions; only in-turn
-                # actions have a next state of the same player.
-                chosen = torch.tensor(rows, device=device)
-                targets = move_batch(
-                    collate_targets(
-                        [selected[i].transition for i in rows],
-                        batch["entity_mask"].shape[1],
-                    ),
-                    device,
-                )
-                predicted, _ = transition_loss(
-                    {key: value[chosen] for key, value in prediction.items()},
-                    targets,
-                    batch["entity_mask"][chosen],
-                )
-                transition_count += len(rows)
+            predicted = terms.predicted
+            if terms.rows:
+                transition_count += terms.rows
                 loss = loss + config.transition_coefficient * predicted * (
-                    len(rows) / len(selected)
+                    terms.rows / len(selected)
                 )
+            hidden = terms.hidden
+            if guess:
+                for key, value in terms.guessed.items():
+                    guessed[key] += value
+                loss = loss + config.hidden_coefficient * hidden
             auxiliary_bc = torch.zeros((), device=device)
             supervised = []
             if config.ppo_bc_coefficient > 0:
@@ -493,6 +592,7 @@ def train_ppo_epochs(
             totals["reference_kl"] += float(reference_kl.item())
             totals["auxiliary_bc"] += float(auxiliary_bc.item())
             totals["transition"] += float(predicted.item())
+            totals["hidden"] += float(hidden.item())
             updates += 1
             if kl_check == "minibatch" and float(approximate_kl.item()) > target_kl:
                 stop = True
@@ -530,6 +630,10 @@ def train_ppo_epochs(
         auxiliary_bc_samples=auxiliary_count,
         transition_loss=totals["transition"] / denominator,
         transition_samples=transition_count,
+        hidden_loss=totals["hidden"] / denominator,
+        hidden_places=guessed["places"],
+        hidden_accuracy=guessed["correct"] / max(guessed["places"], 1),
+        hidden_unlisted=guessed["other"] / max(guessed["places"], 1),
         collected_experiences=collected_count,
         update_experiences=len(experiences),
         optimizer_samples=optimizer_samples,

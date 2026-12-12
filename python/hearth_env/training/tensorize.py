@@ -33,10 +33,12 @@ AREAS = {
         ["hero", "hero_power", "weapon", "board", "hand", "secret", "public_objective"]
     )
 }
-TENSOR_SCHEMA_VERSION = 5
+TENSOR_SCHEMA_VERSION = 6
 
 
 def tensor_schema_version(config: ModelConfig) -> int:
+    if config.hidden_cards:
+        return 6
     if config.structured_semantics:
         return 5
     if config.extended_semantics:
@@ -331,6 +333,9 @@ class Tensorizer:
         if self.config.structured_semantics:
             from .structured_tensorize import augment as augment_structure
             augment_structure(self, decision, output)
+        if self.config.hidden_cards:
+            from .hidden import augment as augment_hidden
+            augment_hidden(self, decision, output)
         return output
 
 
@@ -391,6 +396,17 @@ def collate(samples: Sequence[dict[str, torch.Tensor]]) -> dict[str, torch.Tenso
         "memory": tuple(key for key in output if key.startswith("memory_")),
         "fact": tuple(key for key in output if key.startswith("fact_")),
         "known": tuple(key for key in output if key.startswith("known_")),
+        "hidden": (
+            "hidden_cards",
+            "hidden_sources",
+            "hidden_state",
+            "hidden_mask",
+        ),
+        "hidden_candidate": (
+            "hidden_candidates",
+            "hidden_candidate_state",
+            "hidden_candidate_mask",
+        ),
     }
     for prefix, keys in groups.items():
         mask = output.get(f"{prefix}_mask")

@@ -306,6 +306,18 @@ class SemanticEncoder:
         )
         nn.init.zeros_(self.value_head[-1].weight)
         nn.init.zeros_(self.value_head[-1].bias)
+        self._forward_faces = None
+        if config.hidden_cards:
+            from .hidden import STATE_DIM, FaceHead
+
+            self.hidden_state = nn.Linear(STATE_DIM, hidden)
+            self.hidden_source = nn.Linear(hidden, hidden, bias=False)
+            # What the face-down cards add to the context starts at nothing,
+            # so a model that is given them starts out playing as before.
+            self.hidden_context = nn.Linear(hidden, hidden * 2)
+            nn.init.zeros_(self.hidden_context.weight)
+            nn.init.zeros_(self.hidden_context.bias)
+            self.face_head = FaceHead(hidden)
         if config.transition_head:
             from .transition import TransitionHead
 
@@ -523,6 +535,16 @@ class SemanticEncoder:
             )
             if self.config.extended_semantics:
                 used_cards = torch.cat([used_cards, batch["known_cards"].flatten(), batch["known_source_cards"].flatten()])
+            if self.config.hidden_cards:
+                used_cards = torch.cat(
+                    [
+                        used_cards,
+                        *(
+                            batch[key].flatten()
+                            for key in ("hidden_cards", "hidden_sources", "hidden_candidates")
+                        ),
+                    ]
+                )
         keyword_values = self._keyword_values()
         table = self._semantic_card_table(used_cards, keyword_values)
         card = lambda key: table[batch[key]]
@@ -562,11 +584,31 @@ class SemanticEncoder:
             ),
             1,
         )
-        state_tokens = self.entity_encoder(
-            state_tokens, src_key_padding_mask=~state_mask
-        )
+        face_up = state_tokens.shape[1]
+        if self.config.hidden_cards:
+            face_down = (
+                card("hidden_cards")
+                + self.hidden_source(card("hidden_sources"))
+                + self.hidden_state(batch["hidden_state"])
+            )
+            state_tokens = torch.cat((state_tokens, face_down), 1)
+            state_mask = torch.cat((state_mask, batch["hidden_mask"]), 1)
+            # A face-down card reads the table; the table does not read it.
+            # Face-up tokens then come out exactly as they would without it.
+            is_face_down = torch.arange(state_tokens.shape[1], device=entity.device).ge(face_up)
+            state_tokens = self.entity_encoder(
+                state_tokens,
+                mask=~is_face_down[:, None] & is_face_down[None, :],
+                src_key_padding_mask=~state_mask,
+            )
+        else:
+            state_tokens = self.entity_encoder(
+                state_tokens, src_key_padding_mask=~state_mask
+            )
         entity = state_tokens[:, : entity.shape[1]]
-        entity_context = self._masked_mean(state_tokens, state_mask)
+        entity_context = self._masked_mean(
+            state_tokens[:, :face_up], state_mask[:, :face_up]
+        )
 
         participant = self.history_participant(
             torch.cat(
@@ -662,6 +704,21 @@ class SemanticEncoder:
                 -1,
             )
         )
+        if self.config.hidden_cards:
+            places = state_tokens[:, face_up:]
+            context = context + self.hidden_context(
+                self._masked_mean(places, batch["hidden_mask"])
+            )
+            # The guess is read off the same pass. It learns from the places
+            # and the table as they are; it does not reshape the context the
+            # policy and the value are read from.
+            self._forward_faces = self.face_head(
+                places,
+                context.detach(),
+                table[batch["hidden_candidates"]],
+                batch["hidden_candidate_state"],
+                batch["hidden_candidate_mask"],
+            )
         # policy_value also encodes action semantics; reuse this differentiable table.
         self._forward_card_table = table
         return entity, context

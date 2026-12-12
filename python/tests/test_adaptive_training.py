@@ -40,6 +40,25 @@ class AdaptiveTrainingTest(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "no-concede"):
                 initial_model(self.catalog, path)
 
+    def test_study_initialization_takes_weights_from_an_earlier_engine_and_extends_them(self):
+        from hearth_env.training.checkpoint import load_checkpoint
+
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "earlier.pt"
+            save_checkpoint(path, self.model, self.catalog, step=1, phase="ppo")
+            payload = torch.load(path, weights_only=False)
+            payload["engine_build"] = "an-earlier-build"
+            torch.save(payload, path)
+            with self.assertRaisesRegex(ValueError, "engine build differs"):
+                load_checkpoint(path, self.catalog, strict_pack=True)
+            extended, provenance = initial_model(self.catalog, path, hidden_cards=True)
+            self.assertEqual(provenance["engine_build"], "an-earlier-build")
+            self.assertTrue(extended.config.hidden_cards)
+            self.assertFalse(self.model.config.hidden_cards)
+            for name, value in self.model.state_dict().items():
+                self.assertTrue(torch.equal(value, extended.state_dict()[name]), name)
+            self.assertFalse(extended.hidden_context.weight.any())
+
     def test_expert_deck_scope_includes_all_nine_original_classes(self):
         paths = deck_paths(ROOT / "decks" / "frozen_throne", "regular")
         decks = [Deck.from_file(p) for p in paths]

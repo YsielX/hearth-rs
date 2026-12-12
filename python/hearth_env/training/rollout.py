@@ -56,6 +56,9 @@ def play_episode(
             seat = int(decision["actor_seat"])
             action_index = policies[seat].choose(decision, match_config["decks"][seat])
             step = {"decision": decision, "action_index": action_index}
+            if decision["observation"].get("hidden"):
+                # For training a guess; no policy is handed this.
+                step["hidden_faces"] = env.hidden_faces()
             behavior = getattr(policies[seat], "last_behavior", None)
             if behavior is not None:
                 step["behavior"] = dict(behavior)

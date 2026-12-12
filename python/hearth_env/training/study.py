@@ -30,6 +30,7 @@ from .learn import train_batch
 from .lua_effects import keyword_effects
 from .manifests import load_split_paths, write_deck_split
 from .model import HearthQNetwork
+from .hidden import with_hidden_cards
 from .ppo import build_ppo_experiences, train_ppo_epochs
 from .rollout import ParallelCollector, RolloutJob
 from .semantics import KEYWORDS
@@ -52,14 +53,29 @@ def model_config(tensor_schema, data, **options):
     return ModelConfig(allow_concede=False, extended_semantics=True, **options)
 
 
-def initial_model(catalog, checkpoint=None, tensor_schema=4, data="data", **options):
+def initial_model(
+    catalog, checkpoint=None, tensor_schema=4, data="data", accept_pack_change=False, **options
+):
     if checkpoint is None:
         return HearthQNetwork(catalog, model_config(tensor_schema, data, **options)), None
     path = Path(checkpoint).resolve()
-    model, _ = load_checkpoint(path, catalog, strict_pack=True)
+    # The same cards, but the weights may come from an earlier engine build.
+    model, payload = load_checkpoint(
+        path, catalog, strict_pack=not accept_pack_change, strict_engine=False
+    )
+    if set(payload["catalog"]["card_ids"]) != set(catalog.id_to_index):
+        # A script may have been corrected since; the list of cards may not differ.
+        raise ValueError("the checkpoint was made for a different list of cards")
     if model.config.allow_concede or not model.config.extended_semantics:
         raise ValueError("study initialization requires no-concede extended semantics")
-    return model, {"path": str(path), "sha256": hashlib.sha256(path.read_bytes()).hexdigest()}
+    if options.get("hidden_cards"):
+        model = with_hidden_cards(model, catalog)
+    return model, {
+        "path": str(path),
+        "sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
+        "engine_build": payload.get("engine_build"),
+        "pack_hash": payload["catalog"]["pack_hash"],
+    }
 
 
 def scheduled_matches(decks, count, seed):
@@ -315,6 +331,12 @@ def main():
     parser.add_argument("--seed", type=int, default=20260908)
     parser.add_argument("--resume", action="store_true")
     parser.add_argument("--initial-checkpoint", help="Initialize a new study from frozen model weights; optimizer and PPO counters start fresh")
+    parser.add_argument(
+        "--accept-pack-change",
+        action="store_true",
+        help="Let --initial-checkpoint and --card-split come from a card pack whose "
+             "scripts have changed since; the list of cards must still be the same",
+    )
     parser.add_argument("--iterations", type=int, default=1000)
     parser.add_argument("--episodes", type=int, default=32)
     parser.add_argument("--workers", type=int, default=8)
@@ -340,6 +362,15 @@ def main():
         default=0.0,
         help="Weight of the next-state prediction loss on the student's own decisions; "
              "a new student then gets a transition head, an --initial-checkpoint must have one",
+    )
+    parser.add_argument(
+        "--hidden-coefficient",
+        type=float,
+        default=0.0,
+        help="Weight of the loss for guessing the opponent's face-down cards "
+             "(see hidden.py). The student is then given those cards as tokens "
+             "and a head that guesses them; an --initial-checkpoint without them "
+             "is extended and starts out playing exactly as before",
     )
     parser.add_argument(
         "--card-split",
@@ -373,7 +404,7 @@ def main():
     ):
         if getattr(args, name) < 1:
             parser.error(f"{name} must be positive")
-    if args.transition_coefficient < 0:
+    if args.transition_coefficient < 0 or args.hidden_coefficient < 0:
         parser.error("budgets and coefficients cannot be negative")
     if args.teacher_budget < 0 or args.bc_updates < 0 or args.bc_coefficient < 0:
         parser.error("budgets and coefficients cannot be negative")
@@ -400,7 +431,9 @@ def run(args, directory):
     if args.card_split:
         split = json.loads(Path(args.card_split).read_text())
         if split["pack_hash"] != env.pack_hash:
-            raise ValueError("card split was made for a different card pack")
+            unknown = set(split["held_out_cards"]) - set(catalog.id_to_index)
+            if not args.accept_pack_change or unknown:
+                raise ValueError("card split was made for a different card pack")
         # The three vanilla minions stay excluded; decks with them are not in
         # any split, and they test statistics only, not effects.
         holdout = tuple(sorted({*HOLDOUT, *split["held_out_cards"]}))
@@ -419,6 +452,7 @@ def run(args, directory):
         weight_decay=0.01,
         ppo_bc_coefficient=args.bc_coefficient,
         transition_coefficient=args.transition_coefficient,
+        hidden_coefficient=args.hidden_coefficient,
         excluded_cards=holdout,
     )
     payload = {}
@@ -445,6 +479,7 @@ def run(args, directory):
             ("card_split", None),
             ("teacher_model", "gpt-5.6-terra"),
             ("teacher_effort", "medium"),
+            ("hidden_coefficient", 0.0),
         ):
             if old["arguments"].get(key, original) != vars(args)[key]:
                 raise ValueError(f"resume changes frozen configuration: {key}")
@@ -460,6 +495,8 @@ def run(args, directory):
             args.tensor_schema,
             args.data,
             transition_head=args.transition_coefficient > 0,
+            hidden_cards=args.hidden_coefficient > 0,
+            accept_pack_change=args.accept_pack_change,
         )
         save_checkpoint(directory / "initial.pt", model, catalog, phase="initial")
         manifest = {

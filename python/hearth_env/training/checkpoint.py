@@ -60,7 +60,13 @@ def load_checkpoint(
     *,
     device: str = "cpu",
     strict_pack: bool = False,
+    strict_engine: bool | None = None,
 ) -> tuple[HearthQNetwork, dict[str, Any]]:
+    """``strict_pack`` asks for the same cards and, unless ``strict_engine``
+    says otherwise, the same engine build. Weights that start a new run may
+    come from an earlier build; a run that is resumed or scored may not."""
+    if strict_engine is None:
+        strict_engine = strict_pack
     payload = torch.load(path, map_location=device, weights_only=False)
     if payload.get("checkpoint_version") != CHECKPOINT_VERSION:
         raise ValueError("unsupported checkpoint version")
@@ -74,7 +80,7 @@ def load_checkpoint(
         raise ValueError(
             f"card pack differs: checkpoint={old_manifest['pack_hash']} current={catalog.pack_hash}"
         )
-    if strict_pack and payload.get("engine_build") != NativeEnv.engine_build():
+    if strict_engine and payload.get("engine_build") != NativeEnv.engine_build():
         raise ValueError(
             "engine build differs; resume/evaluation requires the frozen engine"
         )

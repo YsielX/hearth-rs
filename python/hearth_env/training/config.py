@@ -21,6 +21,10 @@ class ModelConfig:
     # Auxiliary head that predicts the state after the chosen action
     # (see transition.py). It shares the state encoder and is never used to act.
     transition_head: bool = False
+    # Face-down cards as state tokens, and a head that guesses their faces
+    # among the cards of the opponent's deck list (see hidden.py).
+    hidden_cards: bool = False
+    max_hidden: int = 24
     # Frozen vectors from a pretrained language model (pretrained_vectors.py),
     # stored in the checkpoint. Zero disables an input. With
     # ``effect_word_learned=False`` an effect word is represented by its
@@ -65,6 +69,8 @@ class ModelConfig:
             )
         if (self.effect_word_dim or self.card_vector_dim) and not self.structured_semantics:
             raise ValueError("pretrained vectors are inputs of structured semantics")
+        if self.hidden_cards and self.architecture_version != 3:
+            raise ValueError("face-down card tokens extend the semantic architecture")
         if self.printed_text and not self.structured_semantics:
             raise ValueError("printed_text is an option of structured semantics; v4 always reads text")
 
@@ -127,6 +133,9 @@ class TrainConfig:
     # Weight of the next-state prediction loss on PPO's own decisions
     # (transition.py). Needs a model with a transition head.
     transition_coefficient: float = 0.0
+    # Weight of the loss for guessing face-down cards (hidden.py). Needs a
+    # model with ``hidden_cards`` and rollouts that recorded the true faces.
+    hidden_coefficient: float = 0.0
 
     def __post_init__(self) -> None:
         if not math.isfinite(self.ppo_temperature) or self.ppo_temperature <= 0:
