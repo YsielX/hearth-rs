@@ -31,12 +31,13 @@ from .lua_effects import keyword_effects
 from .manifests import load_split_paths, write_deck_split
 from .model import HearthQNetwork
 from .hidden import with_hidden_cards
+from .lookahead import lookahead_label
 from .ppo import build_ppo_experiences, train_ppo_epochs
 from .rollout import ParallelCollector, RolloutJob
 from .semantics import KEYWORDS
 from .teacher import TeacherQueue
 from .tensorize import Tensorizer
-from .trajectory import contains_excluded_cards, write_episodes
+from .trajectory import TrainingSample, contains_excluded_cards, write_episodes
 
 HOLDOUT = ("CS2_172", "CS2_182", "CS2_200")
 
@@ -383,6 +384,37 @@ def main():
                         help="Codex model that labels expert decisions")
     parser.add_argument("--teacher-effort", default="medium",
                         help="Reasoning effort of the teacher model")
+    parser.add_argument(
+        "--lookahead-labels",
+        type=float,
+        default=0.0,
+        help="Share of the student's training decisions that are also played out "
+             "in forks of the game (see lookahead.py); the action the engine shows "
+             "to be best becomes an expert label, like a teacher's answer",
+    )
+    parser.add_argument(
+        "--lookahead-follow",
+        action="store_true",
+        help="Also play those decisions the way the engine showed, so the value "
+             "head learns from the games of the model that looks ahead",
+    )
+    parser.add_argument(
+        "--lookahead-samples",
+        type=int,
+        default=1,
+        help="Forks, each with its own deal of the unread cards, per candidate",
+    )
+    parser.add_argument(
+        "--lookahead-reply-from-hand",
+        action="store_true",
+        help="Let the opponent of each fork play the hand it was dealt there",
+    )
+    parser.add_argument(
+        "--lookahead-guess",
+        action="store_true",
+        help="Deal each fork the opponent's hand and Secrets sampled from the "
+             "student's own guess instead of at random; needs --hidden-coefficient",
+    )
     parser.add_argument("--max-label-uses", type=int, default=32)
     parser.add_argument("--bc-coefficient", type=float, default=0.5)
     parser.add_argument("--bc-updates", type=int, default=2)
@@ -406,8 +438,16 @@ def main():
             parser.error(f"{name} must be positive")
     if args.transition_coefficient < 0 or args.hidden_coefficient < 0:
         parser.error("budgets and coefficients cannot be negative")
+    if args.lookahead_guess and not args.hidden_coefficient:
+        parser.error("lookahead-guess needs hidden-coefficient")
+    if args.lookahead_samples < 1:
+        parser.error("lookahead-samples must be positive")
     if args.teacher_budget < 0 or args.bc_updates < 0 or args.bc_coefficient < 0:
         parser.error("budgets and coefficients cannot be negative")
+    if not 0 <= args.lookahead_labels <= 1:
+        parser.error("lookahead-labels is a share between 0 and 1")
+    if args.lookahead_follow and not args.lookahead_labels:
+        parser.error("lookahead-follow needs lookahead-labels")
     if args.learning_rate <= 0:
         parser.error("learning rate must be positive")
     directory = Path(args.run_dir).resolve()
@@ -479,7 +519,12 @@ def run(args, directory):
             ("card_split", None),
             ("teacher_model", "gpt-5.6-terra"),
             ("teacher_effort", "medium"),
+            ("lookahead_labels", 0.0),
+            ("lookahead_follow", False),
             ("hidden_coefficient", 0.0),
+            ("lookahead_samples", 1),
+            ("lookahead_reply_from_hand", False),
+            ("lookahead_guess", False),
         ):
             if old["arguments"].get(key, original) != vars(args)[key]:
                 raise ValueError(f"resume changes frozen configuration: {key}")
@@ -703,6 +748,16 @@ def run(args, directory):
                     "sample": True,
                     "train": True,
                 }
+                if args.lookahead_labels:
+                    # The engine's answer is recorded; the student still acts
+                    # unless it was told to follow.
+                    specs[seat]["lookahead"] = {
+                        "label_rate": args.lookahead_labels,
+                        "follow": args.lookahead_follow,
+                        "samples": args.lookahead_samples,
+                        "reply_from_hand": args.lookahead_reply_from_hand,
+                        "guess": args.lookahead_guess,
+                    }
                 kind = (
                     "audit" if (iteration * args.episodes + i) % 5 == 0 else "adaptive"
                 )
@@ -721,6 +776,7 @@ def run(args, directory):
             episodes = collector.collect(jobs)
             annotated = []
             submissions, excluded_count = 0, 0
+            lookahead_labels = []
             # Randomize admission order separately from action/matchmaking RNGs.
             admission = list(range(len(episodes)))
             query_rng.shuffle(admission)
@@ -744,6 +800,22 @@ def run(args, directory):
                         query_rng,
                         actor_iteration=iteration,
                     )
+                for number, item in enumerate(episode["steps"]):
+                    label = "lookahead" in item and lookahead_label(
+                        item["decision"], item["lookahead"]
+                    )
+                    if label:
+                        seat = item["decision"]["actor_seat"]
+                        lookahead_labels.append((
+                            f"lookahead:{iteration}:{i}:{number}",
+                            TrainingSample(
+                                item["decision"],
+                                episode["match_config"]["decks"][seat],
+                                label[0],
+                                0.0,
+                                acceptable_actions=label[1],
+                            ),
+                        ))
             for job, episode in zip(jobs, episodes, strict=True):
                 seats = {s for s, spec in enumerate(job.policies) if spec.get("train")}
                 episode.update(
@@ -807,6 +879,7 @@ def run(args, directory):
                     "all episodes were invalid or contained held-out cards"
                 )
             replay.add(training_labels(queues))
+            replay.add(lookahead_labels)
             metrics = train_ppo_epochs(
                 model,
                 optimizer,
@@ -816,6 +889,9 @@ def run(args, directory):
                 device=device,
                 rng=rng,
                 auxiliary_sampler=replay.take,
+                # Few decisions are sampled when the lookahead plays, too few
+                # per minibatch to judge the policy's drift by.
+                kl_check="epoch" if args.lookahead_follow else "minibatch",
             )
             steps += metrics.updates
             replay.add(training_labels(queues))
@@ -842,6 +918,7 @@ def run(args, directory):
                     "iteration": iteration,
                     "games": iteration * args.episodes,
                     "teacher_submitted": submissions,
+                    "lookahead_labels": len(lookahead_labels),
                     "teacher": teacher_summary(queues),
                     "expert_replay": replay.summary(),
                     "heldout_episodes_excluded": excluded_count,

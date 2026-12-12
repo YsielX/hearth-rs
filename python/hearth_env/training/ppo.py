@@ -52,6 +52,9 @@ class PPOExperience:
     old_value: float
     advantage: float
     return_value: float
+    # False when something other than the policy's own sample chose the action
+    # (a lookahead that was followed). The step still teaches the value head.
+    sampled: bool = True
     # In-memory only, tied to the exact encoder that produced the tensors.
     # Checkpoints and replay files continue to contain raw public decisions.
     encoding: tuple[Tensorizer, dict[str, torch.Tensor]] | None = field(
@@ -290,6 +293,7 @@ def build_ppo_experiences(
                         old_value=old_value,
                         advantage=advantages[position],
                         return_value=returns[position],
+                        sampled=bool(step["behavior"].get("sampled", True)),
                         encoding=(
                             tensorizer,
                             encoded_by_step[(episode_index, step_index)],
@@ -325,6 +329,7 @@ class PPOTerms:
     log_probability: torch.Tensor
     old_log: torch.Tensor
     ratio: torch.Tensor
+    sampled: torch.Tensor
 
 
 def ppo_terms(
@@ -376,7 +381,10 @@ def ppo_terms(
     clipped = (
         ratio.clamp(1.0 - config.ppo_clip, 1.0 + config.ppo_clip) * batch_advantages
     )
-    policy_loss = -torch.minimum(unclipped, clipped).mean()
+    sampled = torch.tensor(
+        [item.sampled for item in selected], device=device, dtype=torch.float32
+    )
+    policy_loss = -(torch.minimum(unclipped, clipped) * sampled).mean()
 
     value_delta = (values - old_value).clamp(-config.value_clip, config.value_clip)
     clipped_values = old_value + value_delta
@@ -426,6 +434,7 @@ def ppo_terms(
         log_probability=log_probability,
         old_log=old_log,
         ratio=ratio,
+        sampled=sampled,
     )
 
 
@@ -455,8 +464,10 @@ def train_ppo_epochs(
         else tensorizer.encode(item.decision, item.self_deck)
         for item in experiences
     ]
+    # Only sampled actions enter the policy gradient, so only they set its scale.
     advantages = torch.tensor(
-        [item.advantage for item in experiences], dtype=torch.float32
+        [item.advantage for item in experiences if item.sampled] or [0.0],
+        dtype=torch.float32,
     )
     advantage_mean = float(advantages.mean().item())
     advantage_std = float(advantages.std(unbiased=False).item())
@@ -519,7 +530,7 @@ def train_ppo_epochs(
                 terms.log_probability,
                 terms.old_log,
             )
-            ratio = terms.ratio
+            ratio, sampled = terms.ratio, terms.sampled
             policy_loss, value_loss, entropy = terms.policy, terms.value, terms.entropy
             reference_kl = torch.zeros((), device=device)
             if reference_model is not None and config.reference_kl_coefficient > 0:
@@ -578,11 +589,16 @@ def train_ppo_epochs(
             optimized_indices.update(selected_indices)
 
             with torch.no_grad():
+                # How far the policy moved on its own samples. An action it
+                # was shown is meant to move: that is imitation, not drift.
+                count = sampled.sum().clamp_min(1.0)
                 log_ratio = log_probability - old_log
-                approximate_kl = ((torch.exp(log_ratio) - 1.0) - log_ratio).mean()
+                approximate_kl = (
+                    ((torch.exp(log_ratio) - 1.0) - log_ratio) * sampled
+                ).sum() / count
                 clip_fraction = (
-                    (torch.abs(ratio - 1.0) > config.ppo_clip).float().mean()
-                )
+                    (torch.abs(ratio - 1.0) > config.ppo_clip).float() * sampled
+                ).sum() / count
             totals["loss"] += float(loss.item())
             totals["policy"] += float(policy_loss.item())
             totals["value"] += float(value_loss.item())
@@ -610,9 +626,10 @@ def train_ppo_epochs(
                     actions = torch.tensor([x.action_index for x in chunk], device=device)
                     current = logits.log_softmax(1).gather(1, actions[:, None]).squeeze(1)
                     old = torch.tensor([x.old_log_probability for x in chunk], device=device)
+                    own = torch.tensor([x.sampled for x in chunk], device=device)
                     delta = current - old
-                    kl_sum += float((delta.exp() - 1.0 - delta).sum())
-            epoch_end_kl = kl_sum / len(experiences)
+                    kl_sum += float(((delta.exp() - 1.0 - delta) * own).sum())
+            epoch_end_kl = kl_sum / max(sum(x.sampled for x in experiences), 1)
             stop = epoch_end_kl > target_kl
         if stop:
             break

@@ -17,6 +17,7 @@ from hearth_env import HearthEnv
 
 from .catalog import CardCatalog
 from .checkpoint import load_checkpoint
+from .lookahead import LookaheadPolicy
 from .policies import HeuristicPolicy, ModelPolicy, Policy, RandomPolicy
 from .tensorize import Tensorizer
 
@@ -42,7 +43,7 @@ def play_episode(
     uniform_queries: bool = False,
 ) -> dict[str, Any]:
     for policy in policies:
-        if isinstance(policy, HeuristicPolicy):
+        if isinstance(policy, (HeuristicPolicy, LookaheadPolicy)):
             policy.env = env
     steps: list[dict[str, Any]] = []
     decision: dict[str, Any] | None = None
@@ -62,6 +63,9 @@ def play_episode(
             behavior = getattr(policies[seat], "last_behavior", None)
             if behavior is not None:
                 step["behavior"] = dict(behavior)
+            lookahead = getattr(policies[seat], "last_lookahead", None)
+            if lookahead is not None:
+                step["lookahead"] = lookahead
             diagnostics = getattr(policies[seat], "last_diagnostics", {})
             if teacher_candidates and diagnostics.get("supported_actions", 0) > 1:
                 # A separate RNG leaves behavior-policy sampling unchanged.
@@ -185,8 +189,14 @@ def _policy(spec: dict[str, Any], seed: int) -> Policy:
         if len(_WORKER_MODELS) >= 4:
             _WORKER_MODELS.pop(next(iter(_WORKER_MODELS)))
         _WORKER_MODELS[key] = cached
-    model, tensorizer = cached
-    return ModelPolicy(
+    return model_policy(*cached, spec, seed)
+
+
+def model_policy(
+    model: Any, tensorizer: Tensorizer, spec: dict[str, Any], seed: int
+) -> Policy:
+    """The policy a rollout job describes, played by ``model``."""
+    policy = ModelPolicy(
         model,
         tensorizer,
         device="cpu",
@@ -195,6 +205,10 @@ def _policy(spec: dict[str, Any], seed: int) -> Policy:
         sample=bool(spec.get("sample", False)),
         temperature=float(spec.get("temperature", 1.0)),
     )
+    if spec.get("lookahead") is not None:
+        # The model then proposes and evaluates; the engine shows the outcomes.
+        return LookaheadPolicy(policy, seed=seed, **spec["lookahead"])
+    return policy
 
 
 def _worker_play(job: RolloutJob) -> dict[str, Any]:

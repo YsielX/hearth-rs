@@ -60,15 +60,33 @@ def label_metrics(model, tensorizer, samples, batch_size=16):
     }
 
 
-def evaluate(collector, env, checkpoint, matches, seed, *, episode_path=None):
-    jobs = []
+def evaluate(
+    collector,
+    env,
+    checkpoint,
+    matches,
+    seed,
+    *,
+    episode_path=None,
+    policy=None,
+    opponent=None,
+):
+    """``policy`` adds options to the model's rollout spec, e.g. ``lookahead``.
+
+    ``opponent`` is the rollout spec of the other seat, the heuristic bot
+    unless given.
+    """
+    jobs, seats = [], []
+    opponent = opponent or {"kind": "heuristic"}
     for i, base in enumerate(matches):
         for config, seat in paired_configurations(base):
-            policies = [{"kind": "heuristic"}, {"kind": "heuristic"}]
+            seats.append(seat)
+            policies = [dict(opponent), dict(opponent)]
             policies[seat] = {
                 "kind": "model",
                 "checkpoint": str(checkpoint),
                 "sample": False,
+                **(policy or {}),
             }
             jobs.append(RolloutJob(config, seed + i, tuple(policies)))
     episodes = collector.collect(jobs)
@@ -78,8 +96,7 @@ def evaluate(collector, env, checkpoint, matches, seed, *, episode_path=None):
     summary = result.summary()
     summary["pair_scores"] = result.paired_scores
     by_class = {}
-    for job, episode in zip(jobs, episodes, strict=True):
-        seat = next(i for i, spec in enumerate(job.policies) if spec["kind"] == "model")
+    for job, seat, episode in zip(jobs, seats, episodes, strict=True):
         if episode_path is not None:
             episode.update(
                 source="model_evaluation",

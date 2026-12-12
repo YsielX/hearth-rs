@@ -19,6 +19,7 @@ from hearth_env.training.hidden import (
     sample_faces,
     with_hidden_cards,
 )
+from hearth_env.training.lookahead import LookaheadPolicy
 from hearth_env.training.model import HearthQNetwork
 from hearth_env.training.policies import HeuristicPolicy, ModelPolicy
 from hearth_env.training.rollout import play_episode
@@ -166,7 +167,7 @@ class HiddenCardsTest(unittest.TestCase):
             self.play(fork, 12)
         self.assertEqual(self.env.decision, decision)
 
-    def test_the_guess_is_trained_alongside_the_policy(self):
+    def test_the_guess_is_trained_alongside_the_policy_and_used_by_the_lookahead(self):
         from hearth_env.training.ppo import build_ppo_experiences, train_ppo_epochs
 
         model = HearthQNetwork(self.catalog, self.model.config)
@@ -204,6 +205,28 @@ class HiddenCardsTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "hidden_cards"):
             build_ppo_experiences(
                 [(episodes[0], {0})], self.plain, self.plain_tensorizer, config, device="cpu"
+            )
+
+        # A lookahead that guesses hands the same guess to every candidate.
+        guessing = LookaheadPolicy(
+            ModelPolicy(model, self.tensorizer, device="cpu"),
+            candidates=3, samples=2, reply_from_hand=True, guess=True, seed=11,
+        )
+        seen = []
+        real_fork = self.env.fork
+        self.env.fork = lambda seed, guesses=(): seen.append((seed, tuple(guesses))) or real_fork(seed, guesses)
+        try:
+            episode = play_episode(self.env, [guessing, HeuristicPolicy()], self.match, 12)
+        finally:
+            del self.env.fork
+        self.assertNotIn("error", episode)
+        self.assertTrue(any(guesses for _, guesses in seen))
+        by_seed = {}
+        for seed, guesses in seen:
+            self.assertEqual(by_seed.setdefault(seed, guesses), guesses)
+        with self.assertRaisesRegex(ValueError, "guess needs"):
+            LookaheadPolicy(
+                ModelPolicy(self.plain, self.plain_tensorizer, device="cpu"), guess=True
             )
 
 
