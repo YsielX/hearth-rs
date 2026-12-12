@@ -235,11 +235,11 @@ def model_policy(
     return policy
 
 
-def _worker_play(job: RolloutJob) -> dict[str, Any]:
+def _worker_play(job: RolloutJob, policy=_policy) -> dict[str, Any]:
     if _WORKER_ENV is None:
         raise RuntimeError("rollout worker is not initialized")
     policies = [
-        _policy(spec, job.seed ^ (seat << 32)) for seat, spec in enumerate(job.policies)
+        policy(spec, job.seed ^ (seat << 32)) for seat, spec in enumerate(job.policies)
     ]
     episode = play_episode(
         _WORKER_ENV,

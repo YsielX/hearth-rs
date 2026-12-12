@@ -452,6 +452,15 @@ class SemanticEncoder:
             output = output.index_copy(0, chunk, encoded)
         return output
 
+    def drop_caches(self) -> None:
+        """Forget what was computed from the parameters.
+
+        The caches notice a parameter this process changed. Parameters that
+        live in memory shared with another process change without that.
+        """
+        self._card_cache = self._card_cache_signature = None
+        self._keyword_cache = self._keyword_cache_signature = None
+
     def _semantic_card_table(
         self,
         used_cards: torch.Tensor | None = None,

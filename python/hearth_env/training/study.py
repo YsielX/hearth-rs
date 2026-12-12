@@ -32,6 +32,7 @@ from .manifests import load_split_paths, write_deck_split
 from .model import HearthQNetwork
 from .hidden import with_hidden_cards
 from .lookahead import lookahead_label
+from .pooled import TrainingPool
 from .ppo import build_ppo_experiences, train_ppo_epochs
 from .rollout import ParallelCollector, RolloutJob
 from .semantics import KEYWORDS
@@ -436,6 +437,13 @@ def main():
     parser.add_argument("--eval-groups", type=int, default=72)
     parser.add_argument("--eval-every", type=int, default=100)
     parser.add_argument(
+        "--pool-training",
+        action="store_true",
+        help="The processes that play the games also compute the gradients, each "
+             "for the games it played, and the games stay with them. For runs "
+             "without a teacher and without lookahead labels, on the CPU",
+    )
+    parser.add_argument(
         "--keep-rollouts",
         type=int,
         help="Games per iteration whose record is written; all of them by default",
@@ -660,6 +668,26 @@ def run(args, directory):
         max_failures=args.max_failures,
     )
     writer = BackgroundWriter()
+    pool = None
+    if args.pool_training:
+        if queues or args.lookahead_labels or device != "cpu":
+            raise ValueError(
+                "--pool-training is for runs on the CPU with no teacher budget "
+                "and no lookahead labels"
+            )
+        # Only the shape of the model is read from this file.
+        save_checkpoint(directory / "actor.pt", model, catalog, step=steps, phase="actor")
+        pool = TrainingPool(
+            args.data,
+            env.match_config,
+            model,
+            config,
+            directory / "actor.pt",
+            workers=args.workers,
+            history_limit=96,
+            failure_dir=directory / "failures",
+            max_failures=args.max_failures,
+        )
     started = time.monotonic()
     stopping = threading.Event()
     previous_handlers = {
@@ -771,6 +799,9 @@ def run(args, directory):
                     "sample": True,
                     "train": True,
                 }
+                if pool is not None:
+                    # The pool plays the parameters it shares with this process.
+                    del specs[seat]["checkpoint"]
                 if args.lookahead_labels:
                     # The engine's answer is recorded; the student still acts
                     # unless it was told to follow.
@@ -797,135 +828,166 @@ def run(args, directory):
                         excluded_cards=excluded,
                     )
                 )
-            episodes = collector.collect(jobs)
-            # A game the engine could not finish teaches nothing; it is on disk.
-            failed = sum(1 for episode in episodes if episode.get("error"))
-            annotated = []
-            submissions, excluded_count = 0, 0
-            lookahead_labels = []
-            # Randomize admission order separately from action/matchmaking RNGs.
-            admission = list(range(len(episodes)))
-            query_rng.shuffle(admission)
-            for i in admission:
-                episode = episodes[i]
-                if episode.get("error"):
-                    continue
-                kind = (
-                    "audit" if (iteration * args.episodes + i) % 5 == 0 else "adaptive"
+            seconds, outcomes = {}, {}
+            if pool is not None:
+                began = time.monotonic()
+                collected = pool.collect(
+                    jobs,
+                    keep=args.keep_rollouts,
+                    annotations={
+                        "source": "adaptive_training",
+                        "split": "train",
+                        "actor_iteration": iteration,
+                    },
                 )
-                if has_excluded_cards(episode, excluded):
-                    excluded_count += 1
-                    for item in episode["steps"]:
-                        item.pop("teacher_request", None)
-                    continue
-                if kind in queues:
-                    submissions += submit_candidates(
-                        episode,
-                        queues[kind],
-                        actor,
-                        "train",
-                        coverage,
-                        query_rng,
-                        actor_iteration=iteration,
-                    )
-                for number, item in enumerate(episode["steps"]):
-                    label = "lookahead" in item and lookahead_label(
-                        item["decision"], item["lookahead"]
-                    )
-                    if label:
-                        seat = item["decision"]["actor_seat"]
-                        lookahead_labels.append((
-                            f"lookahead:{iteration}:{i}:{number}",
-                            TrainingSample(
-                                item["decision"],
-                                episode["match_config"]["decks"][seat],
-                                label[0],
-                                0.0,
-                                acceptable_actions=label[1],
-                            ),
-                        ))
-            for job, episode in zip(jobs, episodes, strict=True):
-                seats = {s for s, spec in enumerate(job.policies) if spec.get("train")}
-                episode.update(
-                    source="adaptive_training",
-                    split="train",
-                    training_seats=sorted(seats),
-                    actor_iteration=iteration,
-                )
-                annotated.append((episode, seats))
-            # Nothing below changes a step of these games, so the file can be
-            # written while the learner works; the checkpoint waits for it.
-            writer.write(
-                directory / "rollouts" / f"iteration-{iteration:06d}.jsonl.gz",
-                episodes
-                if args.keep_rollouts is None
-                else episodes[: args.keep_rollouts],
-                append=False,
-            )
-            # A fixed initial-policy reference panel. Entire parent games and
-            # their labels stay outside training, irrespective of learner drift.
-            val_queue = queues.get("validation")
-            if val_queue and iteration * 4 < val_queue.budget:
-                match = matches["unseen"][iteration % len(matches["unseen"])]
-                val_job = RolloutJob(
-                    match,
-                    args.seed + 2 * 10**12 + iteration,
-                    (
-                        {
-                            "kind": "model",
-                            "checkpoint": str(directory / "initial.pt"),
-                            "sample": True,
-                        },
-                        {"kind": "heuristic"},
-                    ),
-                    teacher_candidates=4,
-                    uniform_queries=True,
-                    excluded_cards=excluded,
-                )
-                episode = collector.collect([val_job])[0]
-                if not has_excluded_cards(episode, excluded):
-                    submit_candidates(
-                        episode,
-                        val_queue,
-                        directory / "initial.pt",
-                        "validation",
-                        coverage,
-                        query_rng,
-                    )
-                else:
-                    for item in episode["steps"]:
-                        item.pop("teacher_request", None)
-                episode.update(
-                    source="adaptive_training", split="validation", training_seats=[]
-                )
-                write_episodes(
-                    directory / "validation" / f"iteration-{iteration:06d}.jsonl.gz",
-                    [episode],
+                seconds["collect"] = time.monotonic() - began
+                seconds.update(collected["seconds"])
+                outcomes = collected["outcomes"]
+                failed, excluded_count = collected["failed"], collected["excluded"]
+                submissions, lookahead_labels = 0, []
+                writer.write(
+                    directory / "rollouts" / f"iteration-{iteration:06d}.jsonl.gz",
+                    collected["kept"],
                     append=False,
                 )
-            verifier = model if device == "cpu" else copy.deepcopy(model).to("cpu")
-            experiences = build_ppo_experiences(
-                annotated, verifier, tensorizer, config, device="cpu"
-            )
-            if not experiences:
-                raise RuntimeError(
-                    "all episodes were invalid or contained held-out cards"
+                if not collected["experiences"]:
+                    raise RuntimeError(
+                        "all episodes were invalid or contained held-out cards"
+                    )
+                began = time.monotonic()
+                metrics = pool.train(optimizer, rng=rng)
+                seconds["learn"] = time.monotonic() - began
+                seconds.update(pool.seconds)
+            else:
+                episodes = collector.collect(jobs)
+                # A game the engine could not finish teaches nothing; it is on disk.
+                failed = sum(1 for episode in episodes if episode.get("error"))
+                annotated = []
+                submissions, excluded_count = 0, 0
+                lookahead_labels = []
+                # Randomize admission order separately from action/matchmaking RNGs.
+                admission = list(range(len(episodes)))
+                query_rng.shuffle(admission)
+                for i in admission:
+                    episode = episodes[i]
+                    if episode.get("error"):
+                        continue
+                    kind = (
+                        "audit" if (iteration * args.episodes + i) % 5 == 0 else "adaptive"
+                    )
+                    if has_excluded_cards(episode, excluded):
+                        excluded_count += 1
+                        for item in episode["steps"]:
+                            item.pop("teacher_request", None)
+                        continue
+                    if kind in queues:
+                        submissions += submit_candidates(
+                            episode,
+                            queues[kind],
+                            actor,
+                            "train",
+                            coverage,
+                            query_rng,
+                            actor_iteration=iteration,
+                        )
+                    for number, item in enumerate(episode["steps"]):
+                        label = "lookahead" in item and lookahead_label(
+                            item["decision"], item["lookahead"]
+                        )
+                        if label:
+                            seat = item["decision"]["actor_seat"]
+                            lookahead_labels.append((
+                                f"lookahead:{iteration}:{i}:{number}",
+                                TrainingSample(
+                                    item["decision"],
+                                    episode["match_config"]["decks"][seat],
+                                    label[0],
+                                    0.0,
+                                    acceptable_actions=label[1],
+                                ),
+                            ))
+                for job, episode in zip(jobs, episodes, strict=True):
+                    seats = {s for s, spec in enumerate(job.policies) if spec.get("train")}
+                    episode.update(
+                        source="adaptive_training",
+                        split="train",
+                        training_seats=sorted(seats),
+                        actor_iteration=iteration,
+                    )
+                    annotated.append((episode, seats))
+                # Nothing below changes a step of these games, so the file can be
+                # written while the learner works; the checkpoint waits for it.
+                writer.write(
+                    directory / "rollouts" / f"iteration-{iteration:06d}.jsonl.gz",
+                    episodes
+                    if args.keep_rollouts is None
+                    else episodes[: args.keep_rollouts],
+                    append=False,
                 )
-            replay.add(training_labels(queues))
-            replay.add(lookahead_labels)
-            metrics = train_ppo_epochs(
-                model,
-                optimizer,
-                tensorizer,
-                experiences,
-                config,
-                device=device,
-                rng=rng,
-                auxiliary_sampler=replay.take,
-                # Few decisions are sampled when the lookahead plays, too few
-                # per minibatch to judge the policy's drift by.
-                kl_check="epoch" if args.lookahead_follow else "minibatch",
-            )
+                # A fixed initial-policy reference panel. Entire parent games and
+                # their labels stay outside training, irrespective of learner drift.
+                val_queue = queues.get("validation")
+                if val_queue and iteration * 4 < val_queue.budget:
+                    match = matches["unseen"][iteration % len(matches["unseen"])]
+                    val_job = RolloutJob(
+                        match,
+                        args.seed + 2 * 10**12 + iteration,
+                        (
+                            {
+                                "kind": "model",
+                                "checkpoint": str(directory / "initial.pt"),
+                                "sample": True,
+                            },
+                            {"kind": "heuristic"},
+                        ),
+                        teacher_candidates=4,
+                        uniform_queries=True,
+                        excluded_cards=excluded,
+                    )
+                    episode = collector.collect([val_job])[0]
+                    if not has_excluded_cards(episode, excluded):
+                        submit_candidates(
+                            episode,
+                            val_queue,
+                            directory / "initial.pt",
+                            "validation",
+                            coverage,
+                            query_rng,
+                        )
+                    else:
+                        for item in episode["steps"]:
+                            item.pop("teacher_request", None)
+                    episode.update(
+                        source="adaptive_training", split="validation", training_seats=[]
+                    )
+                    write_episodes(
+                        directory / "validation" / f"iteration-{iteration:06d}.jsonl.gz",
+                        [episode],
+                        append=False,
+                    )
+                verifier = model if device == "cpu" else copy.deepcopy(model).to("cpu")
+                experiences = build_ppo_experiences(
+                    annotated, verifier, tensorizer, config, device="cpu"
+                )
+                if not experiences:
+                    raise RuntimeError(
+                        "all episodes were invalid or contained held-out cards"
+                    )
+                replay.add(training_labels(queues))
+                replay.add(lookahead_labels)
+                metrics = train_ppo_epochs(
+                    model,
+                    optimizer,
+                    tensorizer,
+                    experiences,
+                    config,
+                    device=device,
+                    rng=rng,
+                    auxiliary_sampler=replay.take,
+                    # Few decisions are sampled when the lookahead plays, too few
+                    # per minibatch to judge the policy's drift by.
+                    kl_check="epoch" if args.lookahead_follow else "minibatch",
+                )
             steps += metrics.updates
             replay.add(training_labels(queues))
             for _ in range(args.bc_updates if args.bc_coefficient > 0 else 0):
@@ -957,6 +1019,8 @@ def run(args, directory):
                     "expert_replay": replay.summary(),
                     "heldout_episodes_excluded": excluded_count,
                     "failed_episodes": failed,
+                    **({"outcomes": outcomes} if outcomes else {}),
+                    **({"seconds": seconds} if seconds else {}),
                     "ppo": asdict(metrics),
                 },
             )
@@ -977,6 +1041,8 @@ def run(args, directory):
         for queue in queues.values():
             queue.close()
         collector.close()
+        if pool is not None:
+            pool.close()
         writer.close()
         for sig, handler in previous_handlers.items():
             signal.signal(sig, handler)
