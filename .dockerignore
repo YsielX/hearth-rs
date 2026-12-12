@@ -1,0 +1,14 @@
+# Build outputs, local environments and run data: large, and never needed in
+# the image. key.env holds credentials.
+/target/
+/runs/
+/training-data/
+/.venv/
+/.git/
+/.web-asset-cache/
+/key.env
+/train.md
+**/__pycache__/
+**/*.py[cod]
+**/*.so
+**/*.log
