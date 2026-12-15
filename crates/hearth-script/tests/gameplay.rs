@@ -5654,43 +5654,59 @@ fn gadgetzan_ferryman_only_requests_and_returns_a_target_on_combo() {
 }
 
 #[test]
-fn southsea_deckhand_has_charge_only_while_a_weapon_is_equipped() {
-    let mut without_weapon = game("CS2_146", "CS2_120");
-    let deckhand = play(&mut without_weapon, PlayerId::ONE, "CS2_146", None);
-    let enemy = without_weapon.state().player(PlayerId::TWO).hero;
-    assert!(
-        !without_weapon
-            .legal_actions()
-            .unwrap()
-            .contains(&PlayerCommand::Attack {
-                attacker: deckhand,
-                defender: enemy,
-            })
-    );
-
-    let mut with_weapon = game_with_hero_powers(
+fn southsea_deckhand_gains_charge_when_a_weapon_is_equipped_after_summoning() {
+    let mut game = game_with_hero_powers(
         repeated("CS2_146"),
         repeated("CS2_120"),
         ["HERO_03bp", DEFAULT_HERO_POWER],
         ["rogue", "mage"],
     );
-    advance_to_mana(&mut with_weapon, PlayerId::ONE, 2);
-    with_weapon
-        .dispatch(PlayerCommand::UseHeroPower { target: None })
+    advance_to_mana(&mut game, PlayerId::ONE, 3);
+    let attack = PlayerCommand::Attack {
+        attacker: play(&mut game, PlayerId::ONE, "CS2_146", None),
+        defender: game.state().player(PlayerId::TWO).hero,
+    };
+    assert!(!game.legal_actions().unwrap().contains(&attack));
+    game.dispatch(PlayerCommand::UseHeroPower { target: None })
         .unwrap();
-    end_turn(&mut with_weapon);
-    end_turn(&mut with_weapon);
-    let deckhand = play(&mut with_weapon, PlayerId::ONE, "CS2_146", None);
-    let enemy = with_weapon.state().player(PlayerId::TWO).hero;
-    assert!(
-        with_weapon
-            .legal_actions()
-            .unwrap()
-            .contains(&PlayerCommand::Attack {
-                attacker: deckhand,
-                defender: enemy,
-            })
+    assert!(game.legal_actions().unwrap().contains(&attack));
+    game.dispatch(attack.clone()).unwrap();
+    assert!(!game.legal_actions().unwrap().contains(&attack));
+}
+
+#[test]
+fn southsea_deckhand_has_charge_only_while_a_weapon_is_equipped() {
+    let mut game = game_with_hero_powers(
+        repeated("CS2_146"),
+        repeated("CS2_120"),
+        ["HERO_03bp", DEFAULT_HERO_POWER],
+        ["rogue", "mage"],
     );
+    advance_to_mana(&mut game, PlayerId::ONE, 2);
+    game.dispatch(PlayerCommand::UseHeroPower { target: None })
+        .unwrap();
+    let enemy = game.state().player(PlayerId::TWO).hero;
+    let hero_attack = PlayerCommand::Attack {
+        attacker: game.state().player(PlayerId::ONE).hero,
+        defender: enemy,
+    };
+    game.dispatch(hero_attack.clone()).unwrap();
+    advance_to_mana(&mut game, PlayerId::ONE, 3);
+    let deckhand = play(&mut game, PlayerId::ONE, "CS2_146", None);
+    let attack = PlayerCommand::Attack {
+        attacker: deckhand,
+        defender: enemy,
+    };
+    assert!(game.legal_actions().unwrap().contains(&attack));
+    game.dispatch(hero_attack).unwrap();
+    assert!(game.state().player(PlayerId::ONE).weapon.is_none());
+    assert!(!game.legal_actions().unwrap().contains(&attack));
+    assert!(matches!(
+        game.dispatch(attack.clone()),
+        Err(GameError::CannotAttack(id)) if id == deckhand
+    ));
+    advance_to_mana(&mut game, PlayerId::ONE, 4);
+    game.dispatch(attack).unwrap();
 }
 
 #[test]

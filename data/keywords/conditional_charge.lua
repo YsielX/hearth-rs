@@ -4,7 +4,7 @@ return {
     id = "conditional_charge",
     name = "Conditional Charge",
     rules = {
-        ready_on_summon = function(ctx, self, current, other)
+        can_attack_while_exhausted = function(ctx, self, current, defender)
             local player = ctx:player(ctx:controller(self))
             return current or player.weapon ~= nil
         end,
