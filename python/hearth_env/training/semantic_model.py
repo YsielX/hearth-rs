@@ -77,7 +77,8 @@ class SemanticEncoder:
         )
         programs = {}
         if config.structured_semantics:
-            from .lua_effects import extract_cards, vocabulary as effect_vocabulary
+            from .lua_effects import extract_cards
+            from .lua_effects import vocabulary as effect_vocabulary
 
             if [name for name, _ in config.keyword_effects] != list(KEYWORDS):
                 raise ValueError(
@@ -542,6 +543,8 @@ class SemanticEncoder:
                     )
                 ]
             )
+            if self.config.turn_horizon:
+                used_cards = torch.cat([used_cards, batch["trace_cards"].flatten()])
             if self.config.extended_semantics:
                 used_cards = torch.cat([used_cards, batch["known_cards"].flatten(), batch["known_source_cards"].flatten()])
             if self.config.hidden_cards:
@@ -713,6 +716,8 @@ class SemanticEncoder:
                 -1,
             )
         )
+        if self.config.turn_horizon:
+            context = context + self.turn_memory(batch, card("trace_cards"), context)
         if self.config.hidden_cards:
             places = state_tokens[:, face_up:]
             context = context + self.hidden_context(

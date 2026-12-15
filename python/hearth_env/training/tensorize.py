@@ -37,10 +37,12 @@ AREAS = {
         ["hero", "hero_power", "weapon", "board", "hand", "secret", "public_objective"]
     )
 }
-TENSOR_SCHEMA_VERSION = 6
+TENSOR_SCHEMA_VERSION = 7
 
 
 def tensor_schema_version(config: ModelConfig) -> int:
+    if config.turn_horizon:
+        return 7
     if config.hidden_cards:
         return 6
     if config.structured_semantics:
@@ -375,6 +377,10 @@ class Tensorizer:
         if self.config.hidden_cards:
             from .hidden import augment as augment_hidden
             augment_hidden(self, decision, output)
+        if self.config.turn_horizon:
+            from .turn_memory import encode_trace
+
+            output.update(encode_trace(obs, self.catalog))
         return output
 
 
@@ -401,6 +407,11 @@ def collate(samples: Sequence[dict[str, torch.Tensor]]) -> dict[str, torch.Tenso
         "action_neighbors",
     }
     for key in samples[0]:
+        if key.startswith("trace_"):
+            output[key] = torch.nn.utils.rnn.pad_sequence(
+                [sample[key] for sample in samples], batch_first=True
+            )
+            continue
         if key not in action_keys:
             output[key] = torch.stack([sample[key] for sample in samples])
             continue

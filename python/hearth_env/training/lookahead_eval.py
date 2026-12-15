@@ -105,7 +105,7 @@ def main() -> None:
     output = Path(args.output)
     output.mkdir(parents=True, exist_ok=True)
     first = matches[panels[0]][0]
-    env = HearthEnv(arguments["data"], first, history_limit=96)
+    env = HearthEnv(arguments["data"], first, history_limit=None)
     results = {
         "run_dir": str(run),
         "checkpoint": str(checkpoint),
@@ -123,7 +123,7 @@ def main() -> None:
         arguments["data"],
         first,
         workers=args.workers,
-        history_limit=96,
+        history_limit=None,
         failure_dir=output / "failures",
     ) as collector:
         for name in panels:

@@ -23,6 +23,9 @@ class ModelConfig:
     transition_head: bool = False
     # Regress action values from validated, multi-action searches.
     sequence_head: bool = False
+    # v7. A positive horizon enables the full decision trace and the
+    # counterfactual / self-play time-to-outcome predictions.
+    turn_horizon: int = 0
     # Face-down cards as state tokens, and a head that guesses their faces
     # among the cards of the opponent's deck list (see hidden.py).
     hidden_cards: bool = False
@@ -63,6 +66,8 @@ class ModelConfig:
     dropout: float = 0.1
 
     def __post_init__(self) -> None:
+        if self.turn_horizon < 0 or (self.turn_horizon and self.architecture_version != 3):
+            raise ValueError("turn memory requires semantic actions and a positive horizon")
         if self.sequence_head and self.architecture_version != 3:
             raise ValueError("sequence values require semantic actions")
         if self.structured_semantics and not (

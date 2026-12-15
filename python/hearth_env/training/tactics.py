@@ -122,7 +122,7 @@ def main():
     parser.add_argument("--budget", type=int, default=256)
     args = parser.parse_args()
     rows = cases(args.cases)
-    env = HearthEnv(args.data, rows[0]["match_config"], history_limit=96)
+    env = HearthEnv(args.data, rows[0]["match_config"], history_limit=None)
     verify(env, rows)
     digest = hashlib.sha256(args.checkpoint.read_bytes()).hexdigest()
     options = {
@@ -141,7 +141,7 @@ def main():
         for case in rows
     ]
     with rollout.ParallelCollector(
-        args.data, rows[0]["match_config"], workers=args.workers, history_limit=96
+        args.data, rows[0]["match_config"], workers=args.workers, history_limit=None
     ) as pool:
         results = list(pool.executor.map(_score, jobs))
     if hashlib.sha256(args.checkpoint.read_bytes()).hexdigest() != digest:

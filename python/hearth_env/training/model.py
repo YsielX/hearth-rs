@@ -22,6 +22,8 @@ class HearthQNetwork(SemanticEncoder, nn.Module):
             self._init_semantic(catalog, config)
             if config.sequence_head:
                 self.enable_sequence_head()
+            if config.turn_horizon:
+                self.enable_turn_memory(config.turn_horizon)
             return
         self.config = config
         hidden = config.hidden_dim
@@ -100,6 +102,21 @@ class HearthQNetwork(SemanticEncoder, nn.Module):
             nn.Linear(hidden, 1),
             nn.Tanh(),
         )
+
+    def enable_turn_memory(self, horizon: int) -> None:
+        """Extend a semantic actor on CPU, retaining every existing weight."""
+        from .turn_memory import TurnMemory
+
+        if horizon < 1 or hasattr(self, "turn_memory"):
+            raise ValueError("expected a new turn memory and positive horizon")
+        self.config = replace(self.config, turn_horizon=horizon)
+        hidden = self.config.hidden_dim
+        self.turn_memory = TurnMemory(hidden, self.config.attention_heads)
+        # Two pass-one-side experiments, then the actual self-play outcome.
+        self.clocks = nn.ModuleList([
+            nn.Sequential(nn.Linear(2 * hidden, hidden), nn.GELU(), nn.Linear(hidden, size))
+            for size in (horizon + 1, horizon + 1, 2 * horizon + 1)
+        ])
 
     def encode_card(self, indices: torch.Tensor) -> torch.Tensor:
         if self.config.architecture_version >= 3:
@@ -273,6 +290,7 @@ class HearthQNetwork(SemanticEncoder, nn.Module):
         actions: torch.Tensor | None = None,
         faces: bool = False,
         sequence: bool = False,
+        clocks: bool = False,
     ) -> tuple[torch.Tensor, torch.Tensor, dict[str, torch.Tensor] | None]:
         """Policy logits, state value and, when asked, auxiliary predictions.
 
@@ -292,6 +310,12 @@ class HearthQNetwork(SemanticEncoder, nn.Module):
             if not self.config.sequence_head:
                 raise ValueError("this model has no sequence head")
             prediction = {**(prediction or {}), "sequence": self.sequence_head(action).squeeze(-1)}
+        if clocks:
+            if not self.config.turn_horizon:
+                raise ValueError("checkpoint has no turn predictors")
+            prediction = prediction or {}
+            for key, head in zip(("attack_time", "survival_time", "outcome_time"), self.clocks):
+                prediction[key] = head(context)
         if actions is not None:
             if not self.config.transition_head:
                 raise ValueError("this model has no transition head")
