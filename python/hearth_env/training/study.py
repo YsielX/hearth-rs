@@ -21,6 +21,7 @@ import torch
 
 from hearth_env import HearthEnv
 
+from . import tactics
 from .adaptive import deck_paths, emit, evaluate, label_metrics
 from .catalog import CardCatalog
 from .checkpoint import load_checkpoint, save_checkpoint
@@ -372,6 +373,8 @@ def main():
     parser.add_argument("--run-dir", required=True)
     parser.add_argument("--data", default="data")
     parser.add_argument("--decks", default="decks/frozen_throne")
+    parser.add_argument("--combo-eval", action="store_true",
+                        help="Also report the plain model on the fixed development puzzles")
     parser.add_argument(
         "--deck-sampling",
         choices=("deck", "archetype"),
@@ -576,6 +579,9 @@ def run(args, directory):
     first = Deck.from_file(deck_paths(args.decks, "regular")[0])
     env = HearthEnv(args.data, match_config(first, first), history_limit=96)
     catalog = CardCatalog.build(env.card_catalog, env.pack_hash)
+    if args.combo_eval:
+        puzzles = tactics.cases(tactics.FIXTURES / "combos.jsonl")
+        tactics.verify(HearthEnv(args.data, puzzles[0]["match_config"], history_limit=96), puzzles)
     holdout = HOLDOUT
     decks = prepare_splits(args, directory, catalog)
     held_out_decks = None
@@ -633,6 +639,7 @@ def run(args, directory):
             ("learning_rate", 3e-5),
             ("transition_coefficient", 0.0),
             ("card_split", None),
+            ("combo_eval", False),
             ("teacher_model", "gpt-5.6-terra"),
             ("teacher_effort", "medium"),
             ("lookahead_labels", 0.0),
@@ -840,6 +847,8 @@ def run(args, directory):
                 for n, (name, ms) in enumerate(matches.items())
             },
         }
+        if args.combo_eval:
+            result["combo_eval"] = tactics.plain_score(collector, latest, puzzles)
         if args.reference_checkpoint:
             # Winning more against the bot is not the only way to get better.
             for n, name in enumerate(("seen", "unseen")):
