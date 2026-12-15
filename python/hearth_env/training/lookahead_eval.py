@@ -3,7 +3,7 @@
     python -m hearth_env.training.lookahead_eval --run-dir runs/study-x \
         --output runs/lookahead-x --workers 30
 
-Plays a study's four evaluation panels twice with the same checkpoint, the
+Plays a study's evaluation panels twice with the same checkpoint, the
 same matches and the same seeds: once as the study does (the model's most
 probable action) and once with ``LookaheadPolicy``. Nothing is trained. The
 plain arm repeats the study's own evaluation and should reproduce its numbers.
@@ -17,6 +17,7 @@ same games rather than as two independent samples.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import time
 from pathlib import Path
@@ -32,6 +33,8 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--run-dir", required=True, help="a study run with evaluation_matches.json")
     parser.add_argument("--checkpoint", help="default: the run's latest.pt")
+    parser.add_argument("--opponent-checkpoint", help="fixed model in place of the bot")
+    parser.add_argument("--groups", type=int, help="first N four-game groups per panel")
     parser.add_argument("--output", required=True, help="directory for results.json")
     parser.add_argument("--workers", type=int, default=30)
     parser.add_argument("--panels", nargs="*", help="default: every panel of the run")
@@ -60,12 +63,17 @@ def main() -> None:
         help="write every game of every arm under the output directory",
     )
     args = parser.parse_args()
+    if args.groups is not None and args.groups < 1:
+        parser.error("--groups must be positive")
 
     run = Path(args.run_dir)
     checkpoint = Path(args.checkpoint) if args.checkpoint else run / "latest.pt"
     arguments = json.loads((run / "manifest.json").read_text())["arguments"]
     matches = json.loads((run / "evaluation_matches.json").read_text())
     panels = args.panels or list(matches)
+    opponent = None
+    if args.opponent_checkpoint:
+        opponent = {"kind": "model", "checkpoint": args.opponent_checkpoint, "sample": False}
     lookahead = {
         "candidates": args.candidates,
         "samples": args.samples,
@@ -75,7 +83,8 @@ def main() -> None:
         "guess": args.guess,
     }
     arms = {} if args.skip_plain else {"plain": None}
-    arms["lookahead"] = {"lookahead": lookahead}
+    search = "lookahead"
+    arms[search] = {search: lookahead}
 
     output = Path(args.output)
     output.mkdir(parents=True, exist_ok=True)
@@ -84,7 +93,14 @@ def main() -> None:
     results = {
         "run_dir": str(run),
         "checkpoint": str(checkpoint),
-        "lookahead": lookahead,
+        "engine_build": env.engine_build,
+        "pack_hash": env.pack_hash,
+        "opponent": opponent,
+        "sha256": {
+            str(path): hashlib.sha256(Path(path).read_bytes()).hexdigest()
+            for path in (checkpoint, args.opponent_checkpoint) if path
+        },
+        search: lookahead,
         "panels": {},
     }
     with ParallelCollector(
@@ -96,7 +112,10 @@ def main() -> None:
     ) as collector:
         for name in panels:
             # The study's seed for this panel, so the plain arm repeats it.
-            seed = arguments["seed"] + 10**12 + list(matches).index(name) * 10**6
+            offset = list(matches).index(name)
+            if opponent and name in ("seen", "unseen"):
+                offset = 20 + ("seen", "unseen").index(name)
+            seed = arguments["seed"] + 10**12 + offset * 10**6
             panel = {}
             for arm, policy in arms.items():
                 started = time.monotonic()
@@ -104,9 +123,10 @@ def main() -> None:
                     collector,
                     env,
                     checkpoint,
-                    matches[name],
+                    matches[name][:args.groups],
                     seed,
                     policy=policy,
+                    opponent=opponent,
                     episode_path=output / "games" / f"{name}-{arm}.jsonl.gz"
                     if args.save_games
                     else None,
@@ -120,13 +140,18 @@ def main() -> None:
                 )
             results["panels"][name] = panel
             (output / "results.json").write_text(json.dumps(results, indent=2))
+            if not all(item["valid"] for item in panel.values()):
+                raise ValueError(f"incomplete games in {name}, cannot pair groups")
 
+    for path, digest in results["sha256"].items():
+        if hashlib.sha256(Path(path).read_bytes()).hexdigest() != digest:
+            raise ValueError("checkpoint changed during evaluation, use frozen snapshots")
     if "plain" in arms:
         plain, other = [], []
         for name in [*panels, "all panels"]:
             if name in results["panels"]:
                 a = results["panels"][name]["plain"]["pair_scores"]
-                b = results["panels"][name]["lookahead"]["pair_scores"]
+                b = results["panels"][name][search]["pair_scores"]
                 plain += a
                 other += b
             else:
