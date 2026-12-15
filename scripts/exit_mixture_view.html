@@ -45,6 +45,9 @@ th{background:#eef2f1;font-size:13px;color:#415561}td:first-child,th:first-child
 <article class="gap"><h2>三次实验的原始得分</h2><div class="scroll">
 <table><thead><tr><th>专项占比</th><th>局面通过数</th><th>平均通过率</th><th>通过率差值区间</th><th>对战得分</th><th>平均得分率</th><th>得分率差值区间</th></tr></thead><tbody id="body"></tbody></table></div>
 <p id="detail"></p><small>对战每次 576 局，和局计半分。冻结起点在三个实验中使用同一组权重。</small></article>
+<article class="gap" id="routing" hidden><h2>双头策略如何分配权重？</h2>
+<p id="gateDetail"></p><div class="scroll"><table><thead><tr><th>强制固定策略头后的结果</th><th>局面与模型组合数</th><th>首步平均专项权重</th><th>自动混合通过数</th></tr></thead><tbody id="gateBody"></tbody></table></div>
+<small>每个局面分别用三次训练得到的模型测试。自动混合可以逐步调整权重，固定策略头只用于诊断。</small></article>
 <article class="gap"><h2>如何看待这些差异</h2>
 <p>模型独立选择动作，在三个抽样世界里全部当回合打赢才算通过。出牌顺序可以和搜索器不同。多个动作存在分歧的局面也可能只涉及攻击顺序。</p>
 <p>重抽样时，同一来源牌局或同一组交换牌组与座位的四局对战，在三次实验中一起抽取。区间反映测试样本波动，未覆盖重新训练的所有不确定性。区间跨过零时，数据仍允许正向和负向变化。</p>
@@ -53,9 +56,21 @@ th{background:#eef2f1;font-size:13px;color:#415561}td:first-child,th:first-child
 <script type="application/json" id="results">__REPORT_JSON__</script>
 <script>
 const report=JSON.parse(document.getElementById('results').textContent);
-const ids=['0','10','25','50','100'];
-const modelLabel=id=>({initial:'冻结起点'}[id]||id+'%');
+const architecture=Object.hasOwn(report.games,'residual');
+const ids=architecture?['shared','split','residual']:['0','10','25','50','100'];
+const modelLabel=id=>({initial:'冻结起点',shared:'共享策略',split:'双头',residual:'残差'}[id]||id+'%');
 const metric=document.getElementById('metric'), control=document.getElementById('control');
+if(architecture){
+ document.title='对战策略架构比较';
+ document.querySelector('h1').textContent='分开学习动作，能保住原本会赢的局面吗？';
+ document.querySelector('header p').textContent='三种架构分别训练三次。每次使用完全匹配的 2,048 条路线，常规与专项各占一半。';
+ document.querySelector('th').textContent='策略架构';
+ control.options[1].value='shared';
+ control.options[1].textContent='共享策略';
+ metric.add(new Option('追加的纠错局面','extra'));
+ metric.add(new Option('两批纠错局面合并','pooled'));
+ metric.add(new Option('两批合并后重新抽取隐藏手牌','pooled_fresh'));
+}
 const signed=x=>(x>0?'+':'')+(x*100).toFixed(1);
 const pct=x=>(x*100).toFixed(1)+'%';
 function chart(label,data,color){
@@ -66,7 +81,7 @@ function chart(label,data,color){
   const [l,r]=v.ci95.map(at);
   return '<span>'+modelLabel(ids[i])+'</span><div class="track"><i class="line" style="left:'+l+'%;width:'+(r-l)+'%"></i><i class="dot" style="left:'+at(v.difference)+'%"></i></div><strong class="end">'+signed(v.difference)+'</strong>';
  }).join('');
- return '<article style="--tone:'+color+'"><h2>'+label+'</h2><div class="plot"><small>占比</small><div class="axis"><span>−'+bound+'</span><span>0</span><span>+'+bound+'</span></div><small class="end">变化</small>'+bars+'</div></article>';
+ return '<article style="--tone:'+color+'"><h2>'+label+'</h2><div class="plot"><small>'+(architecture?'架构':'占比')+'</small><div class="axis"><span>−'+bound+'</span><span>0</span><span>+'+bound+'</span></div><small class="end">变化</small>'+bars+'</div></article>';
 }
 function render(){
  const section=report.turns[metric.value], turns=section.scores, games=report.games;
@@ -74,6 +89,14 @@ function render(){
  const cells=x=>'<td>'+x.by_seed.join(' / ')+'</td><td>'+pct(x.rate)+'</td><td>'+x[control.value].ci95.map(signed).join(' 至 ')+'</td>';
  document.getElementById('body').innerHTML=['initial',...ids].map(id=>'<tr><td>'+modelLabel(id)+'</td>'+cells(turns[id])+cells(games[id])+'</tr>').join('');
  document.getElementById('detail').textContent='每次实验在同一批 '+section.n+' 个局面上独立出牌。';
+ if(architecture){
+  document.getElementById('routing').hidden=false;
+  document.getElementById('gateDetail').textContent='选中局面内，固定常规头的通过率为 '+pct(turns.normal.rate)+'，固定专项头为 '+pct(turns.special.rate)+'，自动混合为 '+pct(turns.split.rate)+'。'+(turns.equal?' 每步只选预测权重较高的头时通过率为 '+pct(turns.hard.rate)+'，固定等权混合为 '+pct(turns.equal.rate)+'。':'');
+  document.getElementById('gateBody').innerHTML=Object.entries({normal_only:'只有常规头通过',special_only:'只有专项头通过',both:'两边都通过',neither:'两边都未通过'}).map(([key,label])=>{
+   const x=section.gate[key];
+   return '<tr><td>'+label+'</td><td>'+x.cases+'</td><td>'+(x.cases?pct(x.weight):'—')+'</td><td>'+x.passed+'</td></tr>';
+  }).join('');
+ }
 }
 metric.onchange=control.onchange=render;
 render();

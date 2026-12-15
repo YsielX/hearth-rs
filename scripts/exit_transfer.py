@@ -234,6 +234,8 @@ def model_path(run, out, name):
         return run / "initial.pt"
     if name == "production":
         return run / "snapshots/step-000100.pt"
+    if (out / name / "heads.pt").is_file():
+        return out / name / "heads.pt"
     return out / name / "model.pt"
 
 
@@ -380,7 +382,7 @@ def live_init(run, out, names):
 
 
 @torch.no_grad()
-def test_turn(job, *, branch_seeds=None):
+def test_turn(job, *, branch_seeds=None, diagnostics=False):
     i, j, k = job
     g = games(RUN, i)[j]
     r = g["roots"][k]
@@ -408,6 +410,11 @@ def test_turn(job, *, branch_seeds=None):
             if not active:
                 break
             logits, _ = pol._forward([(branch.decision, deck) for _, branch in active])
+            if diagnostics and step == 0:
+                row.setdefault("first", {})[name] = int(logits[0].argmax())
+                gate = getattr(pol.base.model.action_scorer, "last_gate", None)
+                if gate is not None:
+                    row.setdefault("gate", {})[name] = float(gate[0, 0])
             next_active = []
             for (n, branch), logit in zip(active, logits, strict=True):
                 tr = branch.step(int(logit.argmax()))
