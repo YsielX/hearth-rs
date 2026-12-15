@@ -1,7 +1,7 @@
 from __future__ import annotations
 
-from dataclasses import asdict, dataclass
 import math
+from dataclasses import asdict, dataclass
 from typing import Any
 
 
@@ -21,6 +21,8 @@ class ModelConfig:
     # Auxiliary head that predicts the state after the chosen action
     # (see transition.py). It shares the state encoder and is never used to act.
     transition_head: bool = False
+    # Regress action values from validated, multi-action searches.
+    sequence_head: bool = False
     # Face-down cards as state tokens, and a head that guesses their faces
     # among the cards of the opponent's deck list (see hidden.py).
     hidden_cards: bool = False
@@ -61,6 +63,8 @@ class ModelConfig:
     dropout: float = 0.1
 
     def __post_init__(self) -> None:
+        if self.sequence_head and self.architecture_version != 3:
+            raise ValueError("sequence values require semantic actions")
         if self.structured_semantics and not (
             self.extended_semantics and self.architecture_version == 3
         ):

@@ -1,12 +1,14 @@
 from __future__ import annotations
 
+from dataclasses import replace
+
 import torch
 from torch import nn
 
 from .catalog import CardCatalog
 from .config import ModelConfig
-from .tensorize import ACTION_KINDS
 from .semantic_model import SemanticEncoder
+from .tensorize import ACTION_KINDS
 
 
 class HearthQNetwork(SemanticEncoder, nn.Module):
@@ -18,6 +20,8 @@ class HearthQNetwork(SemanticEncoder, nn.Module):
             raise ValueError("unsupported model architecture version")
         if config.architecture_version >= 3:
             self._init_semantic(catalog, config)
+            if config.sequence_head:
+                self.enable_sequence_head()
             return
         self.config = config
         hidden = config.hidden_dim
@@ -83,6 +87,19 @@ class HearthQNetwork(SemanticEncoder, nn.Module):
         # honest prior when such a checkpoint is promoted into PPO training.
         nn.init.zeros_(self.value_head[-1].weight)
         nn.init.zeros_(self.value_head[-1].bias)
+
+    def enable_sequence_head(self) -> None:
+        """Extend a CPU study model before constructing its optimizer."""
+        if hasattr(self, "sequence_head"):
+            return
+        self.config = replace(self.config, sequence_head=True)
+        hidden = self.config.hidden_dim
+        self.sequence_head = nn.Sequential(
+            nn.Linear(self.action_scorer[0].in_features, hidden),
+            nn.GELU(),
+            nn.Linear(hidden, 1),
+            nn.Tanh(),
+        )
 
     def encode_card(self, indices: torch.Tensor) -> torch.Tensor:
         if self.config.architecture_version >= 3:
@@ -255,6 +272,7 @@ class HearthQNetwork(SemanticEncoder, nn.Module):
         batch: dict[str, torch.Tensor],
         actions: torch.Tensor | None = None,
         faces: bool = False,
+        sequence: bool = False,
     ) -> tuple[torch.Tensor, torch.Tensor, dict[str, torch.Tensor] | None]:
         """Policy logits, state value and, when asked, auxiliary predictions.
 
@@ -270,6 +288,10 @@ class HearthQNetwork(SemanticEncoder, nn.Module):
         if faces and face_logits is None:
             raise ValueError("this model does not guess face-down cards")
         prediction = {"faces": face_logits} if faces else None
+        if sequence:
+            if not self.config.sequence_head:
+                raise ValueError("this model has no sequence head")
+            prediction = {**(prediction or {}), "sequence": self.sequence_head(action).squeeze(-1)}
         if actions is not None:
             if not self.config.transition_head:
                 raise ValueError("this model has no transition head")

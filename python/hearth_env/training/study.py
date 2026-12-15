@@ -38,6 +38,7 @@ from .league import CheckpointLeague
 from .pooled import TrainingPool
 from .ppo import build_ppo_experiences, train_ppo_epochs
 from .rollout import ParallelCollector, RolloutJob
+from .sequence_train import train_sequences
 from .semantics import KEYWORDS
 from .teacher import TeacherQueue
 from .tensorize import Tensorizer
@@ -387,6 +388,12 @@ def main():
                         help="Include combo lists and keep all original and generated cards")
     parser.add_argument("--prior-split", nargs="+", default=[],
                         help="Keep earlier training lists and their clusters in train")
+    parser.add_argument("--sequence-roots", type=int, default=0,
+                        help="Training games to search after each PPO iteration")
+    parser.add_argument("--sequence-width", type=int, default=6)
+    parser.add_argument("--sequence-depth", type=int, default=6)
+    parser.add_argument("--sequence-budget", type=int, default=256)
+    parser.add_argument("--sequence-samples", type=int, default=2)
     parser.add_argument(
         "--deck-sampling",
         choices=("deck", "archetype"),
@@ -559,11 +566,19 @@ def main():
         "max_label_uses",
         "eval_groups",
         "eval_every",
+        "sequence_width",
+        "sequence_depth",
+        "sequence_budget",
+        "sequence_samples",
     ):
         if getattr(args, name) < 1:
             parser.error(f"{name} must be positive")
     if args.full_pool and args.card_split:
         parser.error("--full-pool is incompatible with --card-split")
+    if not 0 <= args.sequence_roots <= args.episodes:
+        parser.error("--sequence-roots must be between zero and --episodes")
+    if args.sequence_roots and not args.full_pool:
+        parser.error("search can expose generated cards and requires --full-pool")
     if args.transition_coefficient < 0 or args.hidden_coefficient < 0:
         parser.error("budgets and coefficients cannot be negative")
     if args.lookahead_guess and not args.hidden_coefficient:
@@ -656,6 +671,11 @@ def run(args, directory):
             ("full_pool", False),
             ("combo_eval", False),
             ("prior_split", []),
+            ("sequence_roots", 0),
+            ("sequence_width", 6),
+            ("sequence_depth", 6),
+            ("sequence_budget", 256),
+            ("sequence_samples", 2),
             ("teacher_model", "gpt-5.6-terra"),
             ("teacher_effort", "medium"),
             ("lookahead_labels", 0.0),
@@ -683,6 +703,8 @@ def run(args, directory):
             hidden_cards=args.hidden_coefficient > 0,
             accept_pack_change=args.accept_pack_change,
         )
+        if args.sequence_roots:
+            model.enable_sequence_head()
         save_checkpoint(directory / "initial.pt", model, catalog, phase="initial")
         if args.league_seed:
             (directory / "league").mkdir(exist_ok=True)
@@ -1006,7 +1028,9 @@ def run(args, directory):
                 began = time.monotonic()
                 collected = pool.collect(
                     jobs,
-                    keep=args.keep_rollouts,
+                    keep=None if args.keep_rollouts is None else max(
+                        args.keep_rollouts, args.sequence_roots
+                    ),
                     annotations={
                         "source": "adaptive_training",
                         "split": "train",
@@ -1020,7 +1044,7 @@ def run(args, directory):
                 submissions, lookahead_labels = 0, []
                 writer.write(
                     directory / "rollouts" / f"iteration-{iteration:06d}.jsonl.gz",
-                    collected["kept"],
+                    collected["kept"][:args.keep_rollouts],
                     append=False,
                 )
                 if not collected["experiences"]:
@@ -1162,6 +1186,23 @@ def run(args, directory):
                     kl_check="epoch" if args.lookahead_follow else "minibatch",
                 )
             steps += metrics.updates
+            sequence = {}
+            if args.sequence_roots:
+                began = time.monotonic()
+                sequence = train_sequences(
+                    collector, collected["kept"] if pool is not None else episodes,
+                    actor, directory / "sequence" / f"iteration-{iteration:06d}.jsonl.gz",
+                    model, tensorizer, optimizer, config,
+                    roots=args.sequence_roots, device=device,
+                    options={
+                        "width": args.sequence_width,
+                        "depth": args.sequence_depth,
+                        "budget": args.sequence_budget,
+                        "samples": args.sequence_samples,
+                    },
+                )
+                steps += sequence["updates"]
+                seconds["sequence"] = time.monotonic() - began
             replay.add(training_labels(queues))
             for _ in range(args.bc_updates if args.bc_coefficient > 0 else 0):
                 samples = replay.take(args.batch_size, require_full=True)
@@ -1196,6 +1237,7 @@ def run(args, directory):
                     "games": iteration * args.episodes,
                     "teacher_submitted": submissions,
                     "lookahead_labels": len(lookahead_labels),
+                    **({"sequence": sequence} if sequence else {}),
                     "teacher": teacher_summary(queues),
                     "expert_replay": replay.summary(),
                     "heldout_episodes_excluded": excluded_count,
