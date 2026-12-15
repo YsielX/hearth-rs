@@ -380,11 +380,11 @@ def live_init(run, out, names):
 
 
 @torch.no_grad()
-def test_turn(job):
+def test_turn(job, *, branch_seeds=None):
     i, j, k = job
     g = games(RUN, i)[j]
     r = g["roots"][k]
-    seeds = r["seeds"]
+    seeds = r["seeds"] if branch_seeds is None else branch_seeds
     if len(set(seeds)) != len(r["seeds"]) or len(seeds) != len(r["seeds"]):
         raise ValueError("unexpected number of distinct worlds")
     seat = r["seat"]

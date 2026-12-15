@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>专项训练比例与对战表现</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f6f4;color:#142c35;font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1090px;margin:auto;padding:45px 28px}
+h1{margin:4px 0 8px;font-size:clamp(23px,4vw,34px);letter-spacing:-.04em}
+p,small,.muted{color:#516472} p{margin:6px 0} small{font-size:13px}
+header{border-top:3px solid #132f39;padding-top:16px}
+.kicker{font-size:13px;letter-spacing:.09em;color:#126b65;font-weight:650}
+.filters{display:flex;align-items:end;gap:18px;flex-wrap:wrap;margin:26px 0 16px}
+label{font-size:13px;display:grid;gap:4px}
+select{border-radius:6px;background:#fff;border:1px solid #bbc9ce;font:inherit;font-size:15px;color:inherit;padding:9px 14px}
+#charts{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+article{background:white;border:1px solid #d6dddc;border-radius:12px;padding:18px}
+h2{font-size:18px;margin:0 0 5px}
+.plot{display:grid;grid-template-columns:65px minmax(80px,1fr) 65px;gap:10px;align-items:center;font-size:14px}
+.track{height:42px;position:relative;background:linear-gradient(90deg,transparent 49.7%,#60737c 49.7% 50.3%,transparent 50.3%)}
+.track:before{content:'';display:block;position:absolute;top:50%;width:100%;border-top:1px dashed #dae2e3}
+.line{height:4px;position:absolute;top:calc(50% - 2px);background:var(--tone);opacity:.6;border-radius:2px}
+.dot{background:var(--tone);position:absolute;top:calc(50% - 6px);transform:translateX(-50%);border-radius:50%;width:12px;height:12px;border:2px solid white;box-shadow:0 0 0 1px var(--tone)}
+.axis{display:flex;justify-content:space-between;color:#667881;font-size:12px}
+.end{text-align:right}.gap{margin-top:22px}.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;text-align:right;white-space:nowrap;margin-top:12px}
+td,th{border-bottom:1px solid #e3e8e7;padding:9px 10px}
+th{background:#eef2f1;font-size:13px;color:#415561}td:first-child,th:first-child{text-align:left}
+@media(max-width:770px){main{padding:20px 12px}#charts{grid-template-columns:1fr}article{padding:14px}.filters{gap:10px}select{max-width:90vw}}
+</style>
+<main>
+<header><div class="kicker">HEARTH-RS　/　整回合搜索实验　·　2026-12-14</div>
+<h1>专项训练占比怎样影响独立对战？</h1>
+<p>每个比例训练三次，每次学习 2,048 条路线。五组均从同一个模型出发，使用相同的学习率与旧策略约束。</p></header>
+<div class="filters">
+<label>局面类型<select id="metric">
+<option value="hard">需要搜索纠正的局面</option><option value="multiple_changes">至少两步出牌有分歧</option>
+<option value="one_change">仅一步出牌有分歧</option><option value="fresh">纠错局面重新抽取隐藏手牌</option>
+<option value="others">采集时已能独立赢的局面</option><option value="all">全部当回合可赢局面</option></select></label>
+<label>对照模型<select id="control"><option value="initial">训练前的冻结起点</option><option value="zero">0% 专项训练组</option></select></label>
+</div>
+<div id="charts" aria-live="polite"></div>
+<p><small>圆点表示相对对照的变化，横线表示配对 95% 区间，单位为百分点。两图刻度各自独立。</small></p>
+<article class="gap"><h2>三次实验的原始得分</h2><div class="scroll">
+<table><thead><tr><th>专项占比</th><th>局面通过数</th><th>平均通过率</th><th>通过率差值区间</th><th>对战得分</th><th>平均得分率</th><th>得分率差值区间</th></tr></thead><tbody id="body"></tbody></table></div>
+<p id="detail"></p><small>对战每次 576 局，和局计半分。冻结起点在三个实验中使用同一组权重。</small></article>
+<article class="gap"><h2>如何看待这些差异</h2>
+<p>模型独立选择动作，在三个抽样世界里全部当回合打赢才算通过。出牌顺序可以和搜索器不同。多个动作存在分歧的局面也可能只涉及攻击顺序。</p>
+<p>重抽样时，同一来源牌局或同一组交换牌组与座位的四局对战，在三次实验中一起抽取。区间反映测试样本波动，未覆盖重新训练的所有不确定性。区间跨过零时，数据仍允许正向和负向变化。</p>
+</article>
+</main>
+<script type="application/json" id="results">__REPORT_JSON__</script>
+<script>
+const report=JSON.parse(document.getElementById('results').textContent);
+const ids=['0','10','25','50','100'];
+const modelLabel=id=>({initial:'冻结起点'}[id]||id+'%');
+const metric=document.getElementById('metric'), control=document.getElementById('control');
+const signed=x=>(x>0?'+':'')+(x*100).toFixed(1);
+const pct=x=>(x*100).toFixed(1)+'%';
+function chart(label,data,color){
+ const vals=ids.map(id=>data[id][control.value]);
+ const bound=Math.max(5,5*Math.ceil(Math.max(...vals.flatMap(v=>v.ci95.map(Math.abs)))*20));
+ const at=x=>50*(1+100*x/bound);
+ const bars=vals.map((v,i)=>{
+  const [l,r]=v.ci95.map(at);
+  return '<span>'+modelLabel(ids[i])+'</span><div class="track"><i class="line" style="left:'+l+'%;width:'+(r-l)+'%"></i><i class="dot" style="left:'+at(v.difference)+'%"></i></div><strong class="end">'+signed(v.difference)+'</strong>';
+ }).join('');
+ return '<article style="--tone:'+color+'"><h2>'+label+'</h2><div class="plot"><small>占比</small><div class="axis"><span>−'+bound+'</span><span>0</span><span>+'+bound+'</span></div><small class="end">变化</small>'+bars+'</div></article>';
+}
+function render(){
+ const section=report.turns[metric.value], turns=section.scores, games=report.games;
+ document.getElementById('charts').innerHTML=chart('独立通过率 · '+section.n+' 个局面',turns,'#087970')+chart('常规得分率 · 1,728 局',games,'#375bb2');
+ const cells=x=>'<td>'+x.by_seed.join(' / ')+'</td><td>'+pct(x.rate)+'</td><td>'+x[control.value].ci95.map(signed).join(' 至 ')+'</td>';
+ document.getElementById('body').innerHTML=['initial',...ids].map(id=>'<tr><td>'+modelLabel(id)+'</td>'+cells(turns[id])+cells(games[id])+'</tr>').join('');
+ document.getElementById('detail').textContent='每次实验在同一批 '+section.n+' 个局面上独立出牌。';
+}
+metric.onchange=control.onchange=render;
+render();
+</script>
+</html>
