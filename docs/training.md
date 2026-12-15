@@ -1072,6 +1072,8 @@ scripts/run_exit_study.sh runs/exit-replica --resume
 
 以下命令分别统计裸策略答题数、训练搜索器在三个样本上确认的当回合胜局数和共同前缀在原题中直接获胜的题数。起点依次为 5/64、63/64、63/64。搜索器纠正了其中 58 题的选择，这批题只用来评估。推演增益另用相同对手与配对赛程评测。
 
+单回合题从组件已经齐全的局面开始。提前一回合留牌、拆件防守和给对首步后的执行能力另见[组合技的跨回合评测](combo-benchmark.md)。
+
 ```bash
 PYTHONPATH=python .venv/bin/python -m hearth_env.training.tactics \
     --checkpoint runs/exit-turn-20261214/initial.pt --arms plain \
