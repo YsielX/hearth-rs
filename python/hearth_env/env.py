@@ -46,6 +46,7 @@ class HearthEnv:
             history_limit,
         )
         self._match_config = deepcopy(dict(match_config))
+        self._experimental = False
         self._known_choices: list[list[dict[str, Any]]] = [[], []]
         raw = self._native.decision_json()
         self._decision: dict[str, Any] | None = json.loads(raw) if raw else None
@@ -113,6 +114,7 @@ class HearthEnv:
             )
             self._match_config = next_config
         self._decision = json.loads(raw)
+        self._experimental = False
         self._known_choices = [[], []]
         self._attach_knowledge()
         return self._decision
@@ -131,8 +133,21 @@ class HearthEnv:
         Stepping the fork leaves this environment untouched.
         """
 
+        return self._branch(self._native.fork(seed, list(guesses)))
+
+    def experiment(self, seed: int, cards: Sequence[str], extra_mana: int = 0) -> HearthEnv:
+        """Research only. Offer copies from the remaining deck on a private
+        fork, without draw triggers, and optionally lend temporary mana.
+        Never use this branch as a demonstration or a game replay.
+        """
+        branch = self._branch(self._native.experiment(seed, list(cards), extra_mana))
+        branch._experimental = True
+        return branch
+
+    def _branch(self, native: _NativeHearthEnv) -> HearthEnv:
         fork = object.__new__(HearthEnv)
-        fork._native = self._native.fork(seed, list(guesses))
+        fork._native = native
+        fork._experimental = self._experimental
         fork._match_config = self._match_config
         raw = fork._native.decision_json()
         fork._decision = json.loads(raw) if raw else None
@@ -183,4 +198,6 @@ class HearthEnv:
     def replay(self) -> dict[str, Any]:
         """Return operator-only reproducibility data, never a policy observation."""
 
+        if self._experimental:
+            raise RuntimeError("experimental branches have no ordinary game replay")
         return json.loads(self._native.replay_json())

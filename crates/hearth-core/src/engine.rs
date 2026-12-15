@@ -43,6 +43,8 @@ pub const MAX_GAME_TURNS: u32 = 89;
 
 #[derive(Debug, Error, PartialEq, Eq)]
 pub enum GameError {
+    #[error("invalid experimental deal: {0}")]
+    InvalidExperiment(&'static str),
     #[error("game is already over")]
     GameOver,
     #[error("unknown card definition: {0}")]

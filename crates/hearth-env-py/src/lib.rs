@@ -123,6 +123,15 @@ impl PyHearthEnv {
         to_json(&self.inner.replay().map_err(runtime_error)?)
     }
 
+    fn experiment(&self, seed: u64, cards: Vec<String>, extra_mana: u8) -> PyResult<Self> {
+        Ok(Self {
+            inner: self
+                .inner
+                .experiment(seed, &cards, extra_mana)
+                .map_err(runtime_error)?,
+        })
+    }
+
     /// `guesses` pairs an entity reference from the observation's `hidden`
     /// list with the card to suppose there.
     #[pyo3(signature = (seed, guesses = Vec::new()))]

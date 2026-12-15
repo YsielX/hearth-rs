@@ -240,6 +240,21 @@ impl HearthEnv {
         })
     }
 
+    /// Training-only intervention. Never change the live match or hand out
+    /// the stale pre-intervention legal actions.
+    pub fn experiment(
+        &self,
+        seed: u64,
+        cards: &[String],
+        extra_mana: u8,
+    ) -> Result<Self, EnvError> {
+        let mut branch = self.fork(seed, &[])?;
+        let game = branch.game.take().ok_or(EnvError::MissingGame)?;
+        branch.game = Some(game.with_experimental_offer(cards, extra_mana)?);
+        branch.refresh_decision()?;
+        Ok(branch)
+    }
+
     /// Uses the same normalized viewer observation consumed by the student.
     /// `known_choices` is the caller's record of this player's earlier inputs.
     pub fn teacher_request(

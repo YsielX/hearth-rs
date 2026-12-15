@@ -12,6 +12,48 @@ struct GameSetupOptions {
 }
 
 impl<R: CardRuntime> Game<R> {
+    /// Construct a research position on a disposable fork. This is not a
+    /// draw event or a player command. The resulting position has no replay.
+    /// Each offer consumes an actual remaining copy, including duplicates.
+    pub fn with_experimental_offer(
+        mut self,
+        cards: &[CardId],
+        extra_mana: u8,
+    ) -> Result<Self, GameError> {
+        if self.state.mulligan.is_some()
+            || self.state.pending_input.is_some()
+            || self.state.outcome.is_some()
+        {
+            return Err(GameError::InvalidExperiment("requires a main phase"));
+        }
+        let player = self.state.active_player;
+        let p = self.state.player_mut(player);
+        if p.hand.len() + cards.len() > MAX_HAND_SIZE || extra_mana > 30 {
+            return Err(GameError::InvalidExperiment("hand or mana limit"));
+        }
+        p.mana = p
+            .mana
+            .checked_add(extra_mana)
+            .ok_or(GameError::InvalidExperiment("mana overflow"))?;
+        p.temporary_mana += extra_mana;
+        for card in cards {
+            let index = self
+                .state
+                .player(player)
+                .deck
+                .iter()
+                .position(|id| self.state.entities[id].card_id == *card)
+                .ok_or(GameError::InvalidExperiment("card absent from deck"))?;
+            let id = self.state.player_mut(player).deck.remove(index).unwrap();
+            let entity = self.state.entities.get_mut(&id).unwrap();
+            entity.zone = Zone::Hand;
+            entity.entered_hand_turn = Some(self.state.turn);
+            self.state.player_mut(player).hand.push(id);
+        }
+        self.refresh_auras()?;
+        Ok(self)
+    }
+
     pub fn new(
         runtime: R,
         deck_one: Vec<String>,
