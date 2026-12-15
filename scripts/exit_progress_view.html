@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>单头策略的学习曲线</title>
+<style>
+body{margin:4vw auto;padding:0 5vw;max-width:940px;color:#183535;background:#f6f6ef;font:16px/1.65 system-ui,sans-serif}
+article{padding:3%;background:white;border:1px solid #d8e0da;border-radius:12px}
+h1,h2,p{margin:.25em 0 .5em} h1{font-size:clamp(24px,4vw,38px);letter-spacing:-.03em}
+aside,small{color:#536866} aside{margin:1em 0} label{display:block}
+select{font:inherit;color:#124c47;border:1px solid #6c8882;background:white;border-radius:6px;padding:4px}
+svg{width:100%;display:block;margin-top:10px} text{fill:#526763;font:15px system-ui} .num{font-weight:bold;fill:#145e55}
+b{color:#08685a} table{border-collapse:collapse;min-width:560px;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:.5em;border-bottom:1px solid #dee4dd}th:first-child,td:first-child{text-align:left}
+.box{overflow:auto} h2{font-size:20px;margin-top:1.3em} footer{margin-top:20px}
+</style>
+<small>整回合专家迭代　/　正式模型　/　固定评测</small>
+<h1>多训练几轮，哪些能力提高了？</h1>
+<aside>每个点都使用同一批对局或题目。切换指标可查看每轮的实际得分。不同指标的纵轴范围各自独立。</aside>
+<article>
+<label>查看指标　<select id="metric">
+<option value="all">自然可赢局面</option><option value="bot">常规对战</option>
+<option value="corrected">搜索曾纠正的子集</option><option value="keep">跨回合留牌</option>
+<option value="preference">留牌动作的平均概率</option><option value="defense">防守动作的平均概率</option>
+<option value="direct">组合技开发题</option></select></label>
+<svg id="plot" viewBox="0 0 800 270" role="img"></svg>
+<p id="delta"></p><small id="note"></small>
+</article>
+<h2>额外推演的收益</h2>
+<div class="box"><table><thead><tr><th>模型轮数</th><th>裸策略 / 288</th><th>推演 / 288</th><th>增益与配对 95% 区间</th></tr></thead><tbody id="effect"></tbody></table></div>
+<p id="change"></p>
+<h2>旧训练在约三小时后的变化</h2>
+<div class="box"><table><thead><tr><th>运行</th><th>小时</th><th>得分 / 576</th><th>变化与配对 95% 区间</th></tr></thead><tbody id="history"></tbody></table></div>
+<footer><small>差值单位为百分点。每项评测按来源牌局或四局赛程组配对重抽 5,000 次。区间反映本次样本的不确定性。旧运行的起点、训练方法和引擎版本存在差别，不能用于计算一天后成功的概率。</small></footer>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+const el = id=>document.getElementById(id)
+const {progress,search,previous}=JSON.parse(el('data').textContent)
+function pp(x){return (x>0?'+':'')+(100*x).toFixed(2)}
+function ci(a){return pp(a.difference)+' （'+a.ci95.map(pp).join(' 至 ')+'）'}
+const metrics={
+  all:[s=>s.all?.wins,progress[225].all.n,'来自第 226 至 250 轮。每个局面重抽三个隐藏状态，要求三个世界均在本回合赢下。'],
+  bot:[s=>s.points,576,'固定已见和未见牌组，交换牌组与座位，对手为启发式策略。'],
+  corrected:[s=>s.corrected?.wins,progress[225].corrected.n,'按较晚采集时学生的失误筛选，可能偏向早期模型。此子集只做诊断。'],
+  keep:[s=>s.cross.keep.first,16,'寒冰箭与冰枪术的一组受控变体，只测应该留牌时是否留牌。'],
+  preference:[s=>+(100*s.preference.keep.mean_probability).toFixed(2),100,'对必须留牌的 16 个局面，计算模型分配给留牌动作的平均概率。实战按最高分出牌。'],
+  defense:[s=>+(100*s.preference.freeze.mean_probability).toFixed(2),100,'对必须防守的 16 个局面，计算模型分配给防守动作的平均概率。实战按最高分出牌。'],
+  direct:[s=>s.direct,64,'四类已知组合各有 16 个变体，题目之间高度相关。']
+}
+function render(){
+  const key=el('metric').value, [read,n,note]=metrics[key]
+  const rows=Object.entries(progress).map(([i,r])=>[+i,read(r)]).filter(p=>p[1]!=null)
+  const ys=rows.map(p=>p[1]), low=Math.max(0,Math.min(...ys)-2),high=Math.min(n,Math.max(...ys)+2)
+  const x=i=>65+i*3.1,y=v=>205-(v-low)*165/(high-low)
+  let svg=''
+  for(const z of [low,(low+high)/2,high]){
+    svg+='<path d="M55 '+y(z)+'h715" stroke="#dee7e5"/><text x="44" text-anchor="end" y="'+(y(z)+5)+'">'+Number(z.toFixed(1))+'</text>'
+  }
+  svg+='<polyline fill="none" stroke="#188374" stroke-width="3" points="'+rows.map(([i,v])=>x(i)+','+y(v)).join(' ')+'"/>'
+  for(const [i,v] of rows){
+    svg+='<g transform="translate('+x(i)+','+y(v)+')"><circle r="5" fill="#08685a"/><text class="num" text-anchor="middle" y="-13">'+v+'</text></g>'
+    svg+='<text x="'+x(i)+'" y="234" text-anchor="middle">'+i+'</text>'
+  }
+  el('plot').innerHTML=svg+'<text x="415" text-anchor="middle" y="262">训练轮数</text>'
+  const unit=n===100?'%':' / '+n
+  const summary='起点 '+ys[0]+unit+'，第 225 轮 '+ys.at(-1)+unit
+  el('plot').setAttribute('aria-label',summary)
+  const interval=key==='bot'?progress[225].vs_initial:progress[225][key]?.vs_initial
+  el('delta').textContent=summary+(interval?'，变化 '+ci(interval)+' 个百分点。':'。')
+  el('note').textContent=note
+}
+el('metric').onchange=render
+render()
+function row(values){return '<tr>'+values.map(x=>'<td>'+x+'</td>').join('')+'</tr>'}
+el('effect').innerHTML=[0,225].map((i,j)=>row([i,...search.points.slice(j*2,j*2+2),ci(j?search.step225:search.initial)])).join('')
+el('change').textContent='推演增益的变化为 '+ci(search.change)+' 个百分点。'
+el('history').innerHTML=Object.entries(previous).map(([name,v])=>row([name,v.hours.map(x=>x.toFixed(1)).join(' → '),v.points.join(' → '),ci(v.change)])).join('')
+</script></html>
