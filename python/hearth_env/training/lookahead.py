@@ -269,6 +269,24 @@ class LookaheadPolicy:
                     line.step(candidate, seat)
                 lines.append(line)
 
+        self._finish(lines, seat, turn, decks)
+        scores = {
+            candidate: sum(l.value for l in lines if l.candidate == candidate) / self.samples
+            for candidate in candidates
+        }
+        # Candidates are in the model's order of preference, so ties keep it.
+        best = max(candidates, key=lambda c: scores[c])
+        choice = best if scores[best] > scores[greedy] + self.margin else greedy
+        self.last_lookahead = {
+            "greedy": greedy,
+            "steps": sum(line.steps for line in lines),
+            "choice": choice,
+            "scores": {str(c): round(scores[c], 4) for c in candidates},
+        }
+        return choice, logits
+
+    def _finish(self, lines, seat, turn, decks):
+        """Roll out candidate continuations to a common actor-relative horizon."""
         while True:
             active = [line for line in lines if line.value is None]
             if not active:
@@ -298,17 +316,3 @@ class LookaheadPolicy:
                     line.value = float(out_values[row])
                 else:
                     line.step(action, seat)
-
-        scores = {
-            candidate: sum(l.value for l in lines if l.candidate == candidate) / self.samples
-            for candidate in candidates
-        }
-        # Candidates are in the model's order of preference, so ties keep it.
-        best = max(candidates, key=lambda c: scores[c])
-        choice = best if scores[best] > scores[greedy] + self.margin else greedy
-        self.last_lookahead = {
-            "greedy": greedy,
-            "choice": choice,
-            "scores": {str(c): round(scores[c], 4) for c in candidates},
-        }
-        return choice, logits

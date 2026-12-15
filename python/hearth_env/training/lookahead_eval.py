@@ -35,6 +35,11 @@ def main() -> None:
     parser.add_argument("--checkpoint", help="default: the run's latest.pt")
     parser.add_argument("--opponent-checkpoint", help="fixed model in place of the bot")
     parser.add_argument("--groups", type=int, help="first N four-game groups per panel")
+    parser.add_argument("--sequence", action="store_true",
+                        help="compare the plain policy with multi-action search")
+    parser.add_argument("--width", type=int, default=6)
+    parser.add_argument("--depth", type=int, default=6)
+    parser.add_argument("--budget", type=int, default=256)
     parser.add_argument("--output", required=True, help="directory for results.json")
     parser.add_argument("--workers", type=int, default=30)
     parser.add_argument("--panels", nargs="*", help="default: every panel of the run")
@@ -65,6 +70,8 @@ def main() -> None:
     args = parser.parse_args()
     if args.groups is not None and args.groups < 1:
         parser.error("--groups must be positive")
+    if args.sequence and (args.guess or args.margin or args.no_reply):
+        parser.error("sequence search does not support --guess, --margin or --no-reply")
 
     run = Path(args.run_dir)
     checkpoint = Path(args.checkpoint) if args.checkpoint else run / "latest.pt"
@@ -83,7 +90,16 @@ def main() -> None:
         "guess": args.guess,
     }
     arms = {} if args.skip_plain else {"plain": None}
-    search = "lookahead"
+    search = "sequence" if args.sequence else "lookahead"
+    if args.sequence:
+        lookahead = {
+            "candidates": args.candidates,
+            "samples": args.samples,
+            "reply_from_hand": args.reply_from_hand,
+            "width": args.width,
+            "depth": args.depth,
+            "budget": args.budget,
+        }
     arms[search] = {search: lookahead}
 
     output = Path(args.output)

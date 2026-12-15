@@ -229,6 +229,12 @@ def model_policy(
     )
     # A seat that is trained on hands the learner its tensors ready-made.
     policy.keep_encoding = bool(spec.get("train"))
+    if spec.get("sequence") is not None:
+        from .sequence import SequencePolicy
+
+        if spec.get("train") or spec.get("lookahead") is not None:
+            raise ValueError("sequence search is for evaluation and offline labels only")
+        return SequencePolicy(policy, seed=seed, **spec["sequence"])
     if spec.get("lookahead") is not None:
         # The model then proposes and evaluates; the engine shows the outcomes.
         return LookaheadPolicy(policy, seed=seed, **spec["lookahead"])
