@@ -1,3 +1,5 @@
+import json
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -5,6 +7,8 @@ import torch
 from hearth_env import HearthEnv
 from hearth_env.training.catalog import CardCatalog
 from hearth_env.training.config import ModelConfig
+from hearth_env.training.decks import Deck
+from hearth_env.training.manifests import deck_fingerprint, write_deck_split
 from hearth_env.training.model import HearthQNetwork
 from hearth_env.training.policies import ModelPolicy
 from hearth_env.training.sequence import SequencePolicy
@@ -77,3 +81,27 @@ class SequenceTest(unittest.TestCase):
             policy.choose(decision, row["match_config"]["decks"][0]), 0
         )
         self.assertEqual(policy.last_lookahead["proposal_steps"], 3)
+
+    def test_prior_train_keeps_similar_lists_together(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            paths = []
+            for i in range(5):
+                path = Path(tmp) / f"{i}.json"
+                deck = self.rows[i * 13]["match_config"]["decks"][0]
+                path.write_text(
+                    json.dumps(
+                        {
+                            "class": "mage",
+                            "cards": deck,
+                            "unrestricted": True,
+                            "source_cards": [{"name": str(max(i, 1)), "count": 30}],
+                        }
+                    )
+                )
+                paths.append(path)
+            prior = frozenset([deck_fingerprint(Deck.from_file(paths[0]))])
+            result = write_deck_split(
+                paths, tmp, self.catalog, seed=1, prior_train=prior
+            )
+            trained = {item["path"] for item in result["splits"]["train"]}
+            self.assertTrue(set(map(str, paths[:2])) <= trained)

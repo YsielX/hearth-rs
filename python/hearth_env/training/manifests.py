@@ -124,6 +124,7 @@ def write_deck_split(
     catalog: CardCatalog,
     *,
     seed: int,
+    prior_train: frozenset[str] = frozenset(),
 ) -> dict[str, Any]:
     """Cluster near-duplicate source lists, then split whole clusters by class."""
 
@@ -147,6 +148,19 @@ def write_deck_split(
         count = len(clusters)
         validation_count = max(1, round(count * 0.15)) if count >= 3 else 0
         test_count = max(1, round(count * 0.15)) if count >= 3 else 0
+        if prior_train:
+            # Keep whole clusters containing a previously trained list in
+            # train. Shuffle within the two partitions stays seed-dependent.
+            seen = [
+                any(deck_fingerprint(Deck.from_file(p)) in prior_train for p in group)
+                for group in clusters
+            ]
+            clusters = [group for _, group in sorted(
+                zip(seen, clusters, strict=True), key=lambda item: not item[0]
+            )]
+            available = count - sum(seen)
+            validation_count = min(validation_count, (available + 1) // 2)
+            test_count = min(test_count, available // 2)
         if validation_count + test_count >= count:
             validation_count, test_count = 1, 1
         train_count = count - validation_count - test_count

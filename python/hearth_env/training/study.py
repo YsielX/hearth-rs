@@ -147,12 +147,20 @@ def opponent_kind(policies):
 def prepare_splits(args, directory, catalog):
     path = directory / "splits" / "deck_split_manifest.json"
     if not path.exists():
-        paths = [
-            p
-            for p in deck_paths(args.decks, "regular")
-            if not set(Deck.from_file(p).cards).intersection(HOLDOUT)
-        ]
-        write_deck_split(paths, path.parent, catalog, seed=args.seed)
+        if args.full_pool:
+            paths = sorted(Path(args.decks).glob("*.json"))
+        else:
+            paths = [
+                p
+                for p in deck_paths(args.decks, "regular")
+                if not set(Deck.from_file(p).cards).intersection(HOLDOUT)
+            ]
+        prior = frozenset(
+            row["fingerprint"]
+            for manifest in args.prior_split
+            for row in json.loads(Path(manifest).read_text())["splits"]["train"]
+        )
+        write_deck_split(paths, path.parent, catalog, seed=args.seed, prior_train=prior)
     decks = {
         split: [Deck.from_file(p) for p in load_split_paths(path, split)]
         for split in ("train", "validation", "test")
@@ -375,6 +383,10 @@ def main():
     parser.add_argument("--decks", default="decks/frozen_throne")
     parser.add_argument("--combo-eval", action="store_true",
                         help="Also report the plain model on the fixed development puzzles")
+    parser.add_argument("--full-pool", action="store_true",
+                        help="Include combo lists and keep all original and generated cards")
+    parser.add_argument("--prior-split", nargs="+", default=[],
+                        help="Keep earlier training lists and their clusters in train")
     parser.add_argument(
         "--deck-sampling",
         choices=("deck", "archetype"),
@@ -550,6 +562,8 @@ def main():
     ):
         if getattr(args, name) < 1:
             parser.error(f"{name} must be positive")
+    if args.full_pool and args.card_split:
+        parser.error("--full-pool is incompatible with --card-split")
     if args.transition_coefficient < 0 or args.hidden_coefficient < 0:
         parser.error("budgets and coefficients cannot be negative")
     if args.lookahead_guess and not args.hidden_coefficient:
@@ -576,13 +590,13 @@ def run(args, directory):
     torch.manual_seed(args.seed)
     rng = random.Random(args.seed ^ 0x11EA)
     query_rng = random.Random(args.seed ^ 0x77EA)
-    first = Deck.from_file(deck_paths(args.decks, "regular")[0])
+    first = Deck.from_file(min(Path(args.decks).glob("*.json")))
     env = HearthEnv(args.data, match_config(first, first), history_limit=96)
     catalog = CardCatalog.build(env.card_catalog, env.pack_hash)
     if args.combo_eval:
         puzzles = tactics.cases(tactics.FIXTURES / "combos.jsonl")
         tactics.verify(HearthEnv(args.data, puzzles[0]["match_config"], history_limit=96), puzzles)
-    holdout = HOLDOUT
+    holdout = () if args.full_pool else HOLDOUT
     decks = prepare_splits(args, directory, catalog)
     held_out_decks = None
     if args.card_split:
@@ -639,7 +653,9 @@ def run(args, directory):
             ("learning_rate", 3e-5),
             ("transition_coefficient", 0.0),
             ("card_split", None),
+            ("full_pool", False),
             ("combo_eval", False),
+            ("prior_split", []),
             ("teacher_model", "gpt-5.6-terra"),
             ("teacher_effort", "medium"),
             ("lookahead_labels", 0.0),
@@ -742,7 +758,7 @@ def run(args, directory):
                         args.seed + 2,
                         archetype_labels(decks["validation"]) if by_archetype else None,
                     ),
-                    **(
+                    **({} if args.full_pool else
                         {
                             # Same decks and pairings; only the held-out
                             # cards differ between the two panels.
