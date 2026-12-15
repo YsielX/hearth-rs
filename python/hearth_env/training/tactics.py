@@ -7,7 +7,11 @@ import hashlib
 import json
 import time
 from collections import defaultdict
+from dataclasses import asdict
 from pathlib import Path
+from random import Random
+
+import torch
 
 from hearth_env import HearthEnv
 
@@ -103,6 +107,60 @@ def plain_score(collector, checkpoint, rows):
     return summarize(list(collector.executor.map(_score, jobs)))["plain"]
 
 
+@torch.no_grad()
+def _audit_expert(job):
+    """Measure labels produced by the training teacher independently of play."""
+    from .combo_curriculum import digest
+    from .turn_expert import improve
+
+    case, checkpoint, seed, budget = job
+    env = rollout._WORKER_ENV
+    position(env, case)
+    actor = rollout._policy({"kind": "model", "checkpoint": checkpoint}, seed)
+    result = improve(env, actor, case["match_config"], Random(seed), budget)
+    row = {
+        "scenario": case["scenario"],
+        "seed": case["seed"],
+        "verified": False,
+        "correction": False,
+        "prefix_won": False,
+        "actions": [],
+        "skipped": result is None,
+    }
+    if result is None or not result["immediate"]:
+        return row
+    steps = result["steps"]
+    row.update(
+        verified=True,
+        correction=any(s["action"] != s["greedy"] for s in steps),
+        actions=[s["action"] for s in steps],
+    )
+    # Check how much of each validated line is actually teachable. A shared
+    # prefix ending at a random draw may be shorter than a winning trajectory.
+    for s in steps:
+        if digest(env.decision) != s["hash"]:
+            break
+        tr = env.step(s["action"])
+        if tr["next"] is None:
+            row["prefix_won"] = not tr["truncated"] and tr["rewards"][0] == 1
+            break
+    return row
+
+
+def audit_expert(collector, checkpoint, cases, seed):
+    from .turn_expert import Budget
+
+    budget = Budget()
+    jobs = [(c, str(checkpoint), seed + i, budget) for i, c in enumerate(cases)]
+    rows = list(collector.executor.map(_audit_expert, jobs))
+    summary = {
+        k: sum(r[k] for r in rows)
+        for k in ("verified", "correction", "prefix_won", "skipped")
+    }
+    summary.update(total=len(rows), targets=sum(len(r["actions"]) for r in rows))
+    return {"seed": seed, "budget": asdict(budget), "summary": summary, "rows": rows}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--checkpoint", required=True, type=Path)
@@ -120,6 +178,11 @@ def main():
     parser.add_argument("--width", type=int, default=6)
     parser.add_argument("--depth", type=int, default=6)
     parser.add_argument("--budget", type=int, default=256)
+    parser.add_argument(
+        "--audit-expert-seed",
+        type=int,
+        help="Also audit the default ExIt teacher's targets on frozen positions.",
+    )
     args = parser.parse_args()
     rows = cases(args.cases)
     env = HearthEnv(args.data, rows[0]["match_config"], history_limit=None)
@@ -144,10 +207,15 @@ def main():
         args.data, rows[0]["match_config"], workers=args.workers, history_limit=None
     ) as pool:
         results = list(pool.executor.map(_score, jobs))
+        audit = None
+        if args.audit_expert_seed is not None:
+            audit = audit_expert(pool, args.checkpoint, rows, args.audit_expert_seed)
     if hashlib.sha256(args.checkpoint.read_bytes()).hexdigest() != digest:
         raise ValueError("checkpoint changed during evaluation")
     summary = summarize(results)
     print(json.dumps(summary, indent=2))
+    if audit is not None:
+        print(json.dumps({"expert": audit["summary"]}, indent=2))
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(
         json.dumps(
@@ -160,6 +228,7 @@ def main():
                 "summary": summary,
                 "cases_sha256": hashlib.sha256(args.cases.read_bytes()).hexdigest(),
                 "results": results,
+                **({"expert": audit} if audit is not None else {}),
             },
             indent=2,
         )
