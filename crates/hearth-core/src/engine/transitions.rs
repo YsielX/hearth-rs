@@ -754,6 +754,14 @@ impl<R: CardRuntime> Game<R> {
         Self::recompute_entity(target);
         self.refresh_auras()?;
         if zone == Zone::Board {
+            // A battlecry can copy a ready-on-summon keyword after the
+            // original body entered exhausted. Keep the copy's own attack
+            // count and never exhaust an already ready minion.
+            if self.state.entities[&entity].exhausted
+                && self.keyword_bool(entity, "ready_on_summon", false, None)?
+            {
+                self.state.entities.get_mut(&entity).unwrap().exhausted = false;
+            }
             queue.push_front(ResolutionItem::DeathCheck);
         }
         queue.push_front(ResolutionItem::PublishAfter {

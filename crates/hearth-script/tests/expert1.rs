@@ -113,6 +113,34 @@ fn azure_drake_draws_and_provides_spell_damage() {
 }
 
 #[test]
+fn faceless_can_attack_once_when_copying_charge() {
+    let mut game = game(repeated("EX1_564"), repeated("EX1_116"));
+    advance_to_mana(&mut game, PlayerId::TWO, 5);
+    let original = play(&mut game, PlayerId::TWO, "EX1_116", None);
+    game.dispatch(PlayerCommand::EndTurn).unwrap();
+    let copy = play(&mut game, PlayerId::ONE, "EX1_564", Some(original));
+    let attack = PlayerCommand::Attack {
+        attacker: copy,
+        defender: game.state().player(PlayerId::TWO).hero,
+    };
+    assert!(game.legal_actions().unwrap().contains(&attack));
+    game.dispatch(attack.clone()).unwrap();
+    assert!(!game.legal_actions().unwrap().contains(&attack));
+    assert!(game.dispatch(attack).is_err());
+}
+
+#[test]
+fn faceless_stays_exhausted_when_copying_an_ordinary_ready_minion() {
+    let mut game = game(repeated("EX1_564"), repeated("CS2_120"));
+    advance_to_mana(&mut game, PlayerId::TWO, 2);
+    let original = play(&mut game, PlayerId::TWO, "CS2_120", None);
+    advance_to_mana(&mut game, PlayerId::ONE, 5);
+    assert!(!game.state().entity(original).unwrap().exhausted);
+    let copy = play(&mut game, PlayerId::ONE, "EX1_564", Some(original));
+    assert!(game.state().entity(copy).unwrap().exhausted);
+}
+
+#[test]
 fn mindgames_copies_an_opponents_deck_minion_without_removing_the_template() {
     let mut game = game(repeated("EX1_345"), repeated("CS2_120"));
     advance_to_mana(&mut game, PlayerId::ONE, 4);
